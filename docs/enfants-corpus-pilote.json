@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "statut": "corpus expérimental, non validé pour publication éditoriale",
+  "droits": "Liens et résumés factuels uniquement. Aucune photographie reproduite. Vérifier les autorisations avant import massif.",
+  "records": [
+    {
+      "id": "izieu",
+      "type": "maison_enfants",
+      "lieu": "Izieu",
+      "departement": "01",
+      "date": "1944-04-06",
+      "faits": "Arrestation collective dans la colonie d'enfants réfugiés. Enseignement organisé sur place.",
+      "sources": [
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/le-6-avril-1944/",
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-enfants/"
+      ],
+      "enfants": [
+        {
+          "nom": "Halpern",
+          "prenom": "Georgy",
+          "statut": "déporté",
+          "convoi": 71
+        },
+        {
+          "nom": "Pintel",
+          "prenom": "Samuel",
+          "statut": "ancien pensionnaire; parcours à compléter"
+        }
+      ]
+    },
+    {
+      "id": "perigueux-saint-jean",
+      "type": "ecole",
+      "lieu": "Périgueux",
+      "departement": "24",
+      "faits": "Accueil clandestin d'enfants juifs à l'école Saint-Jean.",
+      "justes": [
+        "Alexandre Berbonde",
+        "Marcelle Berbonde"
+      ],
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/10402/"
+      ]
+    },
+    {
+      "id": "clamart-segaux",
+      "type": "institution_scolaire",
+      "lieu": "Clamart",
+      "departement": "92",
+      "faits": "Protection de jeunes juifs au sein d'une institution scolaire.",
+      "justes": [
+        "Maurice Ségaux",
+        "Jacques Ségaux"
+      ],
+      "enfants": [
+        {
+          "nom": "Cohen",
+          "prenom": "Isaac"
+        },
+        {
+          "nom": "Cohen",
+          "prenom": "Maurice"
+        },
+        {
+          "nom": "Torros",
+          "prenom": "Jacques"
+        },
+        {
+          "nom": "Wyzkowski",
+          "prenom": "Victor"
+        },
+        {
+          "nom": "Klejner",
+          "prenom": "Joseph"
+        }
+      ],
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/3468/"
+      ]
+    },
+    {
+      "id": "roubaudi",
+      "type": "ecole",
+      "lieu": null,
+      "faits": "Accueil et protection d'Armand Morgensztern en 1943. Localisation à vérifier.",
+      "justes": [
+        "Pierre Roubaudi"
+      ],
+      "enfants": [
+        {
+          "nom": "Morgensztern",
+          "prenom": "Armand"
+        }
+      ],
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/10980B/"
+      ]
+    },
+    {
+      "id": "clerbois",
+      "type": "lieu_accueil",
+      "lieu": null,
+      "faits": "Protection d'enfants juifs après les arrestations de juillet 1942.",
+      "justes": [
+        "Marcel Clerbois",
+        "Lucienne Clerbois"
+      ],
+      "enfants": [
+        {
+          "nom": "Bontemp",
+          "prenom": "Jacques"
+        }
+      ],
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/10481/"
+      ]
+    },
+    {
+      "id": "dieulefit-beauvallon",
+      "type": "ecole",
+      "lieu": "Dieulefit",
+      "departement": "26",
+      "faits": "École accueillant des élèves et enseignants juifs sous l'Occupation; liens individuels à préciser.",
+      "justes": [
+        "Pol Arcens",
+        "Madeleine Arcens"
+      ],
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/4002/"
+      ]
+    }
+  ]
+}
