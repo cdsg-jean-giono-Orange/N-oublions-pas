@@ -30,10 +30,10 @@ Particularités du Mémorial à connaître :
 
 ## 3. Répartition en cours
 
-- **Poste B (Claude)** : Paris 3ᵉ et 4ᵉ (Marais) — rattachement des fiches du socle aux écoles, plaques et stèles. Contrôle des lots des autres postes.
+- **Poste B (Claude)** : enfants juifs sauvés (lot réservé le 6 décembre au soir). Contrôle des lots des autres postes. Le Marais (3ᵉ et 4ᵉ) est libéré pour Codex.
 - **Codex** : Paris 20ᵉ (en cours, plusieurs séries poussées), puis 19ᵉ.
 - **Poste A — proposé, à annoncer dans le journal commun avant de commencer** :
-  1. **Enfants sauvés** : enrichir la section « Ils ont été sauvés ». Sources : *Mémorial des 3 943 rescapés juifs de France* (Doulut, Klarsfeld, Labeau, 2018) pour marquer les enfants **revenus** (champ `retour`) ; dossiers de Justes parmi les Nations (Comité français pour Yad Vashem) et maisons de l’OSE pour les enfants **cachés**. Un enfant sauvé n’a pas forcément de fiche aujourd’hui : créer la fiche dans le lieu de sauvetage (catégorie `refuge`), jamais dans le socle des déportés.
+  1. **Enfants sauvés — repris par le poste B le 6 décembre au soir, ne pas commencer** : enrichir la section « Ils ont été sauvés ». Sources : *Mémorial des 3 943 rescapés juifs de France* (Doulut, Klarsfeld, Labeau, 2018) pour marquer les enfants **revenus** (champ `retour`) ; dossiers de Justes parmi les Nations (Comité français pour Yad Vashem) et maisons de l’OSE pour les enfants **cachés**. Un enfant sauvé n’a pas forcément de fiche aujourd’hui : créer la fiche dans le lieu de sauvetage (catégorie `refuge`), jamais dans le socle des déportés.
   2. **PACA, en commençant par le Vaucluse** : Avignon restant (Louis Baumel, Albert Blonstein, Jacques Yaffé, famille Benhaim, enfants protégés), puis Marseille (217 fiches dans le socle), Nice (141), Saint-Martin-Vésubie (62). Rattacher les fiches du socle aux plaques et écoles (AMEJD des Alpes-Maritimes, page des plaques de la Ville de Nice, AMEJD du Vaucluse).
   3. **Cas à vérifier** :
      - Georges Charbit et Rose Elert, « accueillis à Izieu » sans date, ont chacun un homonyme déporté dans le Mémorial (Charbit né le 8 novembre 1931, convoi 72 ; Rose Elert née le 9 septembre 1924, par Malines) : même personne ou non ? (sources de la Maison d’Izieu) ;
