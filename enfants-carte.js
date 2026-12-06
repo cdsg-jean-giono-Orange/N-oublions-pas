@@ -1,3 +1,6 @@
+// Version des données = version du script (enfants-carte.js?v=N) : évite le cache de GitHub Pages après une mise à jour.
+const versionDonnees = (document.currentScript?.src.match(/[?&]v=([^&]+)/) || [])[1] || '';
+const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : path;
 (async () => {
   const panel = document.getElementById('enfant-list');
   const results = document.getElementById('lieux');
@@ -52,7 +55,7 @@
     layer = L.layerGroup().addTo(map);
 
     // Ligne de démarcation (1940-1942), tracé du Département de l’Ain publié sur data.gouv.fr (Licence Ouverte).
-    fetch('docs/ligne-demarcation-1940.json').then(r => r.ok ? r.json() : null).then(ligne => {
+    fetch(avecVersion('docs/ligne-demarcation-1940.json')).then(r => r.ok ? r.json() : null).then(ligne => {
       if (!ligne?.points) return;
       map.attributionControl.addAttribution('Ligne de démarcation : <a href="' + ligne.url + '">Département de l’Ain</a>');
       L.polyline(ligne.points, { color: '#7a1f1f', weight: 2.5, dashArray: '8 6', opacity: .85 })
@@ -790,9 +793,9 @@
 
   records = [lyon, chambon, ...fallback];
   try {
-    const optionalJSON = path => fetch(path).then(result => result.ok ? result.json() : {}).catch(() => ({}));
+    const optionalJSON = path => fetch(avecVersion(path)).then(result => result.ok ? result.json() : {}).catch(() => ({}));
     const [response, biographies, avignon, memorial, paris20, sauves] = await Promise.all([
-      fetch('docs/enfants-corpus-pilote.json'),
+      fetch(avecVersion('docs/enfants-corpus-pilote.json')),
       optionalJSON('docs/enfants-biographies.json'),
       optionalJSON('docs/enfants-avignon.json'),
       optionalJSON('docs/enfants-memorial.json'),
