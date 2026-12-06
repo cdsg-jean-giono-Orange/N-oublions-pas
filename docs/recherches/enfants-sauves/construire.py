@@ -140,6 +140,7 @@ def main():
                 if rid not in premier.setdefault('lieux_associes', []) and rid != premier['_rid']:
                     premier['lieux_associes'].append(rid)
                     premier['sources'].append(x.get('source'))
+                    premier['justes_lies'].append({'nom': x.get('justes'), 'dossier': str(x.get('numero'))})
                 continue
             
             e = {'nom': nom, 'prenom': prenom}
@@ -154,6 +155,7 @@ def main():
             e['statut'] = 'Enfant caché et sauvé, protégé par ' + (x.get('justes') or 'des Justes parmi les Nations') + \
                           f" (Justes parmi les Nations, dossier {x.get('numero')})."
             e['sources'] = [x.get('source')]
+            e['justes_lies'] = [{'nom': x.get('justes'), 'dossier': str(x.get('numero'))}]
             e['_rid'] = rid
             vus[cle] = e
             enfants.append(e)
@@ -173,6 +175,11 @@ def main():
                'date': None, 'faits': ' · '.join(filter(None, (x.get('geste'), x.get('periode')))),
                'justes': [x.get('justes')] if x.get('justes') else [],
                'sources': [x.get('source')], 'enfants': enfants}
+        photos = [p for p in (x.get('photos') or []) if p.get('image')][:3]
+        if photos:   # photos des Justes publiées par le Comité français pour Yad Vashem (dossier cité en source)
+            rec['photos_justes'] = [{'image': p['image'], 'legende': p.get('legende') or '', 'source': 'Comité français pour Yad Vashem',
+                                     'url': x.get('source')} for p in photos]
+        rec['dossier'] = str(x.get('numero'))
         pt = par_commune.get(norm(commune))
         if pt:
             rec['point'], rec['approximate'] = pt, True

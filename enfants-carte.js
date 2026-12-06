@@ -224,6 +224,24 @@
     }
   }
 
+  // Photos des Justes d’un dossier (Comité français pour Yad Vashem), affichées avec leur légende et leur source.
+  function appendJustesPhotos(target, record, small) {
+    for (const photo of record.photos_justes || []) {
+      const figure = el('figure', '');
+      figure.style.cssText = 'display:inline-block;margin:4px 8px 4px 0;max-width:' + (small ? '110px' : '160px');
+      const img = el('img', '');
+      img.src = photo.image;
+      img.alt = 'Photographie de ' + (photo.legende || 'Juste parmi les Nations');
+      img.loading = 'lazy';
+      img.style.cssText = 'width:100%;height:auto;display:block';
+      const caption = el('figcaption', photo.legende || '');
+      caption.style.fontSize = '.75rem';
+      caption.append(el('br', ''), newTabLink(photo.source || 'Source', photo.url));
+      figure.append(img, caption);
+      target.append(figure);
+    }
+  }
+
   function savedPopup(record, child) {
     const box = el('div', '');
     box.append(el('strong', nameOf(child)));
@@ -241,7 +259,14 @@
     }
     box.append(el('p', record.name || record.lieu || ''));
     if (child.retour && !/^\s*aucun/i.test(child.retour)) box.append(el('p', child.retour));
-    else if (child.statut) box.append(el('p', child.statut));
+    else if (child.statut && !child.justes_lies?.length) box.append(el('p', child.statut));
+    for (const juste of child.justes_lies || []) {
+      const line = el('p', 'Sauvé par ');
+      line.append(newTabLink(juste.nom, './?vue=justes&dossier=' + encodeURIComponent(juste.dossier) + '#justes'));
+      line.append(' · ', newTabLink('dossier ' + juste.dossier, 'https://yadvashem-france.org/dossier/nom/' + encodeURIComponent(juste.dossier) + '/'));
+      box.append(line);
+    }
+    appendJustesPhotos(box, record, true);
     const open = el('button', 'Ouvrir la fiche');
     open.type = 'button';
     open.onclick = () => openBiography(record, child);
@@ -349,6 +374,7 @@
           'https://yadvashem-france.org/dossier/nom/' + encodeURIComponent(juste.dossier) + '/'));
         card.append(line);
       }
+      appendJustesPhotos(card, record);
     }
     section('Parcours', [child.parcours]);
     const convoy = String(child.convoi ?? '');

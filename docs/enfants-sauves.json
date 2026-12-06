@@ -26,9 +26,30 @@
      "statut": "Enfant caché et sauvé, protégé par Jean et Jeanne Rous (née Gebellin) (Justes parmi les Nations, dossier 10355).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/10355/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Jean et Jeanne Rous (née Gebellin)",
+       "dossier": "10355"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2025/04/Jean-Rous.jpg",
+     "legende": "Jean Rous",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/10355/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2025/04/Jeanne-Rous.jpg",
+     "legende": "Jeanne Rous",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/10355/"
+    }
+   ],
+   "dossier": "10355",
    "point": [
     43.703,
     7.253
@@ -59,9 +80,16 @@
      "statut": "Enfant caché et sauvé, protégé par Clémentine Riccobono (née Giordan) (Justes parmi les Nations, dossier 10574).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/10574/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Clémentine Riccobono (née Giordan)",
+       "dossier": "10574"
+      }
      ]
     }
    ],
+   "dossier": "10574",
    "point": [
     43.703,
     7.253
@@ -92,9 +120,16 @@
      "statut": "Enfant caché et sauvé, protégé par Germaine Rajbaut (Justes parmi les Nations, dossier 4848).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/4848/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Germaine Rajbaut",
+       "dossier": "4848"
+      }
      ]
     }
    ],
+   "dossier": "4848",
    "point": [
     43.703,
     7.253
@@ -125,9 +160,24 @@
      "statut": "Enfant caché et sauvé, protégé par Vincent Siméoni (père) (Justes parmi les Nations, dossier 7836).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/7836/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Vincent Siméoni (père)",
+       "dossier": "7836"
+      }
      ]
     }
-   ]
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2022/08/Père-Siméoni.png",
+     "legende": "Le père Vincent Siméoni",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/7836/"
+    }
+   ],
+   "dossier": "7836"
   },
   {
    "id": "sauves-dossier-8667",
@@ -154,9 +204,16 @@
      "statut": "Enfant caché et sauvé, protégé par Simone Vidal (née Medici) (Justes parmi les Nations, dossier 8667).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/8667/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Simone Vidal (née Medici)",
+       "dossier": "8667"
+      }
      ]
     }
    ],
+   "dossier": "8667",
    "point": [
     43.703,
     7.253
@@ -186,9 +243,30 @@
      "statut": "Enfant caché et sauvé, protégé par Roger et Marie-Louise Massoc (Justes parmi les Nations, dossier 12025).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/12025/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Roger et Marie-Louise Massoc",
+       "dossier": "12025"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2021/04/Marie-Louise-MASSOC-2.jpg",
+     "legende": "Marie-Louise Massoc",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/12025/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2021/04/Roger-MASSOC-2.jpg",
+     "legende": "Roger Massoc",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/12025/"
+    }
+   ],
+   "dossier": "12025",
    "point": [
     43.033,
     0.84
@@ -218,9 +296,36 @@
      "statut": "Enfant caché et sauvé, protégé par François Perrot ; Marie Perrot née Robin ; Marguerite Perrot (Justes parmi les Nations, dossier 10976).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/10976/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "François Perrot ; Marie Perrot née Robin ; Marguerite Perrot",
+       "dossier": "10976"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/c1647362a6770b53d87f35a1b531cbfe.jpg",
+     "legende": "Photographie publiée dans le dossier",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/10976/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/aa15d5c7ad5a796734e42a01d48ec551.jpg",
+     "legende": "François et Marie Perrot",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/10976/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/41d5d9b1a1e91c566ad2dd4ae009a922.jpg",
+     "legende": "Famille Perrot",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/10976/"
+    }
+   ],
+   "dossier": "10976",
    "point": [
     47.127,
     3.724
@@ -250,9 +355,24 @@
      "statut": "Enfant caché et sauvé, protégé par Marie Paillard (Justes parmi les Nations, dossier 8126).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/8126/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Marie Paillard",
+       "dossier": "8126"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/b0e08830f7fe03e76d4e4b4eb85d76c6.jpg",
+     "legende": "Marie Paillard",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/8126/"
+    }
+   ],
+   "dossier": "8126",
    "point": [
     47.066,
     3.926
@@ -282,9 +402,24 @@
      "statut": "Enfant caché et sauvé, protégé par Raymond Mare (avec Jeanne Mare) (Justes parmi les Nations, dossier 11136).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/11136/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Raymond Mare (avec Jeanne Mare)",
+       "dossier": "11136"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/8e170e42aa632576c5c806d0821c4ef4.jpg",
+     "legende": "Raymond et Jeanne Mare",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11136/"
+    }
+   ],
+   "dossier": "11136",
    "point": [
     48.195,
     3.304
@@ -315,9 +450,30 @@
      "statut": "Enfant caché et sauvé, protégé par Antoine et Michelle Buffet (née Rollet) (Justes parmi les Nations, dossier 10206).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/10206/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Antoine et Michelle Buffet (née Rollet)",
+       "dossier": "10206"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2024/12/2351.jpg",
+     "legende": "Michelle et Antoine Buffet",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/10206/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2024/12/Philippe-Creange-en-1945.jpg",
+     "legende": "Philippe Créange en 1945",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/10206/"
+    }
+   ],
+   "dossier": "10206",
    "point": [
     46.299,
     3.763
@@ -348,9 +504,24 @@
      "statut": "Enfant caché et sauvé, protégé par Pierre et Jeanne-Simone Dépalle (née Rollet) (Justes parmi les Nations, dossier 10206A).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/10206a/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Pierre et Jeanne-Simone Dépalle (née Rollet)",
+       "dossier": "10206A"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/9de94f5c19b54bf927607705a72d7a72.jpg",
+     "legende": "Pierre et Jeanne-Simone Dépalle",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/10206a/"
+    }
+   ],
+   "dossier": "10206A",
    "point": [
     46.299,
     3.763
@@ -381,9 +552,36 @@
      "statut": "Enfant caché et sauvé, protégé par Alfred et Marie Émilie Falippou (née Alaux) (Justes parmi les Nations, dossier 11611).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/11611/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Alfred et Marie Émilie Falippou (née Alaux)",
+       "dossier": "11611"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/0ad2b2f345457d00d0fc7fa3a463fbb7.jpg",
+     "legende": "Alfred et Marie Falippou",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11611/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/e187af97db9aa1c5d928b2c091344f3a.jpg",
+     "legende": "Le Combal",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11611/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2023/09/La-Depeche-06-08-2023-1730x2048.jpg",
+     "legende": "Article de La Dépêche du Midi, 6 août 2023",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11611/"
+    }
+   ],
+   "dossier": "11611",
    "point": [
     44.281,
     2.043
@@ -414,9 +612,24 @@
      "statut": "Enfant caché et sauvé, protégé par Marcel et Germaine Cazalet (née Grasset) (Justes parmi les Nations, dossier 11809).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/11809/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Marcel et Germaine Cazalet (née Grasset)",
+       "dossier": "11809"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/c1822bed6295686ac71dda9272b99ec9.jpg",
+     "legende": "Marcel et Germaine Cazalet",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11809/"
+    }
+   ],
+   "dossier": "11809",
    "point": [
     44.347,
     2.03
@@ -446,9 +659,24 @@
      "statut": "Enfant caché et sauvé, protégé par Pierre et Marie Cabanettes (née Jouve) (Justes parmi les Nations, dossier 11858A).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/11858a/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Pierre et Marie Cabanettes (née Jouve)",
+       "dossier": "11858A"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/cfdfebf938fd24d916db44f5fe7cdcc2.jpg",
+     "legende": "Pierre et Marie Cabanettes",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11858a/"
+    }
+   ],
+   "dossier": "11858A",
    "point": [
     44.533,
     2.82
@@ -479,6 +707,12 @@
      "statut": "Enfant caché et sauvé, protégé par Philibert et Marie-Louise Tuloup (née Morignat) (Justes parmi les Nations, dossier 11935).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/11935/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Philibert et Marie-Louise Tuloup (née Morignat)",
+       "dossier": "11935"
+      }
      ]
     },
     {
@@ -489,9 +723,24 @@
      "statut": "Enfant caché et sauvé, protégé par Philibert et Marie-Louise Tuloup (née Morignat) (Justes parmi les Nations, dossier 11935).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/11935/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Philibert et Marie-Louise Tuloup (née Morignat)",
+       "dossier": "11935"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/8d81c43720afa73fb129b7b98a8d37a3.jpg",
+     "legende": "Monsieur et Madame Tuloup",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11935/"
+    }
+   ],
+   "dossier": "11935",
    "point": [
     46.261,
     3.516
@@ -522,9 +771,30 @@
      "statut": "Enfant caché et sauvé, protégé par Blanche Rouve (Justes parmi les Nations, dossier 12033).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/12033/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Blanche Rouve",
+       "dossier": "12033"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/93aa0a98b82a5beeaf8c899ea36f3b44.jpg",
+     "legende": "Blanche Rouve",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/12033/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2023/09/La-depeche-dimanche-3-9-23-600x661.jpg",
+     "legende": "Article de La Dépêche du Midi, 3 septembre 2023",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/12033/"
+    }
+   ],
+   "dossier": "12033",
    "point": [
     43.957,
     2.853
@@ -555,9 +825,24 @@
      "statut": "Enfant caché et sauvé, protégé par Amparo Pappo (née Otero) (Justes parmi les Nations, dossier 12116).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/12116/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Amparo Pappo (née Otero)",
+       "dossier": "12116"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/31b4dfd309fd81131b028ac64f5f320f.jpg",
+     "legende": "Amparo Pappo",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/12116/"
+    }
+   ],
+   "dossier": "12116",
    "point": [
     44.945,
     2.122
@@ -590,11 +875,36 @@
       "https://yadvashem-france.org/dossier/nom/12132/",
       "https://yadvashem-france.org/dossier/nom/12132b/"
      ],
+     "justes_lies": [
+      {
+       "nom": "Augustine Brugeron (Sœur Marie-Rose en religion)",
+       "dossier": "12132"
+      },
+      {
+       "nom": "Marie-Rose Hermantier (Sœur Marie-Émilienne en religion)",
+       "dossier": "12132B"
+      }
+     ],
      "lieux_associes": [
       "sauves-dossier-12132b"
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2023/10/Augustine-Brugeron.png",
+     "legende": "Augustine Brugeron, sœur Marie-Rose en religion",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/12132/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/247b8c0c376664a24549218b802352fd.jpg",
+     "legende": "La plaque commémorative",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/12132/"
+    }
+   ],
+   "dossier": "12132",
    "point": [
     44.535,
     3.491
@@ -617,6 +927,15 @@
     "https://yadvashem-france.org/dossier/nom/12132b/"
    ],
    "enfants": [],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2023/10/Soeur-Marie-Emilienne.jpg",
+     "legende": "Sœur Marie-Émilienne",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/12132b/"
+    }
+   ],
+   "dossier": "12132B",
    "point": [
     44.535,
     3.491
@@ -648,6 +967,12 @@
      "statut": "Enfant caché et sauvé, protégé par Pierre Delbos (Justes parmi les Nations, dossier 13597).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/13597/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Pierre Delbos",
+       "dossier": "13597"
+      }
      ]
     },
     {
@@ -659,9 +984,24 @@
      "statut": "Enfant caché et sauvé, protégé par Pierre Delbos (Justes parmi les Nations, dossier 13597).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/13597/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Pierre Delbos",
+       "dossier": "13597"
+      }
      ]
     }
-   ]
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/3e7ef61c2d45379bc00d45df256848d9.jpg",
+     "legende": "Lieu du sauvetage",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/13597/"
+    }
+   ],
+   "dossier": "13597"
   },
   {
    "id": "sauves-dossier-13672",
@@ -687,9 +1027,36 @@
      "statut": "Enfant caché et sauvé, protégé par Félix et Marthe Bonneaud (née Malterre), Jeannine Rebeyrol (née Bonneaud) (Justes parmi les Nations, dossier 13672).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/13672/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Félix et Marthe Bonneaud (née Malterre), Jeannine Rebeyrol (née Bonneaud)",
+       "dossier": "13672"
+      }
      ]
     }
-   ]
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/5e25b332c5236993bbfa7cb3b4ad5465.jpg",
+     "legende": "Marthe Bonneaud",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/13672/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/f1426b12abfb89530b43f12e6539c159.jpg",
+     "legende": "Photographie publiée dans le dossier",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/13672/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/57963640c0697ff031302e6bd16bb907.jpg",
+     "legende": "Jeannine Rebeyrol à son mariage, avec ses parents Félix et Marthe Bonneaud, septembre 1945",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/13672/"
+    }
+   ],
+   "dossier": "13672"
   },
   {
    "id": "sauves-dossier-1807b",
@@ -715,6 +1082,12 @@
      "statut": "Enfant caché et sauvé, protégé par Marguerite Roques (Justes parmi les Nations, dossier 1807B).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/1807b/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Marguerite Roques",
+       "dossier": "1807B"
+      }
      ]
     },
     {
@@ -725,9 +1098,30 @@
      "statut": "Enfant caché et sauvé, protégé par Marguerite Roques (Justes parmi les Nations, dossier 1807B).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/1807b/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Marguerite Roques",
+       "dossier": "1807B"
+      }
      ]
     }
-   ]
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2023/07/Marguerite-Roques.jpg",
+     "legende": "Marguerite Roques",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/1807b/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2023/08/La-depeche-02-07-2023.jpg",
+     "legende": "Article de La Dépêche du Midi, 2 juillet 2023",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/1807b/"
+    }
+   ],
+   "dossier": "1807B"
   },
   {
    "id": "sauves-dossier-7083",
@@ -754,6 +1148,12 @@
      "statut": "Enfant caché et sauvé, protégé par Marie Pelin (Justes parmi les Nations, dossier 7083).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/7083/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Marie Pelin",
+       "dossier": "7083"
+      }
      ]
     },
     {
@@ -764,6 +1164,12 @@
      "statut": "Enfant caché et sauvé, protégé par Marie Pelin (Justes parmi les Nations, dossier 7083).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/7083/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Marie Pelin",
+       "dossier": "7083"
+      }
      ]
     },
     {
@@ -774,9 +1180,30 @@
      "statut": "Enfant caché et sauvé, protégé par Marie Pelin (Justes parmi les Nations, dossier 7083).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/7083/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Marie Pelin",
+       "dossier": "7083"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2024/02/Capture-decran-2024-02-09-094950.png",
+     "legende": "Marie Pelin",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/7083/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2024/02/Capture-decran-2024-02-09-095022.png",
+     "legende": "Marie Pelin et les enfants sauvés",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/7083/"
+    }
+   ],
+   "dossier": "7083",
    "point": [
     46.132,
     3.425
@@ -808,9 +1235,30 @@
      "statut": "Enfant caché et sauvé, protégé par François et Anna Potonnier (née Jonard) (Justes parmi les Nations, dossier 7301).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/7301/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "François et Anna Potonnier (née Jonard)",
+       "dossier": "7301"
+      }
      ]
     }
-   ]
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2024/04/Remise-de-la-medaille-a-Francois-Potonnier.jpg",
+     "legende": "Remise de la médaille à François Potonnier",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/7301/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2024/04/Francis-Rosenstiel-et-sa-mere-a-Vichy-en-1944.jpg",
+     "legende": "Francis Rosenstiel et sa mère à Vichy en 1944",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/7301/"
+    }
+   ],
+   "dossier": "7301"
   },
   {
    "id": "sauves-dossier-7829",
@@ -836,6 +1284,12 @@
      "statut": "Enfant caché et sauvé, protégé par Jean et Marthe Desrutin (Justes parmi les Nations, dossier 7829).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/7829/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Jean et Marthe Desrutin",
+       "dossier": "7829"
+      }
      ]
     },
     {
@@ -847,9 +1301,16 @@
      "statut": "Enfant caché et sauvé, protégé par Jean et Marthe Desrutin (Justes parmi les Nations, dossier 7829).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/7829/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Jean et Marthe Desrutin",
+       "dossier": "7829"
+      }
      ]
     }
    ],
+   "dossier": "7829",
    "point": [
     46.134,
     3.477
@@ -880,9 +1341,36 @@
      "statut": "Enfant caché et sauvé, protégé par Antoine et Henriette Laybros (née Cellier) (Justes parmi les Nations, dossier 7841).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/7841/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Antoine et Henriette Laybros (née Cellier)",
+       "dossier": "7841"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/32034a8d4e33e0cc85df2b40aacf5091.jpg",
+     "legende": "Cérémonie en l’honneur d’Antoine et Henriette Laybros à Yad Vashem, 27 avril 1999",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/7841/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/3f2473212f85804960ed1072f17a22fd.jpg",
+     "legende": "Au micro, Antoine Laybros ; derrière, Henriette Laybros, Robert Mizrahi et, à côté, Louisette Tête",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/7841/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/3fa3d007d4ea31a472d577b7c9d50066.jpg",
+     "legende": "Henriette et Antoine Laybros, assis",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/7841/"
+    }
+   ],
+   "dossier": "7841",
    "point": [
     44.928,
     2.442
@@ -913,9 +1401,24 @@
      "statut": "Enfant caché et sauvé, protégé par Philippe et Yvonne Tête (Justes parmi les Nations, dossier 7841A).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/7841a/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Philippe et Yvonne Tête",
+       "dossier": "7841A"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/951888b45dddcec3c37d2b299eb32ae8.jpg",
+     "legende": "Philippe et Yvonne Tête",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/7841a/"
+    }
+   ],
+   "dossier": "7841A",
    "point": [
     44.928,
     2.442
@@ -946,9 +1449,36 @@
      "statut": "Enfant caché et sauvé, protégé par Paul et Jean-Michel Dousselin (Justes parmi les Nations, dossier 9126).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/9126/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Paul et Jean-Michel Dousselin",
+       "dossier": "9126"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/2263776b25268083ac25211c4e2545ee.jpg",
+     "legende": "Paul et Madeleine Dousselin",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/9126/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/fca93b341528e608d9f8cdd13c116eab.jpg",
+     "legende": "Paul Dousselin (deuxième à droite) et ses enfants ; Jean-Michel est le premier à gauche",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/9126/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/b0015964e4480c12d10802a2487fb062.jpg",
+     "legende": "Remise de la Légion d’honneur à Paul Dousselin par M. Royer, Strasbourg, 7 décembre 1957",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/9126/"
+    }
+   ],
+   "dossier": "9126",
    "point": [
     45.244,
     3.195
@@ -979,9 +1509,16 @@
      "statut": "Enfant caché et sauvé, protégé par Emile et Denise Coury (née Quichon) (Justes parmi les Nations, dossier 9525).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/9525/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Emile et Denise Coury (née Quichon)",
+       "dossier": "9525"
+      }
      ]
     }
-   ]
+   ],
+   "dossier": "9525"
   },
   {
    "id": "sauves-dossier-9625",
@@ -1008,6 +1545,12 @@
      "statut": "Enfant caché et sauvé, protégé par Jeanne Dessaigne (Sœur Marie-Angèle) et Philomène Rolland (Sœur Marie-Étienne) (Justes parmi les Nations, dossier 9625).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/9625/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Jeanne Dessaigne (Sœur Marie-Angèle) et Philomène Rolland (Sœur Marie-Étienne)",
+       "dossier": "9625"
+      }
      ]
     },
     {
@@ -1019,9 +1562,24 @@
      "statut": "Enfant caché et sauvé, protégé par Jeanne Dessaigne (Sœur Marie-Angèle) et Philomène Rolland (Sœur Marie-Étienne) (Justes parmi les Nations, dossier 9625).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/9625/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Jeanne Dessaigne (Sœur Marie-Angèle) et Philomène Rolland (Sœur Marie-Étienne)",
+       "dossier": "9625"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2023/04/à-gauche-Philomène-Rolland-Soeur-Marie-Etienne-et-à-droite-Jeanne-Dessaigne-Soeur-Marie-Angèle.jpeg",
+     "legende": "À gauche, Philomène Rolland (sœur Marie-Étienne) ; à droite, Jeanne Dessaigne (sœur Marie-Angèle)",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/9625/"
+    }
+   ],
+   "dossier": "9625",
    "point": [
     45.228,
     2.961
@@ -1053,9 +1611,30 @@
      "statut": "Enfant caché et sauvé, protégé par Joseph et Marie Alauze (née Mazel) (Justes parmi les Nations, dossier 9924).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/9924/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Joseph et Marie Alauze (née Mazel)",
+       "dossier": "9924"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/dcab2599a9a4484ff4c1edf110bbc45d.jpg",
+     "legende": "Marie et Joseph Alauze",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/9924/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2023/08/Le-depeche-03-8-2023.png",
+     "legende": "Article de La Dépêche du Midi, 3 août 2023",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/9924/"
+    }
+   ],
+   "dossier": "9924",
    "point": [
     44.098,
     3.118
@@ -1085,9 +1664,24 @@
      "statut": "Enfant caché et sauvé, protégé par Henri Bagault ; Marcelle Bagault née Baillon (Justes parmi les Nations, dossier 11201).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/11201/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Henri Bagault ; Marcelle Bagault née Baillon",
+       "dossier": "11201"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/3511534183288c4030b812b0602cf5d1.jpg",
+     "legende": "Henri et Marcelle Bagault",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11201/"
+    }
+   ],
+   "dossier": "11201",
    "point": [
     48.092,
     1.113
@@ -1120,12 +1714,47 @@
       "https://yadvashem-france.org/dossier/nom/11421a/",
       "https://yadvashem-france.org/dossier/nom/11421b/"
      ],
+     "justes_lies": [
+      {
+       "nom": "Aimé Breton",
+       "dossier": "11421"
+      },
+      {
+       "nom": "Roger Breton ; Thérèse Breton",
+       "dossier": "11421A"
+      },
+      {
+       "nom": "René et Geneviève Gastelais ; Albert et Marguerite Moreau",
+       "dossier": "11421B"
+      }
+     ],
      "lieux_associes": [
       "sauves-dossier-11421a",
       "sauves-dossier-11421b"
      ]
     }
-   ]
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/6d532ce763e3f1d172df1ed8104650ac.jpg",
+     "legende": "Aimé Breton en 1957",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11421/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/3610abcf43ce947bd8f68d85ecd3f1f7.jpg",
+     "legende": "Aimé Breton et Albert Moreau",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11421/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/ec20d9a460d23bb150c7b73559e1d299.jpg",
+     "legende": "Aimé Breton",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11421/"
+    }
+   ],
+   "dossier": "11421"
   },
   {
    "id": "sauves-dossier-11421a",
@@ -1143,6 +1772,27 @@
     "https://yadvashem-france.org/dossier/nom/11421a/"
    ],
    "enfants": [],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/90bc5317a3cf1b3a9298902a6dc86f3c.jpg",
+     "legende": "Photographie publiée dans le dossier",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11421a/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2021/02/Thérézia-Breton.jpg",
+     "legende": "Thérésia Breton",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11421a/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/93a487f1b070b08189d4377f815b6b42.jpg",
+     "legende": "La famille Breton",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11421a/"
+    }
+   ],
+   "dossier": "11421A",
    "point": [
     48.692,
     1.54
@@ -1165,6 +1815,27 @@
     "https://yadvashem-france.org/dossier/nom/11421b/"
    ],
    "enfants": [],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/c858e99665c5c7ea44843c1c04ed2aac.jpg",
+     "legende": "Photographie publiée dans le dossier",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11421b/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/88479f999075d96cfd2d6f1cef43361f.jpg",
+     "legende": "Aimé Breton et Albert Moreau",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11421b/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/260493f2d3c50c43bd1e6d289056c820.jpg",
+     "legende": "Photographie publiée dans le dossier",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11421b/"
+    }
+   ],
+   "dossier": "11421B",
    "point": [
     48.798,
     1.424
@@ -1196,11 +1867,42 @@
       "https://yadvashem-france.org/dossier/nom/10887/",
       "https://yadvashem-france.org/dossier/nom/10888/"
      ],
+     "justes_lies": [
+      {
+       "nom": "Henriette Le Pelley du Manoir",
+       "dossier": "10887"
+      },
+      {
+       "nom": "Daniel Baranger ; Lucienne Baranger",
+       "dossier": "10888"
+      }
+     ],
      "lieux_associes": [
       "sauves-dossier-10888"
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/ad0ac12085461e3782b80e7bbcbcace1.jpg",
+     "legende": "Henriette Le Pelley du Manoir",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/10887/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/77f6a8e2375314f2b6933ab687886aa6.jpg",
+     "legende": "La cabane où les Juifs se cachaient",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/10887/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/e5b6822dbd4a5ae3328ab6efc411921a.jpg",
+     "legende": "Le château",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/10887/"
+    }
+   ],
+   "dossier": "10887",
    "point": [
     47.056,
     1.573
@@ -1223,6 +1925,21 @@
     "https://yadvashem-france.org/dossier/nom/10888/"
    ],
    "enfants": [],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2024/09/Daniel-Beranger.jpg",
+     "legende": "Daniel Baranger",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/10888/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2024/09/Madeleine-Beranger-scaled.jpg",
+     "legende": "Mme Baranger",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/10888/"
+    }
+   ],
+   "dossier": "10888",
    "point": [
     47.056,
     1.573
@@ -1252,9 +1969,36 @@
      "statut": "Enfant caché et sauvé, protégé par Jacqueline Prandi (Justes parmi les Nations, dossier 12660).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/12660/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Jacqueline Prandi",
+       "dossier": "12660"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/b4b7180559c8fd964ba43908664b6a42.jpg",
+     "legende": "Jacqueline Prandi et Zilla Cahn en 1941",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/12660/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/b8d7c36c45519bc868da10be155b13cd.jpg",
+     "legende": "Jacqueline Prandi et Zilla Cahn en 1983",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/12660/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/96e77b80a6a12c2cd29bf3677df0cd00.jpg",
+     "legende": "Jacqueline Prandi, Zilla Cahn et son fils en 1982",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/12660/"
+    }
+   ],
+   "dossier": "12660",
    "point": [
     46.604,
     1.312
@@ -1284,9 +2028,24 @@
      "statut": "Enfant caché et sauvé, protégé par Stanislas Després ; Marie Després (Justes parmi les Nations, dossier 14348).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/14348/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Stanislas Després ; Marie Després",
+       "dossier": "14348"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2026/06/Capture-decran-2026-06-11-a-10.16.05.png",
+     "legende": "Stanislas et Marie Després",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/14348/"
+    }
+   ],
+   "dossier": "14348",
    "point": [
     46.993,
     1.173
@@ -1316,9 +2075,36 @@
      "statut": "Enfant caché et sauvé, protégé par Jules Roger ; Jeanne Roger ; Louise Roger (Justes parmi les Nations, dossier 4160).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/4160/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Jules Roger ; Jeanne Roger ; Louise Roger",
+       "dossier": "4160"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/07/75ac89ae329fbda799c8e21abe30849f.jpg",
+     "legende": "Louise Roger",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/4160/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2023/08/Jules-et-Jeann-Roger-en-1942-B.jpg",
+     "legende": "Jules et Jeanne Roger en 1942",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/4160/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2023/08/Ehud-Loeb-a-la-Liberation-credit-nullb.jpg",
+     "legende": "Ehud Loeb à la Libération",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/4160/"
+    }
+   ],
+   "dossier": "4160",
    "point": [
     46.883,
     1.421
@@ -1348,9 +2134,24 @@
      "statut": "Enfant caché et sauvé, protégé par Pierre Allart ; Blanche Allart (Justes parmi les Nations, dossier 8257).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/8257/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Pierre Allart ; Blanche Allart",
+       "dossier": "8257"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/7770dae94e21f2afbe1a7c6cf8498c91.jpg",
+     "legende": "Blanche et Pierre Allart avec Léa Goldberg",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/8257/"
+    }
+   ],
+   "dossier": "8257",
    "point": [
     47.581,
     1.305
@@ -1382,11 +2183,30 @@
       "https://yadvashem-france.org/dossier/nom/13275/",
       "https://yadvashem-france.org/dossier/nom/13275a/"
      ],
+     "justes_lies": [
+      {
+       "nom": "Joseph Labidoire ; Marguerite Labidoire",
+       "dossier": "13275"
+      },
+      {
+       "nom": "Louis Leocournet ; Louise Leocournet",
+       "dossier": "13275A"
+      }
+     ],
      "lieux_associes": [
       "sauves-dossier-13275a"
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/a4c78951ed2b25faadedb3f76cae1f0c.jpg",
+     "legende": "Photographie publiée dans le dossier",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/13275/"
+    }
+   ],
+   "dossier": "13275",
    "point": [
     47.873,
     1.912
@@ -1409,6 +2229,15 @@
     "https://yadvashem-france.org/dossier/nom/13275a/"
    ],
    "enfants": [],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2023/06/a-1536x1176.jpg",
+     "legende": "Les Labidoire et les Leocournet",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/13275a/"
+    }
+   ],
+   "dossier": "13275A",
    "point": [
     47.873,
     1.912
@@ -1438,9 +2267,30 @@
      "statut": "Enfant caché et sauvé, protégé par Pierre Batut ; Maria Batut (Justes parmi les Nations, dossier 14100).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/14100/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Pierre Batut ; Maria Batut",
+       "dossier": "14100"
+      }
      ]
     }
-   ]
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2022/01/Maria-et-Pierre-Batut-1950.jpeg",
+     "legende": "Maria et Pierre Batut, 1950",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/14100/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2022/01/Laja-VADRARUE-IMG_3367.jpg",
+     "legende": "Laja Vadrarue",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/14100/"
+    }
+   ],
+   "dossier": "14100"
   },
   {
    "id": "sauves-dossier-9473",
@@ -1466,6 +2316,12 @@
      "statut": "Enfant caché et sauvé, protégé par Camille et Noémie Brugère (Justes parmi les Nations, dossier 9473).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/9473/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Camille et Noémie Brugère",
+       "dossier": "9473"
+      }
      ]
     },
     {
@@ -1476,9 +2332,16 @@
      "statut": "Enfant caché et sauvé, protégé par Camille et Noémie Brugère (Justes parmi les Nations, dossier 9473).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/9473/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Camille et Noémie Brugère",
+       "dossier": "9473"
+      }
      ]
     }
    ],
+   "dossier": "9473",
    "point": [
     45.003,
     0.105
@@ -1510,9 +2373,24 @@
      "statut": "Enfant caché et sauvé, protégé par Alix Raybaud (Sœur Alix) (Justes parmi les Nations, dossier 10626A).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/10626a/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Alix Raybaud (Sœur Alix)",
+       "dossier": "10626A"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/2627a9a09b11ad009a41456511b12f0f.jpg",
+     "legende": "Alix Raybaud",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/10626a/"
+    }
+   ],
+   "dossier": "10626A",
    "point": [
     43.829,
     5.79
@@ -1543,9 +2421,24 @@
      "statut": "Enfant caché et sauvé, protégé par Thimothée, Marie et Yves Durandy (Justes parmi les Nations, dossier 9806).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/9806/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Thimothée, Marie et Yves Durandy",
+       "dossier": "9806"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2022/08/Yves-Durandy-pendant-la-guerre.png",
+     "legende": "Yves Durandy pendant la guerre",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/9806/"
+    }
+   ],
+   "dossier": "9806",
    "point": [
     43.703,
     7.253
@@ -1576,9 +2469,16 @@
      "statut": "Enfant caché et sauvé, protégé par Marthe, Ernest et Ermance Petitgenet (née Rosenkrantz) (Justes parmi les Nations, dossier 9128).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/9128/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Marthe, Ernest et Ermance Petitgenet (née Rosenkrantz)",
+       "dossier": "9128"
+      }
      ]
     }
    ],
+   "dossier": "9128",
    "point": [
     48.164,
     6.487
@@ -1609,9 +2509,30 @@
      "statut": "Enfant caché et sauvé, protégé par Michel Alphonse et Marie-Louise Matinier, Paule Yvette Trébosc (née Matinier) (Justes parmi les Nations, dossier 3518).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/3518/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Michel Alphonse et Marie-Louise Matinier, Paule Yvette Trébosc (née Matinier)",
+       "dossier": "3518"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2024/05/Arbre-martinier-Trebosc.jpg",
+     "legende": "L’arbre Matinier-Trébosc",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/3518/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2024/05/Plaque-Martiner-Trebosc-1536x1152.jpg",
+     "legende": "La plaque Matinier-Trébosc",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/3518/"
+    }
+   ],
+   "dossier": "3518",
    "point": [
     48.859,
     2.347
@@ -1642,9 +2563,24 @@
      "statut": "Enfant caché et sauvé, protégé par Samuel et Léonie Pélissier (née Argaud) (Justes parmi les Nations, dossier 4005).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/4005/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Samuel et Léonie Pélissier (née Argaud)",
+       "dossier": "4005"
+      }
      ]
     }
-   ]
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/07/0a7cfcf7923766460f9eb6805b888a68.jpg",
+     "legende": "Samuel et Léonie Pélissier en 1953 à Rioutord, commune du Mazet-Saint-Voy",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/4005/"
+    }
+   ],
+   "dossier": "4005"
   },
   {
    "id": "sauves-dossier-5358",
@@ -1669,9 +2605,16 @@
      "statut": "Enfant caché et sauvé, protégé par Lucien Berdase (Justes parmi les Nations, dossier 5358).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/5358/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Lucien Berdase",
+       "dossier": "5358"
+      }
      ]
     }
    ],
+   "dossier": "5358",
    "point": [
     45.857,
     1.226
@@ -1702,9 +2645,24 @@
      "statut": "Enfant caché et sauvé, protégé par Charles et Charlotte Soubies (Justes parmi les Nations, dossier 5578).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/5578/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Charles et Charlotte Soubies",
+       "dossier": "5578"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2025/01/Inscription-des-Soubies-sur-le-mur-des-Justes-a-Yad-Vashem-a-Jerusalem-1536x1047.jpg",
+     "legende": "Inscription des Soubies sur le mur des Justes à Yad Vashem à Jérusalem",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/5578/"
+    }
+   ],
+   "dossier": "5578",
    "point": [
     43.239,
     0.065
@@ -1735,9 +2693,24 @@
      "statut": "Enfant caché et sauvé, protégé par Elisabeth Eidenbenz (Justes parmi les Nations, dossier 9565).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/9565/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Elisabeth Eidenbenz",
+       "dossier": "9565"
+      }
      ]
     }
-   ]
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/834a8cf7fa8b66376de3e13d712356e2.jpg",
+     "legende": "Elisabeth Eidenbenz",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/9565/"
+    }
+   ],
+   "dossier": "9565"
   },
   {
    "id": "sauves-dossier-14548",
@@ -1762,9 +2735,30 @@
      "statut": "Enfant caché et sauvé, protégé par Céline Racca (née Carrier) (Justes parmi les Nations, dossier 14548).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/14548/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Céline Racca (née Carrier)",
+       "dossier": "14548"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2026/01/Famille-RACCA.png",
+     "legende": "Famille Racca",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/14548/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2026/01/Capture-decran-2026-01-08-a-12.07.34.png",
+     "legende": "Sarah Mimoun (née Fryde), personne sauvée et Céline Racca",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/14548/"
+    }
+   ],
+   "dossier": "14548",
    "point": [
     48.913,
     2.389
@@ -1794,9 +2788,36 @@
      "statut": "Enfant caché et sauvé, protégé par Émile et Germaine Charpentier (née Fouque) (Justes parmi les Nations, dossier 13102).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/13102/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Émile et Germaine Charpentier (née Fouque)",
+       "dossier": "13102"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/80e396c71b9b1c7692b2c66bc0458e30.jpg",
+     "legende": "Photographie publiée dans le dossier",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/13102/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/d9f72da2f1ea7db307ad5c946e977a0b.jpg",
+     "legende": "Germaine Charpentier avec les deux enfants sauvés en 1942",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/13102/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/14646f82b9577e09c8bec193557d1ab8.jpg",
+     "legende": "Médaille des Justes Germaine et Emile Charpentier",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/13102/"
+    }
+   ],
+   "dossier": "13102",
    "point": [
     48.994,
     1.811
@@ -1826,9 +2847,30 @@
      "statut": "Enfant caché et sauvé, protégé par Michel-Marcel et Francisca Tendero (née Morales) (Justes parmi les Nations, dossier 11517).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/11517/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Michel-Marcel et Francisca Tendero (née Morales)",
+       "dossier": "11517"
+      }
      ]
     }
-   ]
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2024/11/Fransisca-Tendero.jpg",
+     "legende": "Francisca Tendero",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11517/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2024/11/Michel-Tendero.jpg",
+     "legende": "Michel Tendero",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11517/"
+    }
+   ],
+   "dossier": "11517"
   },
   {
    "id": "sauves-dossier-11711",
@@ -1853,9 +2895,30 @@
      "statut": "Enfant caché et sauvé, protégé par Alphonse et Gabrielle Lacoudre (née Totin) (Justes parmi les Nations, dossier 11711).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/11711/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Alphonse et Gabrielle Lacoudre (née Totin)",
+       "dossier": "11711"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2023/05/Alphonse-Lacoudre-web.jpg",
+     "legende": "Alphonse Lacoudre",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11711/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2023/05/Gabriella-Lacoudre-web.jpg",
+     "legende": "Gabrielle Lacoudre",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11711/"
+    }
+   ],
+   "dossier": "11711",
    "point": [
     48.859,
     2.347
@@ -1885,9 +2948,30 @@
      "statut": "Enfant caché et sauvé, protégé par Marie-Louise Grandjean et Henri Jault (Justes parmi les Nations, dossier 11838).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/11838/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Marie-Louise Grandjean et Henri Jault",
+       "dossier": "11838"
+      }
      ]
     }
-   ]
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2023/09/Henri-Jault.jpg",
+     "legende": "Henri Jault",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11838/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2023/09/Marie-Louise-Grandjean-en-1947-2.jpg",
+     "legende": "Marie-Louise Grandjean en 1947",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11838/"
+    }
+   ],
+   "dossier": "11838"
   },
   {
    "id": "sauves-dossier-12971b",
@@ -1912,9 +2996,24 @@
      "statut": "Enfant caché et sauvé, protégé par Françoise Sauty (née Beaubérot) (Justes parmi les Nations, dossier 12971B).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/12971b/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Françoise Sauty (née Beaubérot)",
+       "dossier": "12971B"
+      }
      ]
     }
-   ]
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/d7835636d5538b36b2839ea5742022bf.jpg",
+     "legende": "Photographie publiée dans le dossier",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/12971b/"
+    }
+   ],
+   "dossier": "12971B"
   },
   {
    "id": "sauves-dossier-13404",
@@ -1939,9 +3038,30 @@
      "statut": "Enfant caché et sauvé, protégé par André Labatut et Marie-Louise Fonvieille (née Carrère) (Justes parmi les Nations, dossier 13404).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/13404/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "André Labatut et Marie-Louise Fonvieille (née Carrère)",
+       "dossier": "13404"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/bfbf9537e53fd438a2c02baf058e1670.jpg",
+     "legende": "André Labatut",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/13404/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/4c2363e682a308b33ede1f4cbd587bfa.jpg",
+     "legende": "Marie-Louise Fonvieille",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/13404/"
+    }
+   ],
+   "dossier": "13404",
    "point": [
     48.859,
     2.347
@@ -1972,9 +3092,16 @@
      "statut": "Enfant caché et sauvé, protégé par Jean Voirin ; Emma Voirin née Chapuis (Justes parmi les Nations, dossier 8374).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/8374/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Jean Voirin ; Emma Voirin née Chapuis",
+       "dossier": "8374"
+      }
      ]
     }
-   ]
+   ],
+   "dossier": "8374"
   },
   {
    "id": "sauves-dossier-11949",
@@ -2000,9 +3127,16 @@
      "statut": "Enfant caché et sauvé, protégé par Maurice Baigue (Justes parmi les Nations, dossier 11949).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/11949/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Maurice Baigue",
+       "dossier": "11949"
+      }
      ]
     }
    ],
+   "dossier": "11949",
    "point": [
     47.26,
     6.012
@@ -2033,6 +3167,12 @@
      "statut": "Enfant caché et sauvé, protégé par Armand Parisey ; Mathilde Parisey née Gerber (Justes parmi les Nations, dossier 10274).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/10274/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Armand Parisey ; Mathilde Parisey née Gerber",
+       "dossier": "10274"
+      }
      ]
     },
     {
@@ -2043,9 +3183,16 @@
      "statut": "Enfant caché et sauvé, protégé par Armand Parisey ; Mathilde Parisey née Gerber (Justes parmi les Nations, dossier 10274).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/10274/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Armand Parisey ; Mathilde Parisey née Gerber",
+       "dossier": "10274"
+      }
      ]
     }
    ],
+   "dossier": "10274",
    "point": [
     47.837,
     5.999
@@ -2076,6 +3223,12 @@
      "statut": "Enfant caché et sauvé, protégé par Ernest Wittwer (Justes parmi les Nations, dossier 8123).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/8123/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Ernest Wittwer",
+       "dossier": "8123"
+      }
      ]
     },
     {
@@ -2086,9 +3239,16 @@
      "statut": "Enfant caché et sauvé, protégé par Ernest Wittwer (Justes parmi les Nations, dossier 8123).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/8123/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Ernest Wittwer",
+       "dossier": "8123"
+      }
      ]
     }
    ],
+   "dossier": "8123",
    "point": [
     47.524,
     5.632
@@ -2121,11 +3281,22 @@
       "https://yadvashem-france.org/dossier/nom/12162a/",
       "https://yadvashem-france.org/dossier/nom/12162/"
      ],
+     "justes_lies": [
+      {
+       "nom": "Joseph et Léontine Papillon",
+       "dossier": "12162A"
+      },
+      {
+       "nom": "Madeleine Herbert",
+       "dossier": "12162"
+      }
+     ],
      "lieux_associes": [
       "sauves-dossier-12162"
      ]
     }
    ],
+   "dossier": "12162A",
    "point": [
     48.624,
     0.075
@@ -2156,9 +3327,24 @@
      "statut": "Enfant caché et sauvé, protégé par Marcel et Angèle Bodin (Justes parmi les Nations, dossier 11578A).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/11578a/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Marcel et Angèle Bodin",
+       "dossier": "11578A"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/b3fba31a539c174a046535a711f543e5.jpg",
+     "legende": "Photographie publiée dans le dossier",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11578a/"
+    }
+   ],
+   "dossier": "11578A",
    "point": [
     48.568,
     -1.139
@@ -2189,9 +3375,36 @@
      "statut": "Enfant caché et sauvé, protégé par Maurice et Andrée Lemarchands (Justes parmi les Nations, dossier 4200).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/4200/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Maurice et Andrée Lemarchands",
+       "dossier": "4200"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2024/04/Maurice-Lemarchands-autour-de-1955.jpg",
+     "legende": "Maurice Lemarchands",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/4200/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2024/04/Andree-Modeste-Lemarchands-nee-Maillard-Yad-Vashem-1663x2048.jpg",
+     "legende": "Andrée Lemarchands",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/4200/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2024/04/SLAVKO-KLARA-Juin-1927-les-parents-de-Monique-Frankston.jpg",
+     "legende": "SLAVKO KLARA Juin 1927 les parents de Monique Frankston",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/4200/"
+    }
+   ],
+   "dossier": "4200",
    "point": [
     48.825,
     -1.24
@@ -2222,6 +3435,12 @@
      "statut": "Enfant caché et sauvé, protégé par Ernest et Renée Lepileur ; Denise Levallois (Justes parmi les Nations, dossier 7111).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/7111/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Ernest et Renée Lepileur ; Denise Levallois",
+       "dossier": "7111"
+      }
      ]
     },
     {
@@ -2232,9 +3451,36 @@
      "statut": "Enfant caché et sauvé, protégé par Ernest et Renée Lepileur ; Denise Levallois (Justes parmi les Nations, dossier 7111).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/7111/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Ernest et Renée Lepileur ; Denise Levallois",
+       "dossier": "7111"
+      }
      ]
     }
-   ]
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/16202586d6e1a7cb8abc0522cf69af86.jpg",
+     "legende": "Ernest et Renée Lepileur",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/7111/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2023/08/Denise-Lepilleur.jpg",
+     "legende": "Denise Lepilleur Levallois",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/7111/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/870b278b0666ff2325a1f908344e002c.jpg",
+     "legende": "Suzy et Janine Fruchter",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/7111/"
+    }
+   ],
+   "dossier": "7111"
   },
   {
    "id": "sauves-dossier-14098",
@@ -2259,9 +3505,30 @@
      "statut": "Enfant caché et sauvé, protégé par Maria Constantin (Justes parmi les Nations, dossier 14098).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/14098/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Maria Constantin",
+       "dossier": "14098"
+      }
      ]
     }
-   ]
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2022/05/photo-B.jpg",
+     "legende": "Photographie publiée dans le dossier",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/14098/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2022/05/Maria-avec-Michel-Frucht-en-1961.jpg",
+     "legende": "Maria Constantin avec Michel Frucht en 1961",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/14098/"
+    }
+   ],
+   "dossier": "14098"
   },
   {
    "id": "sauves-dossier-8250",
@@ -2287,9 +3554,36 @@
      "statut": "Enfant caché et sauvé, protégé par Charles et Louise Chevassus (Justes parmi les Nations, dossier 8250).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/8250/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Charles et Louise Chevassus",
+       "dossier": "8250"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2025/03/Louise-Chevassus.jpg",
+     "legende": "Louise Chevassus",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/8250/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2025/03/Charles-Chevassus.jpg",
+     "legende": "Charles Chevassus",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/8250/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/74657c04914d1f554cc50546a08f5a64.jpg",
+     "legende": "1944, Jean à la Libération 5eme bataillon de marche de Seine Supérieure",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/8250/"
+    }
+   ],
+   "dossier": "8250",
    "point": [
     49.647,
     1.51
@@ -2312,6 +3606,27 @@
     "https://yadvashem-france.org/dossier/nom/12162/"
    ],
    "enfants": [],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/2d700b084251a3343f2d68c753891d50.jpg",
+     "legende": "Madeleine Herbert",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/12162/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/f208b13d862aa387b27e28c0b734d0ce.jpg",
+     "legende": "Madeleine Lacroix",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/12162/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/3adb4b38c84b9a142640bdf22f013678.jpg",
+     "legende": "Rivka Goldnadel - Camion Au Chic de Paris",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/12162/"
+    }
+   ],
+   "dossier": "12162",
    "point": [
     48.82,
     -0.87
@@ -2341,9 +3656,36 @@
      "statut": "Enfant caché et sauvé, protégé par Marcel Médée ; Marie Médée (Justes parmi les Nations, dossier 10886).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/10886/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Marcel Médée ; Marie Médée",
+       "dossier": "10886"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/ce72f09e6c9ad61faaf347b883e79647.jpg",
+     "legende": "Photographie publiée dans le dossier",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/10886/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/f1a82bd5827397c95c844d01ed6055c8.jpg",
+     "legende": "Marcel Médée",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/10886/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/1827b05ea429e5fddbae39d394da41e1.jpg",
+     "legende": "Marie Médée",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/10886/"
+    }
+   ],
+   "dossier": "10886",
    "point": [
     48.142,
     -0.433
@@ -2373,9 +3715,36 @@
      "statut": "Enfant caché et sauvé, protégé par Eugène Paillard ; Valentine Paillard (Justes parmi les Nations, dossier 12797).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/12797/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Eugène Paillard ; Valentine Paillard",
+       "dossier": "12797"
+      }
      ]
     }
-   ]
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/bf340e38183a966197103cfae2ec295d.jpg",
+     "legende": "Photographie publiée dans le dossier",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/12797/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/6baec13fa07579b1195f6443d9e48d74.jpg",
+     "legende": "Sylvain Algazi",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/12797/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/6aef2a01e0f06a101e5da642f5bd16dd.jpg",
+     "legende": "Sylvain avec Marguerite la fille des Paillard",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/12797/"
+    }
+   ],
+   "dossier": "12797"
   },
   {
    "id": "sauves-dossier-13413",
@@ -2400,9 +3769,24 @@
      "statut": "Enfant caché et sauvé, protégé par Augustin Paris ; Georgette Paris (avec Lucienne Muller) (Justes parmi les Nations, dossier 13413).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/13413/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Augustin Paris ; Georgette Paris (avec Lucienne Muller)",
+       "dossier": "13413"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/7a2888776e5293810b06d68ca6c58db1.jpg",
+     "legende": "Famille PARIS avec le petit Serge Taradach",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/13413/"
+    }
+   ],
+   "dossier": "13413",
    "point": [
     48.335,
     -0.757
@@ -2432,9 +3816,24 @@
      "statut": "Enfant caché et sauvé, protégé par Auguste et Marie-Joséphine Antier ; Auguste Antier fils (Justes parmi les Nations, dossier 11437).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/11437/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Auguste et Marie-Joséphine Antier ; Auguste Antier fils",
+       "dossier": "11437"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2024/08/de-G-a-D-David-Wagener-Auguste-Antier-Mme-Antier-son-epouse-1536x1152.jpg",
+     "legende": "de G à D, David Wagener, Auguste Antier, Mme Antier son épouse",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11437/"
+    }
+   ],
+   "dossier": "11437",
    "point": [
     47.304,
     -1.213
@@ -2464,9 +3863,36 @@
      "statut": "Enfant caché et sauvé, protégé par Marie-Yvonne Rahir (Justes parmi les Nations, dossier 12746).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/12746/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Marie-Yvonne Rahir",
+       "dossier": "12746"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2024/12/Rahir-Marie-Yvonne025-1549x2048.jpg",
+     "legende": "Marie-Yvonne Rahir",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/12746/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2024/12/photo-2026-scaled.jpg",
+     "legende": "Maryvonne et Dov",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/12746/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2024/12/photo-027-scaled.jpg",
+     "legende": "Marie-Yvonne, Maryvonne et Dov",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/12746/"
+    }
+   ],
+   "dossier": "12746",
    "point": [
     47.173,
     -1.557
@@ -2496,9 +3922,36 @@
      "statut": "Enfant caché et sauvé, protégé par Théodule et Marie Guilbaud ; Madeleine et Yvette Guilbaud (Justes parmi les Nations, dossier 13185).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/13185/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Théodule et Marie Guilbaud ; Madeleine et Yvette Guilbaud",
+       "dossier": "13185"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/522aad915631424cc904fda003f60348.jpg",
+     "legende": "Photographie publiée dans le dossier",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/13185/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/1271d6c7814effc9de4946f3496aef1c.jpg",
+     "legende": "D gauche à droite Bertrand, Léonard, André, Georges, Madeleine et Yvette et Yvon",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/13185/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/0b7f2b9cdcacaf7f4a9f4ed42dec0772.jpg",
+     "legende": "Marie Guilbaud",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/13185/"
+    }
+   ],
+   "dossier": "13185",
    "point": [
     47.555,
     -1.493
@@ -2529,9 +3982,24 @@
      "statut": "Enfant caché et sauvé, protégé par Julien David (Justes parmi les Nations, dossier 12450A).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/12450a/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Julien David",
+       "dossier": "12450A"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2021/09/Julien-David.jpg",
+     "legende": "Julien David",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/12450a/"
+    }
+   ],
+   "dossier": "12450A",
    "point": [
     46.407,
     0.73
@@ -2562,9 +4030,24 @@
      "statut": "Enfant caché et sauvé, protégé par René et Eugénie Cordeau (Justes parmi les Nations, dossier 12472).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/12472/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "René et Eugénie Cordeau",
+       "dossier": "12472"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/8d7ce6612c680102d14cb576968dab9a.jpg",
+     "legende": "Photographie publiée dans le dossier",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/12472/"
+    }
+   ],
+   "dossier": "12472",
    "point": [
     45.946,
     0.225
@@ -2595,6 +4078,12 @@
      "statut": "Enfant caché et sauvé, protégé par Lucie Landré (Justes parmi les Nations, dossier 5792).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/5792/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Lucie Landré",
+       "dossier": "5792"
+      }
      ]
     },
     {
@@ -2605,9 +4094,24 @@
      "statut": "Enfant caché et sauvé, protégé par Lucie Landré (Justes parmi les Nations, dossier 5792).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/5792/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Lucie Landré",
+       "dossier": "5792"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2024/05/Mme-Landre.png",
+     "legende": "Lucie Landré",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/5792/"
+    }
+   ],
+   "dossier": "5792",
    "point": [
     45.646,
     0.145
@@ -2638,9 +4142,16 @@
      "statut": "Enfant caché et sauvé, protégé par Marie Rio (Justes parmi les Nations, dossier 6872).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/6872/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Marie Rio",
+       "dossier": "6872"
+      }
      ]
     }
    ],
+   "dossier": "6872",
    "point": [
     45.7,
     -0.362
@@ -2670,9 +4181,24 @@
      "statut": "Enfant caché et sauvé, protégé par Jean et Hélène Tête (née Jambon) (Justes parmi les Nations, dossier 12141).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/12141/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Jean et Hélène Tête (née Jambon)",
+       "dossier": "12141"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/b2501c86444e664378ee1fb99d1403d5.jpg",
+     "legende": "Jean et Hélène Tête après la guerre",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/12141/"
+    }
+   ],
+   "dossier": "12141",
    "point": [
     46.145,
     4.534
@@ -2702,9 +4228,30 @@
      "statut": "Enfant caché et sauvé, protégé par Jacques et Félicie Pignard (née Berry) (Justes parmi les Nations, dossier 12835).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/12835/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Jacques et Félicie Pignard (née Berry)",
+       "dossier": "12835"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/1fab5625bdede3931f01064affc65471.jpg",
+     "legende": "Jacques et Félicie Pignard",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/12835/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/de0e9e029029873fec03dfd533b96188.jpg",
+     "legende": "Félicie Pignard",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/12835/"
+    }
+   ],
+   "dossier": "12835",
    "point": [
     46.072,
     4.394
@@ -2735,9 +4282,16 @@
      "statut": "Enfant caché et sauvé, protégé par Marc et Jeanne Vireton (née Dupuy) (Justes parmi les Nations, dossier 12856).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/12856/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Marc et Jeanne Vireton (née Dupuy)",
+       "dossier": "12856"
+      }
      ]
     }
    ],
+   "dossier": "12856",
    "point": [
     45.764,
     4.752
@@ -2768,9 +4322,24 @@
      "statut": "Enfant caché et sauvé, protégé par Louis et Ketty Oesch (Justes parmi les Nations, dossier 365).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/365/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Louis et Ketty Oesch",
+       "dossier": "365"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/07/f28de327056f7a2c470bf7fd40ce9294.jpg",
+     "legende": "Louis et Ketty Oesch",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/365/"
+    }
+   ],
+   "dossier": "365",
    "point": [
     45.764,
     4.836
@@ -2801,9 +4370,36 @@
      "statut": "Enfant caché et sauvé, protégé par Francine Sanchez (née Merlin) (Justes parmi les Nations, dossier 5654A).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/5654a/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Francine Sanchez (née Merlin)",
+       "dossier": "5654A"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/d2c398213c5ecc7a3afb9e628850f863.jpg",
+     "legende": "Francine Sanchez en 1944",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/5654a/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/299d51bf3fd56995dabad0eba303e210.jpg",
+     "legende": "Francine Sanchez",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/5654a/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/fe83018d1f542cfab5fa35a57782ee69.jpg",
+     "legende": "Francine Sanchez",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/5654a/"
+    }
+   ],
+   "dossier": "5654A",
    "point": [
     45.764,
     4.836
@@ -2835,9 +4431,16 @@
      "statut": "Enfant caché et sauvé, protégé par Joseph et Catherine Relave (Justes parmi les Nations, dossier 6670).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/6670/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Joseph et Catherine Relave",
+       "dossier": "6670"
+      }
      ]
     }
    ],
+   "dossier": "6670",
    "point": [
     45.745,
     4.57
@@ -2868,9 +4471,30 @@
      "statut": "Enfant caché et sauvé, protégé par Honoré et Antoinette Tomatis (née Plasse) (Justes parmi les Nations, dossier 7238).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/7238/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Honoré et Antoinette Tomatis (née Plasse)",
+       "dossier": "7238"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2023/11/Antoinette-et-Honore-Tomatis.jpg",
+     "legende": "Antoinette et Honoré Tomatis",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/7238/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2024/05/Antoinette-et-Honore-Tomatis.jpg",
+     "legende": "Antoinette et Honoré Tomatis",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/7238/"
+    }
+   ],
+   "dossier": "7238",
    "point": [
     46.045,
     4.632
@@ -2901,9 +4525,24 @@
      "statut": "Enfant caché et sauvé, protégé par Auguste et Hélène Pfister (Justes parmi les Nations, dossier 728).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/728/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Auguste et Hélène Pfister",
+       "dossier": "728"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/07/77f8228836cefcf2e65a0e95506afa3f.jpg",
+     "legende": "Cérémonie",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/728/"
+    }
+   ],
+   "dossier": "728",
    "point": [
     45.709,
     4.745
@@ -2934,9 +4573,16 @@
      "statut": "Enfant caché et sauvé, protégé par Henriette Ogier (née Girard) (Justes parmi les Nations, dossier 7529).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/7529/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Henriette Ogier (née Girard)",
+       "dossier": "7529"
+      }
      ]
     }
    ],
+   "dossier": "7529",
    "point": [
     45.764,
     4.836
@@ -2968,9 +4614,30 @@
      "statut": "Enfant caché et sauvé, protégé par Georges et Elisabeth Volla (née Bernus) (Justes parmi les Nations, dossier 9626).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/9626/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Georges et Elisabeth Volla (née Bernus)",
+       "dossier": "9626"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/a36d3df105ee2b10654575769181cbe7.jpg",
+     "legende": "Georges et Elisabeth Volla",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/9626/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/5f9fe3b07df28a01e62c2e59823fd814.jpg",
+     "legende": "La famille Volla en 1941",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/9626/"
+    }
+   ],
+   "dossier": "9626",
    "point": [
     45.799,
     4.849
@@ -3002,9 +4669,24 @@
      "statut": "Enfant caché et sauvé, protégé par Jeanne Augustine Rosenstiel (née Mitscher) (Justes parmi les Nations, dossier 9715).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/9715/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Jeanne Augustine Rosenstiel (née Mitscher)",
+       "dossier": "9715"
+      }
      ]
     }
    ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2024/02/Jeanne-Rosentiel.jpg",
+     "legende": "Jeanne Rosenstiel",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/9715/"
+    }
+   ],
+   "dossier": "9715",
    "point": [
     45.772,
     4.89
