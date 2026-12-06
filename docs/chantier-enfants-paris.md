@@ -300,3 +300,8 @@ Ouvrir un journal distinct quand un premier cas suffisamment précis est réuni.
 - **Carte** : les communes du Mémorial sans coordonnées reçoivent le centre de la commune lorsqu'il figure, sans homonyme, dans justes-carte.json : 247 communes placées au lieu de 32 (6 788 enfants sur la carte). Reste : environ 700 communes sans point, dont les enfants sans adresse.
 - **Sources** : J. Ribot-Sarfati, « Camps d'internement et déportations des juifs dans les Basses-Alpes », *Provence-Auschwitz*, PUP (OpenEdition) ; *Le Monde juif* 1988 (Cairn) ; AJPN (Gap) ; Radio Scoop (plaque du lycée Dominique-Villars) ; Mémoires de Justes ; Comité français pour Yad Vashem ; Mémorial Klarsfeld.
 - **Réservation** : poste B prend le lot **04 puis 05** proposé par Codex ; dossier de travail `docs/recherches/alpes-04-05/releve.md` (relevé par commune, statuts de plaques, proposition d'hommage pour Arkady et Lucien Simkovic au lycée de Sisteron).
+
+### 2026-12-07 · poste B · cohérence filtres / colonne de droite (signalement de Thierry)
+- Un enfant caché et non arrêté ne relève plus que du filtre « Sauvetages et refuges », même si son lieu est aussi une école (Izieu, pensionnats) ; un enfant arrêté ou déporté n'y apparaît jamais.
+- La colonne « Fiches nominatives » affiche le devenir de chaque enfant (déporté à … · convoi n, revenu de déportation, mort en France, caché et sauvé) avec la couleur du filtre correspondant.
+- Enfants sauvés : un enfant dont l'année de naissance estimée (âge + année du récit, ± 1 an) correspond à un homonyme du Mémorial Klarsfeld est retiré de la page et placé en « à vérifier » (Saltiel, Benichou, Waserman, Weill, Lévy…). 701 enfants publiés.

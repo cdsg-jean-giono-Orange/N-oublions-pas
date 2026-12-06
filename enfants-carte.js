@@ -157,7 +157,9 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
     const text = [child.statut, child.devenir, child.parcours, child.retour].filter(Boolean).join(' ');
     const caught = child.convoi != null || /d[ée]port|arr[êe]t[ée]|raf?l[ée]|intern[ée]|mort dans un camp|tu[ée] en France/i.test(text);
     const cats = new Set(origin.categories || []);
-    if (caught) cats.delete('refuge'); else if (cats.has('refuge')) cats.delete('rafle');
+    if (caught) { cats.delete('refuge'); return cats; }
+    // enfant caché et non arrêté : il ne relève que des sauvetages, même si son lieu est aussi une école
+    if (cats.has('refuge') || /sauv[ée]|cach[ée]/i.test(child.statut || '')) return new Set(['refuge']);
     return cats;
   }
 
@@ -430,8 +432,31 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
     return nameOf(child) + ' · ' + (age == null ? 'âge non documenté' : ageLabel(Number(age)));
   }
 
+  // Devenir affiché dans la liste : déporté, revenu ou sauvé, pour que la colonne reflète les filtres.
+  function childFate(record, child) {
+    const text = [child.statut, child.devenir, child.parcours].filter(Boolean).join(' ');
+    if (child.retour) return { label: 'revenu de déportation', color: colors.plaque };
+    if (child.convoi != null) {
+      const route = convoyRoutes.get(String(child.convoi));
+      const camp = child.camp || route?.destinations?.[0];
+      const assassine = /assassin|gaz[ée]|mort[e]? (?:à|en) d[ée]portation|extermin/i.test(text);
+      return { label: (assassine ? 'déporté et assassiné' : 'déporté') + (camp ? ' à ' + camp : '') + ' · convoi ' + child.convoi, color: colors.rafle };
+    }
+    if (/tu[ée] en France|mort dans un camp|mort le/i.test(text)) return { label: 'mort en France', color: colors.rafle };
+    if (/d[ée]port|arr[êe]t[ée]|intern[ée]/i.test(text)) return { label: 'arrêté ou déporté', color: colors.rafle };
+    if (childCategories(record, child).has('refuge')) return { label: 'caché et sauvé', color: colors.refuge };
+    return null;
+  }
+
   function childCard(record, child) {
     const button = el('button', nameWithAge(child));
+    const fate = childFate(record, child);
+    if (fate) {
+      const tag = el('span', fate.label);
+      tag.style.cssText = 'display:block;font-size:.8rem;font-weight:600;color:' + fate.color;
+      button.append(tag);
+      button.style.borderLeft = '4px solid ' + fate.color;
+    }
     button.type = 'button';
     button.className = 'enfant-resultat';
     button.id = childId(record, child);

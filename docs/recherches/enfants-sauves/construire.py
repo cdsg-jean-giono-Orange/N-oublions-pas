@@ -257,7 +257,14 @@ def main():
                 cas['motif'] = 'nom de famille introuvable'
                 controle.append(cas)
                 continue
+            # âge seul : année de naissance estimée à partir de l’année du repère ou de la période (± 1 an)
+            an_estime = None
+            if age is not None and not an:
+                ref = re.search(r'(19[34]\d)', (REPERES.get((str(x.get('numero')), prenom)) or '') + ' ' + (x.get('periode') or ''))
+                an_estime = int(ref.group(1)) - age if ref else None
+            proches = {str(an_estime + d_) for d_ in (-1, 0, 1)} if an_estime else set()
             if (an and any((norm(nom), t, str(an)) in dep for t in norm(prenom).split())) or \
+               any((norm(nom), t, a_) in dep for t in norm(prenom).split() for a_ in proches) or \
                (not an and age is None and any((norm(nom), t) in dep_sans_annee for t in norm(prenom).split())):
                 cas['motif'] = 'homonyme déporté (même nom, prénom et année) dans le Mémorial de Serge Klarsfeld'
                 controle.append(cas)

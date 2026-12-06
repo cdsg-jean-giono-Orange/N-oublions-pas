@@ -4376,22 +4376,6 @@
        "dossier": "11935"
       }
      ]
-    },
-    {
-     "nom": "Weill",
-     "prenom": "Michèle",
-     "age_evenement": 5,
-     "age_repere": "au moment du sauvetage",
-     "statut": "Enfant caché et sauvé, protégé par Philibert et Marie-Louise Tuloup (née Morignat) (Justes parmi les Nations, dossier 11935).",
-     "sources": [
-      "https://yadvashem-france.org/dossier/nom/11935/"
-     ],
-     "justes_lies": [
-      {
-       "nom": "Philibert et Marie-Louise Tuloup (née Morignat)",
-       "dossier": "11935"
-      }
-     ]
     }
    ],
    "photos_justes": [
@@ -5351,22 +5335,6 @@
      "prenom": "Françoise",
      "alias": "Françoise Jacquet",
      "age_evenement": 10,
-     "age_repere": "au moment du sauvetage",
-     "statut": "Enfant caché et sauvé, protégé par Marie Pelin (Justes parmi les Nations, dossier 7083).",
-     "sources": [
-      "https://yadvashem-france.org/dossier/nom/7083/"
-     ],
-     "justes_lies": [
-      {
-       "nom": "Marie Pelin",
-       "dossier": "7083"
-      }
-     ]
-    },
-    {
-     "nom": "Lévy",
-     "prenom": "Jean-Claude",
-     "age_evenement": 9,
      "age_repere": "au moment du sauvetage",
      "statut": "Enfant caché et sauvé, protégé par Marie Pelin (Justes parmi les Nations, dossier 7083).",
      "sources": [
@@ -20336,71 +20304,6 @@
    "approximate": true
   },
   {
-   "id": "sauves-dossier-5590",
-   "name": "Paris · enfants protégés par Louise Laurent (née Lemarchal) et Paulette Russel (née Laurent)",
-   "lieu": "Paris (9e)",
-   "departement": "Paris",
-   "categories": [
-    "refuge"
-   ],
-   "faits": "Héberger deux sœurs dont les parents venaient d’être arrêtés · Juillet–août 1942",
-   "justes": [
-    "Louise Laurent (née Lemarchal) et Paulette Russel (née Laurent)"
-   ],
-   "sources": [
-    "https://yadvashem-france.org/dossier/nom/5590/"
-   ],
-   "enfants": [
-    {
-     "nom": "Saltiel",
-     "prenom": "Alice",
-     "age_evenement": 16,
-     "age_repere": "au moment du sauvetage",
-     "statut": "Enfant caché et sauvé, protégé par Louise Laurent (née Lemarchal) et Paulette Russel (née Laurent) (Justes parmi les Nations, dossier 5590).",
-     "sources": [
-      "https://yadvashem-france.org/dossier/nom/5590/"
-     ],
-     "justes_lies": [
-      {
-       "nom": "Louise Laurent (née Lemarchal) et Paulette Russel (née Laurent)",
-       "dossier": "5590"
-      }
-     ]
-    },
-    {
-     "nom": "Saltiel",
-     "prenom": "Betty",
-     "age_evenement": 12,
-     "age_repere": "au moment du sauvetage",
-     "statut": "Enfant caché et sauvé, protégé par Louise Laurent (née Lemarchal) et Paulette Russel (née Laurent) (Justes parmi les Nations, dossier 5590).",
-     "sources": [
-      "https://yadvashem-france.org/dossier/nom/5590/"
-     ],
-     "justes_lies": [
-      {
-       "nom": "Louise Laurent (née Lemarchal) et Paulette Russel (née Laurent)",
-       "dossier": "5590"
-      }
-     ]
-    }
-   ],
-   "photos_justes": [
-    {
-     "image": "https://yadvashem-france.org/wp-content/uploads/2023/02/Paulette-Laurent.jpg",
-     "legende": "Paulette Laurent",
-     "source": "Comité français pour Yad Vashem",
-     "url": "https://yadvashem-france.org/dossier/nom/5590/"
-    }
-   ],
-   "dossier": "5590",
-   "commune": "Paris",
-   "point": [
-    48.859,
-    2.347
-   ],
-   "approximate": true
-  },
-  {
    "id": "sauves-dossier-5688",
    "name": "Boulevard Voltaire · enfants protégés par Marcel et Yvonne Trochel (née Jolif)",
    "lieu": "Boulevard Voltaire, Paris (11e)",
@@ -24914,47 +24817,6 @@
    "point": [
     44.607,
     2.023
-   ],
-   "approximate": true
-  },
-  {
-   "id": "sauves-dossier-4004",
-   "name": "Cahors · enfants protégés par Jean et Marguerite Marnet",
-   "lieu": "Cahors (Lot)",
-   "departement": "Lot",
-   "categories": [
-    "refuge"
-   ],
-   "faits": "Élever dix-neuf mois la fille d’un médecin résistant · 1942–Libération",
-   "justes": [
-    "Jean et Marguerite Marnet"
-   ],
-   "sources": [
-    "https://yadvashem-france.org/dossier/nom/4004/"
-   ],
-   "enfants": [
-    {
-     "nom": "Benichou",
-     "prenom": "Colette",
-     "age_evenement": 3,
-     "age_repere": "au moment du sauvetage",
-     "statut": "Enfant caché et sauvé, protégé par Jean et Marguerite Marnet (Justes parmi les Nations, dossier 4004).",
-     "sources": [
-      "https://yadvashem-france.org/dossier/nom/4004/"
-     ],
-     "justes_lies": [
-      {
-       "nom": "Jean et Marguerite Marnet",
-       "dossier": "4004"
-      }
-     ]
-    }
-   ],
-   "dossier": "4004",
-   "commune": "Cahors",
-   "point": [
-    44.456,
-    1.439
    ],
    "approximate": true
   },
@@ -30518,22 +30380,6 @@
      "prenom": "Sarah",
      "alias": "Sarah Wojakowski",
      "age_evenement": 9,
-     "age_repere": "au moment du sauvetage",
-     "statut": "Enfant caché et sauvé, protégé par Georges et Marie-Eugénie Fricker (née Stocker) (Justes parmi les Nations, dossier 2594).",
-     "sources": [
-      "https://yadvashem-france.org/dossier/nom/2594/"
-     ],
-     "justes_lies": [
-      {
-       "nom": "Georges et Marie-Eugénie Fricker (née Stocker)",
-       "dossier": "2594"
-      }
-     ]
-    },
-    {
-     "nom": "Waserman",
-     "prenom": "Joseph",
-     "age_evenement": 7,
      "age_repere": "au moment du sauvetage",
      "statut": "Enfant caché et sauvé, protégé par Georges et Marie-Eugénie Fricker (née Stocker) (Justes parmi les Nations, dossier 2594).",
      "sources": [

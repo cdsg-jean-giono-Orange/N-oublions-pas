@@ -1,5 +1,25 @@
 [
  {
+  "dossier": "11935",
+  "prenom": "Michèle",
+  "nom": "Weill",
+  "age": 5,
+  "annee": null,
+  "phrase": "Sa petite sœur Michèle, 5 ans, chez sa tante Denise Lévy, a échappé à la rafle",
+  "source": "https://yadvashem-france.org/dossier/nom/11935/",
+  "motif": "homonyme déporté (même nom, prénom et année) dans le Mémorial de Serge Klarsfeld"
+ },
+ {
+  "dossier": "7083",
+  "prenom": "Jean-Claude",
+  "nom": "Lévy",
+  "age": 9,
+  "annee": null,
+  "phrase": "Renonçant à une promotion, elle quitte Vichy et s’installe avec Françoise, 10 ans, Jean-Claude, 9 ans, et Gérard, 2 ans, chez sa mère âgée, au hameau isolé de Chassaings",
+  "source": "https://yadvashem-france.org/dossier/nom/7083/",
+  "motif": "homonyme déporté (même nom, prénom et année) dans le Mémorial de Serge Klarsfeld"
+ },
+ {
   "dossier": "12855B",
   "prenom": "Jean-Louis",
   "nom": "Dreyfus",
@@ -160,6 +180,26 @@
   "motif": "homonyme déporté (même nom, prénom et année) dans le Mémorial de Serge Klarsfeld"
  },
  {
+  "dossier": "5590",
+  "prenom": "Alice",
+  "nom": "Saltiel",
+  "age": 16,
+  "annee": null,
+  "phrase": "Leurs filles Alice, seize ans, et Betty, douze ans, se réfugient chez Paulette Laurent, meilleure amie d’Alice",
+  "source": "https://yadvashem-france.org/dossier/nom/5590/",
+  "motif": "homonyme déporté (même nom, prénom et année) dans le Mémorial de Serge Klarsfeld"
+ },
+ {
+  "dossier": "5590",
+  "prenom": "Betty",
+  "nom": "Saltiel",
+  "age": 12,
+  "annee": null,
+  "phrase": "Leurs filles Alice, seize ans, et Betty, douze ans, se réfugient chez Paulette Laurent, meilleure amie d’Alice",
+  "source": "https://yadvashem-france.org/dossier/nom/5590/",
+  "motif": "homonyme déporté (même nom, prénom et année) dans le Mémorial de Serge Klarsfeld"
+ },
+ {
   "dossier": "9404",
   "prenom": "Marcel",
   "nom": "Eskenazi",
@@ -207,6 +247,16 @@
   "annee": null,
   "phrase": "rincipal corse muté d’office à Figeac en 1941 après une arrestation à Lannion, Noël Gozzi cache à partir de novembre 1942 onze élèves juifs dans l’internat et fournit aux plus âgés de fausses cartes scolaires",
   "source": "https://yadvashem-france.org/dossier/nom/12067/",
+  "motif": "homonyme déporté (même nom, prénom et année) dans le Mémorial de Serge Klarsfeld"
+ },
+ {
+  "dossier": "4004",
+  "prenom": "Colette",
+  "nom": "Benichou",
+  "age": 3,
+  "annee": null,
+  "phrase": "Juif, communiste, gaulliste et soupçonné d’être franc-maçon, il confie fin 1942 sa fille Colette, trois ans, à ses amis Jean et Marguerite Marnet, à Cahors, où Jean dirige le bureau d’assistance sociale",
+  "source": "https://yadvashem-france.org/dossier/nom/4004/",
   "motif": "homonyme déporté (même nom, prénom et année) dans le Mémorial de Serge Klarsfeld"
  },
  {
@@ -277,6 +327,16 @@
   "annee": null,
   "phrase": "es Goldberg, Juifs polonais, fuient Paris en avril 1942 et passent la ligne de démarcation avec leurs enfants Lili et Léon",
   "source": "https://yadvashem-france.org/dossier/nom/10707/",
+  "motif": "homonyme déporté (même nom, prénom et année) dans le Mémorial de Serge Klarsfeld"
+ },
+ {
+  "dossier": "2594",
+  "prenom": "Joseph",
+  "nom": "Waserman",
+  "age": 7,
+  "annee": null,
+  "phrase": "Le peintre en bâtiment et la femme de ménage, parents de trois enfants, élèvent Sarah, neuf ans, et Joseph, sept ans, sans rien demander ni chercher à les convertir.",
+  "source": "https://yadvashem-france.org/dossier/nom/2594/",
   "motif": "homonyme déporté (même nom, prénom et année) dans le Mémorial de Serge Klarsfeld"
  }
 ]
