@@ -56,3 +56,10 @@ Le site compte 942 fiches nominatives au total, dont 828 liées à des lieux par
 - **12ᵉ arrondissement** · 157 rapprochements au sein des listes par école, de l’orphelinat et de la stèle publiés par l’[AMEJD du 12ᵉ](https://amejd12.wordpress.com/wp-content/uploads/2019/11/amejd_expo_10-panneaux-v05-1.pdf). Critères : nom complet et âge identiques pour une seule entrée des listes de convois consultées, dernière adresse située dans le 12ᵉ. 154 fiches nouvelles, trois lieux reliés à des fiches existantes. L’adresse de domicile n’a été utilisée que comme critère de contrôle.
 
 L’onglet affiche **1 297 fiches nominatives**, dont **1 183 reliées à des lieux parisiens**. Le décompte parisien inclut des sites commémoratifs, des écoles et des parcours de sauvetage et se distingue du relevé municipal des seuls noms inscrits sur les plaques scolaires.
+
+## Rapprochements des 10ᵉ et 14ᵉ arrondissements — 6 décembre 2026
+
+- [AMEJD du 10ᵉ](https://amejd10e.wordpress.com/enfants/) : 207 nouvelles fiches et 14 liens vers des fiches existantes. Concordance du nom, de la date de naissance et du convoi ; lieu associé par le [répertoire des écoles](https://amejd10e.wordpress.com/les-ecoles-du-10-eme/). Les libellés scolaires ambigus restent à traiter.
+- [COMEJD et AMEJD du 14ᵉ](https://comejdfrance.wordpress.com/amejd-14e-les-enfants/) : 11 nouvelles fiches, reliées à la stèle ou à un établissement identifié. Les liens au quartier sont signalés lorsqu’une scolarisation n’est pas attestée.
+
+Total après ce lot : 1 515 fiches nominatives, dont 1 401 reliées à des lieux parisiens.
