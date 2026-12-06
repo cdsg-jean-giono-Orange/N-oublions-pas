@@ -44,7 +44,32 @@
   "8672",
   "9779",
   "3128",
-  "10941"
+  "10941",
+  "11956",
+  "12171",
+  "7074",
+  "11876",
+  "11810B",
+  "12606A",
+  "10279",
+  "10402",
+  "837",
+  "9590",
+  "2900",
+  "1974",
+  "5380A",
+  "8482",
+  "9977",
+  "11093",
+  "11295A",
+  "12250",
+  "14000",
+  "14662",
+  "4590",
+  "9489",
+  "10589A",
+  "4038",
+  "4038A"
  ],
  "enfants": [
   {
@@ -277,6 +302,287 @@
    "nom": "Rusinowitch",
    "age": 14,
    "preuve": "idem"
+  },
+  {
+   "dossier": "11956",
+   "prenom": "Henri",
+   "nom": "Szermanski",
+   "annee": 1929,
+   "preuve": "Henri, Suzanne et Charles Szermanski sont tous les trois nés en France – respectivement en 1929, 1933 et 1937"
+  },
+  {
+   "dossier": "11956",
+   "prenom": "Suzanne",
+   "nom": "Szermanski",
+   "annee": 1933,
+   "preuve": "Henri, Suzanne et Charles Szermanski sont tous les trois nés en France – respectivement en 1929, 1933 et 1937"
+  },
+  {
+   "dossier": "11956",
+   "prenom": "Charles",
+   "nom": "Szermanski",
+   "annee": 1937,
+   "preuve": "Henri, Suzanne et Charles Szermanski sont tous les trois nés en France – respectivement en 1929, 1933 et 1937"
+  },
+  {
+   "dossier": "12171",
+   "prenom": "Monique",
+   "nom": "Boudé",
+   "annee": 1938,
+   "preuve": "En juillet 1938 naissent des jumelles Monique et Josette."
+  },
+  {
+   "dossier": "12171",
+   "prenom": "Josette",
+   "nom": "Boudé",
+   "annee": 1938,
+   "preuve": "En juillet 1938 naissent des jumelles Monique et Josette."
+  },
+  {
+   "dossier": "12171",
+   "prenom": "Nelly",
+   "nom": "Boudé",
+   "annee": 1940,
+   "preuve": "Une troisième fille naît en 1940. (prénom donné par la liste officielle « Personnes sauvées » : Nelly Boudé)"
+  },
+  {
+   "dossier": "12171",
+   "prenom": "Nicole",
+   "nom": "Buda",
+   "age": 16,
+   "repere": "au moment du sauvetage",
+   "preuve": "Nicole âgée de seize ans confiée par sa mère."
+  },
+  {
+   "dossier": "7074",
+   "prenom": "Marcel",
+   "nom": "Segal",
+   "age": 16,
+   "repere": "au moment du sauvetage",
+   "preuve": "Leurs fils, Marcel et David Segal, âgés de 16 et 19 ans"
+  },
+  {
+   "dossier": "11876",
+   "prenom": "Albert",
+   "nom": "Gradsztejn",
+   "age": 8,
+   "repere": "au moment du sauvetage",
+   "preuve": "Ils emmènent Albert (8 ans) et Régine (4 ans) dans la Sarthe."
+  },
+  {
+   "dossier": "11876",
+   "prenom": "Régine",
+   "nom": "Gradsztejn",
+   "age": 4,
+   "repere": "au moment du sauvetage",
+   "preuve": "Ils emmènent Albert (8 ans) et Régine (4 ans) dans la Sarthe."
+  },
+  {
+   "dossier": "11810B",
+   "prenom": "Gilbert",
+   "nom": "Nathan",
+   "annee": 1933,
+   "preuve": "le couple eut deux fils, Gilbert né en 1933 et Jacques en 1936"
+  },
+  {
+   "dossier": "11810B",
+   "prenom": "Jacques",
+   "nom": "Nathan",
+   "annee": 1936,
+   "preuve": "le couple eut deux fils, Gilbert né en 1933 et Jacques en 1936"
+  },
+  {
+   "dossier": "12606A",
+   "prenom": "Anna",
+   "nom": "Obstander",
+   "annee": 1929,
+   "preuve": "la grande fille Anna née en 1929 (le témoin principal)"
+  },
+  {
+   "dossier": "10279",
+   "prenom": "Jacqueline",
+   "nom": "Zylbercwajg",
+   "age": 4,
+   "repere": "au moment du sauvetage",
+   "alias": "Jacqueline Leroy",
+   "preuve": "Luba Zylbercwajg et sa fille Jacqueline âgée de quatre ans"
+  },
+  {
+   "dossier": "10402",
+   "prenom": "Marcel",
+   "nom": "Wieder",
+   "age": 8,
+   "repere": "en 1941-1942",
+   "preuve": "Marcel Wieder, 8 ans, et son frère Roland, 9 ans, y furent scolarisés durant l'année 1941-1942."
+  },
+  {
+   "dossier": "10402",
+   "prenom": "Roland",
+   "nom": "Wieder",
+   "age": 9,
+   "repere": "en 1941-1942",
+   "preuve": "Marcel Wieder, 8 ans, et son frère Roland, 9 ans, y furent scolarisés durant l'année 1941-1942."
+  },
+  {
+   "dossier": "10402",
+   "prenom": "Simon",
+   "nom": "Hahn",
+   "age": 8,
+   "repere": "en 1941",
+   "preuve": "Simon Hahn, 8 ans, originaire d'Allemagne réfugié à Strasbourg, intégra l'école Saint-Jean en 1941"
+  },
+  {
+   "dossier": "10402",
+   "prenom": "Herman",
+   "nom": "Herszkorn",
+   "age": 13,
+   "repere": "au moment du sauvetage",
+   "preuve": "Herman Herszkorn, 13 ans, originaire de Strasbourg, fut scolarisé en demi-pension"
+  },
+  {
+   "dossier": "10402",
+   "prenom": "Roger",
+   "nom": "Baer",
+   "age": 7,
+   "repere": "en 1944",
+   "preuve": "Roger Baer, 7 ans, et sa mère, embauchée comme cuisinère, y séjournèrent durant l'année 1944."
+  },
+  {
+   "dossier": "5380A",
+   "prenom": "Betty",
+   "nom": "Dornfest",
+   "age": 12,
+   "repere": "au moment du sauvetage",
+   "preuve": "Deux d’entre elles, Kraindel Dornfest et sa fille Betty, douze ans"
+  },
+  {
+   "dossier": "9977",
+   "prenom": "Yves",
+   "nom": "Zelazko",
+   "annee": 1942,
+   "preuve": "son bébé, Yves né en avril 1942"
+  },
+  {
+   "dossier": "11093",
+   "prenom": "Armand",
+   "nom": "Braun",
+   "annee": 1937,
+   "preuve": "Ils ont deux enfants : Armand (1937) et Denise (1938)."
+  },
+  {
+   "dossier": "11093",
+   "prenom": "Denise",
+   "nom": "Braun",
+   "annee": 1938,
+   "alias": "Denise Bader",
+   "preuve": "Ils ont deux enfants : Armand (1937) et Denise (1938)."
+  },
+  {
+   "dossier": "11295A",
+   "prenom": "Marcel",
+   "nom": "Sajovic",
+   "annee": 1927,
+   "preuve": "Marcel, né en 1927 et Élie, né en 1930."
+  },
+  {
+   "dossier": "11295A",
+   "prenom": "Élie",
+   "nom": "Sajovic",
+   "annee": 1930,
+   "preuve": "Marcel, né en 1927 et Élie, né en 1930."
+  },
+  {
+   "dossier": "11295A",
+   "prenom": "Blanche",
+   "nom": "Sajovic",
+   "annee": 1933,
+   "alias": "Blanche Pajkus",
+   "preuve": "En février 1933 naît Blanche, puis en 1936, Esther, et en décembre 1938, Jeannette."
+  },
+  {
+   "dossier": "11295A",
+   "prenom": "Esther",
+   "nom": "Sajovic",
+   "annee": 1936,
+   "alias": "Esther Sapir",
+   "preuve": "En février 1933 naît Blanche, puis en 1936, Esther, et en décembre 1938, Jeannette."
+  },
+  {
+   "dossier": "11295A",
+   "prenom": "Jeannette",
+   "nom": "Sajovic",
+   "annee": 1938,
+   "alias": "Jeannette Assouline",
+   "preuve": "En février 1933 naît Blanche, puis en 1936, Esther, et en décembre 1938, Jeannette."
+  },
+  {
+   "dossier": "11295A",
+   "prenom": "Fernand",
+   "nom": "Sajovic",
+   "annee": 1940,
+   "preuve": "Fernand Sajovic naît à la maternité de Périgueux en 1940."
+  },
+  {
+   "dossier": "11295A",
+   "prenom": "Hélène",
+   "nom": "Sajovic",
+   "annee": 1941,
+   "alias": "Hélène Pachter",
+   "preuve": "Hélène, la petite dernière, naîtra à Coulounieix-Chamiers en 1941, dans la grange dans laquelle ils habitent."
+  },
+  {
+   "dossier": "12250",
+   "prenom": "Jean-Claude",
+   "nom": "Wieder",
+   "annee": 1944,
+   "preuve": "C’est là qu’elle va donner naissance en mars 1944 à un petit garçon Jean-Claude."
+  },
+  {
+   "dossier": "14000",
+   "prenom": "Simone",
+   "nom": "Weill",
+   "annee": 1926,
+   "alias": "Simone Folhen",
+   "preuve": "Le couple a deux filles, toutes deux nées à Versailles. Ginette en 1924 et Simone en 1926."
+  },
+  {
+   "dossier": "14662",
+   "prenom": "Roland",
+   "nom": "Lévy",
+   "annee": 1939,
+   "preuve": "Leur fils Roland naquit le 9 janvier 1939"
+  },
+  {
+   "dossier": "9489",
+   "prenom": "Jean-Manuel",
+   "nom": "Shaines",
+   "age": 5,
+   "repere": "au moment du sauvetage",
+   "preuve": "Jean-Manuel, 5 ans, et Daniel, 6 mois"
+  },
+  {
+   "dossier": "9489",
+   "prenom": "Daniel",
+   "nom": "Shaines",
+   "age": 0,
+   "repere": "au moment du sauvetage",
+   "preuve": "Jean-Manuel, 5 ans, et Daniel, 6 mois"
+  },
+  {
+   "dossier": "10589A",
+   "prenom": "Evelyne",
+   "nom": "Gattegno",
+   "age": 15,
+   "repere": "en 1941",
+   "preuve": "Evelyne, 15 ans, et Huguette, 11 ans"
+  },
+  {
+   "dossier": "10589A",
+   "prenom": "Huguette",
+   "nom": "Gattegno",
+   "age": 11,
+   "repere": "en 1941",
+   "preuve": "Evelyne, 15 ans, et Huguette, 11 ans"
   }
  ],
  "a_verifier": [
@@ -319,6 +625,26 @@
   {
    "dossier": "3128",
    "note": "petit garçon Knopf de quatre ans, non nommé dans la liste"
+  },
+  {
+   "dossier": "12171",
+   "note": "Nelly Boudé : prénom tiré de la liste officielle, le récit dit « une troisième fille née en 1940 ». Ordre nom/nom de jeune fille de la liste à vérifier."
+  },
+  {
+   "dossier": "12606A",
+   "note": "Rachel Obstander (née en 1934) cachée chez Simone Le Hello : absente de la liste officielle et des personnes aidées, non retenue."
+  },
+  {
+   "dossier": "9590",
+   "note": "Une vingtaine de fillettes de 5 à 13 ans au château des Basses Fontaines (Saint-Laurent-Nouan) : noms dans la liste officielle mais pas d’âge individuel."
+  },
+  {
+   "dossier": "2900",
+   "note": "Famille Polak : deux filles de 2 et 4 ans, prénoms non attribuables avec certitude."
+  },
+  {
+   "dossier": "12250",
+   "note": "Marcel Wieder (né en mars 1933), placé à l’école Saint-Jean de Périgueux : déjà retenu dans le dossier 10402, non dupliqué."
   }
  ]
 }
