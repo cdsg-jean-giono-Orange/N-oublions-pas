@@ -20,6 +20,22 @@ MOTS_NON_PRENOMS = {'Le', 'La', 'Les', 'Leur', 'Leurs', 'Sa', 'Son', 'Ses', 'En'
 MOTIF = re.compile(r'(?P<prenom>' + MAJ + r')(?: (?P<nom>' + MAJ + r'))?,? (?:(?:qui a |âgée? de )?(?P<age>\d{1,2}) ans|n[ée]e? en (?P<an>19\d\d))\b')
 
 
+# Communes et repères (centre de la commune) quand le lieu du dossier n'est pas une commune de justes-carte.json
+COMMUNES_DOSSIER = {
+    '7836': ('Nice', [43.7034, 7.2663]), '13008': ('Lévignac', [43.6667, 1.1956]),
+    '9498': ('Brassy', [47.2050, 3.9400]), '13597': ('Ayrens', [44.9850, 2.3350]),
+    '13672': ('Tronget', [46.4167, 3.0833]), '1807b': ('Capdenac-Gare', [44.5750, 2.0750]),
+    '7301': ('Saint-Léon', [46.3870, 3.6550]), '9525': ('Quinssaines', [46.3270, 2.5180]),
+    '11206': ('Saint-Florent-sur-Cher', [46.9940, 2.2510]), '11421': ('Abondant', [48.7880, 1.4410]),
+    '9992': ('Blandainville', [48.3080, 1.2900]), '466': ('Saint-Gaultier', [46.6350, 1.4130]),
+    '708': ('Vendœuvres', [46.8020, 1.3540]), '8672': ('Argenton-sur-Creuse', [46.5890, 1.5200]),
+    '14100': ('Pierrefitte-ès-Bois', [47.5130, 2.7210]), '4005': ('Le Mazet-Saint-Voy', [45.0530, 4.2460]),
+    '9565': ('Elne', [42.6000, 2.9710]), '11517': ('Paris 10e', [48.8760, 2.3610]),
+    '11838': ('Paris 20e', [48.8630, 2.4010]), '12971b': ('Paris 12e', [48.8400, 2.3950]),
+    '8374': ('Injoux-Génissiat', [46.0480, 5.8070]), '7111': ('Saint-Lô', [49.1160, -1.0900]),
+    '14098': ('Le Vaudreuil', [49.2540, 1.2090]), '12797': ('La Dorée', [48.4470, -0.9700]),
+}
+
 def personnes(aidees):
     """« Paula, Anna et Noah Ringart ; Rosa Oistrach » -> {prénom: (nom, nom de naissance)}.
     Les virgules séparent soit des prénoms d’une même famille (« Paula, Anna et Noah Ringart »),
@@ -195,6 +211,10 @@ def main():
                                      'url': x.get('source')} for p in photos]
         rec['dossier'] = str(x.get('numero'))
         pt = par_commune.get(norm(commune))
+        fixe = COMMUNES_DOSSIER.get(rec['dossier'].lower())
+        if fixe:
+            commune, pt = fixe
+        rec['commune'] = commune
         if pt:
             rec['point'], rec['approximate'] = pt, True
         rec.pop('date')

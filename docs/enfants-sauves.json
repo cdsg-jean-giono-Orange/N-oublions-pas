@@ -50,6 +50,7 @@
     }
    ],
    "dossier": "10355",
+   "commune": "Nice",
    "point": [
     43.703,
     7.253
@@ -90,6 +91,7 @@
     }
    ],
    "dossier": "10574",
+   "commune": "Nice",
    "point": [
     43.703,
     7.253
@@ -130,6 +132,7 @@
     }
    ],
    "dossier": "4848",
+   "commune": "Nice",
    "point": [
     43.703,
     7.253
@@ -177,7 +180,13 @@
      "url": "https://yadvashem-france.org/dossier/nom/7836/"
     }
    ],
-   "dossier": "7836"
+   "dossier": "7836",
+   "commune": "Nice",
+   "point": [
+    43.7034,
+    7.2663
+   ],
+   "approximate": true
   },
   {
    "id": "sauves-dossier-8667",
@@ -214,6 +223,7 @@
     }
    ],
    "dossier": "8667",
+   "commune": "Nice",
    "point": [
     43.703,
     7.253
@@ -277,6 +287,7 @@
     }
    ],
    "dossier": "12123",
+   "commune": "Pamiers",
    "point": [
     43.128,
     1.617
@@ -325,6 +336,7 @@
     }
    ],
    "dossier": "11324C",
+   "commune": "Palaminy",
    "point": [
     43.195,
     1.059
@@ -378,6 +390,7 @@
     }
    ],
    "dossier": "12025",
+   "commune": "Estadens",
    "point": [
     43.033,
     0.84
@@ -425,7 +438,13 @@
      "url": "https://yadvashem-france.org/dossier/nom/13008/"
     }
    ],
-   "dossier": "13008"
+   "dossier": "13008",
+   "commune": "Lévignac",
+   "point": [
+    43.6667,
+    1.1956
+   ],
+   "approximate": true
   },
   {
    "id": "sauves-dossier-13685",
@@ -499,6 +518,7 @@
     }
    ],
    "dossier": "13685",
+   "commune": "Bagnères-de-Luchon",
    "point": [
     42.749,
     0.626
@@ -586,6 +606,7 @@
     }
    ],
    "dossier": "10593",
+   "commune": "Mâcon",
    "point": [
     46.327,
     4.808
@@ -645,6 +666,7 @@
     }
    ],
    "dossier": "10976",
+   "commune": "Aunay-en-Bazois",
    "point": [
     47.127,
     3.724
@@ -692,6 +714,7 @@
     }
    ],
    "dossier": "8126",
+   "commune": "Château-Chinon",
    "point": [
     47.066,
     3.926
@@ -762,7 +785,13 @@
      "url": "https://yadvashem-france.org/dossier/nom/9498/"
     }
    ],
-   "dossier": "9498"
+   "dossier": "9498",
+   "commune": "Brassy",
+   "point": [
+    47.205,
+    3.94
+   ],
+   "approximate": true
   },
   {
    "id": "sauves-dossier-10185",
@@ -812,6 +841,7 @@
     }
    ],
    "dossier": "10185",
+   "commune": "Champlost",
    "point": [
     48.046,
     3.648
@@ -866,6 +896,7 @@
     }
    ],
    "dossier": "10190",
+   "commune": "Champlost",
    "point": [
     48.046,
     3.648
@@ -913,6 +944,7 @@
     }
    ],
    "dossier": "11136",
+   "commune": "Sens",
    "point": [
     48.195,
     3.304
@@ -1005,6 +1037,7 @@
     }
    ],
    "dossier": "13050",
+   "commune": "Stigny",
    "point": [
     47.78,
     4.238
@@ -1046,6 +1079,7 @@
     }
    ],
    "dossier": "9787A",
+   "commune": "Villon",
    "point": [
     47.898,
     4.188
@@ -1099,6 +1133,7 @@
     }
    ],
    "dossier": "12449",
+   "commune": "Beaumont-en-Argonne",
    "point": [
     49.531,
     5.028
@@ -1153,6 +1188,7 @@
     }
    ],
    "dossier": "10206",
+   "commune": "Loddes",
    "point": [
     46.299,
     3.763
@@ -1201,6 +1237,7 @@
     }
    ],
    "dossier": "10206A",
+   "commune": "Loddes",
    "point": [
     46.299,
     3.763
@@ -1261,6 +1298,7 @@
     }
    ],
    "dossier": "11611",
+   "commune": "Sanvensa",
    "point": [
     44.281,
     2.043
@@ -1309,6 +1347,7 @@
     }
    ],
    "dossier": "11809",
+   "commune": "Villefranche-de-Rouergue",
    "point": [
     44.347,
     2.03
@@ -1356,6 +1395,7 @@
     }
    ],
    "dossier": "11858A",
+   "commune": "Saint-Côme-d’Olt",
    "point": [
     44.533,
     2.82
@@ -1420,6 +1460,7 @@
     }
    ],
    "dossier": "11935",
+   "commune": "Saint-Gérand-le-Puy",
    "point": [
     46.261,
     3.516
@@ -1474,6 +1515,7 @@
     }
    ],
    "dossier": "12033",
+   "commune": "Saint-Affrique",
    "point": [
     43.957,
     2.853
@@ -1522,6 +1564,7 @@
     }
    ],
    "dossier": "12116",
+   "commune": "Siran",
    "point": [
     44.945,
     2.122
@@ -1584,6 +1627,7 @@
     }
    ],
    "dossier": "12132",
+   "commune": "Mende",
    "point": [
     44.535,
     3.491
@@ -1615,6 +1659,7 @@
     }
    ],
    "dossier": "12132B",
+   "commune": "Mende",
    "point": [
     44.535,
     3.491
@@ -1680,7 +1725,13 @@
      "url": "https://yadvashem-france.org/dossier/nom/13597/"
     }
    ],
-   "dossier": "13597"
+   "dossier": "13597",
+   "commune": "Ayrens",
+   "point": [
+    44.985,
+    2.335
+   ],
+   "approximate": true
   },
   {
    "id": "sauves-dossier-13672",
@@ -1735,7 +1786,13 @@
      "url": "https://yadvashem-france.org/dossier/nom/13672/"
     }
    ],
-   "dossier": "13672"
+   "dossier": "13672",
+   "commune": "Tronget",
+   "point": [
+    46.4167,
+    3.0833
+   ],
+   "approximate": true
   },
   {
    "id": "sauves-dossier-1807b",
@@ -1800,7 +1857,13 @@
      "url": "https://yadvashem-france.org/dossier/nom/1807b/"
     }
    ],
-   "dossier": "1807B"
+   "dossier": "1807B",
+   "commune": "Capdenac-Gare",
+   "point": [
+    44.575,
+    2.075
+   ],
+   "approximate": true
   },
   {
    "id": "sauves-dossier-5579",
@@ -1844,6 +1907,7 @@
     }
    ],
    "dossier": "5579",
+   "commune": "Pierrefort",
    "point": [
     44.928,
     2.836
@@ -1931,6 +1995,7 @@
     }
    ],
    "dossier": "7083",
+   "commune": "Vichy",
    "point": [
     46.132,
     3.425
@@ -1985,7 +2050,13 @@
      "url": "https://yadvashem-france.org/dossier/nom/7301/"
     }
    ],
-   "dossier": "7301"
+   "dossier": "7301",
+   "commune": "Saint-Léon",
+   "point": [
+    46.387,
+    3.655
+   ],
+   "approximate": true
   },
   {
    "id": "sauves-dossier-7829",
@@ -2038,6 +2109,7 @@
     }
    ],
    "dossier": "7829",
+   "commune": "Cusset",
    "point": [
     46.134,
     3.477
@@ -2098,6 +2170,7 @@
     }
    ],
    "dossier": "7841",
+   "commune": "Aurillac",
    "point": [
     44.928,
     2.442
@@ -2146,6 +2219,7 @@
     }
    ],
    "dossier": "7841A",
+   "commune": "Aurillac",
    "point": [
     44.928,
     2.442
@@ -2206,6 +2280,7 @@
     }
    ],
    "dossier": "9126",
+   "commune": "Massiac",
    "point": [
     45.244,
     3.195
@@ -2245,7 +2320,13 @@
      ]
     }
    ],
-   "dossier": "9525"
+   "dossier": "9525",
+   "commune": "Quinssaines",
+   "point": [
+    46.327,
+    2.518
+   ],
+   "approximate": true
   },
   {
    "id": "sauves-dossier-9625",
@@ -2307,6 +2388,7 @@
     }
    ],
    "dossier": "9625",
+   "commune": "Allanche",
    "point": [
     45.228,
     2.961
@@ -2362,6 +2444,7 @@
     }
    ],
    "dossier": "9924",
+   "commune": "Millau",
    "point": [
     44.098,
     3.118
@@ -2409,7 +2492,13 @@
      "url": "https://yadvashem-france.org/dossier/nom/11206/"
     }
    ],
-   "dossier": "11206"
+   "dossier": "11206",
+   "commune": "Saint-Florent-sur-Cher",
+   "point": [
+    46.994,
+    2.251
+   ],
+   "approximate": true
   },
   {
    "id": "sauves-dossier-4827",
@@ -2459,6 +2548,7 @@
     }
    ],
    "dossier": "4827",
+   "commune": "Saint-Amand-Montrond",
    "point": [
     46.724,
     2.517
@@ -2506,6 +2596,7 @@
     }
    ],
    "dossier": "11201",
+   "commune": "Courtalain",
    "point": [
     48.092,
     1.113
@@ -2578,7 +2669,13 @@
      "url": "https://yadvashem-france.org/dossier/nom/11421/"
     }
    ],
-   "dossier": "11421"
+   "dossier": "11421",
+   "commune": "Abondant",
+   "point": [
+    48.788,
+    1.441
+   ],
+   "approximate": true
   },
   {
    "id": "sauves-dossier-11421a",
@@ -2617,6 +2714,7 @@
     }
    ],
    "dossier": "11421A",
+   "commune": "Saint-Laurent-la-Gâtine",
    "point": [
     48.692,
     1.54
@@ -2660,6 +2758,7 @@
     }
    ],
    "dossier": "11421B",
+   "commune": "Abondant",
    "point": [
     48.798,
     1.424
@@ -2735,7 +2834,13 @@
      "url": "https://yadvashem-france.org/dossier/nom/9992/"
     }
    ],
-   "dossier": "9992"
+   "dossier": "9992",
+   "commune": "Blandainville",
+   "point": [
+    48.308,
+    1.29
+   ],
+   "approximate": true
   },
   {
    "id": "sauves-dossier-10887",
@@ -2798,6 +2903,7 @@
     }
    ],
    "dossier": "10887",
+   "commune": "Saint-Pierre-de-Lamps",
    "point": [
     47.056,
     1.573
@@ -2835,6 +2941,7 @@
     }
    ],
    "dossier": "10888",
+   "commune": "Saint-Pierre-de-Lamps",
    "point": [
     47.056,
     1.573
@@ -2895,6 +3002,7 @@
     }
    ],
    "dossier": "11998",
+   "commune": "Ardentes",
    "point": [
     46.737,
     1.815
@@ -2954,6 +3062,7 @@
     }
    ],
    "dossier": "12660",
+   "commune": "Oulches",
    "point": [
     46.604,
     1.312
@@ -3001,6 +3110,7 @@
     }
    ],
    "dossier": "14348",
+   "commune": "Châtillon-sur-Indre",
    "point": [
     46.993,
     1.173
@@ -3060,6 +3170,7 @@
     }
    ],
    "dossier": "4160",
+   "commune": "Buzançais",
    "point": [
     46.883,
     1.421
@@ -3099,7 +3210,13 @@
      ]
     }
    ],
-   "dossier": "466"
+   "dossier": "466",
+   "commune": "Saint-Gaultier",
+   "point": [
+    46.635,
+    1.413
+   ],
+   "approximate": true
   },
   {
    "id": "sauves-dossier-708",
@@ -3158,7 +3275,13 @@
      "url": "https://yadvashem-france.org/dossier/nom/708/"
     }
    ],
-   "dossier": "708"
+   "dossier": "708",
+   "commune": "Vendœuvres",
+   "point": [
+    46.802,
+    1.354
+   ],
+   "approximate": true
   },
   {
    "id": "sauves-dossier-8672",
@@ -3209,7 +3332,13 @@
      ]
     }
    ],
-   "dossier": "8672"
+   "dossier": "8672",
+   "commune": "Argenton-sur-Creuse",
+   "point": [
+    46.589,
+    1.52
+   ],
+   "approximate": true
   },
   {
    "id": "sauves-dossier-8257",
@@ -3252,6 +3381,7 @@
     }
    ],
    "dossier": "8257",
+   "commune": "Blois",
    "point": [
     47.581,
     1.305
@@ -3307,6 +3437,7 @@
     }
    ],
    "dossier": "13275",
+   "commune": "Orléans",
    "point": [
     47.873,
     1.912
@@ -3338,6 +3469,7 @@
     }
    ],
    "dossier": "13275A",
+   "commune": "Orléans",
    "point": [
     47.873,
     1.912
@@ -3390,7 +3522,13 @@
      "url": "https://yadvashem-france.org/dossier/nom/14100/"
     }
    ],
-   "dossier": "14100"
+   "dossier": "14100",
+   "commune": "Pierrefitte-ès-Bois",
+   "point": [
+    47.513,
+    2.721
+   ],
+   "approximate": true
   },
   {
    "id": "sauves-dossier-9473",
@@ -3442,6 +3580,7 @@
     }
    ],
    "dossier": "9473",
+   "commune": "Menesplet",
    "point": [
     45.003,
     0.105
@@ -3491,6 +3630,7 @@
     }
    ],
    "dossier": "10626A",
+   "commune": "Manosque",
    "point": [
     43.829,
     5.79
@@ -3539,6 +3679,7 @@
     }
    ],
    "dossier": "9806",
+   "commune": "Nice",
    "point": [
     43.703,
     7.253
@@ -3579,6 +3720,7 @@
     }
    ],
    "dossier": "9128",
+   "commune": "Épinal",
    "point": [
     48.164,
     6.487
@@ -3633,6 +3775,7 @@
     }
    ],
    "dossier": "3518",
+   "commune": "Paris",
    "point": [
     48.859,
     2.347
@@ -3680,7 +3823,13 @@
      "url": "https://yadvashem-france.org/dossier/nom/4005/"
     }
    ],
-   "dossier": "4005"
+   "dossier": "4005",
+   "commune": "Le Mazet-Saint-Voy",
+   "point": [
+    45.053,
+    4.246
+   ],
+   "approximate": true
   },
   {
    "id": "sauves-dossier-5358",
@@ -3715,6 +3864,7 @@
     }
    ],
    "dossier": "5358",
+   "commune": "Limoges",
    "point": [
     45.857,
     1.226
@@ -3763,6 +3913,7 @@
     }
    ],
    "dossier": "5578",
+   "commune": "Tarbes",
    "point": [
     43.239,
     0.065
@@ -3810,7 +3961,13 @@
      "url": "https://yadvashem-france.org/dossier/nom/9565/"
     }
    ],
-   "dossier": "9565"
+   "dossier": "9565",
+   "commune": "Elne",
+   "point": [
+    42.6,
+    2.971
+   ],
+   "approximate": true
   },
   {
    "id": "sauves-dossier-14548",
@@ -3859,6 +4016,7 @@
     }
    ],
    "dossier": "14548",
+   "commune": "Aubervilliers",
    "point": [
     48.913,
     2.389
@@ -3918,6 +4076,7 @@
     }
    ],
    "dossier": "13102",
+   "commune": "Gargenville",
    "point": [
     48.994,
     1.811
@@ -3970,7 +4129,13 @@
      "url": "https://yadvashem-france.org/dossier/nom/11517/"
     }
    ],
-   "dossier": "11517"
+   "dossier": "11517",
+   "commune": "Paris 10e",
+   "point": [
+    48.876,
+    2.361
+   ],
+   "approximate": true
   },
   {
    "id": "sauves-dossier-11711",
@@ -4019,6 +4184,7 @@
     }
    ],
    "dossier": "11711",
+   "commune": "Paris",
    "point": [
     48.859,
     2.347
@@ -4071,7 +4237,13 @@
      "url": "https://yadvashem-france.org/dossier/nom/11838/"
     }
    ],
-   "dossier": "11838"
+   "dossier": "11838",
+   "commune": "Paris 20e",
+   "point": [
+    48.863,
+    2.401
+   ],
+   "approximate": true
   },
   {
    "id": "sauves-dossier-12971b",
@@ -4113,7 +4285,13 @@
      "url": "https://yadvashem-france.org/dossier/nom/12971b/"
     }
    ],
-   "dossier": "12971B"
+   "dossier": "12971B",
+   "commune": "Paris 12e",
+   "point": [
+    48.84,
+    2.395
+   ],
+   "approximate": true
   },
   {
    "id": "sauves-dossier-13404",
@@ -4162,6 +4340,7 @@
     }
    ],
    "dossier": "13404",
+   "commune": "Paris",
    "point": [
     48.859,
     2.347
@@ -4201,7 +4380,13 @@
      ]
     }
    ],
-   "dossier": "8374"
+   "dossier": "8374",
+   "commune": "Injoux-Génissiat",
+   "point": [
+    46.048,
+    5.807
+   ],
+   "approximate": true
   },
   {
    "id": "sauves-dossier-11949",
@@ -4237,6 +4422,7 @@
     }
    ],
    "dossier": "11949",
+   "commune": "Besançon",
    "point": [
     47.26,
     6.012
@@ -4293,6 +4479,7 @@
     }
    ],
    "dossier": "10274",
+   "commune": "Venisey",
    "point": [
     47.837,
     5.999
@@ -4349,6 +4536,7 @@
     }
    ],
    "dossier": "8123",
+   "commune": "Véreux",
    "point": [
     47.524,
     5.632
@@ -4397,6 +4585,7 @@
     }
    ],
    "dossier": "12162A",
+   "commune": "Mortrée",
    "point": [
     48.624,
     0.075
@@ -4445,6 +4634,7 @@
     }
    ],
    "dossier": "11578A",
+   "commune": "Saint-Hilaire-du-Harcouët",
    "point": [
     48.568,
     -1.139
@@ -4505,6 +4695,7 @@
     }
    ],
    "dossier": "4200",
+   "commune": "Villedieu-les-Poêles",
    "point": [
     48.825,
     -1.24
@@ -4580,7 +4771,13 @@
      "url": "https://yadvashem-france.org/dossier/nom/7111/"
     }
    ],
-   "dossier": "7111"
+   "dossier": "7111",
+   "commune": "Saint-Lô",
+   "point": [
+    49.116,
+    -1.09
+   ],
+   "approximate": true
   },
   {
    "id": "sauves-dossier-14098",
@@ -4628,7 +4825,13 @@
      "url": "https://yadvashem-france.org/dossier/nom/14098/"
     }
    ],
-   "dossier": "14098"
+   "dossier": "14098",
+   "commune": "Le Vaudreuil",
+   "point": [
+    49.254,
+    1.209
+   ],
+   "approximate": true
   },
   {
    "id": "sauves-dossier-8250",
@@ -4684,6 +4887,7 @@
     }
    ],
    "dossier": "8250",
+   "commune": "Le Mesnil-Mauger",
    "point": [
     49.647,
     1.51
@@ -4727,6 +4931,7 @@
     }
    ],
    "dossier": "12162",
+   "commune": "Vire",
    "point": [
     48.82,
     -0.87
@@ -4786,6 +4991,7 @@
     }
    ],
    "dossier": "10886",
+   "commune": "Évron",
    "point": [
     48.142,
     -0.433
@@ -4844,7 +5050,13 @@
      "url": "https://yadvashem-france.org/dossier/nom/12797/"
     }
    ],
-   "dossier": "12797"
+   "dossier": "12797",
+   "commune": "La Dorée",
+   "point": [
+    48.447,
+    -0.97
+   ],
+   "approximate": true
   },
   {
    "id": "sauves-dossier-13413",
@@ -4887,6 +5099,7 @@
     }
    ],
    "dossier": "13413",
+   "commune": "Fontaine-Daniel",
    "point": [
     48.335,
     -0.757
@@ -4934,6 +5147,7 @@
     }
    ],
    "dossier": "11437",
+   "commune": "Champtoceaux",
    "point": [
     47.304,
     -1.213
@@ -4993,6 +5207,7 @@
     }
    ],
    "dossier": "12746",
+   "commune": "Rezé",
    "point": [
     47.173,
     -1.557
@@ -5052,6 +5267,7 @@
     }
    ],
    "dossier": "13185",
+   "commune": "Abbaretz",
    "point": [
     47.555,
     -1.493
@@ -5100,6 +5316,7 @@
     }
    ],
    "dossier": "12450A",
+   "commune": "Lussac-les-Châteaux",
    "point": [
     46.407,
     0.73
@@ -5148,6 +5365,7 @@
     }
    ],
    "dossier": "12472",
+   "commune": "Chenon",
    "point": [
     45.946,
     0.225
@@ -5212,6 +5430,7 @@
     }
    ],
    "dossier": "5792",
+   "commune": "Angoulême",
    "point": [
     45.646,
     0.145
@@ -5252,6 +5471,7 @@
     }
    ],
    "dossier": "6872",
+   "commune": "Javrezac",
    "point": [
     45.7,
     -0.362
@@ -5299,6 +5519,7 @@
     }
    ],
    "dossier": "12141",
+   "commune": "Saint-Didier-sur-Beaujeu",
    "point": [
     46.145,
     4.534
@@ -5352,6 +5573,7 @@
     }
    ],
    "dossier": "12835",
+   "commune": "Marnand",
    "point": [
     46.072,
     4.394
@@ -5392,6 +5614,7 @@
     }
    ],
    "dossier": "12856",
+   "commune": "Tassin-la-Demi-Lune",
    "point": [
     45.764,
     4.752
@@ -5440,6 +5663,7 @@
     }
    ],
    "dossier": "365",
+   "commune": "Lyon",
    "point": [
     45.764,
     4.836
@@ -5500,6 +5724,7 @@
     }
    ],
    "dossier": "5654A",
+   "commune": "Lyon",
    "point": [
     45.764,
     4.836
@@ -5541,6 +5766,7 @@
     }
    ],
    "dossier": "6670",
+   "commune": "Courzieu",
    "point": [
     45.745,
     4.57
@@ -5595,6 +5821,7 @@
     }
    ],
    "dossier": "7238",
+   "commune": "Salles-Arbuissonnas-en-Beaujolais",
    "point": [
     46.045,
     4.632
@@ -5643,6 +5870,7 @@
     }
    ],
    "dossier": "728",
+   "commune": "Chaponost",
    "point": [
     45.709,
     4.745
@@ -5683,6 +5911,7 @@
     }
    ],
    "dossier": "7529",
+   "commune": "Lyon",
    "point": [
     45.764,
     4.836
@@ -5738,6 +5967,7 @@
     }
    ],
    "dossier": "9626",
+   "commune": "Caluire-et-Cuire",
    "point": [
     45.799,
     4.849
@@ -5787,6 +6017,7 @@
     }
    ],
    "dossier": "9715",
+   "commune": "Villeurbanne",
    "point": [
     45.772,
     4.89

@@ -168,8 +168,15 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
       const route = convoyRoutes.get(String(child.convoi ?? ''));
       if (route?.depart) return route.depart;
     }
-    const base = (record.lieu || record.name || '').split(' · ')[0];
-    return base.split(/\s*[(,]|\s+et\s+/)[0].trim();
+    if (record.commune) return record.commune;
+    const lieu = record.lieu || '';
+    const cp = lieu.match(/\b\d{5}\s+([^,;()]+)/);
+    if (cp) return cp[1].trim();
+    const parts = (record.name || '').split(' · ');
+    if (parts.length > 1 && !/protégés par/.test(parts[1])) return parts[parts.length - 1].trim();
+    const base = (lieu || parts[0]).split(/\s*[(,]|\s+et\s+/)[0].trim();
+    if (!base || /^(accueil|refuge|rue|cours|cin[ée]ma|coll[èe]ge|[ée]tablissement|institution|pensionnat|orphelinat|maternit|pr[ée]ventorium|maison)\b/i.test(base)) return 'Lieu à préciser';
+    return base;
   }
 
   function savedCamps(child) {
