@@ -104,8 +104,10 @@
     card.id = childId(record, child);
     card.append(el('summary', nameOf(child)), el('p', child.statut || 'Parcours individuel à compléter.'));
     if (child.alias) card.append(el('p', 'Autre nom ou graphie : ' + child.alias));
+    if (child.naissance) card.append(el('p', 'Naissance : ' + child.naissance));
     if (child.age) card.append(el('p', 'Âge indiqué sur la plaque : ' + child.age + ' ans.'));
     if (child.convoi) card.append(el('p', 'Convoi n° ' + child.convoi));
+    if (child.recoupement) card.append(el('p', 'Vérification : ' + child.recoupement));
     card.append(el('p', record.name));
     if (record.faits) card.append(el('p', 'Contexte du lieu : ' + record.faits));
     appendJustes(card, record);
