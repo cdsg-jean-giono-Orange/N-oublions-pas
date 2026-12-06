@@ -21,8 +21,13 @@ article h2 { margin: 0; } article p { margin: .4rem 0; } ul { margin: .4rem 0; p
 <body><main>
 <nav><a href="enfants.html">Retour aux fiches des enfants</a></nav>
 <h1>Vaucluse · Rafles, écoles et plaques</h1>
-<p>Les repères indiquent les communes. Chaque fiche précise ce que les sources établissent. Le statut « Projet de plaque » sera utilisé lorsqu’une école fréquentée est identifiée et que la commune a vérifié l’inventaire des plaques.</p>
+<p>Les repères indiquent les communes. Chaque fiche précise ce que les sources établissent. Une proposition de plaque peut concerner un lieu d’arrestation documenté ou une école fréquentée par un enfant. L’existence d’une plaque doit être vérifiée pour chaque adresse.</p>
 <div class="layout"><div id="carte" aria-label="Carte des communes étudiées"></div><section id="communes" aria-label="Communes et sources">
+<article id="avignon" data-point="43.9493,4.8055" tabindex="-1">
+<h2>Avignon · Famille Cherkasky–Marcou</h2><strong>Projet de plaque à confirmer</strong>
+<p>Le 13 mars 1944, Ginette, Léon et Gilbert Cherkasky et Georges Marcou sont arrêtés au domicile familial, au 72 rue Joseph-Vernet. L’existence d’une plaque à cette adresse reste à vérifier auprès de la Ville. Les écoles de Gilbert et Georges restent à identifier. Le point sur la carte est approximatif.</p>
+<ul><li><a href="enfants.html#lieu-avignon-famille-cherkasky" target="_blank" rel="noopener">Voir la chronologie de la famille et les fiches des enfants</a></li><li><a href="https://porte-normandie.lycee.ac-normandie.fr/IMG/pdf/temoignageg_kolinka17_12_15.pdf#page=1" target="_blank" rel="noopener">Témoignage de Ginette Kolinka</a></li></ul>
+</article>
 <article id="orange" data-point="44.138,4.809" tabindex="-1">
 <h2>Orange</h2><strong>Arrestations signalées</strong><p>La synthèse régionale cite Orange. Le rapport signé à Orange le 28 août 1942 décrit l’opération départementale du 26 août. La liste annexée à la note préfectorale n° 1074 est à retrouver pour identifier les personnes et vérifier les écoles.</p>
 <ul><li><a href="https://museedelaresistanceenligne.org/musee/doc/pdf/299b.pdf#page=17" target="_blank" rel="noopener">Synthèse régionale</a></li><li><a href="https://www.pedagogie.ac-nice.fr/cnrd/wp-content/uploads/sites/34/2023/01/lycee_lucie_aubrac_-_justes_de_bollene.pdf#page=14" target="_blank" rel="noopener">Rapport de gendarmerie</a></li></ul>
@@ -55,6 +60,7 @@ if (window.L) {
     'Arrestation documentée': '#a23129',
     'Arrestations signalées': '#98490f',
     'Plaque existante': '#235c8a',
+    'Projet de plaque à confirmer': '#69477c',
     'Recherche en cours': '#57616a'
   };
   const points = [];
