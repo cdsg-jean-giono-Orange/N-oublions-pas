@@ -10,3 +10,8 @@ for q in Q:
   if c is not None: print('CHEM  |',q,'|',len(c)); continue
   r=a.rechercher(q)
   print(('VIDE  ' if not r else 'OK    ')+'|',q,'|',' ; '.join(x['label'][:35]+' ('+x['rubrique'][:12]+')' for x in r[:4]))
+
+# Enfants (onglet enfants.html), ajoutés le 6 décembre 2026
+for q in ["Sami Adelsheimer","Samy Adelsheimer","Charles Wodka","enfants déportés du 18e","école rue Ferdinand-Flocon","stèle du square Léon-Serpollet","Combien d'enfants de l'école de la rue Keller ?","enfants de la Folie-Titon"]:
+  r=a.rechercher(q)
+  print(('VIDE  ' if not r else 'OK    ')+'|',q,'|',' ; '.join(x['label'][:35]+' ('+x['rubrique'][:12]+')' for x in r[:4]))

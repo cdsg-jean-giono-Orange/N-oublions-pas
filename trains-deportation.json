@@ -2921,8 +2921,8 @@
       "destinations": [
         "mauthausen"
       ],
-      "deportes": null,
-      "survivants": null,
+      "deportes": 55,
+      "survivants": 35,
       "enfants": null,
       "etapes": [
         {
@@ -2954,7 +2954,7 @@
         }
       ],
       "trajet": "indicatif",
-      "recit": "Ce départ, via Trèves, figure dans la liste I.89, commune à trois transports. Les effectifs de la liste complète ne sont pas repris sur cette fiche.",
+      "recit": "Premier des trois départs de Paris (gare de l’Est) vers Mauthausen, via Trèves, regroupés par le Livre-Mémorial sous la référence I.89. Le sous-tableau de ce départ compte 55 hommes, dont 35 sont rentrés de déportation ; le train arrive à Mauthausen le 27 mars 1943. La liste complète I.89 recense 166 hommes et 95 retours.",
       "liens": [],
       "sources": [
         {
@@ -2974,8 +2974,8 @@
       "destinations": [
         "mauthausen"
       ],
-      "deportes": null,
-      "survivants": null,
+      "deportes": 55,
+      "survivants": 28,
       "enfants": null,
       "etapes": [
         {
@@ -3007,7 +3007,7 @@
         }
       ],
       "trajet": "indicatif",
-      "recit": "Ce départ, via Trèves, figure dans la liste I.89, commune à trois transports. Les effectifs de la liste complète ne sont pas repris sur cette fiche.",
+      "recit": "Deuxième des trois départs de Paris (gare de l’Est) vers Mauthausen, via Trèves, regroupés par le Livre-Mémorial sous la référence I.89. Le sous-tableau de ce départ compte 55 hommes, dont 28 sont rentrés de déportation ; le train arrive à Mauthausen le 29 mars 1943. La liste complète I.89 recense 166 hommes et 95 retours.",
       "liens": [],
       "sources": [
         {
@@ -3027,8 +3027,8 @@
       "destinations": [
         "mauthausen"
       ],
-      "deportes": null,
-      "survivants": null,
+      "deportes": 56,
+      "survivants": 32,
       "enfants": null,
       "etapes": [
         {
@@ -3060,7 +3060,7 @@
         }
       ],
       "trajet": "indicatif",
-      "recit": "Ce départ, via Trèves, figure dans la liste I.89, commune à trois transports. Les effectifs de la liste complète ne sont pas repris sur cette fiche.",
+      "recit": "Troisième des trois départs de Paris (gare de l’Est) vers Mauthausen, via Trèves, regroupés par le Livre-Mémorial sous la référence I.89. Le sous-tableau de ce départ compte 56 hommes, dont 32 sont rentrés de déportation ; le train arrive à Mauthausen le 3 avril 1943. La liste complète I.89 recense 166 hommes et 95 retours.",
       "liens": [],
       "sources": [
         {

@@ -564,7 +564,8 @@ def notices():
         source=BULLETIN_EFFECTIFS, link=BULLETIN_EFFECTIFS,
     )
     return [*entries.values(), *portraits(), *temoignages(page), *rubriques_site(page), *notices_cartes(), trajet, vernet, recensement,
-            *notices_connaissances(), *notices_camps(), *notices_bilan_trains(), *notices_pages()]
+            *notices_connaissances(), *notices_camps(), *notices_bilan_trains(), *notices_pages(),
+            *notices_enfants()]
 
 
 def notices_connaissances():
@@ -683,6 +684,87 @@ def notices_pages():
         liens = liens_html(corps)
         yield dict(label=titre, place="", facts=faits, terms=termes, surname="", rubrique="Pages du site",
                    source=next(iter(liens), SITE + fichier), liens=liens, link=SITE + fichier)
+
+
+def _date_fr(iso):
+    mois = "janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split()
+    try:
+        a, m, j = (int(x) for x in iso.split("-"))
+        return f"{'1er' if j == 1 else j} {mois[m - 1]} {a}"
+    except (ValueError, AttributeError, IndexError):
+        return iso
+
+
+def _ancre_enfant(nom_complet):
+    texte = unicodedata.normalize("NFD", nom_complet or "")
+    texte = "".join(c for c in texte if not unicodedata.combining(c)).lower()
+    return re.sub(r"[^a-z0-9]+", "-", texte).strip("-")
+
+
+def notices_enfants():
+    """Onglet Enfants : une notice par lieu et une par enfant (docs/enfants-corpus-pilote.json)."""
+    try:
+        lieux = json.loads((HERE / "docs" / "enfants-corpus-pilote.json").read_text(encoding="utf-8"))["records"]
+    except (OSError, ValueError, KeyError):
+        LOGGER.warning("Corpus des enfants indisponible")
+        return
+    try:
+        biographies = json.loads((HERE / "docs" / "enfants-biographies.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        biographies = {}
+    convois = {}
+    try:
+        trains = json.loads((HERE / "trains-deportation.json").read_text(encoding="utf-8"))
+        camps = {c["id"]: c["nom"] for c in trains.get("camps", [])}
+        for t in trains.get("trains", []):
+            m = re.match(r"^Convoi n° (\d+)(?: \((\d+)\))?$", t.get("numero", ""))
+            if t.get("famille") == "juifs" and m:
+                for n in filter(None, m.groups()):
+                    convois[n] = (t, ", ".join(camps.get(c, c) for c in t.get("destinations", [])))
+    except (OSError, ValueError):
+        pass
+    noms_lieux = {r["id"]: r.get("name") or r.get("lieu") or r["id"] for r in lieux}
+    page = SITE + "enfants.html"
+    for r in lieux:
+        nom_lieu = noms_lieux[r["id"]]
+        enfants = r.get("enfants", [])
+        noms = ", ".join(" ".join(filter(None, (e.get("prenom"), e.get("nom")))) for e in enfants[:40])
+        faits = " · ".join(filter(None, (
+            r.get("faits"), r.get("address"),
+            f"{len(enfants)} enfant{'s' if len(enfants) > 1 else ''} relié{'s' if len(enfants) > 1 else ''} à ce lieu sur le site"
+            + (f" : {noms}" + ("…" if len(enfants) > 40 else "") if enfants else "") + ".",
+            ("Justes liés : " + ", ".join(r["justes"])) if r.get("justes") else "",
+        )))
+        yield dict(label=nom_lieu, place=" ".join(filter(None, (r.get("lieu"), r.get("address")))), facts=faits,
+                   terms="enfants enfant eleves ecole ecoles plaque stele " + " ".join(r.get("categories", []) + [r.get("type") or ""]),
+                   surname="", rubrique="Enfants — lieux", source=next(iter(r.get("sources", [])), page),
+                   liens=tuple(r.get("sources", [])), link=page + "#lieu-" + r["id"])
+        vus = {}
+        for e in enfants:
+            nom = " ".join(filter(None, (e.get("prenom"), e.get("nom"))))
+            ancre = _ancre_enfant(nom)
+            vus[ancre] = vus.get(ancre, 0) + 1
+            ancre = "enfant-" + r["id"] + "-" + ancre + (f"-fiche-{vus[ancre]}" if vus[ancre] > 1 else "")
+            bio = (biographies.get(r["id"]) or {}).get(nom) or {}
+            convoi = str(e.get("convoi") or bio.get("convoi") or "")
+            train, destinations = convois.get(convoi, (None, ""))
+            autres = [noms_lieux.get(i, i) for i in e.get("lieux_associes", []) if i != r["id"]]
+            faits = " · ".join(filter(None, (
+                e.get("statut"),
+                f"Naissance : {e['naissance']}" if e.get("naissance") else "",
+                f"Âge : {e['age']} ans" if e.get("age") is not None else "",
+                f"Lieu sur le site : {nom_lieu}" + (f" ; aussi relié à {', '.join(autres)}" if autres else ""),
+                (f"Convoi n° {convoi}" + (f", parti le {_date_fr(train['dateDepart'])} vers {destinations}" if train else "")) if convoi else "",
+                bio.get("parcours"), bio.get("famille"), bio.get("devenir"),
+                e.get("recoupement"),
+            )))
+            prenom = e.get("prenom") or ""
+            variante = prenom[:-1] + ("y" if prenom.endswith("i") else "i") if prenom[-1:] in ("i", "y") else ""
+            yield dict(label=nom, place=nom_lieu, facts=faits,
+                       terms="enfant enfants deporte deportee eleve " + variante + " " + " ".join(e.get("alias", []) if isinstance(e.get("alias"), list) else [str(e.get("alias") or "")])
+                       + (f" convoi {convoi}" if convoi else ""),
+                       surname=e.get("nom", ""), rubrique="Enfants", source=next(iter(e.get("sources", []) or bio.get("sources", [])), page),
+                       liens=tuple(e.get("sources", []) or bio.get("sources", [])), link=page + "#" + ancre)
 
 
 def notices_cartes():
