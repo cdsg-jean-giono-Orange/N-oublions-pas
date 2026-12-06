@@ -187,6 +187,66 @@
       target.append(list.length ? p : el('p', 'Aucune fiche pour l’instant.'));
     }
     summary.textContent = saved.length + ' enfants cachés ou protégés et ' + returned.length + ' enfants revenus de déportation sont documentés dans nos fiches à ce jour.';
+    const chiffre = document.getElementById('bandeau-sauves-chiffre');
+    if (chiffre) chiffre.textContent = (saved.length + returned.length) + ' enfants sauvés ou revenus de déportation documentés sur ce site, avec leur carte';
+    drawSavedMap(saved, returned);
+  }
+
+  // Carte des enfants sauvés : une pastille par enfant (verte : caché ou sauvé ; bleue : revenu de déportation).
+  let savedMap = null, savedLayer = null;
+  function drawSavedMap(saved, returned) {
+    const box = document.getElementById('carte-sauves');
+    if (!box || typeof L === 'undefined') return;
+    if (!savedMap) {
+      savedMap = L.map(box, { scrollWheelZoom: false }).setView(france, 6);
+      savedMap.attributionControl.setPrefix('<a href="https://leafletjs.com">Leaflet</a>');
+      L.tileLayer('https://{s}.tile.openstreetmap.fr/osmfr/{z}/{x}/{y}.png', {
+        attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · rendu <a href="https://www.openstreetmap.fr/fonds-de-carte/">OSM France</a>',
+        maxZoom: 19
+      }).addTo(savedMap);
+      savedLayer = L.layerGroup().addTo(savedMap);
+    }
+    savedLayer.clearLayers();
+    const perPoint = new Map();
+    for (const [list, color] of [[saved, '#16803d'], [returned, '#2563eb']]) {
+      for (const { record, child } of list) {
+        if (!record.point) continue;
+        const key = record.point.join(',');
+        const rank = perPoint.get(key) || 0;
+        perPoint.set(key, rank + 1);
+        // pastilles d’un même lieu disposées en spirale pour rester cliquables
+        const angle = rank * 2.4, radius = rank ? 0.0025 * Math.sqrt(rank) : 0;
+        const point = [record.point[0] + radius * Math.sin(angle), record.point[1] + radius * Math.cos(angle) * 1.4];
+        const marker = L.circleMarker(point, { radius: 7, color, weight: 2, fillColor: color, fillOpacity: .75 }).addTo(savedLayer);
+        marker.bindTooltip(nameOf(child));
+        marker.bindPopup(() => savedPopup(record, child), { maxWidth: 260 });
+      }
+    }
+  }
+
+  function savedPopup(record, child) {
+    const box = el('div', '');
+    box.append(el('strong', nameOf(child)));
+    const age = child.age_evenement ?? convoyAge(child) ?? child.age;
+    const facts = [age != null ? ageLabel(Number(age)) + (child.age_repere ? ' ' + child.age_repere : '') : '',
+      child.naissance ? 'Naissance : ' + child.naissance : ''].filter(Boolean).join(' · ');
+    if (facts) box.append(el('p', facts));
+    const photo = (child.photos || []).find(item => item.image);
+    if (photo) {
+      const img = el('img', '');
+      img.src = photo.image;
+      img.alt = photo.legende || nameOf(child);
+      img.style.cssText = 'max-width:100%;max-height:160px;display:block;margin:4px 0';
+      box.append(img, el('small', photo.source || ''));
+    }
+    box.append(el('p', record.name || record.lieu || ''));
+    if (child.retour && !/^\s*aucun/i.test(child.retour)) box.append(el('p', child.retour));
+    else if (child.statut) box.append(el('p', child.statut));
+    const open = el('button', 'Ouvrir la fiche');
+    open.type = 'button';
+    open.onclick = () => openBiography(record, child);
+    box.append(open);
+    return box;
   }
 
   function childMatchesFilters({ record: origin, child }) {
@@ -821,6 +881,7 @@
     }
     status.textContent = countParisPlaques() + ' plaques parisiennes · corpus et Paris Data';
     draw();
+    renderSaved();
     if (location.hash.startsWith('#lieu-') && !selected) openChildHash();
   } catch {
     status.textContent = countParisPlaques() + ' plaques parisiennes de référence · inventaire partiel';
