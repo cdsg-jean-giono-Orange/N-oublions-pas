@@ -2531,6 +2531,9 @@ Object.assign(dossiersFrance, {"4553":["1944","Fournir des papiers et aménager 
      details.append(el('h3','Rôle'),el('p',statut));
      if(lieu) details.append(el('h3',p.id || p.lieuAtteste ? 'Lieu du sauvetage' : 'Localisation de la notice'),el('p',lieu));
      if(p.aide) details.append(el('h3','Personnes aidées'),el('p',p.aide));
+     const enfantsAssocies = el('div','');
+     details.append(enfantsAssocies);
+     afficherFichesEnfants(enfantsAssocies, numeroDossier(p));
      const documentAide = typeof photosPersonnesAidees === 'undefined' ? null : photosPersonnesAidees[(p.registre || p.dossier || '').toUpperCase()];
      if(documentAide && portrait) {
        const duo = el('div','');
@@ -2711,6 +2714,49 @@ Object.assign(dossiersFrance, {"4553":["1944","Fournir des papiers et aménager 
  let dossierFiltre = '';
  const numeroDossier = p => String(p.registre || p.dossier || '').toUpperCase();
  let dossiersConnus = null;
+ let fichesEnfantsParDossier;
+ function afficherFichesEnfants(details, dossier){
+   if(!dossier) return;
+   fichesEnfantsParDossier ||= fetch('docs/enfants-biographies.json')
+     .then(response => response.ok ? response.json() : {})
+     .then(biographies => {
+       const index = new Map();
+       for(const [lieu, enfants] of Object.entries(biographies)){
+         for(const [nom, notice] of Object.entries(enfants)){
+           for(const juste of notice.justes_lies || []){
+             const num = String(juste.dossier).toUpperCase();
+             const slug = nom.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+               .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+             if(!index.has(num)) index.set(num, []);
+             index.get(num).push({nom, href: 'enfants.html#enfant-'+lieu+'-'+slug});
+           }
+         }
+       }
+       return index;
+     }).catch(() => new Map());
+   fichesEnfantsParDossier.then(index => {
+     const enfants = index.get(dossier);
+     if(!enfants?.length) return;
+     const bloc = el('div','');
+     bloc.append(el('h3','Enfants et familles aidés'));
+     const liste = el('ul','');
+     for(const enfant of enfants){
+       const lien = el('a',enfant.nom);
+       lien.href = enfant.href;
+       lien.target = '_blank';
+       lien.rel = 'noopener noreferrer';
+       const item = el('li','');
+       item.append(lien);
+       liste.append(item);
+     }
+     const source = el('a','Source : Comité français pour Yad Vashem');
+     source.href = dossierURL(dossier);
+     source.target = '_blank';
+     source.rel = 'noopener noreferrer';
+     bloc.append(liste,source);
+     details.append(bloc);
+   });
+ }
  function montrerDossier(num){
    dossierFiltre = num;
    lieuFiltre = '';

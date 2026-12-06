@@ -785,5 +785,15 @@
         }
       ]
     }
+  },
+  "chambon-darcissac": {
+    "Serge Sobelman": {
+      "justes_lies": [
+        {
+          "nom": "Roger Darcissac",
+          "dossier": "3905"
+        }
+      ]
+    }
   }
 }

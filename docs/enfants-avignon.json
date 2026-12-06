@@ -1,0 +1,208 @@
+{
+  "records": [
+    {
+      "id": "avignon-famille-cherkasky",
+      "name": "Avignon · Arrestation de la famille Cherkasky",
+      "lieu": "Avignon",
+      "departement": "84",
+      "point": [
+        43.9493,
+        4.8055
+      ],
+      "approximate": true,
+      "categories": [
+        "rafle"
+      ],
+      "date": "1944-03-13",
+      "faits": "Gilbert et Georges sont arrêtés avec Ginette et Léon au domicile de la famille. Les quatre sont transférés aux Baumettes, puis à Drancy. Ils sont déportés par le convoi 71.",
+      "sources": [
+        "https://drancy.memorialdelashoah.org/exposition-ginette-kolinka-itineraire-dune-survivante-dauschwitz.html",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml",
+        "https://netboardme-cf1.s3.amazonaws.com/published/206365/files/1a1814739f1efb64c72d30cbd83e5efe.pdf#page=60"
+      ],
+      "enfants": [
+        {
+          "prenom": "Gilbert",
+          "nom": "Cherkasky",
+          "alias": "Cherasky",
+          "naissance": "1931-07-15",
+          "lieu_naissance": "Paris, 4ᵉ arrondissement",
+          "age_evenement": 12,
+          "age_repere": "à l’arrestation",
+          "statut": "Arrêté à Avignon le 13 mars 1944. Après une détention aux Baumettes, transféré à Drancy puis déporté à Auschwitz-Birkenau le 13 avril 1944 par le convoi 71.",
+          "famille": "Fils de Léon Cherkasky, frère de Ginette et oncle de Georges Marcou.",
+          "devenir": "Assassiné à son arrivée à Auschwitz-Birkenau.",
+          "retour": "Aucun retour de déportation.",
+          "sources": [
+            "https://drancy.memorialdelashoah.org/exposition-ginette-kolinka-itineraire-dune-survivante-dauschwitz.html",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml",
+            "https://lettres-histoire.ac-normandie.fr/sites/porte-normandie.lycee.ac-normandie.fr/IMG/article_PDF/Rencontre-avec-Ginette-Kolinka_a721.pdf#page=2",
+            "https://www.levendel.com/AMEJDV.htm"
+          ],
+          "convoi": 71,
+          "camp": "Auschwitz-Birkenau",
+          "fiches_liees": [
+            {
+              "nom": "Georges Marcou",
+              "relation": "Neveu",
+              "source": {
+                "nom": "Mémorial de la Shoah",
+                "url": "https://drancy.memorialdelashoah.org/exposition-ginette-kolinka-itineraire-dune-survivante-dauschwitz.html"
+              }
+            },
+            {
+              "nom": "Ginette Kolinka",
+              "relation": "Sœur",
+              "source": {
+                "nom": "Mémorial de la Shoah",
+                "url": "https://drancy.memorialdelashoah.org/exposition-ginette-kolinka-itineraire-dune-survivante-dauschwitz.html"
+              }
+            },
+            {
+              "nom": "Léon Cherkasky",
+              "relation": "Père",
+              "source": {
+                "nom": "Mémorial de la Shoah",
+                "url": "https://drancy.memorialdelashoah.org/exposition-ginette-kolinka-itineraire-dune-survivante-dauschwitz.html"
+              }
+            }
+          ]
+        },
+        {
+          "prenom": "Georges",
+          "nom": "Marcou",
+          "naissance": "1929-05-21",
+          "lieu_naissance": "Paris",
+          "age_evenement": 14,
+          "age_repere": "à l’arrestation",
+          "statut": "Arrêté à Avignon le 13 mars 1944. Après une détention aux Baumettes, transféré à Drancy puis déporté à Auschwitz-Birkenau le 13 avril 1944 par le convoi 71.",
+          "famille": "Fils de Léa Cherkasky, petit-fils de Léon et neveu de Ginette et de Gilbert.",
+          "devenir": "Sélectionné à l’arrivée à Auschwitz et dirigé vers le camp des hommes. Il ne survit pas à la déportation.",
+          "retour": "Aucun retour de déportation.",
+          "sources": [
+            "https://drancy.memorialdelashoah.org/exposition-ginette-kolinka-itineraire-dune-survivante-dauschwitz.html",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml",
+            "https://netboardme-cf1.s3.amazonaws.com/published/206365/files/1a1814739f1efb64c72d30cbd83e5efe.pdf#page=60",
+            "https://lettres-histoire.ac-normandie.fr/sites/porte-normandie.lycee.ac-normandie.fr/IMG/article_PDF/Rencontre-avec-Ginette-Kolinka_a721.pdf#page=2"
+          ],
+          "convoi": 71,
+          "camp": "Auschwitz-Birkenau",
+          "fiches_liees": [
+            {
+              "nom": "Gilbert Cherkasky",
+              "relation": "Oncle",
+              "source": {
+                "nom": "Mémorial de la Shoah",
+                "url": "https://drancy.memorialdelashoah.org/exposition-ginette-kolinka-itineraire-dune-survivante-dauschwitz.html"
+              }
+            },
+            {
+              "nom": "Ginette Kolinka",
+              "relation": "Tante",
+              "source": {
+                "nom": "Mémorial de la Shoah",
+                "url": "https://drancy.memorialdelashoah.org/exposition-ginette-kolinka-itineraire-dune-survivante-dauschwitz.html"
+              }
+            },
+            {
+              "nom": "Léon Cherkasky",
+              "relation": "Grand-père",
+              "source": {
+                "nom": "Mémorial de la Shoah",
+                "url": "https://drancy.memorialdelashoah.org/exposition-ginette-kolinka-itineraire-dune-survivante-dauschwitz.html"
+              }
+            }
+          ]
+        }
+      ],
+      "proches": [
+        {
+          "prenom": "Ginette",
+          "nom": "Kolinka",
+          "alias": "Cherkasky",
+          "naissance": "1925-02-04",
+          "lieu_naissance": "Paris",
+          "age_evenement": 19,
+          "age_repere": "à l’arrestation",
+          "statut": "Arrêtée à Avignon le 13 mars 1944 avec son père, son frère Gilbert et son neveu Georges.",
+          "parcours": "Les Baumettes, Drancy, convoi 71 vers Auschwitz-Birkenau. Elle est ensuite transférée à Bergen-Belsen, Raguhn, puis à Theresienstadt.",
+          "devenir": "Survit à la déportation.",
+          "retour": "Rapatriée à Lyon le 3 juin 1945. Elle retrouve sa mère et quatre de ses sœurs à Paris.",
+          "sources": [
+            "https://drancy.memorialdelashoah.org/exposition-ginette-kolinka-itineraire-dune-survivante-dauschwitz.html",
+            "https://lettres-histoire.ac-normandie.fr/sites/porte-normandie.lycee.ac-normandie.fr/IMG/article_PDF/Rencontre-avec-Ginette-Kolinka_a721.pdf#page=2"
+          ],
+          "convoi": 71,
+          "camp": "Auschwitz-Birkenau",
+          "fiches_liees": [
+            {
+              "nom": "Gilbert Cherkasky",
+              "relation": "Frère",
+              "source": {
+                "nom": "Mémorial de la Shoah",
+                "url": "https://drancy.memorialdelashoah.org/exposition-ginette-kolinka-itineraire-dune-survivante-dauschwitz.html"
+              }
+            },
+            {
+              "nom": "Georges Marcou",
+              "relation": "Neveu",
+              "source": {
+                "nom": "Mémorial de la Shoah",
+                "url": "https://drancy.memorialdelashoah.org/exposition-ginette-kolinka-itineraire-dune-survivante-dauschwitz.html"
+              }
+            },
+            {
+              "nom": "Léon Cherkasky",
+              "relation": "Père",
+              "source": {
+                "nom": "Mémorial de la Shoah",
+                "url": "https://drancy.memorialdelashoah.org/exposition-ginette-kolinka-itineraire-dune-survivante-dauschwitz.html"
+              }
+            }
+          ]
+        },
+        {
+          "prenom": "Léon",
+          "nom": "Cherkasky",
+          "statut": "Arrêté à Avignon le 13 mars 1944. Après une détention aux Baumettes, transféré à Drancy puis déporté à Auschwitz-Birkenau le 13 avril 1944 par le convoi 71.",
+          "famille": "Père de Ginette et de Gilbert, grand-père de Georges Marcou.",
+          "devenir": "Assassiné à son arrivée à Auschwitz-Birkenau.",
+          "retour": "Aucun retour de déportation.",
+          "sources": [
+            "https://drancy.memorialdelashoah.org/exposition-ginette-kolinka-itineraire-dune-survivante-dauschwitz.html",
+            "https://netboardme-cf1.s3.amazonaws.com/published/206365/files/1a1814739f1efb64c72d30cbd83e5efe.pdf#page=60",
+            "https://lettres-histoire.ac-normandie.fr/sites/porte-normandie.lycee.ac-normandie.fr/IMG/article_PDF/Rencontre-avec-Ginette-Kolinka_a721.pdf#page=2"
+          ],
+          "convoi": 71,
+          "camp": "Auschwitz-Birkenau",
+          "fiches_liees": [
+            {
+              "nom": "Gilbert Cherkasky",
+              "relation": "Fils",
+              "source": {
+                "nom": "Mémorial de la Shoah",
+                "url": "https://drancy.memorialdelashoah.org/exposition-ginette-kolinka-itineraire-dune-survivante-dauschwitz.html"
+              }
+            },
+            {
+              "nom": "Georges Marcou",
+              "relation": "Petit-fils",
+              "source": {
+                "nom": "Mémorial de la Shoah",
+                "url": "https://drancy.memorialdelashoah.org/exposition-ginette-kolinka-itineraire-dune-survivante-dauschwitz.html"
+              }
+            },
+            {
+              "nom": "Ginette Kolinka",
+              "relation": "Fille",
+              "source": {
+                "nom": "Mémorial de la Shoah",
+                "url": "https://drancy.memorialdelashoah.org/exposition-ginette-kolinka-itineraire-dune-survivante-dauschwitz.html"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

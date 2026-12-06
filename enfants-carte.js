@@ -216,7 +216,7 @@
     section('Famille', [child.famille]);
     for (const relative of child.fiches_liees || []) {
       const place = records.find(item => item.id === (relative.lieu || record.id));
-      const person = place?.enfants?.find(item => nameOf(item) === relative.nom);
+      const person = [...(place?.enfants || []), ...(place?.proches || [])].find(item => nameOf(item) === relative.nom);
       if (!person) continue;
       const line = el('p', '');
       line.append(newTabLink(relative.relation + ' · ' + relative.nom, 'enfants.html#' + childId(place, person)));
@@ -501,8 +501,14 @@
       return;
     }
     if (!id.startsWith('enfant-')) return;
-    const record = records.find(item => item.enfants?.some(child => childId(item, child) === id));
+    const record = records.find(item => [...(item.enfants || []), ...(item.proches || [])]
+      .some(person => childId(item, person) === id));
     if (!record) return;
+    const relative = record.proches?.find(person => childId(record, person) === id);
+    if (relative) {
+      openBiography(record, relative);
+      return;
+    }
     scope = 'france';
     year.value = allYears;
     updateYearLabel();
@@ -578,8 +584,7 @@
     address: 'Le Chambon-sur-Lignon, Haute-Loire', approximate: true, categories: ['ecole', 'refuge'],
     faits: 'Roger Darcissac scolarise et protège Serge Sobelman au Chambon-sur-Lignon.',
     enfants: [{
-      prenom: 'Serge', nom: 'Sobelman', statut: 'Protégé et scolarisé.',
-      justes_lies: [{ nom: 'Roger Darcissac', dossier: '3905' }]
+      prenom: 'Serge', nom: 'Sobelman', statut: 'Protégé et scolarisé.'
     }],
     justes: ['Roger Darcissac'], sources: ['https://yadvashem-france.org/dossier/nom/3905/']
   };
@@ -607,22 +612,26 @@
 
   records = [lyon, chambon, ...fallback];
   try {
-    const [response, biographies] = await Promise.all([
+    const optionalJSON = path => fetch(path).then(result => result.ok ? result.json() : {}).catch(() => ({}));
+    const [response, biographies, avignon] = await Promise.all([
       fetch('docs/enfants-corpus-pilote.json'),
-      fetch('docs/enfants-biographies.json')
-        .then(result => result.ok ? result.json() : {})
-        .catch(() => ({}))
+      optionalJSON('docs/enfants-biographies.json'),
+      optionalJSON('docs/enfants-avignon.json')
     ]);
     if (!response.ok) throw Error();
     const data = await response.json();
     records.unshift(...data.records.map(item => ({
       ...item, categories: ['lieu_accueil', 'ecole', 'institution_scolaire'].includes(item.type) ? ['refuge'] : ['ecole'],
-      ...metadata[item.id], ...item, name: item.name || metadata[item.id]?.name || item.lieu || 'Lieu à identifier',
-      enfants: (item.enfants || []).map(child => {
-        const biography = biographies[item.id]?.[nameOf(child)];
-        return biography ? { ...child, ...biography, sources: [...(biography.sources || []), ...(child.sources || [])] } : child;
-      })
-    })));
+      ...metadata[item.id], ...item, name: item.name || metadata[item.id]?.name || item.lieu || 'Lieu à identifier'
+    })), ...(avignon.records || []));
+    for (const record of records) {
+      for (const child of record.enfants || []) {
+        const biography = biographies[record.id]?.[nameOf(child)];
+        if (!biography) continue;
+        const sources = [...(biography.sources || []), ...(child.sources || [])];
+        Object.assign(child, biography, { sources });
+      }
+    }
   } catch {
     results.before(el('p', 'Les fiches du corpus pilote sont temporairement indisponibles.'));
   }
