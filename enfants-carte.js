@@ -222,7 +222,7 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
         const point = [record.point[0] + radius * Math.sin(angle), record.point[1] + radius * Math.cos(angle) * 1.4];
         const marker = L.circleMarker(point, { radius: 7, color, weight: 2, fillColor: color, fillOpacity: .75 }).addTo(savedLayer);
         marker.bindTooltip(nameOf(child));
-        marker.bindPopup(() => savedPopup(record, child), { maxWidth: 260 });
+        marker.bindPopup(() => savedPopup(record, child), { maxWidth: 260, maxHeight: 300 });
       }
     }
   }
