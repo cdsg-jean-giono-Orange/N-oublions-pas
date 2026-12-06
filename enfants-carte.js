@@ -24,6 +24,8 @@
   let scope = 'france';
   let records = [];
   let visible = [];
+  const pageSize = 100;
+  let childLimit = pageSize;
   let map = null;
   let layer = null;
   if (typeof L !== 'undefined') {
@@ -178,8 +180,20 @@
       const children = entries
         .filter(({ record, child }) => matches(record, child))
         .sort((a, b) => [a.child.nom, a.child.prenom].join(' ').localeCompare([b.child.nom, b.child.prenom].join(' '), 'fr'));
-      total.textContent = children.length + ' fiche(s) nominative(s)';
-      children.forEach(({ record, child }) => panel.append(childCard(record, child)));
+      total.textContent = children.length + ' fiche(s) nominative(s)' +
+        (children.length > childLimit ? ' · ' + childLimit + ' affichées' : '');
+      children.slice(0, childLimit).forEach(({ record, child }) => panel.append(childCard(record, child)));
+      if (children.length > childLimit) {
+        const next = children[childLimit];
+        const more = el('button', 'Afficher ' + Math.min(pageSize, children.length - childLimit) + ' fiches de plus');
+        more.type = 'button';
+        more.onclick = () => {
+          childLimit += pageSize;
+          renderPanel();
+          document.getElementById(childId(next.record, next.child))?.querySelector('summary')?.focus();
+        };
+        panel.append(more);
+      }
     } else {
       const places = shortlist.filter(record => (mode.value === 'lieux' || record.categories.includes(mode.value)) && matches(record));
       total.textContent = places.length + ' lieu(x)';
@@ -220,6 +234,7 @@
       marker.bindPopup(pop);
       marker.on('click', () => {
         selected = record.id;
+        childLimit = pageSize;
         search.value = '';
         if (mode.value === 'enfants' && !childrenAt(record).length) mode.value = 'lieux';
         renderPanel();
@@ -249,7 +264,8 @@
     scope = 'france';
     mode.value = 'enfants';
     selected = null;
-    search.value = '';
+    childLimit = pageSize;
+    search.value = nameOf(record.enfants.find(child => childId(record, child) === id));
     for (const input of document.querySelectorAll('.mapfilters input')) {
       if (record.categories.includes(input.value)) input.checked = true;
     }
@@ -265,14 +281,15 @@
     scope = nextScope;
     mode.value = nextMode;
     selected = null;
+    childLimit = pageSize;
     search.value = '';
     document.querySelectorAll('.mapfilters input').forEach(input => { input.checked = true; });
     draw();
     map?.setView(center, zoom);
   }
 
-  search.addEventListener('input', () => { selected = null; renderPanel(); });
-  mode.addEventListener('change', () => { selected = null; draw(); });
+  search.addEventListener('input', () => { selected = null; childLimit = pageSize; renderPanel(); });
+  mode.addEventListener('change', () => { selected = null; childLimit = pageSize; draw(); });
   document.querySelectorAll('.mapfilters input').forEach(input => input.addEventListener('change', draw));
   document.getElementById('zoom-paris').onclick = () => reset('paris', 'plaque', paris, 12);
   document.getElementById('zoom-france').onclick = () => reset('france', 'lieux', france, 6);
