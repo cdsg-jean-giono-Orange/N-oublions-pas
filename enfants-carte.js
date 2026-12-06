@@ -158,6 +158,37 @@
     return cats;
   }
 
+  // Section « Ils ont été sauvés » : enfants non arrêtés d’un lieu de sauvetage, et enfants revenus de déportation.
+  function renderSaved() {
+    const hidden = document.getElementById('sauves-caches');
+    const back = document.getElementById('sauves-revenus');
+    const summary = document.getElementById('sauves-bilan');
+    if (!hidden || !back) return;
+    const seen = new Set();
+    const saved = [], returned = [];
+    for (const record of records) {
+      for (const child of record.enfants || []) {
+        const key = norm(nameOf(child)) + '|' + (child.naissance || '');
+        if (seen.has(key)) continue;
+        const entry = { record, child };
+        if (child.retour && !/^\s*aucun/i.test(child.retour)) { returned.push(entry); seen.add(key); }
+        else if ((record.categories || []).includes('refuge') && childCategories(record, child).has('refuge')) { saved.push(entry); seen.add(key); }
+      }
+    }
+    const byName = (a, b) => [a.child.nom, a.child.prenom].join(' ').localeCompare([b.child.nom, b.child.prenom].join(' '), 'fr');
+    for (const [target, list] of [[hidden, saved.sort(byName)], [back, returned.sort(byName)]]) {
+      target.replaceChildren();
+      const p = el('p', '');
+      list.forEach(({ record, child }, i) => {
+        if (i) p.append(' · ');
+        p.append(newTabLink(nameOf(child), 'enfants.html#' + childId(record, child)));
+        p.append(' ', el('small', '(' + (record.name || record.lieu || '') + ')'));
+      });
+      target.append(list.length ? p : el('p', 'Aucune fiche pour l’instant.'));
+    }
+    summary.textContent = saved.length + ' enfants cachés ou protégés et ' + returned.length + ' enfants revenus de déportation sont documentés dans nos fiches à ce jour.';
+  }
+
   function childMatchesFilters({ record: origin, child }) {
     return [...childCategories(origin, child)].some(category => activeCategories.has(category));
   }
@@ -730,6 +761,7 @@
   }
   const countParisPlaques = () => records.filter(record => record.paris && record.categories.includes('plaque')).length;
   draw();
+  renderSaved();
   openChildHash();
   status.textContent = countParisPlaques() + ' plaques de Paris disponibles · chargement du catalogue…';
 
