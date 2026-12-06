@@ -1,0 +1,70 @@
+{
+  "records": [
+    {
+      "id": "marseille-lycee-thiers",
+      "name": "Lycée Thiers",
+      "address": "5 place du Lycée, 13001 Marseille",
+      "lieu": "Marseille",
+      "departement": "13",
+      "categories": [
+        "ecole"
+      ],
+      "enfants": [],
+      "faits": "Établissement où Denise Marter a été scolarisée.",
+      "sources": [
+        "https://mvr.asso.fr/toros-mater/"
+      ]
+    },
+    {
+      "id": "marseille-lycee-montgrand",
+      "name": "Lycée Montgrand",
+      "address": "13 rue Montgrand, 13006 Marseille",
+      "lieu": "Marseille",
+      "departement": "13",
+      "categories": [
+        "ecole"
+      ],
+      "enfants": [],
+      "faits": "Établissement où Denise Marter a été scolarisée.",
+      "sources": [
+        "https://mvr.asso.fr/toros-mater/"
+      ]
+    },
+    {
+      "id": "marseille-hommage-toros-marter",
+      "name": "Groupe scolaire Denise Toros-Marter",
+      "address": "Marseille",
+      "lieu": "Marseille",
+      "departement": "13",
+      "categories": [
+        "ecole"
+      ],
+      "enfants": [],
+      "faits": "École inaugurée en 2024 en hommage à Denise Toros-Marter.",
+      "sources": [
+        "https://www.marseille.fr/education/actualites/inauguration-ecole-denise-toros-marter"
+      ]
+    }
+  ],
+  "biographies": {
+    "memorial-marseille": {
+      "Denise Marter": {
+        "lieux_associes": [
+          "marseille-lycee-thiers",
+          "marseille-lycee-montgrand",
+          "marseille-hommage-toros-marter"
+        ],
+        "alias": "Denise Toros-Marter",
+        "scolarite": "Lycées Thiers et Montgrand à Marseille, selon Mémoire Vive de la Résistance.",
+        "camp": "Auschwitz-Birkenau",
+        "parcours": "Déportée à 16 ans par le convoi 74, parti le 20 mai 1944. Le groupe scolaire qui porte son nom a été inauguré en 2024.",
+        "retour": "Rescapée de la déportation. Libérée à Auschwitz-Birkenau le 27 janvier 1945, puis rapatriée en France.",
+        "sources": [
+          "https://mvr.asso.fr/toros-mater/",
+          "https://www.marseille.fr/education/actualites/inauguration-ecole-denise-toros-marter",
+          "https://www.marseille.fr/sites/default/files/contenu/education/ecoles/livret-inauguration-groupe-scolaire-denise-toros-marter.pdf#page=5"
+        ]
+      }
+    }
+  }
+}
