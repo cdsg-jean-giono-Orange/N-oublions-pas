@@ -139,3 +139,10 @@ La [liste municipale des plaques et stèles](https://cdn.paris.fr/paris/2020/02/
 ## Lot réservé — poste B, intégration Paris 16ᵉ, 6 décembre 2026
 
 Intégration du relevé `docs/enfants-releve-paris-16.json` dans `docs/enfants-corpus-pilote.json`, validée par l’enseignant. Fichiers concernés : `docs/enfants-corpus-pilote.json`, `docs/recherches/paris-16/`, ce journal. Règles suivies : un lieu par plaque ou stèle (adresse de l’établissement seulement), une fiche par enfant *certain* ou *probable* relié à un lieu, `lieux_associes` pour les enfants déjà présents et pour ceux qui figurent sur plusieurs plaques. Hors intégration : enfants sans plaque, jeunes de plus de 18 ans hors du Mémorial des enfants, homonyme écarté, Klaus Rotter (non déporté). Les 20ᵉ et 19ᵉ restent à Codex.
+
+## Compteur public et suivi des lots — 6 décembre 2026
+
+- **En ligne au contrôle : 1 592 enfants**. Le corpus principal publié (version 11) contient 1 583 fiches, le lot d’Avignon en ajoute 8, et la fiche de Serge Sobelman est chargée directement par l’interface. Le compteur affiche les fiches intégrées qui correspondent aux filtres actifs.
+- **Claude, Paris 16ᵉ** : relevé déposé et recoupé (118 correspondances certaines, 10 probables, 14 non retrouvées). L’intégration est réservée au poste B. Reporter ici combien de fiches ont été ajoutées et combien d’enfants déjà connus ont simplement reçu un lien à une plaque supplémentaire. Une correspondance du relevé ne vaut pas nécessairement une fiche nouvelle.
+- **Codex, Paris 20ᵉ puis 19ᵉ** : repérage des plaques et stèles consigné ci-dessus. Prochain relevé nominatif distinct du lot de Claude. Ordre après Paris : terminer Avignon, poursuivre en PACA, puis élargir.
+- Après chaque lot, distinguer dans ce journal **relevé**, **intégration sur main** et **vérification sur le site public**, avec le commit et les compteurs avant/après.
