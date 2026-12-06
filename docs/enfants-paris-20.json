@@ -815,6 +815,14 @@
           "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
           "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C35.shtml"
         ]
+      },
+      "Eva Befeler": {
+        "camp": "Auschwitz",
+        "parcours": "Arrêtée avec sa famille lors de la rafle du Vél’ d’Hiv et internée à Pithiviers. Séparée de son père Berko et de ses frères Jankiel et Mayer, partis par le convoi 13, puis de sa mère Alta, partie par le convoi 14. Transférée à Drancy et déportée le 24 août 1942, à dix ans, par le convoi 23.",
+        "devenir": "Morte en déportation. La date de décès portée sur l’acte cité dans le livret précède le départ du convoi ; la date exacte reste à établir.",
+        "sources": [
+          "https://cdn.paris.fr/paris/2020/10/01/4a335d9371d0f64e63bf195050f40ec6.pdf#page=12"
+        ]
       }
     },
     "paris-16ruevicqdazir75010paris": {
@@ -988,6 +996,36 @@
         "sources": [
           "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf"
         ]
+      },
+      "Mayer Befeler": {
+        "camp": "Auschwitz",
+        "parcours": "Arrêté lors de la rafle du Vél’ d’Hiv avec ses parents et sa fratrie. Interné à Pithiviers, puis déporté le 31 juillet 1942 par le convoi 13 avec son frère et leur père Berko. Leur mère Alta est déportée par le convoi 14 et leur sœur Eva, âgée de dix ans, par le convoi 23.",
+        "sources": [
+          "https://cdn.paris.fr/paris/2020/10/01/4a335d9371d0f64e63bf195050f40ec6.pdf#page=12",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C13.shtml"
+        ],
+        "convoi": 13,
+        "naissance": "1 février 1926",
+        "lieux_associes": [
+          "paris-ecole-77boulevarddebelleville75011paris"
+        ],
+        "scolarite": "Scolarisé boulevard de Belleville sous le prénom de Max. Le livret cite les numéros 76 et 77 selon les passages.",
+        "devenir": "Mort à Auschwitz le 15 octobre 1942, d’après le registre des décès cité dans le livret."
+      }
+    },
+    "paris-ecole-77boulevarddebelleville75011paris": {
+      "Jankiel Befeler": {
+        "camp": "Auschwitz",
+        "parcours": "Arrêté lors de la rafle du Vél’ d’Hiv avec ses parents et sa fratrie. Interné à Pithiviers, puis déporté le 31 juillet 1942 par le convoi 13 avec son frère et leur père Berko. Leur mère Alta est déportée par le convoi 14 et leur sœur Eva, âgée de dix ans, par le convoi 23.",
+        "sources": [
+          "https://cdn.paris.fr/paris/2020/10/01/4a335d9371d0f64e63bf195050f40ec6.pdf#page=12",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C13.shtml"
+        ],
+        "lieux_associes": [
+          "paris-jean-baptiste-clement"
+        ],
+        "scolarite": "École de garçons du 77 boulevard de Belleville. Son nom figure aussi sur la plaque de Jean-Baptiste-Clément.",
+        "devenir": "Mort à Auschwitz le 5 août 1942, selon le livret."
       }
     }
   }
