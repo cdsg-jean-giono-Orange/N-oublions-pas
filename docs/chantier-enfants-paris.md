@@ -250,3 +250,7 @@ Page `vaucluse-plaques.html` reliée à la page Enfants et ouverte dans un nouve
 - **Relevé** : `docs/recherches/enfants-sauves/releve-dossiers.json` — 44 dossiers lus au 6 décembre, 20 h, **30 enfants** retenus (série 1 : 20 enfants ; série 2 : Mandelsweig, Laneurie, Herscovici, Korenbaum, Klubsky, Zimmern, Rusinowitch) (Grossman, Mizrahi, Bystryn, Potok, Israël, Fischer, Szpajzer, Fajerman, Haimovici, Ber, Cohen-Solal), 6 cas mis de côté avec leur motif (`a_verifier` : enfant non nommé, absent de la liste officielle, âges non attribuables). Le script de construction lit ce relevé.
 - **Total** : `docs/enfants-sauves.json` passe à **128 enfants sauvés** dans 111 dossiers.
 - **Pour continuer** : reprendre les dossiers non lus de la liste (fils, fille, sœurs… sans âge dans le récit), ajouter chaque enfant au relevé avec sa phrase-preuve, relancer `python3 docs/recherches/enfants-sauves/construire.py`, augmenter `enfants-carte.js?v=N` (les données suivent cette version). Le site du Comité peut être lu fiche par fiche ; ne pas aspirer l’index en masse.
+
+### 2026-12-07 · poste B · enfants sauvés, série 3 et onglet
+- 32 dossiers de plus lus (Comité français pour Yad Vashem) ; 165 enfants sauvés retenus (151 → 165 après la série), tous placés sur la carte à l'échelle de la commune.
+- « Ils ont été sauvés » devient un onglet de enfants.html (#sauves) ; la vue par défaut redevient la page des enfants traqués et déportés, avec l'encart vert comme accès.

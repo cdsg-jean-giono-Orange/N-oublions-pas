@@ -206,6 +206,9 @@ def main():
             continue
         lieu = x.get('lieu') or ''
         commune = re.split(r'\s*[(,]|\s+et\s+', lieu)[0].strip()
+        _fixe = COMMUNES_DOSSIER.get(str(x.get('numero')).lower())
+        if _fixe and str(x.get('numero')).lower() in ('10589a', '14662', '9977'):
+            commune = _fixe[0]
         rec = {'id': rid,
                'name': f"{commune or lieu} · enfants protégés par {x.get('justes')}",
                'lieu': lieu, 'departement': x.get('departement') or '', 'categories': ['refuge'],
