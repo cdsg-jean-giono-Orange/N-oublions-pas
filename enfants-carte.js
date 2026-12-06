@@ -2,6 +2,11 @@
   const panel = document.getElementById('enfant-list');
   const results = document.getElementById('lieux');
   const search = document.getElementById('enfant-q');
+  const selection = document.getElementById('enfant-selection');
+  const year = document.getElementById('enfant-annee');
+  const yearLabel = document.getElementById('enfant-annee-texte');
+  const convoyDates = new Map();
+  const allYears = year.min;
   const mode = document.getElementById('enfant-mode');
   const total = document.getElementById('enfant-count');
   const status = document.getElementById('plaques-status');
@@ -23,6 +28,7 @@
   let selected = null;
   let scope = 'france';
   let records = [];
+  const linkedChildren = new Map();
   let visible = [];
   const pageSize = 100;
   let childLimit = pageSize;
@@ -103,10 +109,27 @@
 
   function childrenAt(record) {
     const direct = (record.enfants || []).map(child => ({ record, child }));
-    const linked = records.flatMap(origin => (origin.enfants || [])
-      .filter(child => child.lieux_associes?.includes(record.id))
-      .map(child => ({ record: origin, child })));
-    return direct.concat(linked);
+    return direct.concat(linkedChildren.get(record.id) || []);
+  }
+
+  function inYear(date) {
+    return year.value === allYears || date?.slice(0, 4) === year.value;
+  }
+
+  function childInYear(record, child) {
+    const departure = convoyDates.get(String(child.convoi ?? ''));
+    const arrest = /arrêté|raflé/i.test(child.statut || '') ? record.date : null;
+    return inYear(departure) || inYear(arrest);
+  }
+
+  function childrenInYear(record) {
+    return childrenAt(record).filter(({ record: origin, child }) => childInYear(origin, child));
+  }
+
+  function updateYearLabel() {
+    const label = year.value === allYears ? 'Toute la période' : year.value;
+    yearLabel.textContent = label;
+    year.setAttribute('aria-valuetext', label);
   }
 
   function childCard(record, child) {
@@ -116,7 +139,10 @@
     if (child.alias) card.append(el('p', 'Autre nom ou graphie : ' + child.alias));
     if (child.naissance) card.append(el('p', 'Naissance : ' + child.naissance));
     if (child.age) card.append(el('p', 'Âge indiqué sur la plaque : ' + child.age + ' ans.'));
-    if (child.convoi) card.append(el('p', 'Convoi n° ' + child.convoi));
+    if (child.convoi) {
+      const date = convoyDates.get(String(child.convoi));
+      card.append(el('p', 'Convoi n° ' + child.convoi + (date ? ' · départ le ' + formatDate(date) : '')));
+    }
     if (child.recoupement) card.append(el('p', 'Vérification : ' + child.recoupement));
     card.append(el('p', record.name));
     for (const id of child.lieux_associes || []) {
@@ -135,6 +161,10 @@
     return card;
   }
 
+  function formatDate(date) {
+    return new Date(date + 'T12:00:00').toLocaleDateString('fr-FR', { dateStyle: 'long' });
+  }
+
   function placeCard(record) {
     const card = el('article', '');
     card.className = 'card';
@@ -142,13 +172,13 @@
     card.append(el('small', record.categories.map(category => labels[category]).join(' · ')));
     card.append(el('h3', record.name));
     if (record.address && record.address !== record.name) card.append(el('p', record.address));
-    if (record.date) card.append(el('p', new Date(record.date + 'T12:00:00').toLocaleDateString('fr-FR', { dateStyle: 'long' })));
+    if (record.date) card.append(el('p', formatDate(record.date)));
     if (record.faits) card.append(el('p', record.faits));
     if (record.categories.includes('plaque')) {
       card.append(el('p', 'Adresse de la plaque. Le lieu de l’arrestation et les noms restent à établir lorsqu’ils ne sont pas documentés.'));
     }
     appendJustes(card, record);
-    const children = childrenAt(record);
+    const children = childrenInYear(record);
     if (children.length) {
       const p = el('p', 'Fiches nominatives : ');
       children.forEach(({ record: origin, child }, i) => {
@@ -174,11 +204,25 @@
   function renderPanel() {
     panel.replaceChildren();
     const shortlist = selected ? visible.filter(record => record.id === selected) : visible;
-    if (mode.value === 'enfants') {
+    const place = selected ? shortlist[0] : null;
+    selection.replaceChildren();
+    if (place) {
+      const clear = el('button', 'Afficher tous les résultats du filtre');
+      clear.type = 'button';
+      clear.onclick = () => { selected = null; childLimit = pageSize; draw(); };
+      selection.append(el('h4', place.name));
+      if (place.date) selection.append(el('p', formatDate(place.date)));
+      if (place.faits) selection.append(el('p', place.faits));
+      appendJustes(selection, place);
+      appendSources(selection, place.sources);
+      selection.append(clear);
+      selection.parentElement.scrollTop = 0;
+    }
+    if (mode.value === 'enfants' || place) {
       const entries = selected && shortlist.length ? childrenAt(shortlist[0]) :
         shortlist.flatMap(record => (record.enfants || []).map(child => ({ record, child })));
       const children = entries
-        .filter(({ record, child }) => matches(record, child))
+        .filter(({ record, child }) => childInYear(record, child) && matches(place || record, child))
         .sort((a, b) => [a.child.nom, a.child.prenom].join(' ').localeCompare([b.child.nom, b.child.prenom].join(' '), 'fr'));
       total.textContent = children.length + ' fiche(s) nominative(s)' +
         (children.length > childLimit ? ' · ' + childLimit + ' affichées' : '');
@@ -217,12 +261,14 @@
     const active = new Set([...document.querySelectorAll('.mapfilters input:checked')].map(input => input.value));
     visible = records.filter(record => (scope !== 'paris' || record.paris) &&
       record.categories.some(category => active.has(category)) &&
-      (mode.value === 'enfants' || mode.value === 'lieux' || record.categories.includes(mode.value)));
+      (mode.value === 'enfants' || mode.value === 'lieux' || record.categories.includes(mode.value)) &&
+      (inYear(record.date) || childrenInYear(record).length > 0));
     if (!visible.some(record => record.id === selected)) selected = null;
     layer?.clearLayers();
     markers.clear();
     results.replaceChildren();
-    for (const record of visible) {
+    const ordered = selected ? [...visible.filter(record => record.id === selected), ...visible.filter(record => record.id !== selected)] : visible;
+    for (const record of ordered) {
       results.append(placeCard(record));
       if (!layer || !record.point) continue;
       const color = colors[record.categories.find(category => active.has(category))];
@@ -236,7 +282,8 @@
         selected = record.id;
         childLimit = pageSize;
         search.value = '';
-        if (mode.value === 'enfants' && !childrenAt(record).length) mode.value = 'lieux';
+        const card = document.getElementById('lieu-' + record.id);
+        if (card) results.prepend(card);
         renderPanel();
       });
       markers.set(record.id, marker);
@@ -251,17 +298,26 @@
       if (!record) return;
       if (!visible.includes(record)) {
         scope = 'france';
+        year.value = allYears;
+        updateYearLabel();
         mode.value = 'lieux';
         document.querySelectorAll('.mapfilters input').forEach(input => { input.checked = true; });
         draw();
       }
-      document.getElementById(id)?.scrollIntoView({ block: 'nearest' });
+      selected = record.id;
+      search.value = '';
+      const card = document.getElementById(id);
+      if (card) results.prepend(card);
+      renderPanel();
+      card?.scrollIntoView({ block: 'nearest' });
       return;
     }
     if (!id.startsWith('enfant-')) return;
     const record = records.find(item => item.enfants?.some(child => childId(item, child) === id));
     if (!record) return;
     scope = 'france';
+    year.value = allYears;
+    updateYearLabel();
     mode.value = 'enfants';
     selected = null;
     childLimit = pageSize;
@@ -288,12 +344,21 @@
     map?.setView(center, zoom);
   }
 
+  year.addEventListener('input', () => {
+    updateYearLabel();
+    childLimit = pageSize;
+    draw();
+  });
   search.addEventListener('input', () => { selected = null; childLimit = pageSize; renderPanel(); });
   mode.addEventListener('change', () => { selected = null; childLimit = pageSize; draw(); });
   document.querySelectorAll('.mapfilters input').forEach(input => input.addEventListener('change', draw));
   document.getElementById('zoom-paris').onclick = () => reset('paris', 'plaque', paris, 12);
   document.getElementById('zoom-france').onclick = () => reset('france', 'lieux', france, 6);
-  document.getElementById('enfant-reset').onclick = () => reset('france', 'enfants', france, 6);
+  document.getElementById('enfant-reset').onclick = () => {
+    year.value = allYears;
+    updateYearLabel();
+    reset('france', 'enfants', france, 6);
+  };
   window.addEventListener('hashchange', openChildHash);
 
   function plaque(address, point, id, facts) {
@@ -321,6 +386,22 @@
     enfants: [{ prenom: 'Serge', nom: 'Sobelman', statut: 'Protégé et scolarisé.' }],
     justes: ['Roger Darcissac'], sources: ['https://yadvashem-france.org/dossier/nom/3905/']
   };
+  try {
+    const response = await fetch('trains-deportation.json');
+    if (!response.ok) throw Error();
+    const data = await response.json();
+    for (const train of data.trains) {
+      if (train.famille !== 'juifs') continue;
+      const number = train.numero.match(/^Convoi n° (\d+)(?: \((\d+)\))?$/);
+      for (const key of number?.slice(1).filter(Boolean) || []) {
+        const previous = convoyDates.get(key);
+        convoyDates.set(key, previous === undefined || previous === train.dateDepart ? train.dateDepart : null);
+      }
+    }
+  } catch {
+    yearLabel.after(el('small', 'Dates des convois indisponibles. Le filtre utilise les événements datés du corpus.'));
+  }
+
   records = [lyon, chambon, ...fallback];
   try {
     const response = await fetch('docs/enfants-corpus-pilote.json');
@@ -332,6 +413,14 @@
     })));
   } catch {
     results.before(el('p', 'Les fiches du corpus pilote sont temporairement indisponibles.'));
+  }
+  for (const record of records) {
+    for (const child of record.enfants || []) {
+      for (const id of new Set(child.lieux_associes || [])) {
+        if (!linkedChildren.has(id)) linkedChildren.set(id, []);
+        linkedChildren.get(id).push({ record, child });
+      }
+    }
   }
   const samePoint = (a, b) => a.point && b.point &&
     Math.abs(a.point[0] - b.point[0]) < .00015 && Math.abs(a.point[1] - b.point[1]) < .00015;
