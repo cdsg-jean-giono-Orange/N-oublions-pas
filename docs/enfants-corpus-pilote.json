@@ -1,5 +1,5 @@
 {
-  "version": 11,
+  "version": 12,
   "statut": "Corpus en cours d’enrichissement, avec sources et statuts par fiche.",
   "droits": "Liens et résumés factuels uniquement. Aucune photographie reproduite. Vérifier les autorisations avant import massif.",
   "records": [
@@ -9397,6 +9397,9 @@
           "sources": [
             "https://amejd11e.wordpress.com/enfants/",
             "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C36.shtml"
+          ],
+          "lieux_associes": [
+            "paris-16-lycee-janson-de-sailly"
           ]
         },
         {
@@ -12347,6 +12350,9 @@
           "sources": [
             "https://amejd11e.wordpress.com/enfants/",
             "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C59.shtml"
+          ],
+          "lieux_associes": [
+            "paris-16-lycee-janson-de-sailly"
           ]
         },
         {
@@ -19882,6 +19888,9 @@
             "https://amejd10e.wordpress.com/enfants/",
             "https://amejd10e.wordpress.com/les-ecoles-du-10-eme/",
             "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C59.shtml"
+          ],
+          "lieux_associes": [
+            "paris-16-stele-square-lamartine"
           ]
         },
         {
@@ -21630,6 +21639,1129 @@
           "sources": [
             "https://amejd7e.wordpress.com/enfants/",
             "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C44.shtml"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paris-16-ecole-41bis-la-fontaine",
+      "name": "École élémentaire de filles · 41 bis rue La Fontaine · Paris 16e",
+      "lieu": "Paris 16e",
+      "departement": "75",
+      "address": "41 bis rue La Fontaine, 75016 Paris",
+      "paris": true,
+      "categories": [
+        "ecole"
+      ],
+      "faits": "Plaque apposée le 29 mars 2003. Établissement mentionné sur la page des établissements scolaires de l’AMEJD du 16ᵉ. Les fiches ci-dessous correspondent aux noms inscrits rapprochés d’une liste de convoi.",
+      "sources": [
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://amejd16e.wordpress.com/enfants/"
+      ],
+      "enfants": [
+        {
+          "nom": "Bouaziz",
+          "prenom": "Annette",
+          "naissance": "16 novembre 1932",
+          "convoi": 57,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C57.shtml"
+          ]
+        },
+        {
+          "nom": "Bouaziz",
+          "prenom": "Fanny",
+          "naissance": "21 mars 1930",
+          "convoi": 57,
+          "statut": "Enfant déporté, inscrit comme ancien élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld. Écarts relevés : prénom : Freha (Annie Ou Fanny?) (AMEJD) / Annie (Klarsfeld).",
+          "alias": "Annie Bouaziz ; Freha Bouaziz",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C57.shtml"
+          ]
+        },
+        {
+          "nom": "Bouaziz",
+          "prenom": "Julie",
+          "naissance": "28 septembre 1928",
+          "convoi": 57,
+          "statut": "Enfant déporté, inscrit comme ancien élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "alias": "Juliette Bouaziz",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C57.shtml"
+          ]
+        },
+        {
+          "nom": "Braun",
+          "prenom": "Sam",
+          "naissance": "25 août 1927",
+          "convoi": 64,
+          "statut": "Enfant déporté, inscrit comme ancien élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld. Écarts relevés : arrondissement de naissance : Paris 16 France (AMEJD) / Paris 10 (Klarsfeld).",
+          "retour": "Retour de déportation signalé par la page des établissements de l’AMEJD du 16ᵉ.",
+          "lieux_associes": [
+            "paris-16-ecole-17-boileau"
+          ],
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C64.shtml"
+          ]
+        },
+        {
+          "nom": "Guttmann",
+          "prenom": "Ingora",
+          "naissance": "26 octobre 1926",
+          "convoi": 14,
+          "statut": "Enfant déporté, inscrit comme ancien élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "alias": "Ingeborg Guttmann",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C14.shtml"
+          ]
+        },
+        {
+          "nom": "Nelson",
+          "prenom": "Josette",
+          "naissance": "28 juin 1934",
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld. Convoi indiqué : 80 (listes 80A à 80D, vers Bergen-Belsen).",
+          "retour": "Retour de déportation signalé par la page des établissements de l’AMEJD du 16ᵉ.",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C80.shtml"
+          ]
+        },
+        {
+          "nom": "Waissman",
+          "prenom": "Rosa",
+          "naissance": "11 août 1925",
+          "convoi": 58,
+          "statut": "Enfant déporté, inscrit comme ancien élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "alias": "Rosa Waissmann ; Rose Waissman",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C58.shtml"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paris-16-ecole-27-parc-des-princes",
+      "name": "École élémentaire de filles · 27 avenue du Parc-des-Princes · Paris 16e",
+      "lieu": "Paris 16e",
+      "departement": "75",
+      "address": "27 avenue du Parc-des-Princes, 75016 Paris",
+      "paris": true,
+      "categories": [
+        "ecole"
+      ],
+      "faits": "Plaque apposée le 26 avril 2003. Établissement mentionné sur la page des établissements scolaires de l’AMEJD du 16ᵉ. Les fiches ci-dessous correspondent aux noms inscrits rapprochés d’une liste de convoi.",
+      "sources": [
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://amejd16e.wordpress.com/enfants/"
+      ],
+      "enfants": [
+        {
+          "nom": "Kantor",
+          "prenom": "Renée",
+          "naissance": "4 juillet 1929",
+          "convoi": 26,
+          "statut": "Enfant déporté, inscrit comme ancien élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C26.shtml"
+          ]
+        },
+        {
+          "nom": "Poulik",
+          "prenom": "Hélène",
+          "naissance": "27 décembre 1926",
+          "convoi": 25,
+          "statut": "Enfant déporté, inscrit comme ancien élève sur la plaque de l’établissement.",
+          "recoupement": "Rapprochement probable, à vérifier : même nom et même prénom dans la liste du convoi publiée par Serge Klarsfeld, mais la date de naissance diffère. Écarts relevés : date de naissance : 27/12/1926 (AMEJD) / 27/11/27 (Klarsfeld).",
+          "lieux_associes": [
+            "paris-16-lycee-jean-de-la-fontaine"
+          ],
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C25.shtml"
+          ]
+        },
+        {
+          "nom": "Schapiro",
+          "prenom": "Giselle",
+          "naissance": "6 mai 1933",
+          "convoi": 36,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "alias": "Gisèle Schapiro ; Gisele Schapiro",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C36.shtml"
+          ]
+        },
+        {
+          "nom": "Schrecker",
+          "prenom": "Inge",
+          "naissance": "4 février 1928",
+          "convoi": 22,
+          "statut": "Enfant déporté, inscrit comme ancien élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld. Écarts relevés : prénom : Inge(Charlotte?) (AMEJD) / Charlotte (Klarsfeld).",
+          "alias": "Inge Schercker ; Charlotte Schrecker",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C22.shtml"
+          ]
+        },
+        {
+          "nom": "Szurek",
+          "prenom": "Hélène",
+          "naissance": "22 février 1934",
+          "convoi": 75,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "alias": "Hélène Szurck",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C75.shtml"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paris-16-lycee-claude-bernard",
+      "name": "Lycée Claude-Bernard · Paris 16e",
+      "lieu": "Paris 16e",
+      "departement": "75",
+      "address": "1 avenue du Parc-des-Princes, 75016 Paris",
+      "paris": true,
+      "categories": [
+        "ecole"
+      ],
+      "faits": "Plaque apposée le 25 avril 2003. Établissement mentionné sur la page des établissements scolaires de l’AMEJD du 16ᵉ. Les fiches ci-dessous correspondent aux noms inscrits rapprochés d’une liste de convoi.",
+      "sources": [
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://amejd16e.wordpress.com/enfants/"
+      ],
+      "enfants": [
+        {
+          "nom": "Bernheim",
+          "prenom": "Claude",
+          "naissance": "16 janvier 1931",
+          "convoi": 55,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "lieux_associes": [
+            "paris-16-ecole-17-boileau",
+            "paris-16-lycee-janson-de-sailly"
+          ],
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C55.shtml"
+          ]
+        },
+        {
+          "nom": "Bernheim",
+          "prenom": "Jean",
+          "naissance": "12 mars 1926",
+          "convoi": 53,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "lieux_associes": [
+            "paris-16-ecole-17-boileau",
+            "paris-16-lycee-janson-de-sailly"
+          ],
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C53.shtml"
+          ]
+        },
+        {
+          "nom": "Grumberg",
+          "prenom": "Jacques",
+          "naissance": "1er octobre 1927",
+          "convoi": 70,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "alias": "Jacques Grunberg",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C70.shtml"
+          ]
+        },
+        {
+          "nom": "Nelson",
+          "prenom": "Pierre",
+          "naissance": "26 juillet 1931",
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld. Convoi indiqué : 80 (listes 80A à 80D, vers Bergen-Belsen).",
+          "retour": "Retour de déportation signalé par la page des établissements de l’AMEJD du 16ᵉ.",
+          "lieux_associes": [
+            "paris-16-ecole-17-boileau",
+            "paris-16-lycee-janson-de-sailly"
+          ],
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C80.shtml"
+          ]
+        },
+        {
+          "nom": "Pikovsky",
+          "prenom": "Jean",
+          "naissance": "10 septembre 1929",
+          "convoi": 67,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C67.shtml"
+          ]
+        },
+        {
+          "nom": "Schlosser",
+          "prenom": "Maurice",
+          "naissance": "15 décembre 1928",
+          "convoi": 67,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C67.shtml"
+          ]
+        },
+        {
+          "nom": "Steinberg",
+          "prenom": "Paul",
+          "naissance": "18 octobre 1926",
+          "convoi": 60,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld. Écarts relevés : lieu de naissance : Wilmersdorf Allemagne (AMEJD) / Berlin (Klarsfeld).",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C60.shtml"
+          ]
+        },
+        {
+          "nom": "Strumza",
+          "prenom": "Jacques",
+          "naissance": "12 avril 1926",
+          "convoi": 53,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "alias": "Jacques Stroumza",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C53.shtml"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paris-16-ecole-17-boileau",
+      "name": "École primaire de garçons · 17 rue Boileau · Paris 16e",
+      "lieu": "Paris 16e",
+      "departement": "75",
+      "address": "17 rue Boileau, 75016 Paris",
+      "paris": true,
+      "categories": [
+        "ecole"
+      ],
+      "faits": "Plaque apposée le 17 mai 2003. Établissement mentionné sur la page des établissements scolaires de l’AMEJD du 16ᵉ. Les fiches ci-dessous correspondent aux noms inscrits rapprochés d’une liste de convoi.",
+      "sources": [
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://amejd16e.wordpress.com/enfants/"
+      ],
+      "enfants": [
+        {
+          "nom": "Gategno",
+          "prenom": "Maurice",
+          "naissance": "22 octobre 1932",
+          "convoi": 73,
+          "statut": "Enfant déporté, inscrit comme ancien élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld. Écarts relevés : graphie du nom : GATEGNO (AMEJD) / GATTEGNO (Klarsfeld).",
+          "alias": "Maurice Gattegno",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C73.shtml"
+          ]
+        },
+        {
+          "nom": "Ghouzi",
+          "prenom": "Martin",
+          "naissance": "17 juillet 1925",
+          "convoi": 52,
+          "statut": "Enfant déporté, inscrit comme ancien élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C52.shtml"
+          ]
+        },
+        {
+          "nom": "Gutman",
+          "prenom": "Georges",
+          "naissance": "20 février 1928",
+          "convoi": 63,
+          "statut": "Enfant déporté, inscrit comme ancien élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "lieux_associes": [
+            "paris-16-lycee-moliere"
+          ],
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C63.shtml"
+          ]
+        },
+        {
+          "nom": "Lobel",
+          "prenom": "Daniel",
+          "naissance": "22 octobre 1934",
+          "convoi": 59,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C59.shtml"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paris-16-lycee-janson-de-sailly",
+      "name": "Lycée Janson-de-Sailly · Paris 16e",
+      "lieu": "Paris 16e",
+      "departement": "75",
+      "address": "106 rue de la Pompe, 75016 Paris",
+      "paris": true,
+      "categories": [
+        "ecole"
+      ],
+      "faits": "Plaque apposée le 26 janvier 2005, plaque complétée le 3 mars 2020. Établissement mentionné sur la page des établissements scolaires de l’AMEJD du 16ᵉ. Les fiches ci-dessous correspondent aux noms inscrits rapprochés d’une liste de convoi.",
+      "sources": [
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://amejd16e.wordpress.com/enfants/"
+      ],
+      "enfants": [
+        {
+          "nom": "Benarrosch",
+          "prenom": "Claude",
+          "naissance": "10 mars 1933",
+          "convoi": 67,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "alias": "Claude Elie Benarrosch",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C67.shtml"
+          ]
+        },
+        {
+          "nom": "Benarrosch",
+          "prenom": "Roger",
+          "naissance": "31 juillet 1936",
+          "convoi": 67,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "alias": "Roger Samuel Benarrosch",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C67.shtml"
+          ]
+        },
+        {
+          "nom": "Bruchfeld",
+          "prenom": "Etienne",
+          "naissance": "29 juin 1929",
+          "convoi": 24,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C24.shtml"
+          ]
+        },
+        {
+          "nom": "Fligelman",
+          "prenom": "Richard",
+          "naissance": "22 mai 1926",
+          "convoi": 53,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld. Écarts relevés : graphie du nom : FLIGELMAN (AMEJD) / FLIEGELMAN (Klarsfeld).",
+          "alias": "Richard Fliegelman",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C53.shtml"
+          ]
+        },
+        {
+          "nom": "Frydman",
+          "prenom": "Jacques",
+          "naissance": "16 août 1927",
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld. Convoi indiqué : 81.",
+          "retour": "Retour de déportation signalé par la page des établissements de l’AMEJD du 16ᵉ.",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C81.shtml"
+          ]
+        },
+        {
+          "nom": "Guggenheim",
+          "prenom": "Bernard",
+          "naissance": "17 mars 1926",
+          "convoi": 62,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld. Écarts relevés : graphie du nom : GUGGENHEIM (AMEJD) / GUGENHEIM (Klarsfeld).",
+          "alias": "Bernard Gugenheim",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C62.shtml"
+          ]
+        },
+        {
+          "nom": "Guggenheim",
+          "prenom": "Marcel",
+          "naissance": "27 septembre 1935",
+          "convoi": 62,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Rapprochement probable, à vérifier : même nom et même prénom dans la liste du convoi publiée par Serge Klarsfeld, mais la date de naissance diffère. Écarts relevés : graphie du nom : GUGGENHEIM (AMEJD) / GUGENHEIM (Klarsfeld) ; date de naissance : 27/09/1935 (AMEJD) / 27/06/35 (Klarsfeld).",
+          "alias": "Marcel Gugenheim",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C62.shtml"
+          ]
+        },
+        {
+          "nom": "Guggenheim",
+          "prenom": "René",
+          "naissance": "7 juin 1927",
+          "convoi": 62,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld. Écarts relevés : graphie du nom : GUGGENHEIM (AMEJD) / GUGENHEIM (Klarsfeld).",
+          "alias": "René Gugenheim",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C62.shtml"
+          ]
+        },
+        {
+          "nom": "Haarbleicher",
+          "prenom": "Gilles",
+          "naissance": "13 octobre 1926",
+          "convoi": 72,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Rapprochement probable, à vérifier : même nom et même prénom dans la liste du convoi publiée par Serge Klarsfeld, mais la date de naissance diffère. Écarts relevés : date de naissance : 13/10/1926 (AMEJD) / 12/10/26 (Klarsfeld).",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C72.shtml"
+          ]
+        },
+        {
+          "nom": "Kantor",
+          "prenom": "Henri",
+          "naissance": "5 avril 1927",
+          "convoi": 27,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C27.shtml"
+          ]
+        },
+        {
+          "nom": "Kohn",
+          "prenom": "Georges",
+          "naissance": "23 avril 1932",
+          "convoi": 79,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "alias": "Georges-Andre Kohn",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C79.shtml"
+          ]
+        },
+        {
+          "nom": "Lambert",
+          "prenom": "Lionel",
+          "naissance": "17 avril 1929",
+          "convoi": 64,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C64.shtml"
+          ]
+        },
+        {
+          "nom": "Lehmann",
+          "prenom": "Pierre",
+          "naissance": "19 octobre 1925",
+          "convoi": 66,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C66.shtml"
+          ]
+        },
+        {
+          "nom": "Lehmann",
+          "prenom": "Robert",
+          "naissance": "25 novembre 1926",
+          "convoi": 66,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Rapprochement probable, à vérifier : même nom et même prénom dans la liste du convoi publiée par Serge Klarsfeld, mais la date de naissance diffère. Écarts relevés : date de naissance : 25/11/1926 (AMEJD) / 25/11/28 (Klarsfeld).",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C66.shtml"
+          ]
+        },
+        {
+          "nom": "Levy",
+          "prenom": "Jean",
+          "naissance": "4 mai 1934",
+          "convoi": 36,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C36.shtml"
+          ]
+        },
+        {
+          "nom": "Marxheimer",
+          "prenom": "Eric",
+          "naissance": "12 avril 1929",
+          "convoi": 25,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "alias": "Eric Marxheimier",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C25.shtml"
+          ]
+        },
+        {
+          "nom": "Rotter",
+          "prenom": "Henri",
+          "naissance": "5 juillet 1927",
+          "convoi": 25,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "alias": "Heinz Rotter ; Heinz Henri Rotter",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C25.shtml"
+          ]
+        },
+        {
+          "nom": "Schiff",
+          "prenom": "Thomas",
+          "naissance": "28 octobre 1930",
+          "convoi": 72,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Rapprochement probable, à vérifier : même nom et même prénom dans la liste du convoi publiée par Serge Klarsfeld, mais la date de naissance diffère. Écarts relevés : date de naissance : 28/10/1930 (AMEJD) / 28/10/31 (Klarsfeld).",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C72.shtml"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paris-16-ecole-15-bauches",
+      "name": "École élémentaire de garçons · 15 rue des Bauches · Paris 16e",
+      "lieu": "Paris 16e",
+      "departement": "75",
+      "address": "15 rue des Bauches, 75016 Paris",
+      "paris": true,
+      "categories": [
+        "ecole"
+      ],
+      "faits": "Plaque apposée le 14 mai 2005. Établissement mentionné sur la page des établissements scolaires de l’AMEJD du 16ᵉ. Les fiches ci-dessous correspondent aux noms inscrits rapprochés d’une liste de convoi.",
+      "sources": [
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://amejd16e.wordpress.com/enfants/"
+      ],
+      "enfants": [
+        {
+          "nom": "Bouaziz",
+          "prenom": "Prosper",
+          "naissance": "16 décembre 1934",
+          "convoi": 57,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C57.shtml"
+          ]
+        },
+        {
+          "nom": "Lambert",
+          "prenom": "Marc",
+          "naissance": "26 juin 1932",
+          "convoi": 64,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C64.shtml"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paris-16-lycee-moliere",
+      "name": "Lycée Molière · Paris 16e",
+      "lieu": "Paris 16e",
+      "departement": "75",
+      "address": "71 rue du Ranelagh, 75016 Paris",
+      "paris": true,
+      "categories": [
+        "ecole"
+      ],
+      "faits": "Plaque apposée le 31 janvier 2007. Établissement mentionné sur la page des établissements scolaires de l’AMEJD du 16ᵉ. Les fiches ci-dessous correspondent aux noms inscrits rapprochés d’une liste de convoi.",
+      "sources": [
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://amejd16e.wordpress.com/enfants/"
+      ],
+      "enfants": [
+        {
+          "nom": "Arnstein",
+          "prenom": "Irma",
+          "naissance": "24 juin 1926",
+          "convoi": 71,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "alias": "Irmgard Arnstein",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+          ]
+        },
+        {
+          "nom": "Feifer",
+          "prenom": "Jacqueline",
+          "naissance": "6 janvier 1927",
+          "convoi": 58,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C58.shtml"
+          ]
+        },
+        {
+          "nom": "Nehama",
+          "prenom": "Eliane",
+          "naissance": "20 février 1932",
+          "convoi": 66,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C66.shtml"
+          ]
+        },
+        {
+          "nom": "Nehama",
+          "prenom": "Huguette",
+          "naissance": "21 août 1927",
+          "convoi": 66,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C66.shtml"
+          ]
+        },
+        {
+          "nom": "Stepanski",
+          "prenom": "Janine",
+          "naissance": "4 février 1933",
+          "convoi": 77,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "alias": "Jeanine Stepanski",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C77.shtml"
+          ]
+        },
+        {
+          "nom": "Zaferman",
+          "prenom": "Lucie",
+          "naissance": "31 août 1925",
+          "convoi": 12,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C12.shtml"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paris-16-stele-square-lamartine",
+      "name": "Stèle du square Lamartine · Paris 16e",
+      "lieu": "Paris 16e",
+      "departement": "75",
+      "address": "Square Lamartine, 75016 Paris",
+      "paris": true,
+      "categories": [
+        "plaque"
+      ],
+      "faits": "Stèle inaugurée le 26 janvier 2012, consacrée aux jeunes enfants du 16ᵉ non scolarisés avant leur déportation. Les fiches ci-dessous correspondent aux noms inscrits rapprochés d’une liste de convoi.",
+      "sources": [
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://amejd16e.wordpress.com/enfants/"
+      ],
+      "enfants": [
+        {
+          "nom": "Bauer",
+          "prenom": "Danièle",
+          "naissance": "8 mars 1939",
+          "convoi": 69,
+          "statut": "Enfant déporté, nommé sur la stèle des jeunes enfants non scolarisés.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "alias": "Danielle Bauer",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C69.shtml"
+          ]
+        },
+        {
+          "nom": "Baur",
+          "prenom": "Antoine",
+          "naissance": "14 septembre 1937",
+          "convoi": 63,
+          "statut": "Enfant déporté, nommé sur la stèle des jeunes enfants non scolarisés.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C63.shtml"
+          ]
+        },
+        {
+          "nom": "Baur",
+          "prenom": "Francine",
+          "naissance": "22 juin 1940",
+          "convoi": 63,
+          "statut": "Enfant déporté, nommé sur la stèle des jeunes enfants non scolarisés.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld. Écarts relevés : lieu de naissance : La Baule France (AMEJD) / Paris 16 (Klarsfeld).",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C63.shtml"
+          ]
+        },
+        {
+          "nom": "Benarrosch",
+          "prenom": "Micheline",
+          "naissance": "23 juillet 1941",
+          "convoi": 67,
+          "statut": "Enfant déporté, nommé sur la stèle des jeunes enfants non scolarisés.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C67.shtml"
+          ]
+        },
+        {
+          "nom": "Bouaziz",
+          "prenom": "Denise",
+          "naissance": "23 mars 1940",
+          "convoi": 57,
+          "statut": "Enfant déporté, nommé sur la stèle des jeunes enfants non scolarisés.",
+          "recoupement": "Rapprochement probable, à vérifier : même nom et même prénom dans la liste du convoi publiée par Serge Klarsfeld, mais la date de naissance diffère. Écarts relevés : date de naissance : 23/03/1940 (AMEJD) / 21/03/40 (Klarsfeld).",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C57.shtml"
+          ]
+        },
+        {
+          "nom": "Bouaziz",
+          "prenom": "Edmond",
+          "naissance": "21 novembre 1936",
+          "convoi": 57,
+          "statut": "Enfant déporté, nommé sur la stèle des jeunes enfants non scolarisés.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C57.shtml"
+          ]
+        },
+        {
+          "nom": "Gardoni",
+          "prenom": "Catherine",
+          "naissance": "8 novembre 1941",
+          "convoi": 72,
+          "statut": "Enfant déporté, nommé sur la stèle des jeunes enfants non scolarisés.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "alias": "Catherine Stokvis",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C72.shtml"
+          ]
+        },
+        {
+          "nom": "Lambert",
+          "prenom": "Marie-France",
+          "naissance": "27 janvier 1942",
+          "convoi": 64,
+          "statut": "Enfant déporté, nommé sur la stèle des jeunes enfants non scolarisés.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C64.shtml"
+          ]
+        },
+        {
+          "nom": "Lambert",
+          "prenom": "Tony",
+          "naissance": "26 juillet 1939",
+          "convoi": 64,
+          "statut": "Enfant déporté, nommé sur la stèle des jeunes enfants non scolarisés.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C64.shtml"
+          ]
+        },
+        {
+          "nom": "Lando",
+          "prenom": "Berthe",
+          "naissance": "14 janvier 1941",
+          "convoi": 58,
+          "statut": "Enfant déporté, nommé sur la stèle des jeunes enfants non scolarisés.",
+          "recoupement": "Rapprochement probable, à vérifier : même nom et même prénom dans la liste du convoi publiée par Serge Klarsfeld, mais la date de naissance diffère. Écarts relevés : date de naissance : 14/01/1941 (AMEJD) / 17/01/41 (Klarsfeld).",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C58.shtml"
+          ]
+        },
+        {
+          "nom": "Ripp",
+          "prenom": "Alexandre",
+          "naissance": "13 février 1939",
+          "convoi": 27,
+          "statut": "Enfant déporté, nommé sur la stèle des jeunes enfants non scolarisés.",
+          "recoupement": "Rapprochement probable, à vérifier : même nom et même prénom dans la liste du convoi publiée par Serge Klarsfeld, mais la date de naissance diffère. Écarts relevés : date de naissance : 13/02/1939 (AMEJD) / 30/03/39 (Klarsfeld).",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C27.shtml"
+          ]
+        },
+        {
+          "nom": "Stepanski",
+          "prenom": "Daniel",
+          "naissance": "7 janvier 1937",
+          "convoi": 77,
+          "statut": "Enfant déporté, nommé sur la stèle des jeunes enfants non scolarisés.",
+          "recoupement": "Rapprochement probable, à vérifier : même nom et même prénom dans la liste du convoi publiée par Serge Klarsfeld, mais la date de naissance diffère. Écarts relevés : date de naissance : 07/01/1937 (AMEJD) / 16/01/37 (Klarsfeld).",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C77.shtml"
+          ]
+        },
+        {
+          "nom": "Wohlgemuth",
+          "prenom": "Aristide",
+          "naissance": "16 avril 1935",
+          "convoi": 23,
+          "statut": "Enfant déporté, nommé sur la stèle des jeunes enfants non scolarisés.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C23.shtml"
+          ]
+        }
+      ],
+      "point": [
+        48.8662,
+        2.2786
+      ],
+      "approximate": true
+    },
+    {
+      "id": "paris-16-lycee-jean-de-la-fontaine",
+      "name": "Lycée Jean-de-La-Fontaine · Paris 16e",
+      "lieu": "Paris 16e",
+      "departement": "75",
+      "address": "1 place de la Porte-Molitor, 75016 Paris",
+      "paris": true,
+      "categories": [
+        "ecole"
+      ],
+      "faits": "Plaque apposée le 15 novembre 2017. Établissement mentionné sur la page des établissements scolaires de l’AMEJD du 16ᵉ. Les fiches ci-dessous correspondent aux noms inscrits rapprochés d’une liste de convoi.",
+      "sources": [
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://amejd16e.wordpress.com/enfants/"
+      ],
+      "enfants": [
+        {
+          "nom": "Ascher",
+          "prenom": "Gabrielle",
+          "naissance": "11 novembre 1927",
+          "convoi": 21,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld. Écarts relevés : lieu de naissance : Berlin Allemagne (AMEJD) / Jéolin (Klarsfeld).",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C21.shtml"
+          ]
+        },
+        {
+          "nom": "Azoulay",
+          "prenom": "Francine",
+          "naissance": "16 octobre 1929",
+          "convoi": 76,
+          "statut": "Enfant déporté, inscrit sur la plaque de l’établissement parmi les enfants du quartier.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C76.shtml"
+          ]
+        },
+        {
+          "nom": "Baumann",
+          "prenom": "Berthe",
+          "naissance": "12 septembre 1926",
+          "convoi": 25,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C25.shtml"
+          ]
+        },
+        {
+          "nom": "Biberman",
+          "prenom": "Dinura",
+          "naissance": "1er septembre 1924",
+          "convoi": 11,
+          "statut": "Enfant déporté, inscrit sur la plaque de l’établissement parmi les enfants du quartier.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "alias": "Dinvra Biberman",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C11.shtml"
+          ]
+        },
+        {
+          "nom": "Janowski",
+          "prenom": "Anna",
+          "naissance": "28 mars 1929",
+          "convoi": 15,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C15.shtml"
+          ]
+        },
+        {
+          "nom": "Pikovsky",
+          "prenom": "Louise Hélène",
+          "naissance": "7 décembre 1927",
+          "convoi": 67,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C67.shtml"
+          ]
+        },
+        {
+          "nom": "Pikovsky",
+          "prenom": "Lucie",
+          "naissance": "16 mai 1932",
+          "convoi": 67,
+          "statut": "Enfant déporté, inscrit comme élève sur la plaque de l’établissement.",
+          "recoupement": "Nom et date de naissance concordent entre le relevé de l’AMEJD du 16ᵉ et la liste du convoi publiée par Serge Klarsfeld.",
+          "sources": [
+            "https://amejd16e.wordpress.com/enfants/",
+            "https://amejd16e.wordpress.com/ecoles/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C67.shtml"
           ]
         }
       ]
