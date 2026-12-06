@@ -32,3 +32,11 @@ Importer les deux inventaires municipaux avec attribution et conditions ODbL vé
 - Les notices de Charles et Jacques Wodka, déjà liées au collège Jean-Baptiste-Clément, sont enrichies par le Journal officiel et la notice du convoi citée dans le dossier familial.
 
 Pour un rapprochement systématique, il faut obtenir un fichier portant sur les noms des plaques scolaires, idéalement avec identifiants de personne et d’établissement, références de plaque, variantes du nom et provenance. Le catalogue des lieux, les stèles des tout-petits non scolarisés et les listes de convois couvrent des ensembles différents. Les garder reliés par identifiants et sources ; établir chaque rapprochement avec des critères concordants et conserver les cas ambigus séparés.
+
+## Rapprochement systématique du 18ᵉ — 6 décembre 2026
+
+Le relevé AMEJD comporte 760 entrées numérotées. Comparaison avec 54 listes du [Mémorial des enfants de Serge Klarsfeld](https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C22.shtml). Critères de cette passe : concordance du nom complet après normalisation des accents et de la ponctuation, de la date de naissance et du convoi ; présence d’une école identifiable ou d’une mention explicite de la stèle. Les adresses de domicile n’ont pas été importées.
+
+Résultat : 329 correspondances certaines selon ces critères, dont 4 fiches déjà présentes. Ajout de 325 fiches, dont 53 rattachées à la stèle du square Léon-Serpollet. Les adresses scolaires correspondent à 41 lieux après normalisation. Deux homonymes Gaston Grynszpan ont été conservés séparément, leurs dates de naissance et leurs convois étant différents. Les lignes incomplètes, divergences et noms sans correspondance ont été écartés de cette passe.
+
+Lorsqu’une adresse scolaire correspond exactement et sans ambiguïté à une plaque de Paris Data, la carte réutilise ses coordonnées et cite le catalogue. Le lien Google Maps reste disponible à partir de l’adresse pour les autres écoles.
