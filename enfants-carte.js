@@ -42,8 +42,9 @@
   let layer = null;
   if (typeof L !== 'undefined') {
     map = L.map(mapContainer).setView(france, 6);
-    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+    // Même fond que la page Trains : OpenStreetMap France, noms de lieux en français.
+    L.tileLayer('https://{s}.tile.openstreetmap.fr/osmfr/{z}/{x}/{y}.png', {
+      attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · rendu <a href="https://www.openstreetmap.fr/fonds-de-carte/">OSM France</a>',
       maxZoom: 19
     }).addTo(map);
     layer = L.layerGroup().addTo(map);
@@ -724,8 +725,11 @@
     const found = new Map();
     for (const row of items) {
       if (!/\b(?:eleves|ecolier\w*|lyceen\w*|enfants?)\b.*\bdeport/.test(norm(row.commemore))) continue;
-      const address = row.adresse_complete;
-      const g = row.geo_point_2d || row.geom || row.geo_point;
+      // Paris Data a renommé le champ des coordonnées (geo_point_2d -> xy) ; le code postal est parfois dans « empty ».
+      const postal = /^750\d\d$/.test(String(row.empty || '')) ? String(row.empty) : '';
+      const address = typeof row.adresse_complete === 'string' && postal && !/750\d\d/.test(row.adresse_complete)
+        ? row.adresse_complete.trim() + ' ' + postal + ' Paris' : row.adresse_complete;
+      const g = row.geo_point_2d || row.xy || row.geom || row.geo_point;
       const pair = g?.geometry?.coordinates || g?.coordinates;
       const lat = Number(g?.lat ?? pair?.[1]);
       const lon = Number(g?.lon ?? pair?.[0]);
