@@ -63,3 +63,10 @@ L’onglet affiche **1 297 fiches nominatives**, dont **1 183 reliées à des li
 - [COMEJD et AMEJD du 14ᵉ](https://comejdfrance.wordpress.com/amejd-14e-les-enfants/) : 11 nouvelles fiches, reliées à la stèle ou à un établissement identifié. Les liens au quartier sont signalés lorsqu’une scolarisation n’est pas attestée.
 
 Total après ce lot : 1 515 fiches nominatives, dont 1 401 reliées à des lieux parisiens.
+
+## Rapprochements des 7ᵉ et 9ᵉ arrondissements — 6 décembre 2026
+
+- [AMEJD du 9ᵉ](https://amejd9e.wordpress.com/enfants/) : 58 fiches nouvelles et 7 liens vers des fiches existantes. Nom, convoi et âge concordants ; lieu associé par le relevé et adresse vérifiée quand elle pouvait être établie.
+- [AMEJD du 7ᵉ](https://amejd7e.wordpress.com/enfants/) : 11 fiches nouvelles à partir des noms de la plaque de La Motte-Picquet et de la stèle du square Boucicaut. Les divergences de prénom ou de date de naissance sont signalées ; les variantes ont été rapprochées seulement lorsque le convoi et les autres éléments d’identité concordaient.
+
+Total : **1 584 fiches nominatives** dont **1 470 reliées à des lieux parisiens**. Ce décompte inclut les enfants non scolarisés associés à une stèle et les parcours de sauvetage. Il ne se déduit donc pas du total des 6 890 enfants nommés sur des plaques scolaires dans le bilan municipal.
