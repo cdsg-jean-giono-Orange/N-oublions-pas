@@ -311,7 +311,8 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
     if (!justes.length) return;
     const box = el('section', '');
     box.style.cssText = 'margin:14px 0;padding:12px 14px;border:2px solid #16803d;border-radius:8px;background:#f3faf4';
-    const titre = el('h3', justes.length > 1 ? 'Sauvé grâce à des Justes parmi les Nations' : 'Sauvé grâce à un Juste parmi les Nations');
+    const nbJustes = justes.reduce((n, juste) => n + String(juste.nom).split(/\s*;\s*|\s+et\s+/).filter(Boolean).length, 0);
+    const titre = el('h3', nbJustes > 1 ? 'Sauvé grâce à des Justes parmi les Nations' : 'Sauvé grâce à un Juste parmi les Nations');
     titre.style.cssText = 'margin:0 0 6px;color:#14532d';
     box.append(titre);
     if (record.faits) box.append(el('p', record.faits));
