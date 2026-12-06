@@ -895,6 +895,71 @@
           "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C77.shtml"
         ]
       }
+    },
+    "paris-jean-baptiste-clement": {
+      "Salomon Drucker": {
+        "convoi": 24,
+        "camp": "Auschwitz",
+        "parcours": "Interné à Pithiviers après la rafle du Vél’ d’Hiv, transféré à Drancy le 22 août 1942 puis déporté le 26 août. Son père Josef et sa sœur Charlotte avaient été déportés par le convoi 13, sa mère Lotte par le 14 et son frère Heini par le 16.",
+        "devenir": "Mort en déportation, selon le mémorial de l’établissement.",
+        "sources": [
+          "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf"
+        ],
+        "lieux_associes": [
+          "paris-20-ecole-julien-lacroix"
+        ],
+        "scolarite": "École de garçons de la rue Julien-Lacroix à partir de 1934, d’après le registre cité dans le livret."
+      },
+      "David Endel": {
+        "convoi": 16,
+        "camp": "Auschwitz",
+        "parcours": "Interné à Beaune-la-Rolande. Déporté le 7 août 1942 avec sa mère Méniche. Son père Maier était parti par le convoi 15 et sa sœur Florence a été déportée par le convoi 22.",
+        "devenir": "Mort à Auschwitz le 14 octobre 1942, d’après le registre des décès cité dans le livret.",
+        "sources": [
+          "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf"
+        ]
+      },
+      "Simon Felner": {
+        "convoi": 22,
+        "camp": "Auschwitz",
+        "parcours": "Séparé de sa mère Ruchla, déportée par le convoi 16. Transféré à Drancy puis déporté le 21 août 1942.",
+        "devenir": "Mort en déportation, selon le mémorial de l’établissement.",
+        "sources": [
+          "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf"
+        ]
+      },
+      "Nathan Nudel": {
+        "convoi": 19,
+        "camp": "Auschwitz",
+        "parcours": "Déporté avec ses parents Abraham et Ethel le 14 août 1942. Les fiches de Drancy portent une date de départ corrigée.",
+        "devenir": "Mort en déportation, selon le mémorial de l’établissement.",
+        "sources": [
+          "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf"
+        ]
+      },
+      "Szlama Wach": {
+        "convoi": 16,
+        "camp": "Auschwitz",
+        "parcours": "Déporté de Pithiviers le 7 août 1942. Sa mère et sa sœur avaient été déportées par le convoi 14.",
+        "devenir": "Mort en déportation, selon le mémorial de l’établissement.",
+        "sources": [
+          "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf"
+        ]
+      },
+      "Joseph Aksenhaus": {
+        "convoi": 16,
+        "camp": "Auschwitz",
+        "parcours": "Interné à Pithiviers, puis déporté le 7 août 1942. Sa mère Gitla avait été déportée par le convoi 13.",
+        "devenir": "Mort en déportation, selon le mémorial de l’établissement.",
+        "sources": [
+          "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf"
+        ],
+        "lieux_associes": [
+          "paris-20-ecole-104-belleville",
+          "paris-20-ecole-tlemcen"
+        ],
+        "scolarite": "École de garçons du 104 rue de Belleville, puis école de garçons de la rue de Tlemcen au printemps 1937, avant son retour rue de Belleville. Le livret le nomme aussi Joseph Zaksenhaus."
+      }
     }
   }
 }
