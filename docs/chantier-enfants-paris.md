@@ -235,3 +235,7 @@ Trois fiches existantes enrichies d’après le [livret Jean-Baptiste-Clément](
 ## Paris 20ᵉ — consolidation de Jankiel Befeler
 
 Le livret Jean-Baptiste-Clément et la liste du convoi 13 concordent sur l’identité. Le corpus principal conserve une seule fiche, au 77 boulevard de Belleville, avec les deux sources, l’âge de 15 ans et le lien vers la plaque Jean-Baptiste-Clément. Une entrée redondante a été réunie avec la fiche datée. Contrôle après intégration : un résultat nominatif dans le corpus principal, deux établissements accessibles depuis la fiche. [Commit](https://github.com/cdsg-jean-giono-Orange/N-oublions-pas/commit/3871a0df2ee536f04f9187f535e9b2960bbd7cbf). Affichage public à vérifier.
+
+## Paris 11ᵉ / 20ᵉ — consolidation d’Edgard Cattan
+
+Nom complet et âge (16 ans) concordants entre la plaque Jean-Baptiste-Clément et le relevé du 11ᵉ. La liste du convoi 44 confirme sa naissance à Salonique le 19 mai 1926 et son passage à Drancy. Une seule fiche reste dans le corpus principal, à l’école Keller, avec la plaque Jean-Baptiste-Clément en lieu associé. La divergence de rue du dernier domicile entre les sources n’a pas été tranchée. Zéro création, une entrée redondante consolidée. Contrôle du JSON après intégration effectué. [Commit](https://github.com/cdsg-jean-giono-Orange/N-oublions-pas/commit/c83237d1d0ed3eedfbbcf3922fab444e0311f01f). Affichage public à vérifier.
