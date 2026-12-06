@@ -156,6 +156,19 @@
     dialogName.textContent = nameOf(child);
     const card = dialogContent;
     card.replaceChildren(el('p', child.statut || 'Parcours individuel à compléter.'));
+    for (const photo of child.photos || []) {
+      if (!photo.image) continue;
+      const figure = el('figure', '');
+      figure.className = 'enfant-portrait';
+      const img = el('img', '');
+      img.src = photo.image;
+      img.alt = photo.legende;
+      const caption = el('figcaption', photo.legende);
+      caption.append(el('br', ''), newTabLink(photo.source, photo.url));
+      figure.append(img, caption);
+      card.append(figure);
+    }
+
 
     function section(title, values) {
       const known = values.filter(Boolean);
@@ -225,9 +238,10 @@
       card.append(group);
     }
 
-    if (child.photos?.length) {
+    const photoLinks = child.photos?.filter(photo => !photo.image) || [];
+    if (photoLinks.length) {
       card.append(el('h3', 'Photographies d’archives'));
-      for (const photo of child.photos) {
+      for (const photo of photoLinks) {
         const line = el('p', '');
         line.append(newTabLink(photo.legende, photo.url), ' · ' + photo.source);
         card.append(line);
