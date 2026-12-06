@@ -703,10 +703,14 @@ def _ancre_enfant(nom_complet):
 
 def notices_enfants():
     """Onglet Enfants : une notice par lieu et une par enfant (docs/enfants-corpus-pilote.json)."""
-    try:
-        lieux = json.loads((HERE / "docs" / "enfants-corpus-pilote.json").read_text(encoding="utf-8"))["records"]
-    except (OSError, ValueError, KeyError):
-        LOGGER.warning("Corpus des enfants indisponible")
+    lieux = []
+    # Mêmes fichiers que la page enfants.html (enfants-carte.js) : corpus commun puis lots régionaux.
+    for fichier in ("enfants-corpus-pilote.json", "enfants-avignon.json"):
+        try:
+            lieux += json.loads((HERE / "docs" / fichier).read_text(encoding="utf-8")).get("records", [])
+        except (OSError, ValueError, AttributeError):
+            LOGGER.warning("Fichier des enfants indisponible : %s", fichier)
+    if not lieux:
         return
     try:
         biographies = json.loads((HERE / "docs" / "enfants-biographies.json").read_text(encoding="utf-8"))
@@ -745,17 +749,18 @@ def notices_enfants():
             ancre = _ancre_enfant(nom)
             vus[ancre] = vus.get(ancre, 0) + 1
             ancre = "enfant-" + r["id"] + "-" + ancre + (f"-fiche-{vus[ancre]}" if vus[ancre] > 1 else "")
-            bio = (biographies.get(r["id"]) or {}).get(nom) or {}
+            bio = {**e, **((biographies.get(r["id"]) or {}).get(nom) or {})}
             convoi = str(e.get("convoi") or bio.get("convoi") or "")
             train, destinations = convois.get(convoi, (None, ""))
             autres = [noms_lieux.get(i, i) for i in e.get("lieux_associes", []) if i != r["id"]]
             faits = " · ".join(filter(None, (
                 e.get("statut"),
-                f"Naissance : {e['naissance']}" if e.get("naissance") else "",
+                ("Naissance : " + (_date_fr(e["naissance"]) if re.match(r"^\d{4}-\d\d-\d\d$", str(e["naissance"])) else e["naissance"])
+                 + (f", {e['lieu_naissance']}" if e.get("lieu_naissance") else "")) if e.get("naissance") else "",
                 f"Âge : {e['age']} ans" if e.get("age") is not None else "",
                 f"Lieu sur le site : {nom_lieu}" + (f" ; aussi relié à {', '.join(autres)}" if autres else ""),
                 (f"Convoi n° {convoi}" + (f", parti le {_date_fr(train['dateDepart'])} vers {destinations}" if train else "")) if convoi else "",
-                bio.get("parcours"), bio.get("famille"), bio.get("devenir"),
+                bio.get("parcours"), bio.get("famille"), bio.get("devenir"), bio.get("retour"),
                 e.get("recoupement"),
             )))
             prenom = e.get("prenom") or ""
