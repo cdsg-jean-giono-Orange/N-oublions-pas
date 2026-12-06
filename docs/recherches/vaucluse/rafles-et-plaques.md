@@ -25,3 +25,7 @@ Premier relevé sur cinq communes. Les mentions « à vérifier » désignent de
 - [Cérémonie de la plaque d’Apt, 1er décembre 2019](https://umfrance.fr/ceremonie-dapposition-dune-plaque-commemorative-a-la-memoire-des-familles-juives-deportees-dapt-victimes-de-la-shoah/7/)
 - [AMEJD Vaucluse, relevé nominatif](https://www.levendel.com/AMEJDV.htm) · [Klarsfeld, convoi 74](https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C74.shtml)
 - [Archives départementales de Vaucluse](https://archives.vaucluse.fr)
+
+## Avignon — Cherkasky et Marcou, 13 mars 1944
+
+Le [témoignage de Ginette Kolinka au Mémorial de Caen](https://porte-normandie.lycee.ac-normandie.fr/IMG/pdf/temoignageg_kolinka17_12_15.pdf#page=1) situe l’arrestation au domicile familial : Ginette rentrait déjeuner ; Léon, Gilbert et Georges étaient déjà présents. Le [dossier Les Immortels](https://www.dilcrah.gouv.fr/files/2026-01/Film%20Les%20Immortels%20-%20Dossier%20p%C3%A9dagogique_0.pdf#page=9) donne le 72 rue Joseph-Vernet et identifie Georges Marcou comme son neveu. Prison d’Avignon, Baumettes le 14 mars d’après le témoignage, Drancy, convoi 71. Aucune source consultée ne dit que les garçons rentraient de l’école. Recherche à entreprendre dans les registres matricules et listes d’élèves d’Avignon pour 1942–1944 avec les variantes de noms du dossier ; repère « arrestation au domicile », aucun repère scolaire pour l’instant. [Fiches enrichies](https://github.com/cdsg-jean-giono-Orange/N-oublions-pas/commit/8bce58f77a7b0187a2defb509841595fd4eae1a1).
