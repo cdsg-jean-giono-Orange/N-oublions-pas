@@ -7,7 +7,7 @@
   const yearLabel = document.getElementById('enfant-annee-texte');
   const convoyDates = new Map();
   const allYears = year.min;
-  const mode = document.getElementById('enfant-mode');
+  const criteriaInputs = [...document.querySelectorAll('input[name=enfant-critere]')];
   const total = document.getElementById('enfant-count');
   const status = document.getElementById('plaques-status');
   const mapContainer = document.getElementById('carte-enfants');
@@ -194,12 +194,25 @@
     return card;
   }
 
-  function matches(record, child) {
-    const words = norm(search.value).trim().split(/\s+/).filter(Boolean);
-    const haystack = norm([record.name, record.address, child ? '' : record.faits, ...(record.justes || []),
-      ...record.categories.map(category => labels[category]), child ? [nameOf(child), child.alias].join(' ') : ''].join(' '));
-    return words.every(word => haystack.includes(word));
+  function setCriteria(value) {
+    for (const input of criteriaInputs) input.checked = input.value === value;
   }
+
+  function matchingResults(record, criteria, words) {
+    const matches = text => {
+      const normalized = norm(text);
+      return words.every(word => normalized.includes(word));
+    };
+    const locationText = [record.name, record.address, record.departement].join(' ');
+    const children = childrenInYear(record).filter(({ child }) =>
+      criteria.has('nom') && matches([nameOf(child), child.alias].join(' ')));
+    const place = criteria.has('lieu') && matches(locationText);
+    const plaque = criteria.has('plaque') && record.categories.includes('plaque') &&
+      matches([locationText, record.faits, 'plaque commémorative'].join(' '));
+    return { children, place, plaque };
+  }
+
+  let matchesByPlace = new Map();
 
   function renderPanel() {
     panel.replaceChildren();
@@ -218,35 +231,49 @@
       selection.append(clear);
       selection.parentElement.scrollTop = 0;
     }
-    if (mode.value === 'enfants' || place) {
-      const entries = selected && shortlist.length ? childrenAt(shortlist[0]) :
-        shortlist.flatMap(record => (record.enfants || []).map(child => ({ record, child })));
-      const children = entries
-        .filter(({ record, child }) => childInYear(record, child) && matches(place || record, child))
-        .sort((a, b) => [a.child.nom, a.child.prenom].join(' ').localeCompare([b.child.nom, b.child.prenom].join(' '), 'fr'));
-      total.textContent = children.length + ' fiche(s) nominative(s)' +
-        (children.length > childLimit ? ' · ' + childLimit + ' affichées' : '');
-      children.slice(0, childLimit).forEach(({ record, child }) => panel.append(childCard(record, child)));
-      if (children.length > childLimit) {
-        const next = children[childLimit];
-        const more = el('button', 'Afficher ' + Math.min(pageSize, children.length - childLimit) + ' fiches de plus');
-        more.type = 'button';
-        more.onclick = () => {
-          childLimit += pageSize;
-          renderPanel();
-          document.getElementById(childId(next.record, next.child))?.querySelector('summary')?.focus();
-        };
-        panel.append(more);
-      }
-    } else {
-      const places = shortlist.filter(record => (mode.value === 'lieux' || record.categories.includes(mode.value)) && matches(record));
-      total.textContent = places.length + ' lieu(x)';
-      for (const record of places) {
+    const people = new Map();
+    for (const record of shortlist) {
+      const matches = matchesByPlace.get(record);
+      const entries = place && (matches.place || matches.plaque) && !search.value.trim() ? childrenInYear(record) : matches.children;
+      for (const entry of entries) people.set(entry.child, entry);
+    }
+    const children = [...people.values()].sort((a, b) =>
+      [a.child.nom, a.child.prenom].join(' ').localeCompare([b.child.nom, b.child.prenom].join(' '), 'fr'));
+    const places = shortlist.filter(record => matchesByPlace.get(record).place)
+      .sort((a, b) => a.name.localeCompare(b.name, 'fr'));
+    const plaques = shortlist.filter(record => matchesByPlace.get(record).plaque)
+      .sort((a, b) => a.name.localeCompare(b.name, 'fr'));
+
+    const counts = [];
+    if (criteriaInputs.some(input => input.checked && input.value === 'nom') || place) {
+      counts.push(children.length + (children.length === 1 ? ' fiche nominative' : ' fiches nominatives'));
+    }
+    if (criteriaInputs.some(input => input.checked && input.value === 'lieu')) counts.push(places.length + ' lieu(x)');
+    if (criteriaInputs.some(input => input.checked && input.value === 'plaque')) counts.push(plaques.length + ' plaque(s)');
+    total.textContent = counts.join(' · ');
+
+    if (children.length) panel.append(el('h4', 'Fiches nominatives'));
+    children.slice(0, childLimit).forEach(({ record, child }) => panel.append(childCard(record, child)));
+    if (children.length > childLimit) {
+      const next = children[childLimit];
+      const more = el('button', 'Afficher ' + Math.min(pageSize, children.length - childLimit) + ' fiches de plus');
+      more.type = 'button';
+      more.onclick = () => {
+        childLimit += pageSize;
+        renderPanel();
+        document.getElementById(childId(next.record, next.child))?.querySelector('summary')?.focus();
+      };
+      panel.append(more);
+    }
+    for (const [title, group] of [['Lieux', places], ['Plaques commémoratives', plaques]]) {
+      if (!group.length) continue;
+      panel.append(el('h4', title));
+      for (const record of group) {
         const card = el('details', '');
         card.append(el('summary', record.name));
         const link = el('a', 'Ouvrir la fiche du lieu');
         link.href = '#lieu-' + record.id;
-        card.append(el('p', record.faits || ''), link);
+        card.append(el('p', record.address || ''), el('p', record.faits || ''), link);
         appendJustes(card, record);
         appendLocation(card, record);
         appendSources(card, record.sources);
@@ -254,15 +281,24 @@
         panel.append(card);
       }
     }
-    if (!panel.childElementCount) panel.append(el('p', 'Aucun résultat dans cette sélection.'));
+    if (!panel.childElementCount) panel.append(el('p', counts.length
+      ? 'Aucun résultat dans cette sélection.'
+      : 'Cochez Nom, Lieu ou Plaque pour afficher les résultats.'));
   }
 
   function draw() {
     const active = new Set([...document.querySelectorAll('.mapfilters input:checked')].map(input => input.value));
-    visible = records.filter(record => (scope !== 'paris' || record.paris) &&
-      record.categories.some(category => active.has(category)) &&
-      (mode.value === 'enfants' || mode.value === 'lieux' || record.categories.includes(mode.value)) &&
-      (inYear(record.date) || childrenInYear(record).length > 0));
+    const criteria = new Set(criteriaInputs.filter(input => input.checked).map(input => input.value));
+    const words = norm(search.value).trim().split(/\s+/).filter(Boolean);
+    matchesByPlace = new Map();
+    for (const record of records) {
+      if ((scope === 'paris' && !record.paris) ||
+          !record.categories.some(category => active.has(category)) ||
+          (!inYear(record.date) && !childrenInYear(record).length)) continue;
+      const matches = matchingResults(record, criteria, words);
+      if (matches.children.length || matches.place || matches.plaque) matchesByPlace.set(record, matches);
+    }
+    visible = [...matchesByPlace.keys()];
     if (!visible.some(record => record.id === selected)) selected = null;
     layer?.clearLayers();
     markers.clear();
@@ -281,7 +317,6 @@
       marker.on('click', () => {
         selected = record.id;
         childLimit = pageSize;
-        search.value = '';
         const card = document.getElementById('lieu-' + record.id);
         if (card) results.prepend(card);
         renderPanel();
@@ -300,12 +335,12 @@
         scope = 'france';
         year.value = allYears;
         updateYearLabel();
-        mode.value = 'lieux';
+        setCriteria('lieu');
+        search.value = '';
         document.querySelectorAll('.mapfilters input').forEach(input => { input.checked = true; });
         draw();
       }
       selected = record.id;
-      search.value = '';
       const card = document.getElementById(id);
       if (card) results.prepend(card);
       renderPanel();
@@ -318,7 +353,7 @@
     scope = 'france';
     year.value = allYears;
     updateYearLabel();
-    mode.value = 'enfants';
+    setCriteria('nom');
     selected = null;
     childLimit = pageSize;
     search.value = nameOf(record.enfants.find(child => childId(record, child) === id));
@@ -333,9 +368,9 @@
     }
   }
 
-  function reset(nextScope, nextMode, center, zoom) {
+  function reset(nextScope, criterion, center, zoom) {
     scope = nextScope;
-    mode.value = nextMode;
+    setCriteria(criterion);
     selected = null;
     childLimit = pageSize;
     search.value = '';
@@ -349,15 +384,20 @@
     childLimit = pageSize;
     draw();
   });
-  search.addEventListener('input', () => { selected = null; childLimit = pageSize; renderPanel(); });
-  mode.addEventListener('change', () => { selected = null; childLimit = pageSize; draw(); });
+  function updateSearch() {
+    selected = null;
+    childLimit = pageSize;
+    draw();
+  }
+  search.addEventListener('input', updateSearch);
+  criteriaInputs.forEach(input => input.addEventListener('change', updateSearch));
   document.querySelectorAll('.mapfilters input').forEach(input => input.addEventListener('change', draw));
   document.getElementById('zoom-paris').onclick = () => reset('paris', 'plaque', paris, 12);
-  document.getElementById('zoom-france').onclick = () => reset('france', 'lieux', france, 6);
+  document.getElementById('zoom-france').onclick = () => reset('france', 'lieu', france, 6);
   document.getElementById('enfant-reset').onclick = () => {
     year.value = allYears;
     updateYearLabel();
-    reset('france', 'enfants', france, 6);
+    reset('france', 'nom', france, 6);
   };
   window.addEventListener('hashchange', openChildHash);
 
