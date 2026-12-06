@@ -261,7 +261,17 @@
       ],
       "naissance": "1933-01-13",
       "famille": "Les deux enfants de Chendra Entine et de Chapse Alexandre Gerenstein sont accueillis ensemble à Izieu. Leurs parents sont déportés à Auschwitz par le convoi 62. Leur père survit à la déportation.",
-      "parcours": "La famille quitte Paris pour Évian en 1942. Liliane et Maurice rejoignent la colonie d’Izieu en décembre 1943. Après la rafle, ils passent par Montluc puis Drancy."
+      "parcours": "La famille quitte Paris pour Évian en 1942. Liliane et Maurice rejoignent la colonie d’Izieu en décembre 1943. Après la rafle, ils passent par Montluc puis Drancy.",
+      "fiches_liees": [
+        {
+          "nom": "Maurice Gerenstein",
+          "relation": "Frère",
+          "source": {
+            "nom": "Maison d’Izieu et BnF",
+            "url": "https://www.memorializieu.eu/wp-content/uploads/2022-dp-maison-izieu-expobnf-v3-web.pdf#page=6"
+          }
+        }
+      ]
     },
     "Maurice Gerenstein": {
       "age_evenement": 13,
@@ -279,7 +289,17 @@
       "naissance": "1931-01-03",
       "famille": "Les deux enfants de Chendra Entine et de Chapse Alexandre Gerenstein sont accueillis ensemble à Izieu. Leurs parents sont déportés à Auschwitz par le convoi 62. Leur père survit à la déportation.",
       "parcours": "La famille quitte Paris pour Évian en 1942. Liliane et Maurice rejoignent la colonie d’Izieu en décembre 1943. Après la rafle, ils passent par Montluc puis Drancy.",
-      "scolarite": "Collège moderne de Belley."
+      "scolarite": "Collège moderne de Belley.",
+      "fiches_liees": [
+        {
+          "nom": "Liliane Gerenstein",
+          "relation": "Sœur",
+          "source": {
+            "nom": "Maison d’Izieu et BnF",
+            "url": "https://www.memorializieu.eu/wp-content/uploads/2022-dp-maison-izieu-expobnf-v3-web.pdf#page=6"
+          }
+        }
+      ]
     },
     "Chaïm (Henri) Goldberg": {
       "age_evenement": 13,
@@ -586,7 +606,17 @@
       ],
       "naissance": "1933-11-01",
       "famille": "Enfant de Sefa Silberberg et de Jankel Tetelbaum. Leur père est arrêté et déporté vers l’Est. Max et Herman sont accueillis ensemble à Izieu.",
-      "parcours": "Les deux frères sont placés à la colonie après l’installation de leur mère à Chambéry en septembre 1943. Après la rafle, ils passent par Montluc puis sont envoyés à Drancy."
+      "parcours": "Les deux frères sont placés à la colonie après l’installation de leur mère à Chambéry en septembre 1943. Après la rafle, ils passent par Montluc puis sont envoyés à Drancy.",
+      "fiches_liees": [
+        {
+          "nom": "Max Tetelbaum",
+          "relation": "Frère",
+          "source": {
+            "nom": "Maison d’Izieu et BnF",
+            "url": "https://www.memorializieu.eu/wp-content/uploads/2022-dp-maison-izieu-expobnf-v3-web.pdf#page=6"
+          }
+        }
+      ]
     },
     "Max Tetelbaum": {
       "age_evenement": 12,
@@ -603,7 +633,17 @@
       ],
       "naissance": "1931-08-14",
       "famille": "Enfant de Sefa Silberberg et de Jankel Tetelbaum. Leur père est arrêté et déporté vers l’Est. Max et Herman sont accueillis ensemble à Izieu.",
-      "parcours": "Les deux frères sont placés à la colonie après l’installation de leur mère à Chambéry en septembre 1943. Après la rafle, ils passent par Montluc puis sont envoyés à Drancy."
+      "parcours": "Les deux frères sont placés à la colonie après l’installation de leur mère à Chambéry en septembre 1943. Après la rafle, ils passent par Montluc puis sont envoyés à Drancy.",
+      "fiches_liees": [
+        {
+          "nom": "Herman Tetelbaum",
+          "relation": "Frère",
+          "source": {
+            "nom": "Maison d’Izieu et BnF",
+            "url": "https://www.memorializieu.eu/wp-content/uploads/2022-dp-maison-izieu-expobnf-v3-web.pdf#page=6"
+          }
+        }
+      ]
     },
     "Charles Weltner": {
       "age_evenement": 9,

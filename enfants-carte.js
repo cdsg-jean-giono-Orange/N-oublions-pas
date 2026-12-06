@@ -49,7 +49,7 @@
     mapContainer.textContent = 'Carte interactive indisponible. Les fiches et les liens de localisation restent accessibles.';
   }
 
-  function externalLink(label, url) {
+  function newTabLink(label, url) {
     const link = el('a', label);
     link.href = url;
     link.target = '_blank';
@@ -63,7 +63,7 @@
     sources.forEach((url, i) => {
       if (i) p.append(' · ');
       const host = new URL(url).hostname.replace(/^www\./, '');
-      p.append(externalLink(host, url));
+      p.append(newTabLink(host, url));
     });
     target.append(p);
   }
@@ -90,7 +90,7 @@
       const url = new URL('https://www.google.com/maps/search/');
       url.searchParams.set('api', '1');
       url.searchParams.set('query', query);
-      target.append(externalLink('Ouvrir dans Google Maps ↗', url));
+      target.append(newTabLink('Ouvrir dans Google Maps ↗', url));
     }
     if (!record.point && !record.address) target.append(el('p', 'Localisation à vérifier.'));
     else if (record.approximate) target.append(el('p', 'Repère à l’échelle de la commune.'));
@@ -102,13 +102,17 @@
     const p = el('p', 'Justes liés à ce lieu ou à ce dossier : ');
     record.justes.forEach((nom, i) => {
       if (i) p.append(' · ');
-      p.append(dossier ? externalLink(nom + ' ↗', dossier) : nom);
+      p.append(dossier ? newTabLink(nom + ' ↗', dossier) : nom);
     });
     target.append(p);
   }
 
   function childId(record, child) {
-    return 'enfant-' + record.id + '-' + norm(nameOf(child)).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    const slug = person => norm(nameOf(person)).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    const name = slug(child);
+    const homonyms = (record.enfants || []).filter(person => slug(person) === name);
+    const index = homonyms.indexOf(child);
+    return 'enfant-' + record.id + '-' + name + (index > 0 ? '-fiche-' + (index + 1) : '');
   }
 
   function childrenAt(record) {
@@ -165,6 +169,15 @@
     ]);
     section('École et classe', [child.scolarite]);
     section('Famille', [child.famille]);
+    for (const relative of child.fiches_liees || []) {
+      const place = records.find(item => item.id === (relative.lieu || record.id));
+      const person = place?.enfants?.find(item => nameOf(item) === relative.nom);
+      if (!person) continue;
+      const line = el('p', '');
+      line.append(newTabLink(relative.relation + ' · ' + relative.nom, 'enfants.html#' + childId(place, person)));
+      if (relative.source) line.append(' · ', newTabLink(relative.source.nom, relative.source.url));
+      card.append(line);
+    }
     section('Parcours', [child.parcours]);
     const convoy = String(child.convoi ?? '');
     const date = convoyDates.get(convoy);
@@ -176,9 +189,7 @@
         convoy ? 'Camp ou lieu individuel à documenter.' : ''
     ]);
     if (route) {
-      const link = el('a', 'Ouvrir la fiche du convoi');
-      link.href = 'trains.html#' + encodeURIComponent(route.id);
-      card.append(link);
+      card.append(newTabLink('Ouvrir la fiche du convoi', 'trains.html#' + encodeURIComponent(route.id)));
     }
     section('Devenir et retour', [
       child.devenir,
@@ -193,11 +204,11 @@
       const group = el('details', '');
       group.append(el('summary', 'Même lieu et même convoi · ' + companions.length + ' autres fiches'));
       for (const { record: origin, child: other } of companions) {
-        const button = el('button', nameOf(other));
-        button.type = 'button';
-        button.className = 'enfant-resultat';
-        button.onclick = () => openBiography(origin, other);
-        group.append(button);
+        const line = el('p', '');
+        line.append(newTabLink(nameOf(other), 'enfants.html#' + childId(origin, other)));
+        const source = other.sources?.[0];
+        if (source) line.append(' · ', newTabLink('Source nominative', source));
+        group.append(line);
       }
       card.append(group);
     }
@@ -206,7 +217,7 @@
       card.append(el('h3', 'Photographies d’archives'));
       for (const photo of child.photos) {
         const line = el('p', '');
-        line.append(externalLink(photo.legende, photo.url), ' · ' + photo.source);
+        line.append(newTabLink(photo.legende, photo.url), ' · ' + photo.source);
         card.append(line);
       }
     }
@@ -214,11 +225,8 @@
     for (const id of child.lieux_associes || []) {
       const other = records.find(item => item.id === id);
       if (!other) continue;
-      const link = el('a', other.name);
-      link.href = '#lieu-' + other.id;
-      link.onclick = () => dialog.close();
       const p = el('p', 'Autre lieu documenté : ');
-      p.append(link);
+      p.append(newTabLink(other.name, 'enfants.html#lieu-' + other.id));
       card.append(p);
     }
     appendJustes(card, record);
@@ -250,9 +258,7 @@
       const p = el('p', 'Fiches nominatives : ');
       children.forEach(({ record: origin, child }, i) => {
         if (i) p.append(' · ');
-        const link = el('a', nameOf(child));
-        link.href = '#' + childId(origin, child);
-        p.append(link);
+        p.append(newTabLink(nameOf(child), 'enfants.html#' + childId(origin, child)));
       });
       card.append(p);
     }
@@ -338,8 +344,7 @@
       for (const record of group) {
         const card = el('details', '');
         card.append(el('summary', record.name));
-        const link = el('a', 'Ouvrir la fiche du lieu');
-        link.href = '#lieu-' + record.id;
+        const link = newTabLink('Ouvrir la fiche du lieu', 'enfants.html#lieu-' + record.id);
         card.append(el('p', record.address || ''), el('p', record.faits || ''), link);
         appendJustes(card, record);
         appendLocation(card, record);
@@ -377,8 +382,7 @@
       const color = colors[record.categories.find(category => active.has(category))];
       const marker = L.circleMarker(record.point, { radius: 9, color, fillOpacity: .8, weight: 3 }).addTo(layer);
       const pop = el('div', '');
-      const link = el('a', 'Ouvrir la fiche du lieu');
-      link.href = '#lieu-' + record.id;
+      const link = newTabLink('Ouvrir la fiche du lieu', 'enfants.html#lieu-' + record.id);
       pop.append(el('strong', record.name), el('p', record.categories.map(category => labels[category]).join(' · ')), link);
       marker.bindPopup(pop);
       marker.on('click', () => {
@@ -603,7 +607,7 @@
     }
     status.textContent = countParisPlaques() + ' plaques parisiennes · corpus et Paris Data';
     draw();
-    openChildHash();
+    if (location.hash.startsWith('#lieu-') && !selected) openChildHash();
   } catch {
     status.textContent = countParisPlaques() + ' plaques parisiennes de référence · inventaire partiel';
   }
