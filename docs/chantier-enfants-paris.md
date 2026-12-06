@@ -70,3 +70,14 @@ Total après ce lot : 1 515 fiches nominatives, dont 1 401 reliées à des lieux
 - [AMEJD du 7ᵉ](https://amejd7e.wordpress.com/enfants/) : 11 fiches nouvelles à partir des noms de la plaque de La Motte-Picquet et de la stèle du square Boucicaut. Les divergences de prénom ou de date de naissance sont signalées ; les variantes ont été rapprochées seulement lorsque le convoi et les autres éléments d’identité concordaient.
 
 Total : **1 584 fiches nominatives** dont **1 470 reliées à des lieux parisiens**. Ce décompte inclut les enfants non scolarisés associés à une stèle et les parcours de sauvetage. Il ne se déduit donc pas du total des 6 890 enfants nommés sur des plaques scolaires dans le bilan municipal.
+
+
+## Relais pour Claude et suite du chantier — 6 décembre 2026
+
+**Ordre demandé par Thierry.** Poursuivre Paris avant d’intégrer un lot Avignon. Le dernier total documenté ci-dessus est de 1 584 fiches, dont 1 470 reliées à des lieux parisiens. Le total municipal de 6 890 noms sert de repère de couverture.
+
+**Premier lot proposé à Claude : Paris 16ᵉ.** Indiquer la prise du lot dans ce journal. Partir du [relevé nominatif de l’AMEJD du 16ᵉ](https://amejd16e.wordpress.com/enfants/) et de ses pages d’établissements et de parcours. Le relevé agrège plusieurs types de liens avec l’arrondissement : vérifier l’établissement ou la stèle cas par cas. Comparer les noms, dates de naissance, convois et variantes de graphie aux fiches existantes. Pour chaque entrée, relever le lien direct vers la source, le type de lien au lieu (scolarité, commémoration, arrestation ou refuge) et les divergences éventuelles. Déposer le relevé pour contrôle avant toute modification du corpus commun.
+
+**Paris 20ᵉ.** Reprendre les listes par école et par stèle, notamment les travaux du Comité Tlemcen cités dans les [délibérations de la Ville de Paris](https://a06-v7.apps.paris.fr/a06/jsp/site/Portal.jsp?page=ods-solr.display_document&id_document=106166), et vérifier les recoupements avec les fiches du collège Jean-Baptiste-Clément déjà intégrées.
+
+**Avignon, premier chantier après Paris.** La [liste nominative de l’AMEJD du Vaucluse](https://www.levendel.com/AMEJDV.htm) est retrouvée. Elle couvre Avignon et d’autres communes. Commencer par les entrées explicitement reliées à Avignon, puis vérifier établissement, plaque, arrestation, refuge et convoi séparément dans les archives. Exemples repérés : Louis Baumel (convoi 70, indiqué rescapé), Albert Blonstein et Gilbert Cherasky (convoi 71), les enfants Benhaim (convoi 57). La liste présente des discordances entre âges et dates de naissance, notamment pour Jacques et Michèle Benhaim. Conserver ces divergences en notes de travail et vérifier les pièces nominatives avant intégration. Statut de ce lot : sources et premières pistes repérées.
