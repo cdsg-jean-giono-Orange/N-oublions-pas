@@ -201,3 +201,7 @@ Huit fiches déjà présentes dans le socle national ont reçu un lien scolaire 
 ## Relais pour le poste A — 6 décembre 2026, soir
 
 État du chantier, répartition et tâches proposées au poste A (enfants sauvés, PACA, cas à vérifier) : voir `docs/relais-poste-a-2026-12-06.md`. Section « Ils ont été sauvés » ajoutée sur `enfants.html` (65 enfants cachés ou protégés, 5 revenus de déportation à ce jour).
+
+## Paris 20ᵉ — Victor Finkelstein, 6 décembre 2026
+
+Une fiche existante enrichie, zéro création. Victor Finkelstein, convoi 77, conserve sa fiche du socle au repère du 19ᵉ (centre UGIF) et reçoit trois liens vers ses écoles du 20ᵉ : 9 rue de Tlemcen, rue Eugène-Reisz et 40 rue des Pyrénées. La [biographie Convoi 77](https://convoi77.org/deporte_bio/victor-finkelstein/) reproduit le registre d’Eugène-Reisz et cite le relevé Tlemcen. Identifiant de la fiche et trois identifiants de lieux vérifiés. Bilan du lot : 50 fiches enrichies, 18 repères scolaires. Le registre présenté dans la [notice Lucienne Winterman](https://convoi77.org/deporte_bio/lucienne-winterman/) donne Doba Wintermann, née en 1927, alors que le socle donne Lucienne, née en 1928 : rattachement en attente de vérification. [Commit des données](https://github.com/cdsg-jean-giono-Orange/N-oublions-pas/commit/c836f8b0362c4b4df68323a4b6532a6e090e4979). Affichage public à vérifier.
