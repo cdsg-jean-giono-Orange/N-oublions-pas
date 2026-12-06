@@ -125,6 +125,78 @@
         "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6"
       ],
       "enfants": []
+    },
+    {
+      "id": "paris-20-ecole-vitruve",
+      "name": "École du 3 rue Vitruve · Paris 20ᵉ",
+      "address": "3 rue Vitruve, 75020 Paris",
+      "lieu": "Paris 20ᵉ",
+      "departement": "75",
+      "paris": true,
+      "categories": [
+        "ecole",
+        "plaque"
+      ],
+      "faits": "École indiquée dans le relevé du Comité Tlemcen. Adresse d’établissement recoupée avec l’inventaire municipal des plaques.",
+      "sources": [
+        "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+        "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6"
+      ],
+      "enfants": []
+    },
+    {
+      "id": "paris-20-ecole-panoyaux",
+      "name": "École du 9 rue des Panoyaux · Paris 20ᵉ",
+      "address": "9 rue des Panoyaux, 75020 Paris",
+      "lieu": "Paris 20ᵉ",
+      "departement": "75",
+      "paris": true,
+      "categories": [
+        "ecole",
+        "plaque"
+      ],
+      "faits": "École indiquée dans le relevé du Comité Tlemcen. Adresse d’établissement recoupée avec l’inventaire municipal des plaques.",
+      "sources": [
+        "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+        "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6"
+      ],
+      "enfants": []
+    },
+    {
+      "id": "paris-20-ecole-354-pyrenees",
+      "name": "École du 354 rue des Pyrénées · Paris 20ᵉ",
+      "address": "354 rue des Pyrénées, 75020 Paris",
+      "lieu": "Paris 20ᵉ",
+      "departement": "75",
+      "paris": true,
+      "categories": [
+        "ecole",
+        "plaque"
+      ],
+      "faits": "École indiquée dans le relevé du Comité Tlemcen. Adresse d’établissement recoupée avec l’inventaire municipal des plaques.",
+      "sources": [
+        "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+        "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6"
+      ],
+      "enfants": []
+    },
+    {
+      "id": "paris-20-ecole-104-belleville",
+      "name": "École du 104 rue de Belleville · Paris 20ᵉ",
+      "address": "104 rue de Belleville, 75020 Paris",
+      "lieu": "Paris 20ᵉ",
+      "departement": "75",
+      "paris": true,
+      "categories": [
+        "ecole",
+        "plaque"
+      ],
+      "faits": "École indiquée dans le relevé du Comité Tlemcen. Adresse d’établissement recoupée avec l’inventaire municipal des plaques.",
+      "sources": [
+        "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+        "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6"
+      ],
+      "enfants": []
     }
   ],
   "biographies": {
@@ -270,6 +342,95 @@
           "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
           "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
           "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C22.shtml"
+        ]
+      },
+      "Fernand Broume": {
+        "lieux_associes": [
+          "paris-20-ecole-vitruve"
+        ],
+        "scolarite": "École du 3 rue Vitruve · Paris 20ᵉ",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C23.shtml"
+        ]
+      },
+      "Robert Chainson": {
+        "lieux_associes": [
+          "paris-20-ecole-vitruve"
+        ],
+        "scolarite": "École du 3 rue Vitruve · Paris 20ᵉ",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C24.shtml"
+        ]
+      },
+      "David Dickstein": {
+        "lieux_associes": [
+          "paris-20-ecole-vitruve"
+        ],
+        "scolarite": "École du 3 rue Vitruve · Paris 20ᵉ",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C34.shtml"
+        ],
+        "recoupement": "Le relevé scolaire et la liste du convoi no 34 concordent sur le prénom, l’âge au départ, le convoi et le dernier domicile. Le nom est orthographié Diksztejn dans le relevé scolaire et Dickstein dans le Mémorial."
+      },
+      "Salomon Buks": {
+        "lieux_associes": [
+          "paris-20-ecole-ramponneau"
+        ],
+        "scolarite": "École de la rue Ramponeau · Paris 20ᵉ",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C16.shtml"
+        ]
+      },
+      "Simon Cala": {
+        "lieux_associes": [
+          "paris-20-ecole-ramponneau"
+        ],
+        "scolarite": "École de la rue Ramponeau · Paris 20ᵉ",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C07.shtml"
+        ]
+      },
+      "Lazare Burstein": {
+        "lieux_associes": [
+          "paris-20-ecole-panoyaux"
+        ],
+        "scolarite": "École du 9 rue des Panoyaux · Paris 20ᵉ",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C57.shtml"
+        ]
+      },
+      "Jacqueline Brujer": {
+        "lieux_associes": [
+          "paris-20-ecole-354-pyrenees"
+        ],
+        "scolarite": "École du 354 rue des Pyrénées · Paris 20ᵉ",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C16.shtml"
+        ]
+      },
+      "Salomon Brumer": {
+        "lieux_associes": [
+          "paris-20-ecole-104-belleville"
+        ],
+        "scolarite": "École du 104 rue de Belleville · Paris 20ᵉ",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C53.shtml"
         ]
       }
     },
