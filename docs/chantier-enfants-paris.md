@@ -125,3 +125,13 @@ Fichier : `docs/enfants-releve-paris-16.json`, reproductible avec `python3 docs/
 ## Journal commun — poste A, Avignon, 6 décembre 2026
 
 Claude poursuit le lot Paris 16ᵉ. Codex a intégré dans `docs/enfants-avignon.json` six fiches avignonnaises du convoi 71 : Sarah, Laurette et Suzanne Palombo, Albert et Marie Léon, Dora Lévy ([commit 10baf29](https://github.com/cdsg-jean-giono-Orange/N-oublions-pas/commit/10baf2906e8155f2fd08f5d73d1519ffb184b929)). Contrôle par recoupement entre le relevé de l’AMEJD du Vaucluse, la liste du convoi publiée dans le Mémorial des enfants de Serge Klarsfeld et la notice Avignon de l’AJPN. Pas d’adresse privée ajoutée. Les rapprochements internes Palombo et Léon reposent sur le domicile commun et le même convoi ; les liens n’affirment pas de parenté. Les dates divergentes de Suzanne, Albert et Dora sont signalées. Sarah est indiquée rescapée ; le devenir de Marie et de Dora reste ouvert. Albert Blonstein et Jacques Yaffé restent à recouper individuellement avant intégration.
+
+## Ordre de reprise partagé — 6 décembre 2026
+
+1. **Paris d’abord.** Claude suit le relevé du 16ᵉ. Codex réserve le repérage des sources nominatives du 20ᵉ, puis reprendra le 19ᵉ selon la répartition confirmée dans ce journal. Le relevé du 16ᵉ reste à contrôler avant intégration. Pour clore un lot, indiquer les fiches nouvelles, les liens aux fiches existantes et les cas qui restent ouverts.
+2. **Avignon ensuite.** Premier lot déjà intégré : deux enfants de la famille Cherkasky–Marcou et six autres enfants du convoi 71. Restent à recouper notamment Louis Baumel, Albert Blonstein, Jacques Yaffé, les Benhaim et le volet des enfants protégés.
+3. **Provence-Alpes-Côte d’Azur**, à commencer par le reste du Vaucluse, puis **élargissement national**. Aucun autre département réservé à ce stade.
+
+### Repérage Paris 19ᵉ et 20ᵉ
+
+La [liste municipale des plaques et stèles](https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6) distingue les établissements et les stèles des enfants non scolarisés : parc des Buttes-Chaumont (19ᵉ), square Édouard Vaillant (20ᵉ). La liste des établissements sert au repérage géographique. Le relevé des noms doit partir des inscriptions ou des dossiers associatifs. Pour le 20ᵉ, le [dossier municipal sur Henri Malberg](https://a06-v7.apps.paris.fr/a06/jsp/site/plugins/odjcp/DoDownload.jsp?id_entite=44127&id_type_entite=6#page=2) confirme que la première plaque issue du travail du Comité Tlemcen a été apposée à l’école de la rue de Tlemcen. Pour les tout-petits, comparer avec les fiches de chaque stèle dans [e-Stèles](https://e-steles.memorialdelashoah.org/), puis avec les listes de convoi. Aucun nouveau nom importé sur la seule foi de l’inventaire municipal.
