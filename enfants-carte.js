@@ -301,13 +301,21 @@
       return words.every(word => normalized.includes(word));
     };
     const locationText = [record.name, record.address, record.departement].join(' ');
+    const normalizeName = text => norm(text).replace(/\bsamy\b/g, 'sami');
+    const nameWords = words.map(normalizeName);
+    const matchesName = text => {
+      const normalized = normalizeName(text);
+      return nameWords.every(word => normalized.includes(word));
+    };
     const children = childrenInYear(record).filter(({ child }) => {
-      const byName = criteria.has('nom') && matches([nameOf(child), child.alias].join(' '));
-      const byFirstName = criteria.has('prenom') && (firstName.value
-        ? firstNamesOf(child).some(name => norm(name) === firstName.value)
-        : matches(child.prenom || ''));
-      if (criteria.has('prenom') && firstName.value) return byFirstName && (!words.length || byName || matches(child.prenom || ''));
-      return byName || byFirstName;
+      const givenNames = firstNamesOf(child);
+      const byName = criteria.has('nom') && matchesName([...givenNames, nameOf(child), child.alias].join(' '));
+      const matchesFirstName = matchesName(givenNames.join(' '));
+      if (criteria.has('prenom') && firstName.value) {
+        const selectedName = normalizeName(firstName.value);
+        return givenNames.some(name => normalizeName(name) === selectedName) && (byName || matchesFirstName);
+      }
+      return byName || (criteria.has('prenom') && matchesFirstName);
     });
     const place = criteria.has('lieu') && matches(locationText);
     const plaque = criteria.has('plaque') && record.categories.includes('plaque') &&
