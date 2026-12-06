@@ -881,6 +881,20 @@
           "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C16.shtml"
         ]
       }
+    },
+    "memorial-paris-19e": {
+      "Victor Finkelstein": {
+        "lieux_associes": [
+          "paris-20-ecole-tlemcen",
+          "paris-20-ecole-eugene-reisz",
+          "paris-20-ecole-40-pyrenees"
+        ],
+        "scolarite": "École du 9 rue de Tlemcen, école de la rue Eugène-Reisz et école du 40 rue des Pyrénées. Le registre de l’école Eugène-Reisz reproduit par Convoi 77 contient son inscription.",
+        "sources": [
+          "https://convoi77.org/deporte_bio/victor-finkelstein/",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C77.shtml"
+        ]
+      }
     }
   }
 }
