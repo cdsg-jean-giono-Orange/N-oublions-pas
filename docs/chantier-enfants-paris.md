@@ -48,3 +48,11 @@ Le [relevé de l’AMEJD du 11ᵉ](https://amejd11e.wordpress.com/enfants/) asso
 Sur 455 correspondances ainsi retenues et rattachées à un lieu, 450 sont de nouvelles fiches et cinq étaient déjà connues dans le 18ᵉ. Ces cinq fiches renvoient désormais aussi au lieu scolaire ou commémoratif du 11ᵉ. Parmi les nouvelles entrées, 74 sont liées à la stèle du jardin de la Folie-Titon, au 28 rue de Chanzy. Les adresses scolaires désignent des lieux d’étude ou de commémoration selon le relevé, pas des adresses d’arrestation.
 
 Le site compte 942 fiches nominatives au total, dont 828 liées à des lieux parisiens. Ce périmètre est plus large que les seuls élèves inscrits sur les plaques scolaires ; il inclut les stèles des tout-petits et des parcours de sauvetage.
+
+## Seconde passe du 11ᵉ, premiers recoupements des 8ᵉ et 12ᵉ — 6 décembre 2026
+
+- **11ᵉ arrondissement** · 190 fiches supplémentaires par concordance du nom, du numéro de convoi et de la dernière adresse. Quand l’âge publié et l’âge calculé d’après la date du départ diffèrent, les deux indications sont signalées. Les adresses de domicile n’ont pas été republiées.
+- **8ᵉ arrondissement** · 11 concordances entre le relevé de l’[AMEJD du 8ᵉ](https://amejd8e.wordpress.com/les-enfants-deportes/) et les listes de convois. Les fiches distinguent l’établissement commémoratif d’une scolarisation avérée. Pour Monique Cohen, le numéro 63 est donné par la liste du convoi à la date indiquée ; la divergence du texte de la stèle est documentée.
+- **12ᵉ arrondissement** · 157 rapprochements au sein des listes par école, de l’orphelinat et de la stèle publiés par l’[AMEJD du 12ᵉ](https://amejd12.wordpress.com/wp-content/uploads/2019/11/amejd_expo_10-panneaux-v05-1.pdf). Critères : nom complet et âge identiques pour une seule entrée des listes de convois consultées, dernière adresse située dans le 12ᵉ. 154 fiches nouvelles, trois lieux reliés à des fiches existantes. L’adresse de domicile n’a été utilisée que comme critère de contrôle.
+
+L’onglet affiche **1 297 fiches nominatives**, dont **1 183 reliées à des lieux parisiens**. Le décompte parisien inclut des sites commémoratifs, des écoles et des parcours de sauvetage et se distingue du relevé municipal des seuls noms inscrits sur les plaques scolaires.
