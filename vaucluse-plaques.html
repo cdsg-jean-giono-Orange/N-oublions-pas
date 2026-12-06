@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vaucluse · Rafles, écoles et plaques — N’oublions pas !</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+body { margin: 0; background: #f6f3ec; color: #202a2e; font: 16px/1.55 system-ui; }
+main { max-width: 1150px; margin: auto; padding: 1.5rem; }
+h1, h2 { font-family: Georgia, serif; } a { color: #804336; }
+.layout { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 1rem; }
+#carte { min-height: 380px; height: 65vh; border: 1px solid #c9b99c; }
+#communes { max-height: 65vh; overflow: auto; }
+article { background: white; border: 1px solid #ded8ce; padding: .8rem 1rem; margin-bottom: .6rem; }
+article:focus { outline: 2px solid #804336; outline-offset: -2px; }
+article h2 { margin: 0; } article p { margin: .4rem 0; } ul { margin: .4rem 0; padding-left: 1.2rem; }
+@media (max-width: 760px) { .layout { grid-template-columns: 1fr; } #carte { height: 50vh; } #communes { max-height: none; } }
+</style>
+</head>
+<body><main>
+<nav><a href="enfants.html">Retour aux fiches des enfants</a></nav>
+<h1>Vaucluse · Rafles, écoles et plaques</h1>
+<p>Les repères indiquent les communes. Chaque fiche précise ce que les sources établissent. Le statut « Projet de plaque » sera utilisé lorsqu’une école fréquentée est identifiée et que la commune a vérifié l’inventaire des plaques.</p>
+<div class="layout"><div id="carte" aria-label="Carte des communes étudiées"></div><section id="communes" aria-label="Communes et sources">
+<article id="orange" data-point="44.138,4.809" tabindex="-1">
+<h2>Orange</h2><strong>Arrestations signalées</strong><p>La synthèse régionale cite Orange. Le rapport signé à Orange le 28 août 1942 décrit l’opération départementale du 26 août. La liste annexée à la note préfectorale n° 1074 est à retrouver pour identifier les personnes et vérifier les écoles.</p>
+<ul><li><a href="https://museedelaresistanceenligne.org/musee/doc/pdf/299b.pdf#page=17" target="_blank" rel="noopener">Synthèse régionale</a></li><li><a href="https://www.pedagogie.ac-nice.fr/cnrd/wp-content/uploads/sites/34/2023/01/lycee_lucie_aubrac_-_justes_de_bollene.pdf#page=14" target="_blank" rel="noopener">Rapport de gendarmerie</a></li></ul>
+</article>
+<article id="gargas" data-point="43.902,5.358" tabindex="-1">
+<h2>Gargas</h2><strong>Recherche en cours</strong><p>Les sources consultées ne permettent pas encore de rattacher une arrestation antisémite ni une école à la commune. Listes préfectorales et registres scolaires à consulter.</p>
+<ul><li><a href="https://archives.vaucluse.fr/" target="_blank" rel="noopener">Archives départementales de Vaucluse</a></li></ul>
+</article>
+<article id="sorgues" data-point="44.009,4.873" tabindex="-1">
+<h2>Sorgues</h2><strong>Arrestation documentée</strong><p>Ida Weil, née Marxsohn, est arrêtée le 24 août 1942 selon l’AJPN, transférée aux Milles puis à Drancy et déportée par le convoi 27. Elle est adulte. L’enquête scolaire reste ouverte.</p>
+<ul><li><a href="https://www.ajpn.org/commune-Sorgues-84129.html" target="_blank" rel="noopener">AJPN — Sorgues</a></li></ul>
+</article>
+<article id="apt" data-point="43.877,5.396" tabindex="-1">
+<h2>Apt</h2><strong>Plaque existante</strong><p>Une plaque aux familles juives déportées a été inaugurée le 1er décembre 2019. Trois enfants d’Apt figurent sur le relevé de l’AMEJD et dans le convoi 74. Leurs écoles et l’emplacement exact de la plaque restent à préciser.</p>
+<ul><li><a href="enfants.html#enfant-memorial-apt-simon-gostynski" target="_blank" rel="noopener">Simon Gostynski</a></li><li><a href="enfants.html#enfant-memorial-apt-francine-praszker" target="_blank" rel="noopener">Francine Praszker</a></li><li><a href="enfants.html#enfant-memorial-apt-lazare-praszker" target="_blank" rel="noopener">Lazare Praszker</a></li><li><a href="https://www.levendel.com/AMEJDV.htm" target="_blank" rel="noopener">Relevé de l’AMEJD</a></li><li><a href="https://umfrance.fr/ceremonie-dapposition-dune-plaque-commemorative-a-la-memoire-des-familles-juives-deportees-dapt-victimes-de-la-shoah/7/" target="_blank" rel="noopener">Cérémonie de 2019</a></li></ul>
+</article>
+<article id="cadenet" data-point="43.735,5.375" tabindex="-1">
+<h2>Cadenet</h2><strong>Arrestations signalées</strong><p>La synthèse régionale cite Cadenet. Les identités, les dates, les lieux précis et la scolarité éventuelle des enfants restent à établir.</p>
+<ul><li><a href="https://museedelaresistanceenligne.org/musee/doc/pdf/299b.pdf#page=17" target="_blank" rel="noopener">Synthèse régionale</a></li><li><a href="https://www.ajpn.org/commune-Cadenet-84026.html" target="_blank" rel="noopener">AJPN — Cadenet</a></li></ul>
+</article>
+</section></div></main>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+if (window.L) {
+  const map = L.map('carte');
+  L.tileLayer('https://{s}.tile.openstreetmap.fr/osmfr/{z}/{x}/{y}.png', {
+    attribution: '© OpenStreetMap contributors · OpenStreetMap France'
+  }).addTo(map);
+  const colors = {
+    'Arrestation documentée': '#a23129',
+    'Arrestations signalées': '#98490f',
+    'Plaque existante': '#235c8a',
+    'Recherche en cours': '#57616a'
+  };
+  const points = [];
+  for (const card of document.querySelectorAll('[data-point]')) {
+    const point = card.dataset.point.split(',').map(Number);
+    const status = card.querySelector('strong').textContent;
+    const name = card.querySelector('h2').textContent;
+    points.push(point);
+    L.circleMarker(point, { color: colors[status], radius: 9, fillOpacity: .8 })
+      .addTo(map).bindTooltip(name + ' · ' + status)
+      .on('click', () => { card.focus({ preventScroll: true }); card.scrollIntoView({ block: 'nearest' }); });
+  }
+  map.fitBounds(points, { padding: [30, 30], maxZoom: 11 });
+}
+</script>
+</body></html>
