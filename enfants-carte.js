@@ -298,6 +298,51 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
   }
 
   // Photos des Justes d’un dossier (Comité français pour Yad Vashem), affichées avec leur légende et leur source.
+  function justesOf(record, child) {
+    if (child.justes_lies?.length) return child.justes_lies;
+    const dossierUrl = (record.sources || []).find(url => /yadvashem-france\.org\/dossier\/nom\//.test(url || ''));
+    const dossier = record.dossier || (dossierUrl ? decodeURIComponent(dossierUrl.split('/dossier/nom/')[1].replace(/\/.*$/, '')) : '');
+    if (!dossier || !(record.justes || []).length) return [];
+    return record.justes.flatMap(nom => String(nom).split(/\s*;\s*/)).filter(Boolean).map(nom => ({ nom, dossier }));
+  }
+
+  function appendSauveurs(card, record, child) {
+    const justes = justesOf(record, child);
+    if (!justes.length) return;
+    const box = el('section', '');
+    box.style.cssText = 'margin:14px 0;padding:12px 14px;border:2px solid #16803d;border-radius:8px;background:#f3faf4';
+    const titre = el('h3', justes.length > 1 ? 'Sauvé grâce à des Justes parmi les Nations' : 'Sauvé grâce à un Juste parmi les Nations');
+    titre.style.cssText = 'margin:0 0 6px;color:#14532d';
+    box.append(titre);
+    if (record.faits) box.append(el('p', record.faits));
+    const lieu = record.commune || record.lieu;
+    if (lieu) box.append(el('p', 'Lieu du sauvetage : ' + lieu));
+    const dossiers = [...new Set(justes.map(juste => juste.dossier))];
+    for (const juste of justes) {
+      const ligne = el('p', '');
+      ligne.style.margin = '8px 0 2px';
+      const nom = el('strong', juste.nom);
+      ligne.append(nom);
+      box.append(ligne);
+    }
+    if (record.photos_justes?.length) {
+      const photos = el('div', '');
+      appendJustesPhotos(photos, record);
+      box.append(photos);
+    }
+    for (const dossier of dossiers) {
+      const actions = el('p', '');
+      actions.style.cssText = 'display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0';
+      const fiche = newTabLink('Voir la fiche des Justes sur notre site', './?vue=justes&dossier=' + encodeURIComponent(dossier) + '#justes');
+      fiche.style.cssText = 'display:inline-block;padding:7px 12px;border-radius:6px;background:#16803d;color:#fff;text-decoration:none;font-weight:600';
+      const yv = newTabLink('Dossier ' + dossier + ' · Comité français pour Yad Vashem ↗', 'https://yadvashem-france.org/dossier/nom/' + encodeURIComponent(dossier) + '/');
+      yv.style.alignSelf = 'center';
+      actions.append(fiche, yv);
+      box.append(actions);
+    }
+    card.append(box);
+  }
+
   function appendJustesPhotos(target, record, small) {
     for (const photo of record.photos_justes || []) {
       const figure = el('figure', '');
@@ -426,6 +471,7 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
       child.age != null ? 'Âge indiqué sur la plaque — ' + ageLabel(Number(child.age)) : '',
       child.alias ? 'Autre nom ou graphie — ' + child.alias : ''
     ]);
+    appendSauveurs(card, record, child);
     section('École et classe', [child.scolarite]);
     section('Famille', [child.famille]);
     for (const relative of child.fiches_liees || []) {
@@ -436,17 +482,6 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
       line.append(newTabLink(relative.relation + ' · ' + relative.nom, 'enfants.html#' + childId(place, person)));
       if (relative.source) line.append(' · ', newTabLink(relative.source.nom, relative.source.url));
       card.append(line);
-    }
-    if (child.justes_lies?.length) {
-      card.append(el('h3', 'Justes liés à cet enfant'));
-      for (const juste of child.justes_lies) {
-        const line = el('p', '');
-        line.append(newTabLink(juste.nom, './?vue=justes&dossier=' + encodeURIComponent(juste.dossier) + '#justes'));
-        line.append(' · ', newTabLink('Source : Comité français pour Yad Vashem',
-          'https://yadvashem-france.org/dossier/nom/' + encodeURIComponent(juste.dossier) + '/'));
-        card.append(line);
-      }
-      appendJustesPhotos(card, record);
     }
     section('Parcours', [child.parcours]);
     const convoy = String(child.convoi ?? '');
