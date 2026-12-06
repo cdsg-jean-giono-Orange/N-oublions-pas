@@ -142,8 +142,36 @@
     year.setAttribute('aria-valuetext', label);
   }
 
+  const frenchMonths = ['janvier', 'fevrier', 'mars', 'avril', 'mai', 'juin',
+    'juillet', 'aout', 'septembre', 'octobre', 'novembre', 'decembre'];
+
+  function birthDateISO(value) {
+    if (/^\d{4}-\d{2}-\d{2}$/.test(value || '')) return value;
+    const match = norm(value).trim().match(/^(\d{1,2})(?:er)? ([a-z]+) (\d{4})$/);
+    if (!match) return null;
+    const month = frenchMonths.indexOf(match[2]) + 1;
+    return month ? [match[3], String(month).padStart(2, '0'), match[1].padStart(2, '0')].join('-') : null;
+  }
+
+  function convoyAge(child) {
+    const birth = birthDateISO(child.naissance);
+    const departure = convoyDates.get(String(child.convoi));
+    if (!birth || !departure || birth > departure) return null;
+    return Number(departure.slice(0, 4)) - Number(birth.slice(0, 4)) -
+      Number(departure.slice(5) < birth.slice(5));
+  }
+
+  function ageLabel(age) {
+    return age === 0 ? 'moins d’un an' : age === 1 ? '1 an' : age + ' ans';
+  }
+
+  function nameWithAge(child) {
+    const age = child.age_evenement ?? convoyAge(child) ?? child.age;
+    return nameOf(child) + ' · ' + (age == null ? 'âge non documenté' : ageLabel(Number(age)));
+  }
+
   function childCard(record, child) {
-    const button = el('button', nameOf(child) + (child.age_evenement ? ' · ' + child.age_evenement + ' ans' : ''));
+    const button = el('button', nameWithAge(child));
     button.type = 'button';
     button.className = 'enfant-resultat';
     button.id = childId(record, child);
@@ -176,10 +204,12 @@
     }
 
     const birth = /^\d{4}-\d{2}-\d{2}$/.test(child.naissance || '') ? formatDate(child.naissance) : child.naissance;
+    const departureAge = convoyAge(child);
     section('Identité', [
       birth || child.lieu_naissance ? 'Naissance — ' + [birth, child.lieu_naissance].filter(Boolean).join(' · ') : '',
-      child.age_evenement ? 'Âge ' + child.age_repere + ' — ' + child.age_evenement + ' ans' : '',
-      child.age ? 'Âge indiqué sur la plaque — ' + child.age + ' ans' : '',
+      child.age_evenement != null ? 'Âge ' + child.age_repere + ' — ' + ageLabel(child.age_evenement) : '',
+      child.age_evenement == null && departureAge !== null ? 'Âge au départ du convoi — ' + ageLabel(departureAge) : '',
+      child.age != null ? 'Âge indiqué sur la plaque — ' + ageLabel(Number(child.age)) : '',
       child.alias ? 'Autre nom ou graphie — ' + child.alias : ''
     ]);
     section('École et classe', [child.scolarite]);
@@ -230,7 +260,7 @@
       group.append(el('summary', 'Même lieu et même convoi · ' + companions.length + ' autres fiches'));
       for (const { record: origin, child: other } of companions) {
         const line = el('p', '');
-        line.append(newTabLink(nameOf(other), 'enfants.html#' + childId(origin, other)));
+        line.append(newTabLink(nameWithAge(other), 'enfants.html#' + childId(origin, other)));
         const source = other.sources?.[0];
         if (source) line.append(' · ', newTabLink('Source nominative', source));
         group.append(line);
@@ -283,7 +313,7 @@
       const p = el('p', 'Fiches nominatives : ');
       children.forEach(({ record: origin, child }, i) => {
         if (i) p.append(' · ');
-        p.append(newTabLink(nameOf(child), 'enfants.html#' + childId(origin, child)));
+        p.append(newTabLink(nameWithAge(child), 'enfants.html#' + childId(origin, child)));
       });
       card.append(p);
     }
