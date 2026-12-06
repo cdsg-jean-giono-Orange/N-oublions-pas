@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 11,
   "statut": "Corpus en cours d’enrichissement, avec sources et statuts par fiche.",
   "droits": "Liens et résumés factuels uniquement. Aucune photographie reproduite. Vérifier les autorisations avant import massif.",
   "records": [
@@ -3139,7 +3139,11 @@
           "recoupement": "Nom, date de naissance et numéro de convoi concordent entre le relevé de l’AMEJD et la liste du convoi.",
           "sources": [
             "https://amejd18e.wordpress.com/wp-content/uploads/2025/12/liste-totale-des-enfants-deportes-1-1.pdf#page=4",
-            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C62.shtml"
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C62.shtml",
+            "https://amejd9e.wordpress.com/enfants/"
+          ],
+          "lieux_associes": [
+            "paris-amejd8-jules-ferry"
           ]
         },
         {
@@ -5232,7 +5236,11 @@
           "recoupement": "Nom, date de naissance et numéro de convoi concordent entre le relevé de l’AMEJD et la liste du convoi.",
           "sources": [
             "https://amejd18e.wordpress.com/wp-content/uploads/2025/12/liste-totale-des-enfants-deportes-1-1.pdf#page=8",
-            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C77.shtml"
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C77.shtml",
+            "https://amejd9e.wordpress.com/enfants/"
+          ],
+          "lieux_associes": [
+            "paris-amejd8-jules-ferry"
           ]
         }
       ]
@@ -8684,7 +8692,11 @@
           "recoupement": "Nom complet, numéro de convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
           "sources": [
             "https://amejd11e.wordpress.com/enfants/",
-            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C63.shtml"
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C63.shtml",
+            "https://amejd9e.wordpress.com/enfants/"
+          ],
+          "lieux_associes": [
+            "paris-09-12avenuetrudaine"
           ]
         },
         {
@@ -9666,7 +9678,11 @@
           "recoupement": "Nom complet, numéro de convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
           "sources": [
             "https://amejd11e.wordpress.com/enfants/",
-            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C77.shtml"
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C77.shtml",
+            "https://amejd9e.wordpress.com/enfants/"
+          ],
+          "lieux_associes": [
+            "paris-09-32ruebuffault"
           ]
         },
         {
@@ -9750,7 +9766,11 @@
           "recoupement": "Nom complet, numéro de convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
           "sources": [
             "https://amejd11e.wordpress.com/enfants/",
-            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C20.shtml"
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C20.shtml",
+            "https://amejd9e.wordpress.com/enfants/"
+          ],
+          "lieux_associes": [
+            "paris-121ruedufaubourgpoissonniere75009paris"
           ]
         },
         {
@@ -15314,6 +15334,42 @@
             "https://amejd8e.wordpress.com/ecoles/",
             "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C59.shtml"
           ]
+        },
+        {
+          "nom": "Adler",
+          "prenom": "Mira",
+          "naissance": "6 janvier 1927",
+          "convoi": 38,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C38.shtml"
+          ]
+        },
+        {
+          "nom": "Alexandre",
+          "prenom": "Nicole",
+          "naissance": "25 février 1928",
+          "convoi": 62,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C62.shtml"
+          ]
+        },
+        {
+          "nom": "Orloff",
+          "prenom": "Ethel",
+          "naissance": "11 mars 1926",
+          "convoi": 55,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C55.shtml"
+          ]
         }
       ]
     },
@@ -18108,7 +18164,11 @@
           "sources": [
             "https://amejd10e.wordpress.com/enfants/",
             "https://amejd10e.wordpress.com/les-ecoles-du-10-eme/",
-            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C55.shtml"
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C55.shtml",
+            "https://amejd9e.wordpress.com/enfants/"
+          ],
+          "lieux_associes": [
+            "paris-09-32ruebuffault"
           ]
         }
       ]
@@ -18638,7 +18698,11 @@
           "sources": [
             "https://amejd10e.wordpress.com/enfants/",
             "https://amejd10e.wordpress.com/les-ecoles-du-10-eme/",
-            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C63.shtml"
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C63.shtml",
+            "https://amejd9e.wordpress.com/enfants/"
+          ],
+          "lieux_associes": [
+            "paris-09-squaremontholon"
           ]
         },
         {
@@ -20361,6 +20425,54 @@
             "https://amejd10e.wordpress.com/les-ecoles-du-10-eme/",
             "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C57.shtml"
           ]
+        },
+        {
+          "nom": "Caen",
+          "prenom": "Gisèle",
+          "naissance": "27 février 1930",
+          "convoi": 71,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+          ]
+        },
+        {
+          "nom": "Weiss",
+          "prenom": "Anna",
+          "naissance": "10 janvier 1931",
+          "convoi": 59,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C59.shtml"
+          ]
+        },
+        {
+          "nom": "Levy",
+          "prenom": "Nicole",
+          "naissance": "8 mai 1926",
+          "convoi": 59,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C59.shtml"
+          ]
+        },
+        {
+          "nom": "Rosenberg",
+          "prenom": "Hélène",
+          "naissance": "11 août 1929",
+          "convoi": 61,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C61.shtml"
+          ]
         }
       ]
     },
@@ -20557,6 +20669,967 @@
             "https://comejdfrance.wordpress.com/amejd-14e-les-enfants/",
             "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf",
             "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C35.shtml"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paris-09-squaremontholon",
+      "name": "Stèle du square Montholon · Paris 9e",
+      "lieu": "Paris 9e",
+      "departement": "75",
+      "address": "Square Montholon, 75009 Paris",
+      "paris": true,
+      "categories": [
+        "plaque"
+      ],
+      "faits": "Stèle des jeunes enfants juifs non scolarisés morts en déportation.",
+      "sources": [
+        "https://amejd9e.wordpress.com/enfants/",
+        "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf"
+      ],
+      "enfants": [
+        {
+          "nom": "Aberle",
+          "prenom": "Henri",
+          "naissance": "8 décembre 1938",
+          "convoi": 45,
+          "statut": "Enfant déporté, mentionné dans le relevé de la stèle.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C45.shtml"
+          ]
+        },
+        {
+          "nom": "Aberle",
+          "prenom": "Willy",
+          "naissance": "19 mars 1940",
+          "convoi": 45,
+          "statut": "Enfant déporté, mentionné dans le relevé de la stèle.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C45.shtml"
+          ]
+        },
+        {
+          "nom": "Arm",
+          "prenom": "Thérèse",
+          "naissance": "16 mars 1940",
+          "convoi": 26,
+          "statut": "Enfant déporté, mentionné dans le relevé de la stèle.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C26.shtml"
+          ]
+        },
+        {
+          "nom": "Berg",
+          "prenom": "Helene",
+          "naissance": "5 août 1938",
+          "convoi": 25,
+          "statut": "Enfant déporté, mentionné dans le relevé de la stèle.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C25.shtml"
+          ]
+        },
+        {
+          "nom": "Dziubas",
+          "prenom": "Bernard",
+          "naissance": "12 novembre 1937",
+          "convoi": 49,
+          "statut": "Enfant déporté, mentionné dans le relevé de la stèle.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C49.shtml"
+          ]
+        },
+        {
+          "nom": "Fogiel",
+          "prenom": "Benjamin",
+          "naissance": "13 janvier 1941",
+          "convoi": 45,
+          "statut": "Enfant déporté, mentionné dans le relevé de la stèle.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C45.shtml"
+          ]
+        },
+        {
+          "nom": "Kon",
+          "prenom": "Sylvia",
+          "naissance": "30 septembre 1937",
+          "convoi": 33,
+          "statut": "Enfant déporté, mentionné dans le relevé de la stèle.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C33.shtml"
+          ]
+        },
+        {
+          "nom": "Schlessinger",
+          "prenom": "André",
+          "naissance": "1 janvier 1937",
+          "convoi": 34,
+          "statut": "Enfant déporté, mentionné dans le relevé de la stèle.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C34.shtml"
+          ]
+        },
+        {
+          "nom": "Liberman",
+          "prenom": "Michel",
+          "naissance": "15 août 1940",
+          "convoi": 46,
+          "statut": "Enfant déporté, mentionné dans le relevé de la stèle.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C46.shtml"
+          ]
+        },
+        {
+          "nom": "Molho",
+          "prenom": "Annie",
+          "naissance": "26 juin 1940",
+          "convoi": 59,
+          "statut": "Enfant déporté, mentionné dans le relevé de la stèle.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C59.shtml"
+          ]
+        },
+        {
+          "nom": "Sabetay",
+          "prenom": "Claude",
+          "naissance": "11 octobre 1937",
+          "convoi": 55,
+          "statut": "Enfant déporté, mentionné dans le relevé de la stèle.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C55.shtml"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paris-09-32ruebuffault",
+      "name": "Établissement · 32 rue Buffault · Paris 9e",
+      "lieu": "Paris 9e",
+      "departement": "75",
+      "address": "32 rue Buffault, 75009 Paris",
+      "paris": true,
+      "categories": [
+        "ecole"
+      ],
+      "faits": "Établissement ou plaque associé à cet enfant dans le relevé de l’AMEJD du 9ᵉ.",
+      "sources": [
+        "https://amejd9e.wordpress.com/enfants/",
+        "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf"
+      ],
+      "enfants": [
+        {
+          "nom": "Frajndlich",
+          "prenom": "Georgette",
+          "naissance": "24 mai 1927",
+          "convoi": 14,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C14.shtml"
+          ]
+        },
+        {
+          "nom": "Frajndlich",
+          "prenom": "Yvonne",
+          "naissance": "24 mai 1927",
+          "convoi": 14,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C14.shtml"
+          ]
+        },
+        {
+          "nom": "Hatem",
+          "prenom": "Jacqueline",
+          "naissance": "25 mars 1931",
+          "convoi": 70,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C70.shtml"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paris-09-16ruedelavictoire",
+      "name": "Établissement · 16 rue de la Victoire · Paris 9e",
+      "lieu": "Paris 9e",
+      "departement": "75",
+      "address": "16 rue de la Victoire, 75009 Paris",
+      "paris": true,
+      "categories": [
+        "ecole"
+      ],
+      "faits": "Établissement ou plaque associé à cet enfant dans le relevé de l’AMEJD du 9ᵉ.",
+      "sources": [
+        "https://amejd9e.wordpress.com/enfants/",
+        "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf"
+      ],
+      "enfants": [
+        {
+          "nom": "Belchatowski",
+          "prenom": "Daniel",
+          "naissance": "17 juin 1932",
+          "convoi": 31,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C31.shtml"
+          ]
+        },
+        {
+          "nom": "Huberman",
+          "prenom": "Lucien",
+          "naissance": "28 avril 1927",
+          "convoi": 16,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C16.shtml"
+          ]
+        },
+        {
+          "nom": "Levin",
+          "prenom": "Francis",
+          "naissance": "26 mars 1934",
+          "convoi": 62,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C62.shtml"
+          ]
+        },
+        {
+          "nom": "Vilensztein",
+          "prenom": "Simon",
+          "naissance": "6 février 1927",
+          "convoi": 25,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C25.shtml"
+          ]
+        },
+        {
+          "nom": "Zweig",
+          "prenom": "Maurice",
+          "naissance": "4 avril 1931",
+          "convoi": 27,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C27.shtml"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paris-09-12ruechaptal",
+      "name": "Établissement · 12 rue Chaptal · Paris 9e",
+      "lieu": "Paris 9e",
+      "departement": "75",
+      "address": "12 rue Chaptal, 75009 Paris",
+      "paris": true,
+      "categories": [
+        "ecole"
+      ],
+      "faits": "Établissement ou plaque associé à cet enfant dans le relevé de l’AMEJD du 9ᵉ.",
+      "sources": [
+        "https://amejd9e.wordpress.com/enfants/",
+        "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf"
+      ],
+      "enfants": [
+        {
+          "nom": "Bernheim",
+          "prenom": "Steffi",
+          "naissance": "11 janvier 1930",
+          "convoi": 23,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C23.shtml"
+          ]
+        },
+        {
+          "nom": "Gattegno",
+          "prenom": "Rachel",
+          "naissance": "16 mars 1926",
+          "convoi": 45,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C45.shtml"
+          ]
+        },
+        {
+          "nom": "Kahan",
+          "prenom": "Edwige",
+          "naissance": "15 mai 1931",
+          "convoi": 31,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C31.shtml"
+          ]
+        },
+        {
+          "nom": "Kaufmann",
+          "prenom": "Ruth",
+          "naissance": "5 mai 1930",
+          "convoi": 76,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C76.shtml"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paris-09-21ruemilton",
+      "name": "Établissement · 21 rue Milton · Paris 9e",
+      "lieu": "Paris 9e",
+      "departement": "75",
+      "address": "21 rue Milton, 75009 Paris",
+      "paris": true,
+      "categories": [
+        "ecole"
+      ],
+      "faits": "Établissement ou plaque associé à cet enfant dans le relevé de l’AMEJD du 9ᵉ.",
+      "sources": [
+        "https://amejd9e.wordpress.com/enfants/",
+        "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf"
+      ],
+      "enfants": [
+        {
+          "nom": "Bojman",
+          "prenom": "Therese",
+          "naissance": "7 avril 1929",
+          "convoi": 16,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C16.shtml"
+          ]
+        },
+        {
+          "nom": "Chikhman",
+          "prenom": "Claudine",
+          "naissance": "11 janvier 1927",
+          "convoi": 67,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C67.shtml"
+          ]
+        },
+        {
+          "nom": "Fogiel",
+          "prenom": "Marguerite",
+          "naissance": "11 juillet 1934",
+          "convoi": 45,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C45.shtml"
+          ]
+        },
+        {
+          "nom": "Jucht",
+          "prenom": "Suzanne",
+          "naissance": "18 janvier 1933",
+          "convoi": 62,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C62.shtml"
+          ]
+        },
+        {
+          "nom": "Kleber",
+          "prenom": "Rachel",
+          "naissance": "1 janvier 1930",
+          "convoi": 19,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C19.shtml"
+          ]
+        },
+        {
+          "nom": "Kouchnieroff",
+          "prenom": "Mauricette",
+          "naissance": "25 avril 1927",
+          "convoi": 35,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C35.shtml"
+          ]
+        },
+        {
+          "nom": "Trachtenberg",
+          "prenom": "Golda",
+          "naissance": "10 avril 1925",
+          "convoi": 13,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C13.shtml"
+          ]
+        },
+        {
+          "nom": "Safan",
+          "prenom": "Eliane",
+          "naissance": "28 juin 1928",
+          "convoi": 44,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C44.shtml"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paris-09-9rueblanche",
+      "name": "Établissement · 9 rue Blanche · Paris 9e",
+      "lieu": "Paris 9e",
+      "departement": "75",
+      "address": "9 rue Blanche, 75009 Paris",
+      "paris": true,
+      "categories": [
+        "ecole"
+      ],
+      "faits": "Établissement ou plaque associé à cet enfant dans le relevé de l’AMEJD du 9ᵉ.",
+      "sources": [
+        "https://amejd9e.wordpress.com/enfants/",
+        "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf"
+      ],
+      "enfants": [
+        {
+          "nom": "Breger",
+          "prenom": "Gedeon",
+          "naissance": "31 juillet 1932",
+          "convoi": 63,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C63.shtml"
+          ]
+        },
+        {
+          "nom": "Haïmovici",
+          "prenom": "Henri",
+          "naissance": "6 juin 1926",
+          "convoi": 35,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C35.shtml"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paris-09-12avenuetrudaine",
+      "name": "Établissement · 12 avenue Trudaine · Paris 9e",
+      "lieu": "Paris 9e",
+      "departement": "75",
+      "address": "12 avenue Trudaine, 75009 Paris",
+      "paris": true,
+      "categories": [
+        "ecole"
+      ],
+      "faits": "Établissement ou plaque associé à cet enfant dans le relevé de l’AMEJD du 9ᵉ.",
+      "sources": [
+        "https://amejd9e.wordpress.com/enfants/",
+        "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf"
+      ],
+      "enfants": [
+        {
+          "nom": "Francfort",
+          "prenom": "Paulette",
+          "naissance": "19 mars 1933",
+          "convoi": 57,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C57.shtml"
+          ]
+        },
+        {
+          "nom": "Francfort",
+          "prenom": "Pierre",
+          "naissance": "28 avril 1929",
+          "convoi": 57,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C57.shtml"
+          ]
+        },
+        {
+          "nom": "Strugo",
+          "prenom": "Roland",
+          "naissance": "1 janvier 1930",
+          "convoi": 61,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C61.shtml"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paris-09-15rueturgot",
+      "name": "Établissement · 15 rue Turgot · Paris 9e",
+      "lieu": "Paris 9e",
+      "departement": "75",
+      "address": "15 rue Turgot, 75009 Paris",
+      "paris": true,
+      "categories": [
+        "ecole"
+      ],
+      "faits": "Établissement ou plaque associé à cet enfant dans le relevé de l’AMEJD du 9ᵉ.",
+      "sources": [
+        "https://amejd9e.wordpress.com/enfants/",
+        "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf"
+      ],
+      "enfants": [
+        {
+          "nom": "Frajndlich",
+          "prenom": "Abraham",
+          "naissance": "15 janvier 1929",
+          "convoi": 13,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C13.shtml"
+          ]
+        },
+        {
+          "nom": "Jacob",
+          "prenom": "Roger",
+          "naissance": "28 mars 1927",
+          "convoi": 71,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+          ]
+        },
+        {
+          "nom": "Sonschein",
+          "prenom": "Charles",
+          "naissance": "12 août 1928",
+          "convoi": 25,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C25.shtml"
+          ]
+        },
+        {
+          "nom": "Wolberg",
+          "prenom": "Henri",
+          "naissance": "24 mai 1929",
+          "convoi": 62,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C62.shtml"
+          ]
+        },
+        {
+          "nom": "Liniver",
+          "prenom": "Serge",
+          "naissance": "2 février 1928",
+          "convoi": 37,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C37.shtml"
+          ]
+        },
+        {
+          "nom": "Micner",
+          "prenom": "claude",
+          "naissance": "6 juillet 1934",
+          "convoi": 25,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C25.shtml"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paris-09-5ruemilton",
+      "name": "Établissement · 5 rue Milton · Paris 9e",
+      "lieu": "Paris 9e",
+      "departement": "75",
+      "address": "5 rue Milton, 75009 Paris",
+      "paris": true,
+      "categories": [
+        "ecole"
+      ],
+      "faits": "Établissement ou plaque associé à cet enfant dans le relevé de l’AMEJD du 9ᵉ.",
+      "sources": [
+        "https://amejd9e.wordpress.com/enfants/",
+        "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf"
+      ],
+      "enfants": [
+        {
+          "nom": "Gattegno",
+          "prenom": "Jacques",
+          "naissance": "6 mars 1928",
+          "convoi": 55,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C55.shtml"
+          ]
+        },
+        {
+          "nom": "Leibovici",
+          "prenom": "Maurice",
+          "naissance": "28 juillet 1926",
+          "convoi": 37,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C37.shtml"
+          ]
+        },
+        {
+          "nom": "Sciaky",
+          "prenom": "Ovadia",
+          "naissance": "5 juin 1926",
+          "convoi": 44,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C44.shtml"
+          ]
+        },
+        {
+          "nom": "Sura",
+          "prenom": "André",
+          "naissance": "1 janvier 1931",
+          "convoi": 38,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C38.shtml"
+          ]
+        },
+        {
+          "nom": "Tumarinson",
+          "prenom": "Henri",
+          "naissance": "2 janvier 1927",
+          "convoi": 58,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C58.shtml"
+          ]
+        },
+        {
+          "nom": "Wertheimer",
+          "prenom": "Gerard",
+          "naissance": "14 mars 1927",
+          "convoi": 26,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C26.shtml"
+          ]
+        },
+        {
+          "nom": "Loszycer",
+          "prenom": "Bernard",
+          "naissance": "26 février 1930",
+          "convoi": 31,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C31.shtml"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paris-09-8rueduhavre",
+      "name": "Établissement · 8 rue du Havre · Paris 9e",
+      "lieu": "Paris 9e",
+      "departement": "75",
+      "address": "8 rue du Havre, 75009 Paris",
+      "paris": true,
+      "categories": [
+        "ecole"
+      ],
+      "faits": "Établissement ou plaque associé à cet enfant dans le relevé de l’AMEJD du 9ᵉ.",
+      "sources": [
+        "https://amejd9e.wordpress.com/enfants/",
+        "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf"
+      ],
+      "enfants": [
+        {
+          "nom": "Goldstein",
+          "prenom": "Claude",
+          "naissance": "14 décembre 1928",
+          "convoi": 70,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C70.shtml"
+          ]
+        },
+        {
+          "nom": "Weinberg",
+          "prenom": "Henri",
+          "naissance": "27 décembre 1926",
+          "convoi": 25,
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "recoupement": "Nom complet, numéro du convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd9e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C25.shtml"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paris-07-la-motte-picquet",
+      "name": "Plaque de l’école La Motte-Picquet · Paris 7e",
+      "address": "10 avenue de la Motte-Picquet, 75007 Paris",
+      "categories": [
+        "plaque",
+        "ecole"
+      ],
+      "faits": "Plaque nominative recensée par l’AMEJD du 7ᵉ. Ce lieu de commémoration ne suffit pas à établir la scolarité de chaque enfant.",
+      "lieu": "Paris 7e",
+      "departement": "75",
+      "paris": true,
+      "sources": [
+        "https://amejd7e.wordpress.com/enfants/"
+      ],
+      "enfants": [
+        {
+          "nom": "Azaria",
+          "prenom": "Mady",
+          "naissance": "27 janvier 1932",
+          "convoi": 44,
+          "alias": "Maby Azaria",
+          "statut": "Enfant déporté, mentionné dans le relevé commémoratif.",
+          "recoupement": "Le nom de famille, la date de naissance et le convoi concordent entre l’AMEJD et la liste du convoi. Le prénom est transcrit Maby dans la liste du convoi.",
+          "sources": [
+            "https://amejd7e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C44.shtml"
+          ]
+        },
+        {
+          "nom": "Gaisinsky",
+          "prenom": "Serge",
+          "naissance": "15 octobre 1925",
+          "convoi": 48,
+          "statut": "Enfant déporté, mentionné dans le relevé commémoratif.",
+          "recoupement": "Le nom de famille, la date de naissance et le convoi concordent entre l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd7e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C48.shtml"
+          ]
+        },
+        {
+          "nom": "Grincajg",
+          "prenom": "Bécalel",
+          "naissance": "25 novembre 1928",
+          "convoi": 16,
+          "alias": "Jezabel Grincajg",
+          "statut": "Enfant déporté, mentionné dans le relevé commémoratif.",
+          "recoupement": "Le nom de famille, la date de naissance et le convoi concordent entre l’AMEJD et la liste du convoi. La liste du convoi donne le prénom Jezabel.",
+          "sources": [
+            "https://amejd7e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C16.shtml"
+          ]
+        },
+        {
+          "nom": "Lambert",
+          "prenom": "Gérard",
+          "naissance": "26 novembre 1926",
+          "convoi": 62,
+          "statut": "Enfant déporté, mentionné dans le relevé commémoratif.",
+          "recoupement": "Le nom de famille, la date de naissance et le convoi concordent entre l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd7e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C62.shtml"
+          ]
+        },
+        {
+          "nom": "Lambert",
+          "prenom": "Francine",
+          "naissance": "31 janvier 1929",
+          "convoi": 62,
+          "statut": "Enfant déporté, mentionné dans le relevé commémoratif.",
+          "recoupement": "Le nom de famille, la date de naissance et le convoi concordent entre l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd7e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C62.shtml"
+          ]
+        },
+        {
+          "nom": "Lambert",
+          "prenom": "Jean-Pierre",
+          "naissance": "19 décembre 1935",
+          "convoi": 62,
+          "statut": "Enfant déporté, mentionné dans le relevé commémoratif.",
+          "recoupement": "Le nom de famille, la date de naissance et le convoi concordent entre l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd7e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C62.shtml"
+          ]
+        },
+        {
+          "nom": "Lambert",
+          "prenom": "Jacques",
+          "naissance": "9 novembre 1930",
+          "convoi": 62,
+          "statut": "Enfant déporté, mentionné dans le relevé commémoratif.",
+          "recoupement": "Le nom de famille, la date de naissance et le convoi concordent entre l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd7e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C62.shtml"
+          ]
+        },
+        {
+          "nom": "Lambert",
+          "prenom": "Michel",
+          "naissance": "7 août 1927",
+          "convoi": 62,
+          "statut": "Enfant déporté, mentionné dans le relevé commémoratif.",
+          "recoupement": "Le nom de famille, la date de naissance et le convoi concordent entre l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd7e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C62.shtml"
+          ]
+        },
+        {
+          "nom": "Lastmann",
+          "prenom": "Jeanne Johanna",
+          "naissance": "30 juin 1928",
+          "convoi": 52,
+          "statut": "Enfant déporté, mentionné dans le relevé commémoratif.",
+          "recoupement": "Le nom de famille, la date de naissance et le convoi concordent entre l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd7e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C52.shtml"
+          ]
+        },
+        {
+          "nom": "Olivenbaum",
+          "prenom": "Albert",
+          "naissance": "26 septembre 1927",
+          "convoi": 60,
+          "statut": "Enfant déporté, mentionné dans le relevé commémoratif.",
+          "recoupement": "Le nom de famille, la date de naissance et le convoi concordent entre l’AMEJD et la liste du convoi.",
+          "sources": [
+            "https://amejd7e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C60.shtml"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paris-07-stele-boucicaut",
+      "name": "Stèle du square Boucicaut · Paris 7e",
+      "address": "Square Boucicaut, 75007 Paris",
+      "categories": [
+        "plaque"
+      ],
+      "faits": "Stèle du 7ᵉ à la mémoire d’enfants trop jeunes pour être scolarisés.",
+      "lieu": "Paris 7e",
+      "departement": "75",
+      "paris": true,
+      "sources": [
+        "https://amejd7e.wordpress.com/enfants/"
+      ],
+      "enfants": [
+        {
+          "nom": "Azaria",
+          "prenom": "Sarah",
+          "naissance": "15 mai 1937",
+          "convoi": 44,
+          "statut": "Enfant déporté, mentionné dans le relevé commémoratif.",
+          "recoupement": "Nom, domicile et convoi concordent. L’AMEJD donne le 15 mai 1937 comme date de naissance ; la liste du convoi donne le 1er janvier 1937.",
+          "sources": [
+            "https://amejd7e.wordpress.com/enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C44.shtml"
           ]
         }
       ]
