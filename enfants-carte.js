@@ -73,7 +73,7 @@
       button.onclick = () => showLocation(record);
       target.append(button, ' ');
     }
-    const query = record.approximate && record.address ? record.address : record.point?.join(',') || record.address;
+    const query = record.address || record.point?.join(',');
     if (query) {
       const url = new URL('https://www.google.com/maps/search/');
       url.searchParams.set('api', '1');
@@ -103,12 +103,14 @@
     const card = el('details', '');
     card.id = childId(record, child);
     card.append(el('summary', nameOf(child)), el('p', child.statut || 'Parcours individuel à compléter.'));
+    if (child.alias) card.append(el('p', 'Autre nom ou graphie : ' + child.alias));
+    if (child.age) card.append(el('p', 'Âge indiqué sur la plaque : ' + child.age + ' ans.'));
     if (child.convoi) card.append(el('p', 'Convoi n° ' + child.convoi));
     card.append(el('p', record.name));
     if (record.faits) card.append(el('p', 'Contexte du lieu : ' + record.faits));
     appendJustes(card, record);
     appendLocation(card, record);
-    appendSources(card, record.sources);
+    appendSources(card, [...new Set([...(child.sources || []), ...(record.sources || [])])]);
     return card;
   }
 
@@ -142,8 +144,8 @@
 
   function matches(record, child) {
     const words = norm(search.value).trim().split(/\s+/).filter(Boolean);
-    const haystack = norm([record.name, record.address, record.faits, ...(record.justes || []),
-      ...record.categories.map(category => labels[category]), child ? nameOf(child) : ''].join(' '));
+    const haystack = norm([record.name, record.address, child ? '' : record.faits, ...(record.justes || []),
+      ...record.categories.map(category => labels[category]), child ? [nameOf(child), child.alias].join(' ') : ''].join(' '));
     return words.every(word => haystack.includes(word));
   }
 
@@ -275,14 +277,20 @@
     const data = await response.json();
     records.unshift(...data.records.map(item => ({
       ...item, categories: ['lieu_accueil', 'ecole', 'institution_scolaire'].includes(item.type) ? ['refuge'] : ['ecole'],
-      ...metadata[item.id], name: metadata[item.id]?.name || item.lieu || 'Lieu à identifier'
+      ...metadata[item.id], ...item, name: item.name || metadata[item.id]?.name || item.lieu || 'Lieu à identifier'
     })));
   } catch {
     results.before(el('p', 'Les fiches du corpus pilote sont temporairement indisponibles.'));
   }
+  const samePoint = (a, b) => a.point && b.point &&
+    Math.abs(a.point[0] - b.point[0]) < .00015 && Math.abs(a.point[1] - b.point[1]) < .00015;
+  const parisCurated = records.filter(record => record.paris && !fallback.includes(record));
+  records = records.filter(record => !fallback.includes(record) ||
+    !parisCurated.some(curated => curated.categories.includes('plaque') && samePoint(curated, record)));
+  const countParisPlaques = () => records.filter(record => record.paris && record.categories.includes('plaque')).length;
   draw();
   openChildHash();
-  status.textContent = fallback.length + ' plaques de Paris disponibles · chargement du catalogue…';
+  status.textContent = countParisPlaques() + ' plaques de Paris disponibles · chargement du catalogue…';
 
   try {
     const items = [];
@@ -312,11 +320,12 @@
       if (!found.has(key)) found.set(key, plaque(address, [lat, lon], key, row.commemore));
     }
     if (!found.size) throw Error();
-    records = records.filter(record => !record.paris).concat([...found.values()]);
-    status.textContent = found.size + ' plaques parisiennes repérées dans Paris Data';
+    const known = records.filter(record => record.paris && record.categories.includes('plaque'));
+    records.push(...[...found.values()].filter(item => !known.some(record => samePoint(record, item))));
+    status.textContent = countParisPlaques() + ' plaques parisiennes · corpus et Paris Data';
     draw();
     openChildHash();
   } catch {
-    status.textContent = fallback.length + ' plaques parisiennes de référence · inventaire partiel';
+    status.textContent = countParisPlaques() + ' plaques parisiennes de référence · inventaire partiel';
   }
 })();
