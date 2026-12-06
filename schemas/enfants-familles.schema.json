@@ -1,0 +1,168 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Corpus enfants – fiche canonique",
+  "type": "object",
+  "required": [
+    "id",
+    "nom",
+    "prenom",
+    "sources"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "nom": {
+      "type": "string"
+    },
+    "prenom": {
+      "type": "string"
+    },
+    "variantes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "naissance": {
+      "type": "object"
+    },
+    "destin": {
+      "type": "string"
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "organisme",
+          "reference"
+        ],
+        "properties": {
+          "organisme": {
+            "type": "string"
+          },
+          "reference": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          },
+          "droits": {
+            "enum": [
+              "autorise",
+              "a_verifier",
+              "restreint"
+            ]
+          }
+        }
+      }
+    },
+    "evenements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "type",
+          "source"
+        ],
+        "properties": {
+          "type": {
+            "enum": [
+              "domicile",
+              "ecole",
+              "arrestation",
+              "internement",
+              "refuge",
+              "sauvetage",
+              "deportation",
+              "deces",
+              "commemoration"
+            ]
+          },
+          "date": {
+            "type": "string"
+          },
+          "lieu_id": {
+            "type": "string"
+          },
+          "convoi_id": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "personne_id",
+          "type",
+          "statut",
+          "source"
+        ],
+        "properties": {
+          "personne_id": {
+            "type": "string"
+          },
+          "type": {
+            "enum": [
+              "parent",
+              "enfant",
+              "frere",
+              "soeur",
+              "cousin",
+              "cousine",
+              "oncle",
+              "tante",
+              "neveu",
+              "niece",
+              "protecteur",
+              "autre"
+            ]
+          },
+          "statut": {
+            "enum": [
+              "confirme",
+              "a_verifier"
+            ]
+          },
+          "source": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "photos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "reference",
+          "credit",
+          "droits"
+        ],
+        "properties": {
+          "reference": {
+            "type": "string"
+          },
+          "credit": {
+            "type": "string"
+          },
+          "droits": {
+            "enum": [
+              "autorise",
+              "a_verifier",
+              "restreint"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
