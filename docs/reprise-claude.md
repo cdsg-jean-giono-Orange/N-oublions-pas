@@ -1,11 +1,19 @@
 # Reprise de Claude — journal à lire en début de session
 
-Dernière mise à jour : 6 décembre 2026, 14 h 25. Rédigé par Claude (poste B) à la fermeture d’une session qui n’avait pas le droit d’écrire sur le dépôt CDSG.
+Dernière mise à jour : 6 décembre 2026, 14 h 45. Rédigé par Claude (poste B) à la fermeture de deux sessions qui n’ont pas pu écrire sur le dépôt CDSG.
 
 ## 1. Pourquoi ce journal
-La session précédente était rattachée à l’ancien dépôt `thierryarmant/n-oublions-pas`. Après le transfert vers `cdsg-jean-giono-Orange/N-oublions-pas`, elle ne pouvait plus pousser : les deux dépôts ont le même nom et ne peuvent pas cohabiter dans une même session. Le travail a donc été livré à Thierry sous forme de fichier `lot-claude-2026-12-06.mbox` (3 commits, dont celui qui ajoute ce journal).
+La session précédente était rattachée à l’ancien dépôt `thierryarmant/n-oublions-pas`. Après le transfert vers `cdsg-jean-giono-Orange/N-oublions-pas`, elle ne pouvait plus pousser : les deux dépôts ont le même nom et ne peuvent pas cohabiter dans une même session. Le travail a donc été livré à Thierry sous forme de fichier `lot-claude-2026-12-06.mbox` (4 commits, dont celui qui ajoute ce journal).
 
 **Première action de la nouvelle session** : si ce journal n’est pas encore dans `main`, appliquer le lot joint par Thierry (`git am lot-claude-2026-12-06.mbox` sur `main` à jour ; les 7 avertissements « trailing whitespace » viennent des champs vides du relevé AMEJD et sont sans gravité). En cas de conflit, il porte sur les journaux (`docs/chantier-enfants-paris.md`) : garder les deux versions. Puis lancer `python3 scripts/verifier-trains.py` (0 erreur attendue) et `python3 scripts/diagnostic-memo.py` (aucune ligne `VIDE`), et pousser sur `main` (Thierry veut des poussées directes, sans branche ni pull request, avec un historique de commits clair).
+
+## 1 bis. Accès au dépôt : erreurs à ne pas refaire
+- **Constat du 6 décembre, 14 h 40** : Thierry est administrateur de `cdsg-jean-giono-Orange/N-oublions-pas` et le dépôt figure en écriture dans la liste des dépôts accessibles à Claude. Pourtant la poussée a été refusée (403 « Claude doesn't have GitHub access… »).
+- **Cause** : la session vérifie l’accès une seule fois, quand le dépôt est rattaché, et garde cette réponse. Rattacher le dépôt de nouveau ne relance pas la vérification. Réinstaller l’application Claude pour GitHub ne sert à rien : Thierry l’a fait quatre fois.
+- **À faire en début de session** : rattacher le dépôt avec l’accès en écriture ; si la réponse indique `push_check: refused` alors que `list_repos` donne `can_push: true`, **le dire tout de suite à Thierry et proposer d’ouvrir une nouvelle conversation**, avant tout travail. Ne pas lui redemander d’installer l’application.
+- **Ne pas contourner** le refus (pas d’écriture par l’API GitHub à la place de `git push`).
+- **Toujours livrer un lot `git am`** (fichier `.mbox` produit par `git format-patch --stdout <base>..HEAD`) quand la poussée échoue, avec les trois commandes pour Thierry : `git checkout main && git pull`, `git am lot.mbox`, `git push`.
+- Vérifications faites le 6 décembre sur `main` à `8623815` : lot appliqué sans conflit, `verifier-trains.py` à 0 erreur (4 avertissements anciens « récit très court »), `diagnostic-memo.py` sans ligne `VIDE`.
 
 ## 2. Rôle de Claude dans le projet
 - **Poste B** : structure, code, contrôle des lots de GPT et de Codex (poste A, saisie et sources), mise en ligne.
