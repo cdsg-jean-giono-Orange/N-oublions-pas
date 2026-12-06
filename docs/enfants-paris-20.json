@@ -1,0 +1,138 @@
+{
+  "records": [
+    {
+      "id": "paris-20-ecole-gambetta",
+      "name": "École du 103 avenue Gambetta · Paris 20ᵉ",
+      "address": "103 avenue Gambetta, 75020 Paris",
+      "lieu": "Paris 20ᵉ",
+      "departement": "75",
+      "paris": true,
+      "categories": [
+        "ecole",
+        "plaque"
+      ],
+      "faits": "Établissement indiqué dans le relevé des écoles fréquentées du Comité Tlemcen. Le lieu de scolarité et la plaque sont distincts du lieu d’arrestation.",
+      "sources": [
+        "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+        "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6"
+      ],
+      "enfants": []
+    },
+    {
+      "id": "paris-20-ecole-dolet",
+      "name": "École de la rue Étienne-Dolet · Paris 20ᵉ",
+      "address": "31 rue Étienne-Dolet, 75020 Paris",
+      "lieu": "Paris 20ᵉ",
+      "departement": "75",
+      "paris": true,
+      "categories": [
+        "ecole",
+        "plaque"
+      ],
+      "faits": "Établissement indiqué dans le relevé des écoles fréquentées du Comité Tlemcen. Le lieu de scolarité et la plaque sont distincts du lieu d’arrestation.",
+      "sources": [
+        "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+        "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6"
+      ],
+      "enfants": []
+    },
+    {
+      "id": "paris-20-ecole-tlemcen",
+      "name": "École de la rue de Tlemcen · Paris 20ᵉ",
+      "address": "Rue de Tlemcen, 75020 Paris",
+      "lieu": "Paris 20ᵉ",
+      "departement": "75",
+      "paris": true,
+      "categories": [
+        "ecole",
+        "plaque"
+      ],
+      "faits": "Le relevé du Comité Tlemcen indique cette rue comme lieu de scolarité. L’inventaire municipal mentionne deux écoles dans la rue ; le numéro exact reste à préciser.",
+      "sources": [
+        "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+        "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6"
+      ],
+      "enfants": []
+    }
+  ],
+  "biographies": {
+    "memorial-paris-20e": {
+      "Nicole Cario": {
+        "lieux_associes": [
+          "paris-20-ecole-gambetta"
+        ],
+        "scolarite": "École du 103 avenue Gambetta · Paris 20ᵉ",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://convoi77.org/deporte_bio/cario-nicole/"
+        ],
+        "parcours": "Arrêtée avec ses parents le 20 juillet 1944, internée à Drancy puis déportée par le convoi 77 le 31 juillet.",
+        "recoupement": "Le Journal officiel indique que Nicole Fanny Cario est née le 24 juin 1936 et fixe son décès à Auschwitz au 5 août 1944. La liste du convoi publiée par Serge Klarsfeld donne le 24 avril 1936.",
+        "devenir": "Morte en déportation à Auschwitz, selon le Journal officiel.",
+        "camp": "Auschwitz"
+      },
+      "Denise Cukier": {
+        "lieux_associes": [
+          "paris-20-ecole-gambetta"
+        ],
+        "scolarite": "École du 103 avenue Gambetta · Paris 20ᵉ",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6"
+        ]
+      },
+      "Céline Buch": {
+        "lieux_associes": [
+          "paris-20-ecole-dolet"
+        ],
+        "scolarite": "École de la rue Étienne-Dolet · Paris 20ᵉ",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6"
+        ]
+      },
+      "M-Louise Buch": {
+        "lieux_associes": [
+          "paris-20-ecole-dolet"
+        ],
+        "scolarite": "École de la rue Étienne-Dolet · Paris 20ᵉ",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6"
+        ],
+        "alias": "Marie-Louise Buch"
+      },
+      "Suzanne Buch": {
+        "lieux_associes": [
+          "paris-20-ecole-dolet"
+        ],
+        "scolarite": "École de la rue Étienne-Dolet · Paris 20ᵉ",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6"
+        ]
+      },
+      "Jeanine Bueno": {
+        "lieux_associes": [
+          "paris-20-ecole-tlemcen"
+        ],
+        "scolarite": "École de la rue de Tlemcen · Paris 20ᵉ",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6"
+        ]
+      },
+      "Pauline Czarka": {
+        "lieux_associes": [
+          "paris-20-ecole-tlemcen"
+        ],
+        "scolarite": "École de la rue de Tlemcen · Paris 20ᵉ",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6"
+        ]
+      }
+    }
+  }
+}
