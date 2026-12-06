@@ -265,3 +265,27 @@ Page `vaucluse-plaques.html` reliée à la page Enfants et ouverte dans un nouve
 - La règle « âge ou année de naissance obligatoire » est levée : un enfant désigné comme tel dans le récit ou la liste des personnes aidées (fils, fille, fillette, enfants, la petite…) est retenu, marqué « âge non documenté ».
 - Garde-fous conservés : homonymes déportés (Klarsfeld) écartés, rôles d'adulte écartés, prénoms non attestés écartés, sauvetages hors de France écartés.
 - Résultat : 700 enfants environ dans 574 dossiers, tous placés à la commune (repli sur l'index des Justes).
+
+## Enfants juifs déportés, écoles et plaques — Vaucluse (84), Alpes-de-Haute-Provence (04), Hautes-Alpes (05) — 7 décembre 2026
+
+**Demande de Thierry.** Couvrir toutes les communes des trois départements, y compris les villages sans entrée dans le socle. Retrouver les enfants juifs arrêtés ou déportés qui y ont vécu, étudié ou été arrêtés. Recouper leur lieu précis d’arrestation, l’établissement fréquenté, le convoi, le devenir documenté et les plaques existantes. Alerte prioritaire à Thierry si une source établit l’arrestation d’enfants **dans un établissement scolaire** et si l’absence de plaque à cet endroit est confirmée. Un enfant arrêté au domicile peut aussi faire l’objet d’un hommage à son école si sa scolarité y est établie.
+
+### Répartition à lire avant de commencer
+
+- **Codex** : prendre le **84** pour les rapprochements scolaires et les plaques, à partir de l’[inventaire Vaucluse](recherches/vaucluse/rafles-et-plaques.md) et du [relevé PACA](recherches/paca-enfants-par-commune.md). Premier passage : Avignon (Gilbert Cherkasky et Georges Marcou), Apt (Simon Gostynski, Francine et Lazare Praszker), Villelaure et Camaret-sur-Aygues. Puis Orange, Sorgues, Cadenet, Gargas et les autres communes. Vérifier ici toute réservation déjà annoncée avant édition.
+- **Claude, lot proposé à réserver dans ce journal** : commencer par le **04**, puis le **05**, sur les enfants juifs déportés, leurs communes, leurs écoles, les arrestations et les plaques. Réserver un lot de communes avec date et fichier avant de commencer et noter l’avancement du chantier des enfants sauvés pour que les deux suivis restent lisibles. Un lot proposé reste disponible tant qu’il n’est pas réservé.
+- **Marseille et Nice** : relevés précédents conservés. Une intervention sur ces lots ou sur un fichier partagé doit être annoncée ici pour éviter les écritures concurrentes.
+
+### Relevé par commune et niveau de preuve
+
+1. Partir de la liste complète des communes par code INSEE. Conserver commune actuelle, commune historique et hameau si la source le permet. Marquer chaque commune « à dépouiller », « recherche en cours » ou « sources consultées, cas identifié / aucun cas identifié ». Un résultat vide est daté et accompagné des sources consultées.
+2. Croiser le socle de Klarsfeld et les fiches du site avec les archives départementales et municipales, les AMEJD, le Mémorial de la Shoah et les inventaires de plaques. Pour la scolarité, chercher l’inscription nominative dans un registre, une liste de classe, un dossier scolaire ou une source qui cite l’établissement. Pour l’arrestation, relever les rapports, dossiers, témoignages ou sources qui donnent le lieu.
+3. Distinguer quatre champs : **commune de résidence ou de refuge**, **école fréquentée**, **lieu d’arrestation**, **lieu de commémoration**. Signaler le niveau de preuve et joindre cote, page, lien et date de consultation. Indiquer « arrestation dans l’école » uniquement avec une preuve du lieu. Conserver séparément les situations incertaines, variantes et homonymies.
+4. Pour chaque plaque, relever l’adresse, la date si connue, les personnes ou l’événement commémorés et la source. Statuts : « plaque attestée », « plaque non repérée dans les sources consultées », « absence confirmée par la mairie / inventaire officiel », « statut à vérifier ». Une plaque communale et une plaque scolaire se vérifient séparément.
+5. Réutiliser les identifiants des fiches et les liens internes vers les écoles, les lieux, les convois et les personnes. Compter séparément les rapprochements, les nouvelles fiches, les plaques et les communes dépouillées. Les dossiers d’archives privés restent hors du dépôt.
+
+### Futur journal des demandes de plaques
+
+Ouvrir un journal distinct quand un premier cas suffisamment précis est réuni. Pour chaque proposition : nom et âge des enfants, école ou autre adresse, faits établis et sourcés, nature et date de la vérification des plaques, texte envisagé, commune et partenaires, état de la demande. Donner la priorité aux **arrestations dans une école sans plaque confirmée**. Pour un hommage scolaire à un enfant arrêté ailleurs, écrire le lieu d’arrestation réel. Soumettre les dossiers à Thierry avant toute démarche externe.
+
+À chaque reprise : relire ce journal et les derniers commits, réserver le lot, travailler dans le dossier du département, puis consigner les sources, résultats, cas ouverts, vérifications et liens vers les modifications.
