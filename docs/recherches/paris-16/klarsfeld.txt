@@ -1,0 +1,142 @@
+0E71~Irma~24/06/26~Nuremberg~CHAMBERY~St-Jean du Gard (Gard)
+1E21~Gabriel~11/11/27~Jéolin~DRANCY~Paris 16
+2E76~Francine~16/10/29~Alger~DRANCY~Paris 16
+3E76~Jacques~05/12/26~Alger~DRANCY~Paris 16
+4E69~Danielle~08/03/39~Paris 16~LIMOGES~Peyrat (Haute-Vienne)
+5E25~Berthe~12/09/26~Paris~BEAUNE~Boulogne
+6E63~Francine~22/06/40~Paris 16~DRANCY~Paris 16
+7E63~Antoine~14/09/37~Paris 16~DRANCY~Paris 16
+8E63~Myriam~29/06/34~Paris 16~DRANCY~Paris 16
+9E63~Pierre~16/03/33~Paris 16~DRANCY~Paris 16
+10E16~David~16/08/27~Paris~PITHIVIERS~Paris 04
+11E67~Roger~31/07/36~Casablanca~DRANCY~Paris 16
+12E67~Micheline~23/07/41~Paris 16~DRANCY~Paris 16
+13E67~Claude~10/03/33~Paris~DRANCY~Paris 16
+14E55~Claude~16/01/31~Boulogne S/S~DRANCY~Paris 16
+150
+16E53~Jean~12/03/26~Paris 16~DRANCY~Paris 16
+17E11~Dinvra~01/09/24~Odessa~DRANCY~Paris 16
+18E73~Henri~11/02/28~Paris 16~LYON~Lyon
+19P57~Denise~21/03/40~Paris~DRANCY~Paris 16
+20E57~Annette~16/11/32~Tlemcen~DRANCY~Paris 16
+21E57~Annie~21/03/30~Tlemcen~DRANCY~Paris 16
+22E57~Juliette~28/09/28~Tlemcen~DRANCY~Paris 16
+23E57~Prosper~16/12/34~Tlemcen~DRANCY~Paris 16
+24E57~Edmond~21/11/36~Tlemcen~DRANCY~Paris 16
+25E64~Sam~25/08/27~Paris 10~VICHY~Clermont-Ferrand
+26E24~Etienne~29/06/29~Francfort~PITHIVIERS~Boulogne-Billancourt
+270
+28E75~Laure~15/05/27~Paris~VICHY~Aurillac
+29E62~Jean~16/07/36~Paris 16~PERPIGNAN~Perpignan
+300
+31E59~Jean-Pierre~19/01/28~Paris~MARSEILLE~Carpentras (Vaucluse)
+32E76~Monique~07/08/35~Saint-Raphael~DRANCY~Paris 16
+33E55~Liselotte~08/01/26~Sarrebruck~DRANCY~Paris 16
+34E35~Victor~05/07/25~Paris~BORDEAUX~Paris 08
+35E66~Arlette~17/09/32~Paris 16~BORDEAUX~Bordeaux
+36E58~Jacqueline~06/01/27~Paris~DRANCY~Paris 16
+37E70~Daniel~11/06/35~Paris 16~MAISONS-LAF.~Enghien
+38E70~Madeleine~16/08/33~Paris 16~MAISONS-LAF.~Enghien
+39E61~Eliane~22/01/38~Paris~NICE~Nice
+40E53~Richard~22/05/26~Varsovie~DRANCY~UGIF
+41E69~Jacqueline~01/11/34~Paris 06~LYON~Valence
+42E69~Lise~01/11/34~Paris 06~LYON~Valence
+43E69~Nicole~18/07/27~Paris 06~LYON~Valence
+44E69~Robert~03/12/28~Paris 06~LYON~Valence
+45E69~Claude~03/08/30~Versailles~LYON~Valence
+460
+47X27~Madeleine~10/03/28~Paris~PITHIVIERS~Paris 11
+48E81~Jacques~16/08/27~Paris 10~TOULOUSE~
+49E48~Sam~02/05/29~Paris 15~~Boulogne-Billancourt
+50E48~Suzanne~24/03/27~Paris 14~~Boulogne-Billancourt
+51E72~Catherine~08/11/41~Neuilly~DRANCY~Paris
+52E73~Maurice~22/10/32~Paris~~Nice
+53E52~Martin~17/07/25~Metz~COMPIEGNE~Paris 15
+540
+55E12~Eléonore~07/11/24~Nuremberg~DRANCY~Paris 09
+56E70~Jacques~01/10/27~Paris 14~DRANCY~Paris 11
+57E62~Bernard~17/03/26~Paris 16~~Alès (Gard)
+58P62~Marcel~27/06/35~Paris 16~~Alès
+59E62~René~07/06/27~Paris 16~~Alès
+60E63~Georges~20/02/28~Paris~BORDEAUX~Pau (Pyrénées-Atlantiques)
+61E14~Ingeborg~26/10/26~Francfort~PITHIVIERS~Paris 15
+62P72~Gilles~12/10/26~Paris~DRANCY~Paris 16
+63E75~Nadine~22/07/28~Paris~LYON~Lyon
+64E62~Robert~18/10/29~Paris 16~NANCY~Nice
+65E30~Frédéric~24/09/28~Leipzig~SEPTFONDS~Cumont (Tarn-et-Garonne)
+66E15~Anna~28/03/29~Berlin~BEAUNE-ROL.~Paris 16
+67E53~Edouard~22/05/25~Paris~MARSEILLE~St-Julien (Bouches-du-Rhône)
+68E26~Harry~24/04/27~Berlin~NEXON~Evaux-les-Bains
+69E26~Renée~04/07/29~Berlin~NEXON~Evaux-les-Bains (Creuse)
+70E27~Henri~05/04/27~Paris~PITHIVIERS~Paris 03
+71E20~Claudette~25/11/30~Paris~PITHIVIERS~Paris 03
+72E79~Georges~23/04/32~Paris~DRANCY~Paris 16
+73E79~Rose-Marie~06/06/26~Paris~DRANCY~Paris 16
+74E72~Jean~08/03/28~Paris 16~DRANCY~Paris 14
+75E64~Marie-F~27/01/42~Marseille~MARSEILLE~Marseille
+76E64~Lionel~17/04/29~Paris 16~MARSEILLE~Marseille
+77E64~Marc~26/06/32~Paris 16~MARSEILLE~Marseille
+78E64~Tony~26/07/39~Paris 16~MARSEILLE~Marseille
+79P58~Berthe~17/01/41~~DRANCY~Paris 16
+80E80~J.-Claude~26/03/39~Paris 10~DRANCY~Paris 16
+81E66~Pierre~19/10/25~Rennes~LYON~Valence (Drôme)
+82P66~Robert~25/11/28~Rennes~LYON~Valence
+83E15~Rosa~07/12/31~Paris~BEAUNE-ROL.~Boulogne
+84E15~Myriam~27/07/27~Paris~BEAUNE-ROL.~Boulogne
+85E36~Jean~04/05/34~Paris 14~LALANDE~Montrichard (Loir-et-Cher)
+86E59~Daniel~22/10/34~Paris 16~DRANCY~Paris 16
+87E59~Francine~02/06/36~Paris 16~DRANCY~Paris 16
+880
+89E38~Jacqueline~24/07/34~Paris~DRANCY~Paris 05
+900
+91E71~Pierre~07/12/31~Paris 16~NICE~Nice
+92E25~Eric~12/04/29~Karlsruhe~BEAUNE~Paris 16
+93E60~Mireille~13/10/29~Paris 16~DRANCY~Paris 07
+94E77~Ruth~10/02/32~Berlin~TOULOUSE~Toulouse
+95E68~Liliane~30/06/30~Paris~DRANCY~Paris 16
+96E22~Arthur~21/04/28~Paris~BEAUNE~Paris 16
+97E74~Richard~15/02/36~Paris~DRANCY~Paris 20
+98E66~Eliane~20/02/32~Belgrade~NICE~Clans (Alpes-Maritimes)
+99E66~Huguette~21/08/27~Salonique~NICE~Clans (Alpes-Maritimes)
+100E80~François~29/07/36~~DRANCY~UGIF
+101E80~Pierre~26/07/31~~DRANCY~UGIF
+102E80~Josette~28/06/34~~DRANCY~UGIF
+103E76~Gérard~17/06/29~Paris 16~DRANCY~Paris 02
+104E76~J.-Claude~22/09/27~Paris 16~DRANCY~Paris 02
+1050
+106E70~Daniel~30/08/28~Paris~MARSEILLE~Rusans (Hautes-Alpes)
+107E67~Jean~10/09/29~Paris~DRANCY~Boulogne-Billancourt
+108E67~Louise~07/12/27~Paris~DRANCY~Boulogne-Billancourt
+109E67~Lucie~16/05/32~Paris~DRANCY~Boulogne-Billancourt
+110E67~Annette~03/02/26~Paris~DRANCY~Boulogne-Billancourt
+1110
+112P25~Hélène~27/11/27~Paris~BEAUNE~Paris 19
+113E64~Serge~11/05/32~Paris~TOULOUSE~Hus/Montgaillard
+114E21~Rodolphe~30/06/26~Stendhal~DRANCY~Paris 16
+1150
+116P27~Alexandre~30/03/39~Paris~DRANCY~Paris 09
+117E25~Heinz~05/07/27~Leipzig~BEAUNE~Paris 16
+118M86~Klaus~15/12/31~Leipzig~BEAUNE-ROL.~2.8.42
+1190
+120E36~Gisèle~06/05/33~Paris~DRANCY~Paris 16
+121P72~Thomas~28/10/31~Francfort~NICE~Nice
+122E67~Maurice~15/12/28~Paris~MELUN~Avon
+123E22~Charlotte~04/02/28~Vienne~DRANCY~Paris 09
+124E76~Gérard~21/09/31~Paris~TOULOUSE~Cahors (Lot)
+125E60~Paul~18/10/26~Berlin~DRANCY~Paris 16
+126E32~Modhoir~12/10/26~Kichineff~DRANCY~Paris 16
+127E77~Jeanine~04/02/33~Paris 16~DRANCY~Paris 16
+128P77~Daniel~16/01/37~Paris 17~DRANCY~Paris 16
+1290
+130E53~Jacques~12/04/26~Salonique~DRANCY~Paris 16
+131E36~Nathan~21/04/25~Varsovie~BEAUNE~Paris 16
+132E75~Hélène~22/02/34~~VICHY~Paris
+133E20~Anne~14/09/31~Paris~PITHIVIERS~Paris 19
+134E77~Léon~23/12/32~Paris~DRANCY~Paris 16
+135E58~Rose~11/08/25~Paris~DRANCY~Paris 20
+136E15~Gabriel~24/04/28~Berlin~BEAUNE-ROL.~Paris 16
+137E23~Aristide~16/04/35~Paris~BEAUNE~Paris 16
+138E12~Lucie~31/08/25~Mélitopol~DRANCY~Paris 17
+139E59~Roger~24/03/26~Paris~DRANCY~Paris 16
+140P22~Nelly~~~BEAUNE~Paris 16
+141E57~Thérèse~13/06/41~Paris~DRANCY~Paris 18

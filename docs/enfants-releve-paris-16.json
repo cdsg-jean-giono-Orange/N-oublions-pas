@@ -1,0 +1,4674 @@
+{
+  "lot": "Paris 16e",
+  "date": "2026-12-06",
+  "auteur": "Claude (poste B)",
+  "statut": "Relevé de travail pour contrôle. Le corpus commun n’est pas modifié.",
+  "methode": "Relevé nominatif de l’AMEJD du 16e (142 lignes) comparé aux 71 pages du Mémorial des enfants de Serge Klarsfeld (11 436 lignes). Correspondance certaine : nom de famille et date de naissance identiques. Probable : même nom et même prénom, date divergente, cohérence familiale (même convoi que les frères et sœurs) ou absence de date. Lien au lieu d’après la page des établissements scolaires de l’AMEJD : élève (E), ancien élève (AE), habitait le quartier (Qr), stèle des tout-petits. Les adresses de domicile ont servi au contrôle et ne sont pas reprises : seule la commune ou l’arrondissement est indiqué.",
+  "sources": [
+    "https://amejd16e.wordpress.com/enfants/",
+    "https://amejd16e.wordpress.com/ecoles/",
+    "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C22.shtml"
+  ],
+  "remarques": [
+    "La page de l’AMEJD annonce 75 enfants déportés, mais son tableau compte 142 lignes : il inclut des enfants nés dans le 16e et domiciliés ailleurs, et des jeunes de 18 à 24 ans.",
+    "La plaque des écoles de la rue de Passy (25 et 29 rue de Passy, 8 rue Chernoviz, 28 mai 2005) est mentionnée sans liste de noms sur le site de l’AMEJD.",
+    "Georges Gutman figure sur la plaque du lycée de filles Molière et sur celle de l’école de garçons de la rue Boileau : à vérifier.",
+    "Richard Fligelman est inscrit « Roland » sur la liste de 2005 du lycée Janson-de-Sailly et « Richard » sur celle de 2020."
+  ],
+  "bilan": {
+    "certaine": 118,
+    "non": 14,
+    "probable,": 10
+  },
+  "lieux": [
+    {
+      "id": "paris-16-ecole-41bis-la-fontaine",
+      "nom": "École élémentaire de filles · 41 bis rue La Fontaine · Paris 16e",
+      "adresse": "41 bis rue La Fontaine, 75016 Paris",
+      "plaque_inauguree": "29 mars 2003",
+      "categorie": "ecole",
+      "enfants": 7
+    },
+    {
+      "id": "paris-16-ecole-27-parc-des-princes",
+      "nom": "École élémentaire de filles · 27 avenue du Parc-des-Princes · Paris 16e",
+      "adresse": "27 avenue du Parc-des-Princes, 75016 Paris",
+      "plaque_inauguree": "26 avril 2003",
+      "categorie": "ecole",
+      "enfants": 6
+    },
+    {
+      "id": "paris-16-lycee-claude-bernard",
+      "nom": "Lycée Claude-Bernard · Paris 16e",
+      "adresse": "1 avenue du Parc-des-Princes, 75016 Paris",
+      "plaque_inauguree": "25 avril 2003",
+      "categorie": "ecole",
+      "enfants": 8
+    },
+    {
+      "id": "paris-16-ecole-17-boileau",
+      "nom": "École primaire de garçons · 17 rue Boileau · Paris 16e",
+      "adresse": "17 rue Boileau, 75016 Paris",
+      "plaque_inauguree": "17 mai 2003",
+      "categorie": "ecole",
+      "enfants": 8
+    },
+    {
+      "id": "paris-16-lycee-janson-de-sailly",
+      "nom": "Lycée Janson-de-Sailly · Paris 16e",
+      "adresse": "106 rue de la Pompe, 75016 Paris",
+      "plaque_inauguree": "26 janvier 2005, plaque complétée le 3 mars 2020",
+      "categorie": "ecole",
+      "enfants": 27
+    },
+    {
+      "id": "paris-16-ecole-15-bauches",
+      "nom": "École élémentaire de garçons · 15 rue des Bauches · Paris 16e",
+      "adresse": "15 rue des Bauches, 75016 Paris",
+      "plaque_inauguree": "14 mai 2005",
+      "categorie": "ecole",
+      "enfants": 2
+    },
+    {
+      "id": "paris-16-lycee-moliere",
+      "nom": "Lycée Molière · Paris 16e",
+      "adresse": "71 rue du Ranelagh, 75016 Paris",
+      "plaque_inauguree": "31 janvier 2007",
+      "categorie": "ecole",
+      "enfants": 7
+    },
+    {
+      "id": "paris-16-stele-square-lamartine",
+      "nom": "Stèle du square Lamartine · Paris 16e",
+      "adresse": "Square Lamartine, 75016 Paris",
+      "plaque_inauguree": "26 janvier 2012",
+      "categorie": "plaque",
+      "enfants": 15
+    },
+    {
+      "id": "paris-16-lycee-jean-de-la-fontaine",
+      "nom": "Lycée Jean-de-La-Fontaine · Paris 16e",
+      "adresse": "1 place de la Porte-Molitor, 75016 Paris",
+      "plaque_inauguree": "15 novembre 2017",
+      "categorie": "ecole",
+      "enfants": 8
+    }
+  ],
+  "enfants": [
+    {
+      "ligne_amejd": 1,
+      "nom_amejd": "ARNSTEIN",
+      "prenom_amejd": "IRMA OU IRMGARD",
+      "age_amejd": 17,
+      "naissance_amejd": "24 juin 1926, Nuremberg Allemagne",
+      "commune_derniere_adresse_amejd": "Chambery",
+      "klarsfeld": {
+        "prenom": "Irma",
+        "naissance": "24/06/26",
+        "lieu_naissance": "Nuremberg",
+        "lieu_de_rassemblement": "Chambery",
+        "commune_derniere_adresse": "St-Jean du Gard (Gard)",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+      },
+      "convoi": "71",
+      "convoi_depart": "13 avril 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-71-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-moliere",
+          "nom": "Lycée Molière · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Irma ARNSTEIN"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 2,
+      "nom_amejd": "ASCHER",
+      "prenom_amejd": "GABRIELLE",
+      "age_amejd": 14,
+      "naissance_amejd": "11 novembre 1927, Berlin Allemagne",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Gabriel",
+        "naissance": "11/11/27",
+        "lieu_naissance": "Jéolin",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C21.shtml"
+      },
+      "convoi": "21",
+      "convoi_depart": "19 août 1942",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-21-1942",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-jean-de-la-fontaine",
+          "nom": "Lycée Jean-de-La-Fontaine · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Gabrielle ASCHER"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [
+        "lieu de naissance : Berlin Allemagne (AMEJD) / Jéolin (Klarsfeld)"
+      ],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C21.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 3,
+      "nom_amejd": "AZOULAY",
+      "prenom_amejd": "FRANCINE",
+      "age_amejd": 14,
+      "naissance_amejd": "16 octobre 1929, Alger France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Francine",
+        "naissance": "16/10/29",
+        "lieu_naissance": "Alger",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C76.shtml"
+      },
+      "convoi": "76",
+      "convoi_depart": "30 juin 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-76-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-jean-de-la-fontaine",
+          "nom": "Lycée Jean-de-La-Fontaine · Paris 16e",
+          "lien": "habitait le quartier",
+          "nom_inscrit": "Francine AZOULAY"
+        }
+      ],
+      "type_de_lien": "habitait le quartier",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C76.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 4,
+      "nom_amejd": "AZOULAY",
+      "prenom_amejd": "JACQUES",
+      "age_amejd": 17,
+      "naissance_amejd": "5 décembre 1926, Alger France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Jacques",
+        "naissance": "05/12/26",
+        "lieu_naissance": "Alger",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C76.shtml"
+      },
+      "convoi": "76",
+      "convoi_depart": "30 juin 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-76-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "dernière adresse dans le 16e selon l’AMEJD",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C76.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 5,
+      "nom_amejd": "BAUER",
+      "prenom_amejd": "DANIELE",
+      "age_amejd": 5,
+      "naissance_amejd": "8 mars 1939, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Paris 10",
+      "klarsfeld": {
+        "prenom": "Danielle",
+        "naissance": "08/03/39",
+        "lieu_naissance": "Paris 16",
+        "lieu_de_rassemblement": "Limoges",
+        "commune_derniere_adresse": "Peyrat (Haute-Vienne)",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C69.shtml"
+      },
+      "convoi": "69",
+      "convoi_depart": "7 mars 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-69-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-stele-square-lamartine",
+          "nom": "Stèle du square Lamartine · Paris 16e",
+          "lien": "nommé sur la stèle des tout-petits",
+          "nom_inscrit": "Danièle BAUER"
+        }
+      ],
+      "type_de_lien": "nommé sur la stèle des tout-petits",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C69.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 6,
+      "nom_amejd": "BAUMANN",
+      "prenom_amejd": "BERTHE",
+      "age_amejd": 16,
+      "naissance_amejd": "12 septembre 1926, Paris 4 France",
+      "commune_derniere_adresse_amejd": "Boulogne/Seine",
+      "klarsfeld": {
+        "prenom": "Berthe",
+        "naissance": "12/09/26",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Beaune",
+        "commune_derniere_adresse": "Boulogne",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C25.shtml"
+      },
+      "convoi": "25",
+      "convoi_depart": "28 août 1942",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-25-1942",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-jean-de-la-fontaine",
+          "nom": "Lycée Jean-de-La-Fontaine · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Berthe BAUMANN"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C25.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 7,
+      "nom_amejd": "BAUR",
+      "prenom_amejd": "FRANCINE",
+      "age_amejd": 3,
+      "naissance_amejd": "22 juin 1940, La Baule France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Francine",
+        "naissance": "22/06/40",
+        "lieu_naissance": "Paris 16",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C63.shtml"
+      },
+      "convoi": "63",
+      "convoi_depart": "17 décembre 1943",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-63-1943",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-stele-square-lamartine",
+          "nom": "Stèle du square Lamartine · Paris 16e",
+          "lien": "nommé sur la stèle des tout-petits",
+          "nom_inscrit": "Francine BAUR"
+        }
+      ],
+      "type_de_lien": "nommé sur la stèle des tout-petits",
+      "divergences": [
+        "lieu de naissance : La Baule France (AMEJD) / Paris 16 (Klarsfeld)"
+      ],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C63.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 8,
+      "nom_amejd": "BAUR",
+      "prenom_amejd": "ANTOINE",
+      "age_amejd": 6,
+      "naissance_amejd": "14 septembre 1937, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Antoine",
+        "naissance": "14/09/37",
+        "lieu_naissance": "Paris 16",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C63.shtml"
+      },
+      "convoi": "63",
+      "convoi_depart": "17 décembre 1943",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-63-1943",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-stele-square-lamartine",
+          "nom": "Stèle du square Lamartine · Paris 16e",
+          "lien": "nommé sur la stèle des tout-petits",
+          "nom_inscrit": "Antoine BAUR"
+        }
+      ],
+      "type_de_lien": "nommé sur la stèle des tout-petits",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C63.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 9,
+      "nom_amejd": "BAUR",
+      "prenom_amejd": "MYRIAM",
+      "age_amejd": 9,
+      "naissance_amejd": "29 juin 1934, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Myriam",
+        "naissance": "29/06/34",
+        "lieu_naissance": "Paris 16",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C63.shtml"
+      },
+      "convoi": "63",
+      "convoi_depart": "17 décembre 1943",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-63-1943",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "né dans le 16e ; dernière adresse dans le 16e selon l’AMEJD",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C63.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 10,
+      "nom_amejd": "BAUR",
+      "prenom_amejd": "PIERRE",
+      "age_amejd": 10,
+      "naissance_amejd": "16 mars 1933, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Pierre",
+        "naissance": "16/03/33",
+        "lieu_naissance": "Paris 16",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C63.shtml"
+      },
+      "convoi": "63",
+      "convoi_depart": "17 décembre 1943",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-63-1943",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "né dans le 16e ; dernière adresse dans le 16e selon l’AMEJD",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C63.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 11,
+      "nom_amejd": "BECHERBLUTH",
+      "prenom_amejd": "DAVID",
+      "age_amejd": 14,
+      "naissance_amejd": "16 août 1927, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Paris 09",
+      "klarsfeld": {
+        "prenom": "David",
+        "naissance": "16/08/27",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Pithiviers",
+        "commune_derniere_adresse": "Paris 04",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C16.shtml"
+      },
+      "convoi": "16",
+      "convoi_depart": "7 août 1942",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-16-1942",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "né dans le 16e",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C16.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 12,
+      "nom_amejd": "BENARROSCH",
+      "prenom_amejd": "Roger Samuel",
+      "age_amejd": 7,
+      "naissance_amejd": "31 juillet 1936, Casablanca Maroc",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Roger",
+        "naissance": "31/07/36",
+        "lieu_naissance": "Casablanca",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C67.shtml"
+      },
+      "convoi": "67",
+      "convoi_depart": "3 février 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-67-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-janson-de-sailly",
+          "nom": "Lycée Janson-de-Sailly · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Roger BENARROSCH"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C67.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 13,
+      "nom_amejd": "BENARROSCH",
+      "prenom_amejd": "Micheline",
+      "age_amejd": 2,
+      "naissance_amejd": "23 juillet 1941, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Micheline",
+        "naissance": "23/07/41",
+        "lieu_naissance": "Paris 16",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C67.shtml"
+      },
+      "convoi": "67",
+      "convoi_depart": "3 février 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-67-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-stele-square-lamartine",
+          "nom": "Stèle du square Lamartine · Paris 16e",
+          "lien": "nommé sur la stèle des tout-petits",
+          "nom_inscrit": "Micheline BENARROSCH"
+        }
+      ],
+      "type_de_lien": "nommé sur la stèle des tout-petits",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C67.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 14,
+      "nom_amejd": "BENARROSCH",
+      "prenom_amejd": "Claude Elie",
+      "age_amejd": 10,
+      "naissance_amejd": "10 mars 1933, Paris 17 France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Claude",
+        "naissance": "10/03/33",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C67.shtml"
+      },
+      "convoi": "67",
+      "convoi_depart": "3 février 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-67-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-janson-de-sailly",
+          "nom": "Lycée Janson-de-Sailly · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Claude BENARROSCH"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C67.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 15,
+      "nom_amejd": "BERNHEIM",
+      "prenom_amejd": "CLAUDE",
+      "age_amejd": 12,
+      "naissance_amejd": "16 janvier 1931, Boulogne/Seine France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Claude",
+        "naissance": "16/01/31",
+        "lieu_naissance": "Boulogne S/S",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C55.shtml"
+      },
+      "convoi": "55",
+      "convoi_depart": "23 juin 1943",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-55-1943",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-claude-bernard",
+          "nom": "Lycée Claude-Bernard · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Claude BERNHEIM"
+        },
+        {
+          "lieu": "paris-16-ecole-17-boileau",
+          "nom": "École primaire de garçons · 17 rue Boileau · Paris 16e",
+          "lien": "ancien élève",
+          "nom_inscrit": "Claude BERNHEIM"
+        },
+        {
+          "lieu": "paris-16-lycee-janson-de-sailly",
+          "nom": "Lycée Janson-de-Sailly · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Claude BERNHEIM"
+        }
+      ],
+      "type_de_lien": "ancien élève; élève",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C55.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 16,
+      "nom_amejd": "BERNHEIM",
+      "prenom_amejd": "ANDRE",
+      "age_amejd": 20,
+      "naissance_amejd": "16 juin 1922, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "concordance": "non retrouvé dans le Mémorial des enfants de Klarsfeld",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-janson-de-sailly",
+          "nom": "Lycée Janson-de-Sailly · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "André BERNHEIM"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [
+        "20 ans selon l’AMEJD : au-delà du champ du Mémorial des enfants (moins de 18 ans)"
+      ],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/"
+      ]
+    },
+    {
+      "ligne_amejd": 17,
+      "nom_amejd": "BERNHEIM",
+      "prenom_amejd": "JEAN",
+      "age_amejd": 17,
+      "naissance_amejd": "12 mars 1926, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Jean",
+        "naissance": "12/03/26",
+        "lieu_naissance": "Paris 16",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C53.shtml"
+      },
+      "convoi": "53",
+      "convoi_depart": "25 mars 1943",
+      "convoi_destination": "Sobibor",
+      "convoi_fiche": "trains.html#convoi-53-1943",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-claude-bernard",
+          "nom": "Lycée Claude-Bernard · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Jean BERNHEIM"
+        },
+        {
+          "lieu": "paris-16-ecole-17-boileau",
+          "nom": "École primaire de garçons · 17 rue Boileau · Paris 16e",
+          "lien": "ancien élève",
+          "nom_inscrit": "Jean BERNHEIM"
+        },
+        {
+          "lieu": "paris-16-lycee-janson-de-sailly",
+          "nom": "Lycée Janson-de-Sailly · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Jean BERNHEIM"
+        }
+      ],
+      "type_de_lien": "ancien élève; élève",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C53.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 18,
+      "nom_amejd": "BIBERMAN",
+      "prenom_amejd": "DINURA",
+      "age_amejd": 17,
+      "naissance_amejd": "1er septembre 1924, Odessa Urss",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Dinvra",
+        "naissance": "01/09/24",
+        "lieu_naissance": "Odessa",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C11.shtml"
+      },
+      "convoi": "11",
+      "convoi_depart": "27 juillet 1942",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-11-1942",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-jean-de-la-fontaine",
+          "nom": "Lycée Jean-de-La-Fontaine · Paris 16e",
+          "lien": "habitait le quartier",
+          "nom_inscrit": "Dinura BIBERMAN"
+        }
+      ],
+      "type_de_lien": "habitait le quartier",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C11.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 19,
+      "nom_amejd": "BOCCARA",
+      "prenom_amejd": "HENRI",
+      "age_amejd": 16,
+      "naissance_amejd": "11 février 1928, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Lyon",
+      "klarsfeld": {
+        "prenom": "Henri",
+        "naissance": "11/02/28",
+        "lieu_naissance": "Paris 16",
+        "lieu_de_rassemblement": "Lyon",
+        "commune_derniere_adresse": "Lyon",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C73.shtml"
+      },
+      "convoi": "73",
+      "convoi_depart": "15 mai 1944",
+      "convoi_destination": "Kaunas, fort IX, Reval (Tallinn), prison Patarei",
+      "convoi_fiche": "trains.html#convoi-73-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "né dans le 16e",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C73.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 20,
+      "nom_amejd": "BOUAZIZ",
+      "prenom_amejd": "DENISE",
+      "age_amejd": 3,
+      "naissance_amejd": "23 mars 1940, Paris 15 France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Denise",
+        "naissance": "21/03/40",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C57.shtml"
+      },
+      "convoi": "57",
+      "convoi_depart": "18 juillet 1943",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-57-1943",
+      "concordance": "probable, à vérifier : même nom et même prénom, date de naissance divergente",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-stele-square-lamartine",
+          "nom": "Stèle du square Lamartine · Paris 16e",
+          "lien": "nommé sur la stèle des tout-petits",
+          "nom_inscrit": "Denise BOUAZIZ"
+        }
+      ],
+      "type_de_lien": "nommé sur la stèle des tout-petits",
+      "divergences": [
+        "date de naissance : 23/03/1940 (AMEJD) / 21/03/40 (Klarsfeld)"
+      ],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C57.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 21,
+      "nom_amejd": "BOUAZIZ",
+      "prenom_amejd": "ANNETTE",
+      "age_amejd": 10,
+      "naissance_amejd": "16 novembre 1932, Tlemcen France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Annette",
+        "naissance": "16/11/32",
+        "lieu_naissance": "Tlemcen",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C57.shtml"
+      },
+      "convoi": "57",
+      "convoi_depart": "18 juillet 1943",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-57-1943",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-ecole-41bis-la-fontaine",
+          "nom": "École élémentaire de filles · 41 bis rue La Fontaine · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Annette BOUAZIZ"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C57.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 22,
+      "nom_amejd": "BOUAZIZ",
+      "prenom_amejd": "FREHA (ANNIE ou FANNY?)",
+      "age_amejd": 13,
+      "naissance_amejd": "21 mars 1930, Tlemcen France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Annie",
+        "naissance": "21/03/30",
+        "lieu_naissance": "Tlemcen",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C57.shtml"
+      },
+      "convoi": "57",
+      "convoi_depart": "18 juillet 1943",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-57-1943",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-ecole-41bis-la-fontaine",
+          "nom": "École élémentaire de filles · 41 bis rue La Fontaine · Paris 16e",
+          "lien": "ancien élève",
+          "nom_inscrit": "Fanny BOUAZIZ"
+        }
+      ],
+      "type_de_lien": "ancien élève",
+      "divergences": [
+        "prénom : Freha (Annie Ou Fanny?) (AMEJD) / Annie (Klarsfeld)"
+      ],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C57.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 23,
+      "nom_amejd": "BOUAZIZ",
+      "prenom_amejd": "JULIE (JULIETTE)",
+      "age_amejd": 14,
+      "naissance_amejd": "28 septembre 1928, Tlemcen France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Juliette",
+        "naissance": "28/09/28",
+        "lieu_naissance": "Tlemcen",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C57.shtml"
+      },
+      "convoi": "57",
+      "convoi_depart": "18 juillet 1943",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-57-1943",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-ecole-41bis-la-fontaine",
+          "nom": "École élémentaire de filles · 41 bis rue La Fontaine · Paris 16e",
+          "lien": "ancien élève",
+          "nom_inscrit": "Julie BOUAZIZ"
+        }
+      ],
+      "type_de_lien": "ancien élève",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C57.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 24,
+      "nom_amejd": "BOUAZIZ",
+      "prenom_amejd": "PROSPER",
+      "age_amejd": 8,
+      "naissance_amejd": "16 décembre 1934, Tlemcen France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Prosper",
+        "naissance": "16/12/34",
+        "lieu_naissance": "Tlemcen",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C57.shtml"
+      },
+      "convoi": "57",
+      "convoi_depart": "18 juillet 1943",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-57-1943",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-ecole-15-bauches",
+          "nom": "École élémentaire de garçons · 15 rue des Bauches · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Prosper BOUAZIZ"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C57.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 25,
+      "nom_amejd": "BOUAZIZ",
+      "prenom_amejd": "EDMOND",
+      "age_amejd": 6,
+      "naissance_amejd": "21 novembre 1936, Tlemcen France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Edmond",
+        "naissance": "21/11/36",
+        "lieu_naissance": "Tlemcen",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C57.shtml"
+      },
+      "convoi": "57",
+      "convoi_depart": "18 juillet 1943",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-57-1943",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-stele-square-lamartine",
+          "nom": "Stèle du square Lamartine · Paris 16e",
+          "lien": "nommé sur la stèle des tout-petits",
+          "nom_inscrit": "Edmond BOUAZIZ"
+        }
+      ],
+      "type_de_lien": "nommé sur la stèle des tout-petits",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C57.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 26,
+      "nom_amejd": "BRAUN",
+      "prenom_amejd": "SAM",
+      "age_amejd": 16,
+      "naissance_amejd": "25 août 1927, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Clermont Ferrand",
+      "klarsfeld": {
+        "prenom": "Sam",
+        "naissance": "25/08/27",
+        "lieu_naissance": "Paris 10",
+        "lieu_de_rassemblement": "Vichy",
+        "commune_derniere_adresse": "Clermont-Ferrand",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C64.shtml"
+      },
+      "convoi": "64",
+      "convoi_depart": "7 décembre 1943",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-64-1943",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-ecole-41bis-la-fontaine",
+          "nom": "École élémentaire de filles · 41 bis rue La Fontaine · Paris 16e",
+          "lien": "ancien élève",
+          "nom_inscrit": "Sam BRAUN"
+        },
+        {
+          "lieu": "paris-16-ecole-17-boileau",
+          "nom": "École primaire de garçons · 17 rue Boileau · Paris 16e",
+          "lien": "ancien élève",
+          "nom_inscrit": "Sam BRAUN"
+        }
+      ],
+      "type_de_lien": "ancien élève",
+      "rentre": "oui, selon la page des établissements de l’AMEJD",
+      "divergences": [
+        "arrondissement de naissance : Paris 16 France (AMEJD) / Paris 10 (Klarsfeld)"
+      ],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C64.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 27,
+      "nom_amejd": "BRUCHFELD",
+      "prenom_amejd": "ETIENNE",
+      "age_amejd": 13,
+      "naissance_amejd": "29 juin 1929, Francfort Allemagne",
+      "commune_derniere_adresse_amejd": "Boulogne/Seine",
+      "klarsfeld": {
+        "prenom": "Etienne",
+        "naissance": "29/06/29",
+        "lieu_naissance": "Francfort",
+        "lieu_de_rassemblement": "Pithiviers",
+        "commune_derniere_adresse": "Boulogne-Billancourt",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C24.shtml"
+      },
+      "convoi": "24",
+      "convoi_depart": "26 août 1942",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-24-1942",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-janson-de-sailly",
+          "nom": "Lycée Janson-de-Sailly · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Etienne BRUCHFELD"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C24.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 28,
+      "nom_amejd": "BRUNSCHWIG",
+      "prenom_amejd": "CLAUDE",
+      "age_amejd": 19,
+      "naissance_amejd": "18 novembre 1924, St-Gilles-Lez-Bruxelles(Belg)",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "concordance": "non retrouvé dans le Mémorial des enfants de Klarsfeld",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-janson-de-sailly",
+          "nom": "Lycée Janson-de-Sailly · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Claude BRUNSCHWIG"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [
+        "19 ans selon l’AMEJD : au-delà du champ du Mémorial des enfants (moins de 18 ans)"
+      ],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/"
+      ]
+    },
+    {
+      "ligne_amejd": 29,
+      "nom_amejd": "COUPERE",
+      "prenom_amejd": "LAURE",
+      "age_amejd": 17,
+      "naissance_amejd": "15 mai 1927, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Aurillac",
+      "klarsfeld": {
+        "prenom": "Laure",
+        "naissance": "15/05/27",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Vichy",
+        "commune_derniere_adresse": "Aurillac",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C75.shtml"
+      },
+      "convoi": "75",
+      "convoi_depart": "30 mai 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-75-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "né dans le 16e",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C75.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 30,
+      "nom_amejd": "DAVID",
+      "prenom_amejd": "JEAN-CLAUDE",
+      "age_amejd": 7,
+      "naissance_amejd": "16 juillet 1936, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Perpignan",
+      "klarsfeld": {
+        "prenom": "Jean",
+        "naissance": "16/07/36",
+        "lieu_naissance": "Paris 16",
+        "lieu_de_rassemblement": "Perpignan",
+        "commune_derniere_adresse": "Perpignan",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C62.shtml"
+      },
+      "convoi": "62",
+      "convoi_depart": "20 novembre 1943",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-62-1943",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "né dans le 16e",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C62.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 31,
+      "nom_amejd": "DEMBOT",
+      "prenom_amejd": "GEORGES",
+      "age_amejd": 17,
+      "naissance_amejd": "4 juin 1925, Kaunas Lithuanie",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "concordance": "non retrouvé dans le Mémorial des enfants de Klarsfeld",
+      "lieux_16e": [],
+      "type_de_lien": "dernière adresse dans le 16e selon l’AMEJD",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/"
+      ]
+    },
+    {
+      "ligne_amejd": 32,
+      "nom_amejd": "DREYFUS",
+      "prenom_amejd": "JEAN-PIERRE OU JEAN PAUL?",
+      "age_amejd": 15,
+      "naissance_amejd": "19 janvier 1928, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Carpentras",
+      "klarsfeld": {
+        "prenom": "Jean-Pierre",
+        "naissance": "19/01/28",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Marseille",
+        "commune_derniere_adresse": "Carpentras (Vaucluse)",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C59.shtml"
+      },
+      "convoi": "59",
+      "convoi_depart": "2 septembre 1943",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-59-1943",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "né dans le 16e",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C59.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 33,
+      "nom_amejd": "ELHUT",
+      "prenom_amejd": "MONIQUE",
+      "age_amejd": 8,
+      "naissance_amejd": "7 août 1935, Saint Raphael France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Monique",
+        "naissance": "07/08/35",
+        "lieu_naissance": "Saint-Raphael",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C76.shtml"
+      },
+      "convoi": "76",
+      "convoi_depart": "30 juin 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-76-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "dernière adresse dans le 16e selon l’AMEJD",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C76.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 34,
+      "nom_amejd": "ERMANN",
+      "prenom_amejd": "LISELOTTE",
+      "age_amejd": 17,
+      "naissance_amejd": "8 janvier 1926, Sarrebruck Allemagne",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Liselotte",
+        "naissance": "08/01/26",
+        "lieu_naissance": "Sarrebruck",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C55.shtml"
+      },
+      "convoi": "55",
+      "convoi_depart": "23 juin 1943",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-55-1943",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "dernière adresse dans le 16e selon l’AMEJD",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C55.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 35,
+      "nom_amejd": "EXLERE",
+      "prenom_amejd": "VICTOR",
+      "age_amejd": 17,
+      "naissance_amejd": "5 juillet 1925, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Merignac",
+      "klarsfeld": {
+        "prenom": "Victor",
+        "naissance": "05/07/25",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Bordeaux",
+        "commune_derniere_adresse": "Paris 08",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C35.shtml"
+      },
+      "convoi": "35",
+      "convoi_depart": "21 septembre 1942",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-35-1942",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "né dans le 16e",
+      "deja_dans_le_corpus": [
+        "paris-amejd8-florence"
+      ],
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C35.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 36,
+      "nom_amejd": "FARHI",
+      "prenom_amejd": "ARLETTE",
+      "age_amejd": 11,
+      "naissance_amejd": "17 septembre 1932, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Bordeaux",
+      "klarsfeld": {
+        "prenom": "Arlette",
+        "naissance": "17/09/32",
+        "lieu_naissance": "Paris 16",
+        "lieu_de_rassemblement": "Bordeaux",
+        "commune_derniere_adresse": "Bordeaux",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C66.shtml"
+      },
+      "convoi": "66",
+      "convoi_depart": "20 janvier 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-66-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "né dans le 16e",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C66.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 37,
+      "nom_amejd": "FEIFER",
+      "prenom_amejd": "JACQUELINE",
+      "age_amejd": 16,
+      "naissance_amejd": "6 janvier 1927, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Jacqueline",
+        "naissance": "06/01/27",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C58.shtml"
+      },
+      "convoi": "58",
+      "convoi_depart": "31 juillet 1943",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-58-1943",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-moliere",
+          "nom": "Lycée Molière · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Jacqueline FEIFER"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C58.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 38,
+      "nom_amejd": "FEINSTEIN",
+      "prenom_amejd": "DANIEL",
+      "age_amejd": 8,
+      "naissance_amejd": "11 juin 1935, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Enghien Les Bains",
+      "klarsfeld": {
+        "prenom": "Daniel",
+        "naissance": "11/06/35",
+        "lieu_naissance": "Paris 16",
+        "lieu_de_rassemblement": "Maisons-Laf.",
+        "commune_derniere_adresse": "Enghien",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C70.shtml"
+      },
+      "convoi": "70",
+      "convoi_depart": "27 mars 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-70-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "né dans le 16e",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C70.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 39,
+      "nom_amejd": "FEINSTEIN",
+      "prenom_amejd": "MICHELINE (ET PAS MADELEINE)",
+      "age_amejd": 10,
+      "naissance_amejd": "16 août 1933, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Enghien Les Bains",
+      "klarsfeld": {
+        "prenom": "Madeleine",
+        "naissance": "16/08/33",
+        "lieu_naissance": "Paris 16",
+        "lieu_de_rassemblement": "Maisons-Laf.",
+        "commune_derniere_adresse": "Enghien",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C70.shtml"
+      },
+      "convoi": "70",
+      "convoi_depart": "27 mars 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-70-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "né dans le 16e",
+      "divergences": [
+        "prénom : Micheline (Et Pas Madeleine) (AMEJD) / Madeleine (Klarsfeld)"
+      ],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C70.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 40,
+      "nom_amejd": "FISCHER",
+      "prenom_amejd": "ELIANE",
+      "age_amejd": 5,
+      "naissance_amejd": "22 janvier 1938, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Nice",
+      "klarsfeld": {
+        "prenom": "Eliane",
+        "naissance": "22/01/38",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Nice",
+        "commune_derniere_adresse": "Nice",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C61.shtml"
+      },
+      "convoi": "61",
+      "convoi_depart": "28 octobre 1943",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-61-1943",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "né dans le 16e",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C61.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 41,
+      "nom_amejd": "FLIGELMAN",
+      "prenom_amejd": "RICHARD",
+      "age_amejd": 16,
+      "naissance_amejd": "22 mai 1926, Varsovie Pologne",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Richard",
+        "naissance": "22/05/26",
+        "lieu_naissance": "Varsovie",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "UGIF",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C53.shtml",
+        "nom": "FLIEGELMAN"
+      },
+      "convoi": "53",
+      "convoi_depart": "25 mars 1943",
+      "convoi_destination": "Sobibor",
+      "convoi_fiche": "trains.html#convoi-53-1943",
+      "concordance": "certaine : date de naissance identique, nom en variante de graphie",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-janson-de-sailly",
+          "nom": "Lycée Janson-de-Sailly · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Richard FLIGELMAN"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [
+        "graphie du nom : FLIGELMAN (AMEJD) / FLIEGELMAN (Klarsfeld)"
+      ],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C53.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 42,
+      "nom_amejd": "FRANCK",
+      "prenom_amejd": "JACQUELINE",
+      "age_amejd": 9,
+      "naissance_amejd": "1er novembre 1934, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Neuilly/Seine",
+      "klarsfeld": {
+        "prenom": "Jacqueline",
+        "naissance": "01/11/34",
+        "lieu_naissance": "Paris 06",
+        "lieu_de_rassemblement": "Lyon",
+        "commune_derniere_adresse": "Valence",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C69.shtml"
+      },
+      "convoi": "69",
+      "convoi_depart": "7 mars 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-69-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "né dans le 16e",
+      "divergences": [
+        "arrondissement de naissance : Paris 16 France (AMEJD) / Paris 06 (Klarsfeld)"
+      ],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C69.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 43,
+      "nom_amejd": "FRANCK",
+      "prenom_amejd": "LISE",
+      "age_amejd": 9,
+      "naissance_amejd": "1er novembre 1934, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Neuilly/Seine",
+      "klarsfeld": {
+        "prenom": "Lise",
+        "naissance": "01/11/34",
+        "lieu_naissance": "Paris 06",
+        "lieu_de_rassemblement": "Lyon",
+        "commune_derniere_adresse": "Valence",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C69.shtml"
+      },
+      "convoi": "69",
+      "convoi_depart": "7 mars 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-69-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "né dans le 16e",
+      "divergences": [
+        "arrondissement de naissance : Paris 16 France (AMEJD) / Paris 06 (Klarsfeld)"
+      ],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C69.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 44,
+      "nom_amejd": "FRANCK",
+      "prenom_amejd": "NICOLE",
+      "age_amejd": 16,
+      "naissance_amejd": "18 juillet 1927, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Neuilly/Seine",
+      "klarsfeld": {
+        "prenom": "Nicole",
+        "naissance": "18/07/27",
+        "lieu_naissance": "Paris 06",
+        "lieu_de_rassemblement": "Lyon",
+        "commune_derniere_adresse": "Valence",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C69.shtml"
+      },
+      "convoi": "69",
+      "convoi_depart": "7 mars 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-69-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "né dans le 16e",
+      "divergences": [
+        "arrondissement de naissance : Paris 16 France (AMEJD) / Paris 06 (Klarsfeld)"
+      ],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C69.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 45,
+      "nom_amejd": "FRANCK",
+      "prenom_amejd": "ROBERT",
+      "age_amejd": 15,
+      "naissance_amejd": "3 décembre 1928, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Neuilly/Seine",
+      "klarsfeld": {
+        "prenom": "Robert",
+        "naissance": "03/12/28",
+        "lieu_naissance": "Paris 06",
+        "lieu_de_rassemblement": "Lyon",
+        "commune_derniere_adresse": "Valence",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C69.shtml"
+      },
+      "convoi": "69",
+      "convoi_depart": "7 mars 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-69-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "né dans le 16e",
+      "divergences": [
+        "arrondissement de naissance : Paris 16 France (AMEJD) / Paris 06 (Klarsfeld)"
+      ],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C69.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 46,
+      "nom_amejd": "FRANCK",
+      "prenom_amejd": "CLAUDE",
+      "age_amejd": null,
+      "naissance_amejd": "3 août 1930, Versailles France",
+      "commune_derniere_adresse_amejd": "Neuilly/Seine",
+      "klarsfeld": {
+        "prenom": "Claude",
+        "naissance": "03/08/30",
+        "lieu_naissance": "Versailles",
+        "lieu_de_rassemblement": "Lyon",
+        "commune_derniere_adresse": "Valence",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C69.shtml"
+      },
+      "convoi": "69",
+      "convoi_depart": "7 mars 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-69-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "à préciser : ni plaque, ni naissance, ni dernière adresse dans le 16e",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C69.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 47,
+      "nom_amejd": "FRANCK",
+      "prenom_amejd": "GILBERT",
+      "age_amejd": null,
+      "naissance_amejd": "4 février 1926, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Neuilly/Seine",
+      "concordance": "non retrouvé dans le Mémorial des enfants de Klarsfeld",
+      "lieux_16e": [],
+      "type_de_lien": "né dans le 16e",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/"
+      ]
+    },
+    {
+      "ligne_amejd": 48,
+      "nom_amejd": "FRYDMAN",
+      "prenom_amejd": "MADELEINE",
+      "age_amejd": 11,
+      "naissance_amejd": "1er juillet 1931, Paris 15 France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "concordance": "non retrouvé : un homonyme existe chez Klarsfeld mais l’identité ne concorde pas",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-ecole-27-parc-des-princes",
+          "nom": "École élémentaire de filles · 27 avenue du Parc-des-Princes · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Madeleine FRYDMAN"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [
+        "homonyme écarté : Madeleine né le 10/03/28, convoi 27"
+      ],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/"
+      ]
+    },
+    {
+      "ligne_amejd": 49,
+      "nom_amejd": "FRYDMAN",
+      "prenom_amejd": "JACQUES",
+      "age_amejd": 17,
+      "naissance_amejd": "16 août 1927, Paris 10 France",
+      "commune_derniere_adresse_amejd": "Paris 10",
+      "klarsfeld": {
+        "prenom": "Jacques",
+        "naissance": "16/08/27",
+        "lieu_naissance": "Paris 10",
+        "lieu_de_rassemblement": "Toulouse",
+        "commune_derniere_adresse": null,
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C81.shtml"
+      },
+      "convoi": "81",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-janson-de-sailly",
+          "nom": "Lycée Janson-de-Sailly · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Jacques FRYDMAN"
+        }
+      ],
+      "type_de_lien": "élève",
+      "rentre": "oui, selon la page des établissements de l’AMEJD",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C81.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 50,
+      "nom_amejd": "GANELSKI",
+      "prenom_amejd": "SAM",
+      "age_amejd": null,
+      "naissance_amejd": "2 mai 1929, Paris France",
+      "commune_derniere_adresse_amejd": "Boulogne/Seine",
+      "klarsfeld": {
+        "prenom": "Sam",
+        "naissance": "02/05/29",
+        "lieu_naissance": "Paris 15",
+        "lieu_de_rassemblement": "",
+        "commune_derniere_adresse": "Boulogne-Billancourt",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C48.shtml",
+        "nom": "GANELSKY"
+      },
+      "convoi": "48",
+      "convoi_depart": "13 février 1943",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-48-1943",
+      "concordance": "certaine : date de naissance identique, nom en variante de graphie",
+      "lieux_16e": [],
+      "type_de_lien": "à préciser : ni plaque, ni naissance, ni dernière adresse dans le 16e",
+      "divergences": [
+        "graphie du nom : GANELSKI (AMEJD) / GANELSKY (Klarsfeld)"
+      ],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C48.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 51,
+      "nom_amejd": "GANELSKI",
+      "prenom_amejd": "SUZANNE",
+      "age_amejd": null,
+      "naissance_amejd": "24 mars 1927, Paris France",
+      "commune_derniere_adresse_amejd": "Boulogne/Seine",
+      "klarsfeld": {
+        "prenom": "Suzanne",
+        "naissance": "24/03/27",
+        "lieu_naissance": "Paris 14",
+        "lieu_de_rassemblement": "",
+        "commune_derniere_adresse": "Boulogne-Billancourt",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C48.shtml",
+        "nom": "GANELSKY"
+      },
+      "convoi": "48",
+      "convoi_depart": "13 février 1943",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-48-1943",
+      "concordance": "certaine : date de naissance identique, nom en variante de graphie",
+      "lieux_16e": [],
+      "type_de_lien": "à préciser : ni plaque, ni naissance, ni dernière adresse dans le 16e",
+      "divergences": [
+        "graphie du nom : GANELSKI (AMEJD) / GANELSKY (Klarsfeld)"
+      ],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C48.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 52,
+      "nom_amejd": "GARDONI (STOKVIS)",
+      "prenom_amejd": "CATHERINE",
+      "age_amejd": 2,
+      "naissance_amejd": "8 novembre 1941, Neuilly France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Catherine",
+        "naissance": "08/11/41",
+        "lieu_naissance": "Neuilly",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C72.shtml"
+      },
+      "convoi": "72",
+      "convoi_depart": "29 avril 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-72-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-stele-square-lamartine",
+          "nom": "Stèle du square Lamartine · Paris 16e",
+          "lien": "nommé sur la stèle des tout-petits",
+          "nom_inscrit": "Catherine GARDONI"
+        }
+      ],
+      "type_de_lien": "nommé sur la stèle des tout-petits",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C72.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 53,
+      "nom_amejd": "GATEGNO",
+      "prenom_amejd": "MAURICE",
+      "age_amejd": 12,
+      "naissance_amejd": "22 octobre 1932, Paris France",
+      "commune_derniere_adresse_amejd": "Nice",
+      "klarsfeld": {
+        "prenom": "Maurice",
+        "naissance": "22/10/32",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "",
+        "commune_derniere_adresse": "Nice",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C73.shtml",
+        "nom": "GATTEGNO"
+      },
+      "convoi": "73",
+      "convoi_depart": "15 mai 1944",
+      "convoi_destination": "Kaunas, fort IX, Reval (Tallinn), prison Patarei",
+      "convoi_fiche": "trains.html#convoi-73-1944",
+      "concordance": "certaine : date de naissance identique, nom en variante de graphie",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-ecole-17-boileau",
+          "nom": "École primaire de garçons · 17 rue Boileau · Paris 16e",
+          "lien": "ancien élève",
+          "nom_inscrit": "Maurice GATEGNO"
+        }
+      ],
+      "type_de_lien": "ancien élève",
+      "divergences": [
+        "graphie du nom : GATEGNO (AMEJD) / GATTEGNO (Klarsfeld)"
+      ],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C73.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 54,
+      "nom_amejd": "GHOUZI",
+      "prenom_amejd": "MARTIN",
+      "age_amejd": 18,
+      "naissance_amejd": "17 juillet 1925, Metz France",
+      "commune_derniere_adresse_amejd": "Paris 15",
+      "klarsfeld": {
+        "prenom": "Martin",
+        "naissance": "17/07/25",
+        "lieu_naissance": "Metz",
+        "lieu_de_rassemblement": "Compiegne",
+        "commune_derniere_adresse": "Paris 15",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C52.shtml"
+      },
+      "convoi": "52",
+      "convoi_depart": "23 mars 1943",
+      "convoi_destination": "Sobibor",
+      "convoi_fiche": "trains.html#convoi-52-1943",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-ecole-17-boileau",
+          "nom": "École primaire de garçons · 17 rue Boileau · Paris 16e",
+          "lien": "ancien élève",
+          "nom_inscrit": "Martin GHOUZI"
+        }
+      ],
+      "type_de_lien": "ancien élève",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C52.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 55,
+      "nom_amejd": "GOLDENBERG",
+      "prenom_amejd": "ANDRE",
+      "age_amejd": 16,
+      "naissance_amejd": "26 avril 1926, Bucarest Roumanie",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "concordance": "non retrouvé dans le Mémorial des enfants de Klarsfeld",
+      "lieux_16e": [],
+      "type_de_lien": "dernière adresse dans le 16e selon l’AMEJD",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/"
+      ]
+    },
+    {
+      "ligne_amejd": 56,
+      "nom_amejd": "GOLDSCHMIDT",
+      "prenom_amejd": "ELEONORE",
+      "age_amejd": 17,
+      "naissance_amejd": "7 novembre 1924, Nuremberg Allemagne",
+      "commune_derniere_adresse_amejd": "Paris 09",
+      "klarsfeld": {
+        "prenom": "Eléonore",
+        "naissance": "07/11/24",
+        "lieu_naissance": "Nuremberg",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 09",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C12.shtml"
+      },
+      "convoi": "12",
+      "convoi_depart": "29 juillet 1942",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-12-1942",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "à préciser : ni plaque, ni naissance, ni dernière adresse dans le 16e",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C12.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 57,
+      "nom_amejd": "GRUMBERG OU GRUNBERG",
+      "prenom_amejd": "JACQUES",
+      "age_amejd": 16,
+      "naissance_amejd": "1er octobre 1927, Paris France",
+      "commune_derniere_adresse_amejd": "Paris 11",
+      "klarsfeld": {
+        "prenom": "Jacques",
+        "naissance": "01/10/27",
+        "lieu_naissance": "Paris 14",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 11",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C70.shtml"
+      },
+      "convoi": "70",
+      "convoi_depart": "27 mars 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-70-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-claude-bernard",
+          "nom": "Lycée Claude-Bernard · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Jacques GRUMBERG"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C70.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 58,
+      "nom_amejd": "GUGGENHEIM",
+      "prenom_amejd": "BERNARD",
+      "age_amejd": 17,
+      "naissance_amejd": "17 mars 1926, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Bernard",
+        "naissance": "17/03/26",
+        "lieu_naissance": "Paris 16",
+        "lieu_de_rassemblement": "",
+        "commune_derniere_adresse": "Alès (Gard)",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C62.shtml",
+        "nom": "GUGENHEIM"
+      },
+      "convoi": "62",
+      "convoi_depart": "20 novembre 1943",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-62-1943",
+      "concordance": "certaine : date de naissance identique, nom en variante de graphie",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-janson-de-sailly",
+          "nom": "Lycée Janson-de-Sailly · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Bernard GUGENHEIM"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [
+        "graphie du nom : GUGGENHEIM (AMEJD) / GUGENHEIM (Klarsfeld)"
+      ],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C62.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 59,
+      "nom_amejd": "GUGGENHEIM",
+      "prenom_amejd": "MARCEL",
+      "age_amejd": 8,
+      "naissance_amejd": "27 septembre 1935, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Marcel",
+        "naissance": "27/06/35",
+        "lieu_naissance": "Paris 16",
+        "lieu_de_rassemblement": "",
+        "commune_derniere_adresse": "Alès",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C62.shtml",
+        "nom": "GUGENHEIM"
+      },
+      "convoi": "62",
+      "convoi_depart": "20 novembre 1943",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-62-1943",
+      "concordance": "probable, à vérifier : même nom et même prénom, date de naissance divergente",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-janson-de-sailly",
+          "nom": "Lycée Janson-de-Sailly · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Marcel GUGENHEIM"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [
+        "graphie du nom : GUGGENHEIM (AMEJD) / GUGENHEIM (Klarsfeld)",
+        "date de naissance : 27/09/1935 (AMEJD) / 27/06/35 (Klarsfeld)"
+      ],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C62.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 60,
+      "nom_amejd": "GUGGENHEIM",
+      "prenom_amejd": "RENE",
+      "age_amejd": 16,
+      "naissance_amejd": "7 juin 1927, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "René",
+        "naissance": "07/06/27",
+        "lieu_naissance": "Paris 16",
+        "lieu_de_rassemblement": "",
+        "commune_derniere_adresse": "Alès",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C62.shtml",
+        "nom": "GUGENHEIM"
+      },
+      "convoi": "62",
+      "convoi_depart": "20 novembre 1943",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-62-1943",
+      "concordance": "certaine : date de naissance identique, nom en variante de graphie",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-janson-de-sailly",
+          "nom": "Lycée Janson-de-Sailly · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "René GUGENHEIM"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [
+        "graphie du nom : GUGGENHEIM (AMEJD) / GUGENHEIM (Klarsfeld)"
+      ],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C62.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 61,
+      "nom_amejd": "GUTMAN",
+      "prenom_amejd": "GEORGES",
+      "age_amejd": 15,
+      "naissance_amejd": "20 février 1928, Paris France",
+      "commune_derniere_adresse_amejd": "Pau",
+      "klarsfeld": {
+        "prenom": "Georges",
+        "naissance": "20/02/28",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Bordeaux",
+        "commune_derniere_adresse": "Pau (Pyrénées-Atlantiques)",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C63.shtml"
+      },
+      "convoi": "63",
+      "convoi_depart": "17 décembre 1943",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-63-1943",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-ecole-17-boileau",
+          "nom": "École primaire de garçons · 17 rue Boileau · Paris 16e",
+          "lien": "ancien élève",
+          "nom_inscrit": "Georges GUTMAN"
+        },
+        {
+          "lieu": "paris-16-lycee-moliere",
+          "nom": "Lycée Molière · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Georges GUTMAN"
+        }
+      ],
+      "type_de_lien": "ancien élève; élève",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C63.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 62,
+      "nom_amejd": "GUTTMANN",
+      "prenom_amejd": "INGORA OU INGEBORG",
+      "age_amejd": 16,
+      "naissance_amejd": "26 octobre 1926, Francfort Allemagne",
+      "commune_derniere_adresse_amejd": "Paris 15",
+      "klarsfeld": {
+        "prenom": "Ingeborg",
+        "naissance": "26/10/26",
+        "lieu_naissance": "Francfort",
+        "lieu_de_rassemblement": "Pithiviers",
+        "commune_derniere_adresse": "Paris 15",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C14.shtml"
+      },
+      "convoi": "14",
+      "convoi_depart": "3 août 1942",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-14-1942",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-ecole-41bis-la-fontaine",
+          "nom": "École élémentaire de filles · 41 bis rue La Fontaine · Paris 16e",
+          "lien": "ancien élève",
+          "nom_inscrit": "Ingora GUTTMANN"
+        }
+      ],
+      "type_de_lien": "ancien élève",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C14.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 63,
+      "nom_amejd": "HAARBLEICHER",
+      "prenom_amejd": "GILLES",
+      "age_amejd": 17,
+      "naissance_amejd": "13 octobre 1926, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Gilles",
+        "naissance": "12/10/26",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C72.shtml"
+      },
+      "convoi": "72",
+      "convoi_depart": "29 avril 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-72-1944",
+      "concordance": "probable, à vérifier : même nom et même prénom, date de naissance divergente",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-janson-de-sailly",
+          "nom": "Lycée Janson-de-Sailly · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Gilles HAARBLEICHER"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [
+        "date de naissance : 13/10/1926 (AMEJD) / 12/10/26 (Klarsfeld)"
+      ],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C72.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 64,
+      "nom_amejd": "HEFTLER",
+      "prenom_amejd": "NADINE",
+      "age_amejd": 15,
+      "naissance_amejd": "22 juillet 1928, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Lyon",
+      "klarsfeld": {
+        "prenom": "Nadine",
+        "naissance": "22/07/28",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Lyon",
+        "commune_derniere_adresse": "Lyon",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C75.shtml"
+      },
+      "convoi": "75",
+      "convoi_depart": "30 mai 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-75-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "né dans le 16e",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C75.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 65,
+      "nom_amejd": "HESKIA",
+      "prenom_amejd": "ROBERT",
+      "age_amejd": 14,
+      "naissance_amejd": "18 octobre 1929, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Nice",
+      "klarsfeld": {
+        "prenom": "Robert",
+        "naissance": "18/10/29",
+        "lieu_naissance": "Paris 16",
+        "lieu_de_rassemblement": "Nancy",
+        "commune_derniere_adresse": "Nice",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C62.shtml"
+      },
+      "convoi": "62",
+      "convoi_depart": "20 novembre 1943",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-62-1943",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "né dans le 16e",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C62.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 66,
+      "nom_amejd": "HIRSCH",
+      "prenom_amejd": "FREDERIC",
+      "age_amejd": 14,
+      "naissance_amejd": "24 septembre 1928, Leipzig Allemagne",
+      "commune_derniere_adresse_amejd": "Cumont (82)",
+      "klarsfeld": {
+        "prenom": "Frédéric",
+        "naissance": "24/09/28",
+        "lieu_naissance": "Leipzig",
+        "lieu_de_rassemblement": "Septfonds",
+        "commune_derniere_adresse": "Cumont (Tarn-et-Garonne)",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C30.shtml"
+      },
+      "convoi": "30",
+      "convoi_depart": "9 septembre 1942",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-30-1942",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "à préciser : ni plaque, ni naissance, ni dernière adresse dans le 16e",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C30.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 67,
+      "nom_amejd": "JANOWSKI",
+      "prenom_amejd": "ANNA",
+      "age_amejd": 13,
+      "naissance_amejd": "28 mars 1929, Berlin Allemagne",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Anna",
+        "naissance": "28/03/29",
+        "lieu_naissance": "Berlin",
+        "lieu_de_rassemblement": "Beaune-Rol.",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C15.shtml"
+      },
+      "convoi": "15",
+      "convoi_depart": "5 août 1942",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-15-1942",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-jean-de-la-fontaine",
+          "nom": "Lycée Jean-de-La-Fontaine · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Anna JANOWSKI"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C15.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 68,
+      "nom_amejd": "KALKER",
+      "prenom_amejd": "EDOUARD",
+      "age_amejd": 17,
+      "naissance_amejd": "22 mai 1925, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Paris 17",
+      "klarsfeld": {
+        "prenom": "Edouard",
+        "naissance": "22/05/25",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Marseille",
+        "commune_derniere_adresse": "St-Julien (Bouches-du-Rhône)",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C53.shtml"
+      },
+      "convoi": "53",
+      "convoi_depart": "25 mars 1943",
+      "convoi_destination": "Sobibor",
+      "convoi_fiche": "trains.html#convoi-53-1943",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "né dans le 16e",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C53.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 69,
+      "nom_amejd": "KANTOR",
+      "prenom_amejd": "HENRY HARRY",
+      "age_amejd": null,
+      "naissance_amejd": "24 avril 1927, Berlin Allemagne",
+      "commune_derniere_adresse_amejd": null,
+      "klarsfeld": {
+        "prenom": "Harry",
+        "naissance": "24/04/27",
+        "lieu_naissance": "Berlin",
+        "lieu_de_rassemblement": "Nexon",
+        "commune_derniere_adresse": "Evaux-les-Bains",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C26.shtml"
+      },
+      "convoi": "26",
+      "convoi_depart": "31 août 1942",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-26-1942",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "à préciser : ni plaque, ni naissance, ni dernière adresse dans le 16e",
+      "divergences": [
+        "prénom : Henry Harry (AMEJD) / Harry (Klarsfeld)"
+      ],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C26.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 70,
+      "nom_amejd": "KANTOR",
+      "prenom_amejd": "RENEE",
+      "age_amejd": 13,
+      "naissance_amejd": "4 juillet 1929, Berlin Allemagne",
+      "commune_derniere_adresse_amejd": null,
+      "klarsfeld": {
+        "prenom": "Renée",
+        "naissance": "04/07/29",
+        "lieu_naissance": "Berlin",
+        "lieu_de_rassemblement": "Nexon",
+        "commune_derniere_adresse": "Evaux-les-Bains (Creuse)",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C26.shtml"
+      },
+      "convoi": "26",
+      "convoi_depart": "31 août 1942",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-26-1942",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-ecole-27-parc-des-princes",
+          "nom": "École élémentaire de filles · 27 avenue du Parc-des-Princes · Paris 16e",
+          "lien": "ancien élève",
+          "nom_inscrit": "Renée KANTOR"
+        }
+      ],
+      "type_de_lien": "ancien élève",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C26.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 71,
+      "nom_amejd": "KANTOR",
+      "prenom_amejd": "HENRI",
+      "age_amejd": 15,
+      "naissance_amejd": "5 avril 1927, Paris 12 France",
+      "commune_derniere_adresse_amejd": "Paris 03",
+      "klarsfeld": {
+        "prenom": "Henri",
+        "naissance": "05/04/27",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Pithiviers",
+        "commune_derniere_adresse": "Paris 03",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C27.shtml"
+      },
+      "convoi": "27",
+      "convoi_depart": "2 septembre 1942",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-27-1942",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-janson-de-sailly",
+          "nom": "Lycée Janson-de-Sailly · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Henri KANTOR"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C27.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 72,
+      "nom_amejd": "KARNOS",
+      "prenom_amejd": "CLAUDETTE",
+      "age_amejd": 11,
+      "naissance_amejd": "25 novembre 1930, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Paris 03",
+      "klarsfeld": {
+        "prenom": "Claudette",
+        "naissance": "25/11/30",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Pithiviers",
+        "commune_derniere_adresse": "Paris 03",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C20.shtml"
+      },
+      "convoi": "20",
+      "convoi_depart": "17 août 1942",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-20-1942",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "né dans le 16e",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C20.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 73,
+      "nom_amejd": "KOHN",
+      "prenom_amejd": "GEORGES-ANDRE",
+      "age_amejd": 13,
+      "naissance_amejd": "23 avril 1932, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Georges",
+        "naissance": "23/04/32",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C79.shtml"
+      },
+      "convoi": "79",
+      "convoi_depart": "17 août 1944",
+      "convoi_destination": "Buchenwald",
+      "convoi_fiche": "trains.html#convoi-79-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-janson-de-sailly",
+          "nom": "Lycée Janson-de-Sailly · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Georges KOHN"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C79.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 74,
+      "nom_amejd": "KOHN",
+      "prenom_amejd": "ROSE MARIE",
+      "age_amejd": null,
+      "naissance_amejd": "6 juin 1926, Paris France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Rose-Marie",
+        "naissance": "06/06/26",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C79.shtml"
+      },
+      "convoi": "79",
+      "convoi_depart": "17 août 1944",
+      "convoi_destination": "Buchenwald",
+      "convoi_fiche": "trains.html#convoi-79-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "dernière adresse dans le 16e selon l’AMEJD",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C79.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 75,
+      "nom_amejd": "KRA",
+      "prenom_amejd": "JEAN (JEAN-MICHEL)",
+      "age_amejd": 16,
+      "naissance_amejd": "8 mars 1928, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Paris 14",
+      "klarsfeld": {
+        "prenom": "Jean",
+        "naissance": "08/03/28",
+        "lieu_naissance": "Paris 16",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 14",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C72.shtml"
+      },
+      "convoi": "72",
+      "convoi_depart": "29 avril 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-72-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "né dans le 16e",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C72.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 76,
+      "nom_amejd": "LAMBERT",
+      "prenom_amejd": "MARIE-FRANCE",
+      "age_amejd": 1,
+      "naissance_amejd": "27 janvier 1942, Marseille France",
+      "commune_derniere_adresse_amejd": "Marseille",
+      "klarsfeld": {
+        "prenom": "Marie-F",
+        "naissance": "27/01/42",
+        "lieu_naissance": "Marseille",
+        "lieu_de_rassemblement": "Marseille",
+        "commune_derniere_adresse": "Marseille",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C64.shtml"
+      },
+      "convoi": "64",
+      "convoi_depart": "7 décembre 1943",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-64-1943",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-stele-square-lamartine",
+          "nom": "Stèle du square Lamartine · Paris 16e",
+          "lien": "nommé sur la stèle des tout-petits",
+          "nom_inscrit": "Marie France LAMBERT"
+        }
+      ],
+      "type_de_lien": "nommé sur la stèle des tout-petits",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C64.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 77,
+      "nom_amejd": "LAMBERT",
+      "prenom_amejd": "LIONEL",
+      "age_amejd": 14,
+      "naissance_amejd": "17 avril 1929, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Lionel",
+        "naissance": "17/04/29",
+        "lieu_naissance": "Paris 16",
+        "lieu_de_rassemblement": "Marseille",
+        "commune_derniere_adresse": "Marseille",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C64.shtml"
+      },
+      "convoi": "64",
+      "convoi_depart": "7 décembre 1943",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-64-1943",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-janson-de-sailly",
+          "nom": "Lycée Janson-de-Sailly · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Lionel LAMBERT"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C64.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 78,
+      "nom_amejd": "LAMBERT",
+      "prenom_amejd": "MARC",
+      "age_amejd": 11,
+      "naissance_amejd": "26 juin 1932, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Marc",
+        "naissance": "26/06/32",
+        "lieu_naissance": "Paris 16",
+        "lieu_de_rassemblement": "Marseille",
+        "commune_derniere_adresse": "Marseille",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C64.shtml"
+      },
+      "convoi": "64",
+      "convoi_depart": "7 décembre 1943",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-64-1943",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-ecole-15-bauches",
+          "nom": "École élémentaire de garçons · 15 rue des Bauches · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Marc LAMBERT"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C64.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 79,
+      "nom_amejd": "LAMBERT",
+      "prenom_amejd": "TONY",
+      "age_amejd": 4,
+      "naissance_amejd": "26 juillet 1939, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Tony",
+        "naissance": "26/07/39",
+        "lieu_naissance": "Paris 16",
+        "lieu_de_rassemblement": "Marseille",
+        "commune_derniere_adresse": "Marseille",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C64.shtml"
+      },
+      "convoi": "64",
+      "convoi_depart": "7 décembre 1943",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-64-1943",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-stele-square-lamartine",
+          "nom": "Stèle du square Lamartine · Paris 16e",
+          "lien": "nommé sur la stèle des tout-petits",
+          "nom_inscrit": "Tony LAMBERT"
+        }
+      ],
+      "type_de_lien": "nommé sur la stèle des tout-petits",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C64.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 80,
+      "nom_amejd": "LANDO",
+      "prenom_amejd": "BERTHE",
+      "age_amejd": 2,
+      "naissance_amejd": "14 janvier 1941, Paris 13 France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Berthe",
+        "naissance": "17/01/41",
+        "lieu_naissance": null,
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C58.shtml"
+      },
+      "convoi": "58",
+      "convoi_depart": "31 juillet 1943",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-58-1943",
+      "concordance": "probable, à vérifier : même nom et même prénom, date de naissance divergente",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-stele-square-lamartine",
+          "nom": "Stèle du square Lamartine · Paris 16e",
+          "lien": "nommé sur la stèle des tout-petits",
+          "nom_inscrit": "Berthe LANDO"
+        }
+      ],
+      "type_de_lien": "nommé sur la stèle des tout-petits",
+      "divergences": [
+        "date de naissance : 14/01/1941 (AMEJD) / 17/01/41 (Klarsfeld)"
+      ],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C58.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 81,
+      "nom_amejd": "LANG",
+      "prenom_amejd": "JEAN-CLAUDE",
+      "age_amejd": 5,
+      "naissance_amejd": "26 mars 1939, Paris 10 France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "J.-Claude",
+        "naissance": "26/03/39",
+        "lieu_naissance": "Paris 10",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C80.shtml"
+      },
+      "convoi": "80 (listes 80A à 80D, vers Bergen-Belsen)",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "dernière adresse dans le 16e selon l’AMEJD",
+      "divergences": [
+        "prénom : Jean-Claude (AMEJD) / J.-Claude (Klarsfeld)"
+      ],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C80.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 82,
+      "nom_amejd": "LEHMANN",
+      "prenom_amejd": "PIERRE",
+      "age_amejd": 18,
+      "naissance_amejd": "19 octobre 1925, Rennes France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Pierre",
+        "naissance": "19/10/25",
+        "lieu_naissance": "Rennes",
+        "lieu_de_rassemblement": "Lyon",
+        "commune_derniere_adresse": "Valence (Drôme)",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C66.shtml"
+      },
+      "convoi": "66",
+      "convoi_depart": "20 janvier 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-66-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-janson-de-sailly",
+          "nom": "Lycée Janson-de-Sailly · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Pierre LEHMANN"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C66.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 83,
+      "nom_amejd": "LEHMANN",
+      "prenom_amejd": "ROBERT",
+      "age_amejd": 17,
+      "naissance_amejd": "25 novembre 1926, Rennes France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Robert",
+        "naissance": "25/11/28",
+        "lieu_naissance": "Rennes",
+        "lieu_de_rassemblement": "Lyon",
+        "commune_derniere_adresse": "Valence",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C66.shtml"
+      },
+      "convoi": "66",
+      "convoi_depart": "20 janvier 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-66-1944",
+      "concordance": "probable, à vérifier : même nom et même prénom, date de naissance divergente",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-janson-de-sailly",
+          "nom": "Lycée Janson-de-Sailly · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Robert LEHMANN"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [
+        "date de naissance : 25/11/1926 (AMEJD) / 25/11/28 (Klarsfeld)"
+      ],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C66.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 84,
+      "nom_amejd": "LERNER",
+      "prenom_amejd": "ROSE",
+      "age_amejd": null,
+      "naissance_amejd": "7 décembre 1931, Paris France",
+      "commune_derniere_adresse_amejd": "Boulogne/Seine",
+      "klarsfeld": {
+        "prenom": "Rosa",
+        "naissance": "07/12/31",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Beaune-Rol.",
+        "commune_derniere_adresse": "Boulogne",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C15.shtml"
+      },
+      "convoi": "15",
+      "convoi_depart": "5 août 1942",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-15-1942",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "à préciser : ni plaque, ni naissance, ni dernière adresse dans le 16e",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C15.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 85,
+      "nom_amejd": "LERNER",
+      "prenom_amejd": "MYRIAM",
+      "age_amejd": null,
+      "naissance_amejd": "27 juillet 1927, Paris 20 France",
+      "commune_derniere_adresse_amejd": "Boulogne/Seine",
+      "klarsfeld": {
+        "prenom": "Myriam",
+        "naissance": "27/07/27",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Beaune-Rol.",
+        "commune_derniere_adresse": "Boulogne",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C15.shtml"
+      },
+      "convoi": "15",
+      "convoi_depart": "5 août 1942",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-15-1942",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "à préciser : ni plaque, ni naissance, ni dernière adresse dans le 16e",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C15.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 86,
+      "nom_amejd": "LEVY",
+      "prenom_amejd": "JEAN",
+      "age_amejd": 8,
+      "naissance_amejd": "4 mai 1934, Paris 14 France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Jean",
+        "naissance": "04/05/34",
+        "lieu_naissance": "Paris 14",
+        "lieu_de_rassemblement": "Lalande",
+        "commune_derniere_adresse": "Montrichard (Loir-et-Cher)",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C36.shtml"
+      },
+      "convoi": "36",
+      "convoi_depart": "23 septembre 1942",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-36-1942",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-janson-de-sailly",
+          "nom": "Lycée Janson-de-Sailly · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Jean LEVY"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C36.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 87,
+      "nom_amejd": "LOBEL",
+      "prenom_amejd": "DANIEL",
+      "age_amejd": 8,
+      "naissance_amejd": "22 octobre 1934, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Daniel",
+        "naissance": "22/10/34",
+        "lieu_naissance": "Paris 16",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C59.shtml"
+      },
+      "convoi": "59",
+      "convoi_depart": "2 septembre 1943",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-59-1943",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-ecole-17-boileau",
+          "nom": "École primaire de garçons · 17 rue Boileau · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Daniel LOBEL"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C59.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 88,
+      "nom_amejd": "LOBEL",
+      "prenom_amejd": "FRANCINE",
+      "age_amejd": 7,
+      "naissance_amejd": "2 juin 1936, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Francine",
+        "naissance": "02/06/36",
+        "lieu_naissance": "Paris 16",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C59.shtml"
+      },
+      "convoi": "59",
+      "convoi_depart": "2 septembre 1943",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-59-1943",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-stele-square-lamartine",
+          "nom": "Stèle du square Lamartine · Paris 16e",
+          "lien": "nommé sur la stèle des tout-petits",
+          "nom_inscrit": "Francine LOBEL"
+        }
+      ],
+      "type_de_lien": "nommé sur la stèle des tout-petits",
+      "deja_dans_le_corpus": [
+        "paris-39ruedelaqueduc75010paris"
+      ],
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C59.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 89,
+      "nom_amejd": "MADURO",
+      "prenom_amejd": "JACQUES",
+      "age_amejd": 19,
+      "naissance_amejd": "6 juin 1925, Paris 9 France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "concordance": "non retrouvé dans le Mémorial des enfants de Klarsfeld",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-janson-de-sailly",
+          "nom": "Lycée Janson-de-Sailly · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Jacques MADURO"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [
+        "19 ans selon l’AMEJD : au-delà du champ du Mémorial des enfants (moins de 18 ans)"
+      ],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/"
+      ]
+    },
+    {
+      "ligne_amejd": 90,
+      "nom_amejd": "MANUS",
+      "prenom_amejd": "JACQUELINE",
+      "age_amejd": 8,
+      "naissance_amejd": "24 juillet 1934, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Paris 05",
+      "klarsfeld": {
+        "prenom": "Jacqueline",
+        "naissance": "24/07/34",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 05",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C38.shtml"
+      },
+      "convoi": "38",
+      "convoi_depart": "28 septembre 1942",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-38-1942",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "né dans le 16e",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C38.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 91,
+      "nom_amejd": "MARINO",
+      "prenom_amejd": "GILLES",
+      "age_amejd": 24,
+      "naissance_amejd": "20 novembre 1920, Boulogne/Seine France",
+      "commune_derniere_adresse_amejd": null,
+      "concordance": "non retrouvé dans le Mémorial des enfants de Klarsfeld",
+      "lieux_16e": [],
+      "type_de_lien": "à préciser : ni plaque, ni naissance, ni dernière adresse dans le 16e",
+      "divergences": [
+        "24 ans selon l’AMEJD : au-delà du champ du Mémorial des enfants (moins de 18 ans)"
+      ],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/"
+      ]
+    },
+    {
+      "ligne_amejd": 92,
+      "nom_amejd": "MARINO",
+      "prenom_amejd": "PIERRE",
+      "age_amejd": 12,
+      "naissance_amejd": "7 décembre 1931, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Nice",
+      "klarsfeld": {
+        "prenom": "Pierre",
+        "naissance": "07/12/31",
+        "lieu_naissance": "Paris 16",
+        "lieu_de_rassemblement": "Nice",
+        "commune_derniere_adresse": "Nice",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+      },
+      "convoi": "71",
+      "convoi_depart": "13 avril 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-71-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "né dans le 16e",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 93,
+      "nom_amejd": "MARXHEIMER",
+      "prenom_amejd": "ERIC",
+      "age_amejd": 13,
+      "naissance_amejd": "12 avril 1929, Karlsruhe Allemagne",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Eric",
+        "naissance": "12/04/29",
+        "lieu_naissance": "Karlsruhe",
+        "lieu_de_rassemblement": "Beaune",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C25.shtml"
+      },
+      "convoi": "25",
+      "convoi_depart": "28 août 1942",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-25-1942",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-janson-de-sailly",
+          "nom": "Lycée Janson-de-Sailly · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Eric MARXHEIMIER"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C25.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 94,
+      "nom_amejd": "MEDINA-ALUF",
+      "prenom_amejd": "MIREILLE",
+      "age_amejd": 13,
+      "naissance_amejd": "13 octobre 1929, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Paris 06",
+      "klarsfeld": {
+        "prenom": "Mireille",
+        "naissance": "13/10/29",
+        "lieu_naissance": "Paris 16",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 07",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C60.shtml"
+      },
+      "convoi": "60",
+      "convoi_depart": "7 octobre 1943",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-60-1943",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "né dans le 16e",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C60.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 95,
+      "nom_amejd": "MENTZEL",
+      "prenom_amejd": "RUTH CARLA",
+      "age_amejd": 12,
+      "naissance_amejd": "10 février 1932, Berlin Allemagne",
+      "commune_derniere_adresse_amejd": "Toulouse",
+      "klarsfeld": {
+        "prenom": "Ruth",
+        "naissance": "10/02/32",
+        "lieu_naissance": "Berlin",
+        "lieu_de_rassemblement": "Toulouse",
+        "commune_derniere_adresse": "Toulouse",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C77.shtml"
+      },
+      "convoi": "77",
+      "convoi_depart": "31 juillet 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-77-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "à préciser : ni plaque, ni naissance, ni dernière adresse dans le 16e",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C77.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 96,
+      "nom_amejd": "MEYER",
+      "prenom_amejd": "LILIANE",
+      "age_amejd": 13,
+      "naissance_amejd": "30 juin 1930, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Liliane",
+        "naissance": "30/06/30",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C68.shtml"
+      },
+      "convoi": "68",
+      "convoi_depart": "10 février 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-68-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "né dans le 16e ; dernière adresse dans le 16e selon l’AMEJD",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C68.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 97,
+      "nom_amejd": "MICMACHER",
+      "prenom_amejd": "ARTHUR",
+      "age_amejd": 14,
+      "naissance_amejd": "21 avril 1928, Paris 12 France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Arthur",
+        "naissance": "21/04/28",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Beaune",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C22.shtml"
+      },
+      "convoi": "22",
+      "convoi_depart": "21 août 1942",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-22-1942",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "dernière adresse dans le 16e selon l’AMEJD",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C22.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 98,
+      "nom_amejd": "MULLER",
+      "prenom_amejd": "RICHARD",
+      "age_amejd": 8,
+      "naissance_amejd": "15 février 1936, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Paris 20",
+      "klarsfeld": {
+        "prenom": "Richard",
+        "naissance": "15/02/36",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 20",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C74.shtml"
+      },
+      "convoi": "74",
+      "convoi_depart": "20 mai 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-74-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "né dans le 16e",
+      "deja_dans_le_corpus": [
+        "paris-ecole-77boulevarddebelleville75011paris"
+      ],
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C74.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 99,
+      "nom_amejd": "NEHAMA",
+      "prenom_amejd": "ELIANE",
+      "age_amejd": 11,
+      "naissance_amejd": "20 février 1932, Belgrade Yougoslavie",
+      "commune_derniere_adresse_amejd": null,
+      "klarsfeld": {
+        "prenom": "Eliane",
+        "naissance": "20/02/32",
+        "lieu_naissance": "Belgrade",
+        "lieu_de_rassemblement": "Nice",
+        "commune_derniere_adresse": "Clans (Alpes-Maritimes)",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C66.shtml"
+      },
+      "convoi": "66",
+      "convoi_depart": "20 janvier 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-66-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-moliere",
+          "nom": "Lycée Molière · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Eliane NEHAMA"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C66.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 100,
+      "nom_amejd": "NEHAMA",
+      "prenom_amejd": "HUGUETTE",
+      "age_amejd": 16,
+      "naissance_amejd": "21 août 1927, Salonique Grece",
+      "commune_derniere_adresse_amejd": null,
+      "klarsfeld": {
+        "prenom": "Huguette",
+        "naissance": "21/08/27",
+        "lieu_naissance": "Salonique",
+        "lieu_de_rassemblement": "Nice",
+        "commune_derniere_adresse": "Clans (Alpes-Maritimes)",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C66.shtml"
+      },
+      "convoi": "66",
+      "convoi_depart": "20 janvier 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-66-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-moliere",
+          "nom": "Lycée Molière · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Huguette NEHAMA"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C66.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 101,
+      "nom_amejd": "NELSON",
+      "prenom_amejd": "FRANCOIS",
+      "age_amejd": 8,
+      "naissance_amejd": "29 juillet 1936, Boulogne/Seine France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "François",
+        "naissance": "29/07/36",
+        "lieu_naissance": null,
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "UGIF",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C80.shtml"
+      },
+      "convoi": "80 (listes 80A à 80D, vers Bergen-Belsen)",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "dernière adresse dans le 16e selon l’AMEJD",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C80.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 102,
+      "nom_amejd": "NELSON",
+      "prenom_amejd": "PIERRE",
+      "age_amejd": 13,
+      "naissance_amejd": "26 juillet 1931, Paris France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Pierre",
+        "naissance": "26/07/31",
+        "lieu_naissance": null,
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "UGIF",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C80.shtml"
+      },
+      "convoi": "80 (listes 80A à 80D, vers Bergen-Belsen)",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-claude-bernard",
+          "nom": "Lycée Claude-Bernard · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Pierre NELSON"
+        },
+        {
+          "lieu": "paris-16-ecole-17-boileau",
+          "nom": "École primaire de garçons · 17 rue Boileau · Paris 16e",
+          "lien": "ancien élève",
+          "nom_inscrit": "Pierre NELSON"
+        },
+        {
+          "lieu": "paris-16-lycee-janson-de-sailly",
+          "nom": "Lycée Janson-de-Sailly · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Pierre NELSON"
+        }
+      ],
+      "type_de_lien": "ancien élève; élève",
+      "rentre": "oui, selon la page des établissements de l’AMEJD",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C80.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 103,
+      "nom_amejd": "NELSON",
+      "prenom_amejd": "JOSETTE",
+      "age_amejd": 10,
+      "naissance_amejd": "28 juin 1934, Paris France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Josette",
+        "naissance": "28/06/34",
+        "lieu_naissance": null,
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "UGIF",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C80.shtml"
+      },
+      "convoi": "80 (listes 80A à 80D, vers Bergen-Belsen)",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-ecole-41bis-la-fontaine",
+          "nom": "École élémentaire de filles · 41 bis rue La Fontaine · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Josette NELSON"
+        }
+      ],
+      "type_de_lien": "élève",
+      "rentre": "oui, selon la page des établissements de l’AMEJD",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C80.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 104,
+      "nom_amejd": "OPPENHEIMER",
+      "prenom_amejd": "GERARD",
+      "age_amejd": 15,
+      "naissance_amejd": "17 juin 1929, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Paris 02 / Paris 16",
+      "klarsfeld": {
+        "prenom": "Gérard",
+        "naissance": "17/06/29",
+        "lieu_naissance": "Paris 16",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 02",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C76.shtml"
+      },
+      "convoi": "76",
+      "convoi_depart": "30 juin 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-76-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "né dans le 16e ; dernière adresse dans le 16e selon l’AMEJD",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C76.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 105,
+      "nom_amejd": "OPPENHEIMER",
+      "prenom_amejd": "JEAN-CLAUDE",
+      "age_amejd": 16,
+      "naissance_amejd": "22 septembre 1927, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Paris 02 / Paris 16",
+      "klarsfeld": {
+        "prenom": "J.-Claude",
+        "naissance": "22/09/27",
+        "lieu_naissance": "Paris 16",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 02",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C76.shtml"
+      },
+      "convoi": "76",
+      "convoi_depart": "30 juin 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-76-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "né dans le 16e ; dernière adresse dans le 16e selon l’AMEJD",
+      "divergences": [
+        "prénom : Jean-Claude (AMEJD) / J.-Claude (Klarsfeld)"
+      ],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C76.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 106,
+      "nom_amejd": "ORLEAN",
+      "prenom_amejd": "HUGUETTE",
+      "age_amejd": 10,
+      "naissance_amejd": "26 août 1931, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Paris 20",
+      "concordance": "non retrouvé dans le Mémorial des enfants de Klarsfeld",
+      "lieux_16e": [],
+      "type_de_lien": "né dans le 16e",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/"
+      ]
+    },
+    {
+      "ligne_amejd": 107,
+      "nom_amejd": "PERLES",
+      "prenom_amejd": "DANIEL",
+      "age_amejd": 15,
+      "naissance_amejd": "30 août 1928, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Rosans (Hautes-Alpes)",
+      "klarsfeld": {
+        "prenom": "Daniel",
+        "naissance": "30/08/28",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Marseille",
+        "commune_derniere_adresse": "Rusans (Hautes-Alpes)",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C70.shtml"
+      },
+      "convoi": "70",
+      "convoi_depart": "27 mars 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-70-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "né dans le 16e",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C70.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 108,
+      "nom_amejd": "PIKOVSKY",
+      "prenom_amejd": "JEAN",
+      "age_amejd": 14,
+      "naissance_amejd": "10 septembre 1929, Paris 19 France",
+      "commune_derniere_adresse_amejd": "Boulogne/Seine",
+      "klarsfeld": {
+        "prenom": "Jean",
+        "naissance": "10/09/29",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Boulogne-Billancourt",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C67.shtml"
+      },
+      "convoi": "67",
+      "convoi_depart": "3 février 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-67-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-claude-bernard",
+          "nom": "Lycée Claude-Bernard · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Jean PIKOVSKY"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C67.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 109,
+      "nom_amejd": "PIKOVSKY",
+      "prenom_amejd": "LOUISE HELENE",
+      "age_amejd": 16,
+      "naissance_amejd": "7 décembre 1927, Paris 19 France",
+      "commune_derniere_adresse_amejd": "Boulogne/Seine",
+      "klarsfeld": {
+        "prenom": "Louise",
+        "naissance": "07/12/27",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Boulogne-Billancourt",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C67.shtml"
+      },
+      "convoi": "67",
+      "convoi_depart": "3 février 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-67-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-jean-de-la-fontaine",
+          "nom": "Lycée Jean-de-La-Fontaine · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Louise Hélène PIKOVSKY"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C67.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 110,
+      "nom_amejd": "PIKOVSKY",
+      "prenom_amejd": "LUCIE",
+      "age_amejd": 11,
+      "naissance_amejd": "16 mai 1932, Paris 19 France",
+      "commune_derniere_adresse_amejd": "Boulogne/Seine",
+      "klarsfeld": {
+        "prenom": "Lucie",
+        "naissance": "16/05/32",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Boulogne-Billancourt",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C67.shtml"
+      },
+      "convoi": "67",
+      "convoi_depart": "3 février 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-67-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-jean-de-la-fontaine",
+          "nom": "Lycée Jean-de-La-Fontaine · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Lucie PIKOVSKY"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C67.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 111,
+      "nom_amejd": "PIKOVSKY",
+      "prenom_amejd": "ANNETTE",
+      "age_amejd": 18,
+      "naissance_amejd": "3 février 1926, Paris 9 France",
+      "commune_derniere_adresse_amejd": "Boulogne/Seine",
+      "klarsfeld": {
+        "prenom": "Annette",
+        "naissance": "03/02/26",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Boulogne-Billancourt",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C67.shtml"
+      },
+      "convoi": "67",
+      "convoi_depart": "3 février 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-67-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "à préciser : ni plaque, ni naissance, ni dernière adresse dans le 16e",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C67.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 112,
+      "nom_amejd": "PODOLSKY",
+      "prenom_amejd": "CHARLES",
+      "age_amejd": 8,
+      "naissance_amejd": "13 août 1934, Paris France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "concordance": "non retrouvé dans le Mémorial des enfants de Klarsfeld",
+      "lieux_16e": [],
+      "type_de_lien": "dernière adresse dans le 16e selon l’AMEJD",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/"
+      ]
+    },
+    {
+      "ligne_amejd": 113,
+      "nom_amejd": "POULIK",
+      "prenom_amejd": "HELENE",
+      "age_amejd": 15,
+      "naissance_amejd": "27 décembre 1926, Paris France",
+      "commune_derniere_adresse_amejd": null,
+      "klarsfeld": {
+        "prenom": "Hélène",
+        "naissance": "27/11/27",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Beaune",
+        "commune_derniere_adresse": "Paris 19",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C25.shtml"
+      },
+      "convoi": "25",
+      "convoi_depart": "28 août 1942",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-25-1942",
+      "concordance": "probable, à vérifier : même nom et même prénom, date de naissance divergente",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-ecole-27-parc-des-princes",
+          "nom": "École élémentaire de filles · 27 avenue du Parc-des-Princes · Paris 16e",
+          "lien": "ancien élève",
+          "nom_inscrit": "Hélène POULIK"
+        },
+        {
+          "lieu": "paris-16-lycee-jean-de-la-fontaine",
+          "nom": "Lycée Jean-de-La-Fontaine · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Hélène POULIK"
+        }
+      ],
+      "type_de_lien": "ancien élève; élève",
+      "divergences": [
+        "date de naissance : 27/12/1926 (AMEJD) / 27/11/27 (Klarsfeld)"
+      ],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C25.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 114,
+      "nom_amejd": "PREIGHER",
+      "prenom_amejd": "SERGE",
+      "age_amejd": 11,
+      "naissance_amejd": "11 mai 1932, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Paris 15",
+      "klarsfeld": {
+        "prenom": "Serge",
+        "naissance": "11/05/32",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Toulouse",
+        "commune_derniere_adresse": "Hus/Montgaillard",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C64.shtml"
+      },
+      "convoi": "64",
+      "convoi_depart": "7 décembre 1943",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-64-1943",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "né dans le 16e",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C64.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 115,
+      "nom_amejd": "RAINER OU REINER",
+      "prenom_amejd": "RODOLPHE",
+      "age_amejd": null,
+      "naissance_amejd": "30 juin 1926, Stendhal Allemagne",
+      "commune_derniere_adresse_amejd": "Angouleme",
+      "klarsfeld": {
+        "prenom": "Rodolphe",
+        "naissance": "30/06/26",
+        "lieu_naissance": "Stendhal",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C21.shtml"
+      },
+      "convoi": "21",
+      "convoi_depart": "19 août 1942",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-21-1942",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "à préciser : ni plaque, ni naissance, ni dernière adresse dans le 16e",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C21.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 116,
+      "nom_amejd": "RAJCYN",
+      "prenom_amejd": "JULIANA",
+      "age_amejd": 6,
+      "naissance_amejd": "15 juin 1937, Neuilly France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "concordance": "non retrouvé dans le Mémorial des enfants de Klarsfeld",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-stele-square-lamartine",
+          "nom": "Stèle du square Lamartine · Paris 16e",
+          "lien": "nommé sur la stèle des tout-petits",
+          "nom_inscrit": "Juliana RAJCYN"
+        }
+      ],
+      "type_de_lien": "nommé sur la stèle des tout-petits",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/"
+      ]
+    },
+    {
+      "ligne_amejd": 117,
+      "nom_amejd": "RIPP",
+      "prenom_amejd": "ALEXANDRE",
+      "age_amejd": 3,
+      "naissance_amejd": "13 février 1939, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Alexandre",
+        "naissance": "30/03/39",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 09",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C27.shtml"
+      },
+      "convoi": "27",
+      "convoi_depart": "2 septembre 1942",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-27-1942",
+      "concordance": "probable, à vérifier : même nom et même prénom, date de naissance divergente",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-stele-square-lamartine",
+          "nom": "Stèle du square Lamartine · Paris 16e",
+          "lien": "nommé sur la stèle des tout-petits",
+          "nom_inscrit": "Alexandre RIPP"
+        }
+      ],
+      "type_de_lien": "nommé sur la stèle des tout-petits",
+      "divergences": [
+        "date de naissance : 13/02/1939 (AMEJD) / 30/03/39 (Klarsfeld)"
+      ],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C27.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 118,
+      "nom_amejd": "ROTTER",
+      "prenom_amejd": "HEINZ HENRI",
+      "age_amejd": 15,
+      "naissance_amejd": "5 juillet 1927, Leipzig Allemagne",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Heinz",
+        "naissance": "05/07/27",
+        "lieu_naissance": "Leipzig",
+        "lieu_de_rassemblement": "Beaune",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C25.shtml"
+      },
+      "convoi": "25",
+      "convoi_depart": "28 août 1942",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-25-1942",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-janson-de-sailly",
+          "nom": "Lycée Janson-de-Sailly · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Henri ROTTER"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C25.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 119,
+      "nom_amejd": "ROTTER",
+      "prenom_amejd": "KLAUS",
+      "age_amejd": 10,
+      "naissance_amejd": "15 décembre 1931, Leipzig Allemagne",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "concordance": "non déporté selon Klarsfeld",
+      "klarsfeld": {
+        "liste": "« Convoi 86 » : enfants morts dans les camps d’internement français ou tués en France",
+        "deces": "2 août 1942, Beaune-la-Rolande",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C86.shtml"
+      },
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-janson-de-sailly",
+          "nom": "Lycée Janson-de-Sailly · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Klaus ROTTER"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [
+        "figure dans le relevé des enfants déportés de l’AMEJD, mais Klarsfeld et la plaque du lycée Janson-de-Sailly indiquent qu’il est mort à l’hôpital de Beaune-la-Rolande"
+      ],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C86.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 120,
+      "nom_amejd": "SAUPHAR",
+      "prenom_amejd": "PIERRE ETIENNE",
+      "age_amejd": 16,
+      "naissance_amejd": "5 juin 1926, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "concordance": "non retrouvé dans le Mémorial des enfants de Klarsfeld",
+      "lieux_16e": [],
+      "type_de_lien": "né dans le 16e ; dernière adresse dans le 16e selon l’AMEJD",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/"
+      ]
+    },
+    {
+      "ligne_amejd": 121,
+      "nom_amejd": "SCHAPIRO",
+      "prenom_amejd": "GISELE",
+      "age_amejd": 9,
+      "naissance_amejd": "6 mai 1933, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Gisèle",
+        "naissance": "06/05/33",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C36.shtml"
+      },
+      "convoi": "36",
+      "convoi_depart": "23 septembre 1942",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-36-1942",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-ecole-27-parc-des-princes",
+          "nom": "École élémentaire de filles · 27 avenue du Parc-des-Princes · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Giselle SCHAPIRO"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C36.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 122,
+      "nom_amejd": "SCHIFF",
+      "prenom_amejd": "THOMAS",
+      "age_amejd": 13,
+      "naissance_amejd": "28 octobre 1930, Francfort Allemagne",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Thomas",
+        "naissance": "28/10/31",
+        "lieu_naissance": "Francfort",
+        "lieu_de_rassemblement": "Nice",
+        "commune_derniere_adresse": "Nice",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C72.shtml"
+      },
+      "convoi": "72",
+      "convoi_depart": "29 avril 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-72-1944",
+      "concordance": "probable, à vérifier : même nom et même prénom, date de naissance divergente",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-janson-de-sailly",
+          "nom": "Lycée Janson-de-Sailly · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Thomas SCHIFF"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [
+        "date de naissance : 28/10/1930 (AMEJD) / 28/10/31 (Klarsfeld)"
+      ],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C72.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 123,
+      "nom_amejd": "SCHLOSSER",
+      "prenom_amejd": "MAURICE",
+      "age_amejd": 15,
+      "naissance_amejd": "15 décembre 1928, Paris France",
+      "commune_derniere_adresse_amejd": "Avon (S Et M)",
+      "klarsfeld": {
+        "prenom": "Maurice",
+        "naissance": "15/12/28",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Melun",
+        "commune_derniere_adresse": "Avon",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C67.shtml"
+      },
+      "convoi": "67",
+      "convoi_depart": "3 février 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-67-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-claude-bernard",
+          "nom": "Lycée Claude-Bernard · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Maurice SCHLOSSER"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C67.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 124,
+      "nom_amejd": "SCHRECKER ou SCHERCKER",
+      "prenom_amejd": "INGE(CHARLOTTE?)",
+      "age_amejd": 14,
+      "naissance_amejd": "4 février 1928, Vienne Autriche",
+      "commune_derniere_adresse_amejd": "Paris 09",
+      "klarsfeld": {
+        "prenom": "Charlotte",
+        "naissance": "04/02/28",
+        "lieu_naissance": "Vienne",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 09",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C22.shtml"
+      },
+      "convoi": "22",
+      "convoi_depart": "21 août 1942",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-22-1942",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-ecole-27-parc-des-princes",
+          "nom": "École élémentaire de filles · 27 avenue du Parc-des-Princes · Paris 16e",
+          "lien": "ancien élève",
+          "nom_inscrit": "Inge SCHRECKER"
+        }
+      ],
+      "type_de_lien": "ancien élève",
+      "divergences": [
+        "prénom : Inge(Charlotte?) (AMEJD) / Charlotte (Klarsfeld)"
+      ],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C22.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 125,
+      "nom_amejd": "SELZ",
+      "prenom_amejd": "GERARD",
+      "age_amejd": 12,
+      "naissance_amejd": "21 septembre 1931, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Gérard",
+        "naissance": "21/09/31",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Toulouse",
+        "commune_derniere_adresse": "Cahors (Lot)",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C76.shtml"
+      },
+      "convoi": "76",
+      "convoi_depart": "30 juin 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-76-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "né dans le 16e ; dernière adresse dans le 16e selon l’AMEJD",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C76.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 126,
+      "nom_amejd": "STEINBERG",
+      "prenom_amejd": "PAUL",
+      "age_amejd": 16,
+      "naissance_amejd": "18 octobre 1926, Wilmersdorf Allemagne",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Paul",
+        "naissance": "18/10/26",
+        "lieu_naissance": "Berlin",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C60.shtml"
+      },
+      "convoi": "60",
+      "convoi_depart": "7 octobre 1943",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-60-1943",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-claude-bernard",
+          "nom": "Lycée Claude-Bernard · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Paul STEINBERG"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [
+        "lieu de naissance : Wilmersdorf Allemagne (AMEJD) / Berlin (Klarsfeld)"
+      ],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C60.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 127,
+      "nom_amejd": "STEINCUIT",
+      "prenom_amejd": "MODHOIR",
+      "age_amejd": null,
+      "naissance_amejd": "12 octobre 1926, Kichineff Urss",
+      "commune_derniere_adresse_amejd": "Paris 12",
+      "klarsfeld": {
+        "prenom": "Modhoir",
+        "naissance": "12/10/26",
+        "lieu_naissance": "Kichineff",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C32.shtml"
+      },
+      "convoi": "32",
+      "convoi_depart": "14 septembre 1942",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-32-1942",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "à préciser : ni plaque, ni naissance, ni dernière adresse dans le 16e",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C32.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 128,
+      "nom_amejd": "STEPANSKI",
+      "prenom_amejd": "JEANINE",
+      "age_amejd": 11,
+      "naissance_amejd": "4 février 1933, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Jeanine",
+        "naissance": "04/02/33",
+        "lieu_naissance": "Paris 16",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C77.shtml"
+      },
+      "convoi": "77",
+      "convoi_depart": "31 juillet 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-77-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-moliere",
+          "nom": "Lycée Molière · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Janine STEPANSKI"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C77.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 129,
+      "nom_amejd": "STEPANSKI",
+      "prenom_amejd": "DANIEL",
+      "age_amejd": 7,
+      "naissance_amejd": "7 janvier 1937, Paris 17 France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Daniel",
+        "naissance": "16/01/37",
+        "lieu_naissance": "Paris 17",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C77.shtml"
+      },
+      "convoi": "77",
+      "convoi_depart": "31 juillet 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-77-1944",
+      "concordance": "probable, à vérifier : même nom et même prénom, date de naissance divergente",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-stele-square-lamartine",
+          "nom": "Stèle du square Lamartine · Paris 16e",
+          "lien": "nommé sur la stèle des tout-petits",
+          "nom_inscrit": "Daniel STEPANSKI"
+        }
+      ],
+      "type_de_lien": "nommé sur la stèle des tout-petits",
+      "divergences": [
+        "date de naissance : 07/01/1937 (AMEJD) / 16/01/37 (Klarsfeld)"
+      ],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C77.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 130,
+      "nom_amejd": "STICKGOLD",
+      "prenom_amejd": "JEANINE",
+      "age_amejd": 14,
+      "naissance_amejd": "6 juillet 1927, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Neuvy/Barangeon",
+      "concordance": "non retrouvé dans le Mémorial des enfants de Klarsfeld",
+      "lieux_16e": [],
+      "type_de_lien": "né dans le 16e",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/"
+      ]
+    },
+    {
+      "ligne_amejd": 131,
+      "nom_amejd": "STRUMZA ou STROUMZA",
+      "prenom_amejd": "JACQUES",
+      "age_amejd": 16,
+      "naissance_amejd": "12 avril 1926, Salonique Grece",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Jacques",
+        "naissance": "12/04/26",
+        "lieu_naissance": "Salonique",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C53.shtml"
+      },
+      "convoi": "53",
+      "convoi_depart": "25 mars 1943",
+      "convoi_destination": "Sobibor",
+      "convoi_fiche": "trains.html#convoi-53-1943",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-claude-bernard",
+          "nom": "Lycée Claude-Bernard · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Jacques STRUMZA"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C53.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 132,
+      "nom_amejd": "SZPRAJREGEN",
+      "prenom_amejd": "NATHAN",
+      "age_amejd": 17,
+      "naissance_amejd": "21 avril 1925, Varsovie Pologne",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Nathan",
+        "naissance": "21/04/25",
+        "lieu_naissance": "Varsovie",
+        "lieu_de_rassemblement": "Beaune",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C36.shtml"
+      },
+      "convoi": "36",
+      "convoi_depart": "23 septembre 1942",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-36-1942",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-janson-de-sailly",
+          "nom": "Lycée Janson-de-Sailly · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Nathan SZPRAJREGEN"
+        }
+      ],
+      "type_de_lien": "élève",
+      "deja_dans_le_corpus": [
+        "paris-11-lycee-voltaire"
+      ],
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C36.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 133,
+      "nom_amejd": "SZUREK ou SZURCK",
+      "prenom_amejd": "HELENE",
+      "age_amejd": 10,
+      "naissance_amejd": "22 février 1934, Pas De Lieu Trouvé",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Hélène",
+        "naissance": "22/02/34",
+        "lieu_naissance": null,
+        "lieu_de_rassemblement": "Vichy",
+        "commune_derniere_adresse": "Paris",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C75.shtml"
+      },
+      "convoi": "75",
+      "convoi_depart": "30 mai 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-75-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-ecole-27-parc-des-princes",
+          "nom": "École élémentaire de filles · 27 avenue du Parc-des-Princes · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Hélène SZURCK"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C75.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 134,
+      "nom_amejd": "TAUBMAN",
+      "prenom_amejd": "ANNA",
+      "age_amejd": 10,
+      "naissance_amejd": "14 septembre 1931, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Paris 19",
+      "klarsfeld": {
+        "prenom": "Anne",
+        "naissance": "14/09/31",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Pithiviers",
+        "commune_derniere_adresse": "Paris 19",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C20.shtml"
+      },
+      "convoi": "20",
+      "convoi_depart": "17 août 1942",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-20-1942",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "né dans le 16e",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C20.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 135,
+      "nom_amejd": "VAINER",
+      "prenom_amejd": "LEON",
+      "age_amejd": null,
+      "naissance_amejd": "23 décembre 1932, Paris France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Léon",
+        "naissance": "23/12/32",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C77.shtml"
+      },
+      "convoi": "77",
+      "convoi_depart": "31 juillet 1944",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-77-1944",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "dernière adresse dans le 16e selon l’AMEJD",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C77.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 136,
+      "nom_amejd": "WAISSMAN",
+      "prenom_amejd": "ROSE ou ROSA",
+      "age_amejd": 17,
+      "naissance_amejd": "11 août 1925, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Paris 20",
+      "klarsfeld": {
+        "prenom": "Rose",
+        "naissance": "11/08/25",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 20",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C58.shtml"
+      },
+      "convoi": "58",
+      "convoi_depart": "31 juillet 1943",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-58-1943",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-ecole-41bis-la-fontaine",
+          "nom": "École élémentaire de filles · 41 bis rue La Fontaine · Paris 16e",
+          "lien": "ancien élève",
+          "nom_inscrit": "Rosa WAISSMANN"
+        }
+      ],
+      "type_de_lien": "ancien élève",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C58.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 137,
+      "nom_amejd": "WOHLGEMUTH",
+      "prenom_amejd": "WOLFGANG ou GABRIEL (GALIERL)",
+      "age_amejd": 14,
+      "naissance_amejd": "24 avril 1928, Berlin Allemagne",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Gabriel",
+        "naissance": "24/04/28",
+        "lieu_naissance": "Berlin",
+        "lieu_de_rassemblement": "Beaune-Rol.",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C15.shtml"
+      },
+      "convoi": "15",
+      "convoi_depart": "5 août 1942",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-15-1942",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "dernière adresse dans le 16e selon l’AMEJD",
+      "divergences": [
+        "prénom : Wolfgang Ou Gabriel (Galierl) (AMEJD) / Gabriel (Klarsfeld)"
+      ],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C15.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 138,
+      "nom_amejd": "WOHLGEMUTH",
+      "prenom_amejd": "ARISTIDE",
+      "age_amejd": 7,
+      "naissance_amejd": "16 avril 1935, Paris 14 France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Aristide",
+        "naissance": "16/04/35",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Beaune",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C23.shtml"
+      },
+      "convoi": "23",
+      "convoi_depart": "24 août 1942",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-23-1942",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-stele-square-lamartine",
+          "nom": "Stèle du square Lamartine · Paris 16e",
+          "lien": "nommé sur la stèle des tout-petits",
+          "nom_inscrit": "Aristide WOHLGEMUTH"
+        }
+      ],
+      "type_de_lien": "nommé sur la stèle des tout-petits",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C23.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 139,
+      "nom_amejd": "ZAFERMAN",
+      "prenom_amejd": "LUCIE",
+      "age_amejd": 16,
+      "naissance_amejd": "31 août 1925, Melitopol Ukraine",
+      "commune_derniere_adresse_amejd": "Paris 17",
+      "klarsfeld": {
+        "prenom": "Lucie",
+        "naissance": "31/08/25",
+        "lieu_naissance": "Mélitopol",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 17",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C12.shtml"
+      },
+      "convoi": "12",
+      "convoi_depart": "29 juillet 1942",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-12-1942",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-moliere",
+          "nom": "Lycée Molière · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Lucie ZAFERMAN"
+        }
+      ],
+      "type_de_lien": "élève",
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C12.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 140,
+      "nom_amejd": "ZERBIB",
+      "prenom_amejd": "ROGER",
+      "age_amejd": 17,
+      "naissance_amejd": "24 mars 1926, Paris 8 France",
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Roger",
+        "naissance": "24/03/26",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C59.shtml"
+      },
+      "convoi": "59",
+      "convoi_depart": "2 septembre 1943",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-59-1943",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [
+        {
+          "lieu": "paris-16-lycee-janson-de-sailly",
+          "nom": "Lycée Janson-de-Sailly · Paris 16e",
+          "lien": "élève",
+          "nom_inscrit": "Roger ZERBIB"
+        }
+      ],
+      "type_de_lien": "élève",
+      "deja_dans_le_corpus": [
+        "paris-ecole-109avenueparmentier75011paris"
+      ],
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://amejd16e.wordpress.com/ecoles/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C59.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 141,
+      "nom_amejd": "ZIEGLER",
+      "prenom_amejd": "NELLY",
+      "age_amejd": null,
+      "naissance_amejd": null,
+      "commune_derniere_adresse_amejd": "Paris 16",
+      "klarsfeld": {
+        "prenom": "Nelly",
+        "naissance": "",
+        "lieu_naissance": null,
+        "lieu_de_rassemblement": "Beaune",
+        "commune_derniere_adresse": "Paris 16",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C22.shtml"
+      },
+      "convoi": "22",
+      "convoi_depart": "21 août 1942",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-22-1942",
+      "concordance": "probable, à vérifier : même nom et même prénom, date de naissance divergente",
+      "lieux_16e": [],
+      "type_de_lien": "dernière adresse dans le 16e selon l’AMEJD",
+      "divergences": [
+        "date de naissance absente du relevé AMEJD"
+      ],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C22.shtml"
+      ]
+    },
+    {
+      "ligne_amejd": 142,
+      "nom_amejd": "ZUSSMANN",
+      "prenom_amejd": "THERESE",
+      "age_amejd": 2,
+      "naissance_amejd": "13 juin 1941, Paris 16 France",
+      "commune_derniere_adresse_amejd": "Paris 18",
+      "klarsfeld": {
+        "prenom": "Thérèse",
+        "naissance": "13/06/41",
+        "lieu_naissance": "Paris",
+        "lieu_de_rassemblement": "Drancy",
+        "commune_derniere_adresse": "Paris 18",
+        "source": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C57.shtml"
+      },
+      "convoi": "57",
+      "convoi_depart": "18 juillet 1943",
+      "convoi_destination": "Auschwitz-Birkenau",
+      "convoi_fiche": "trains.html#convoi-57-1943",
+      "concordance": "certaine : nom et date de naissance identiques",
+      "lieux_16e": [],
+      "type_de_lien": "né dans le 16e",
+      "deja_dans_le_corpus": [
+        "paris-18-stele-leon-serpollet"
+      ],
+      "divergences": [],
+      "sources": [
+        "https://amejd16e.wordpress.com/enfants/",
+        "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C57.shtml"
+      ]
+    }
+  ]
+}

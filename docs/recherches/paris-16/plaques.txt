@@ -1,0 +1,9 @@
+paris-16-ecole-41bis-la-fontaine|Annette BOUAZIZ|E;Julie BOUAZIZ|AE;Fanny BOUAZIZ|AE;Rosa WAISSMANN|AE;Ingora GUTTMANN|AE;Josette NELSON|E;Sam BRAUN|AE
+paris-16-ecole-27-parc-des-princes|Hélène SZURCK|E;Giselle SCHAPIRO|E;Madeleine FRYDMAN|E;Renée KANTOR|AE;Inge SCHRECKER|AE;Hélène POULIK|AE
+paris-16-lycee-claude-bernard|Jean PIKOVSKY|E;Paul STEINBERG|E;Maurice SCHLOSSER|E;Claude BERNHEIM|E;Pierre NELSON|E;Jacques GRUMBERG|E;Jean BERNHEIM|E;Jacques STRUMZA|E
+paris-16-ecole-17-boileau|Georges GUTMAN|AE;Claude BERNHEIM|AE;Jean BERNHEIM|AE;Maurice GATEGNO|AE;Daniel LOBEL|E;Martin GHOUZI|AE;Sam BRAUN|AE;Pierre NELSON|AE
+paris-16-lycee-janson-de-sailly|Roger BENARROSCH|E;Claude BENARROSCH|E;André BERNHEIM|E;Claude BERNHEIM|E;Jean BERNHEIM|E;Etienne BRUCHFELD|E;Claude BRUNSCHWIG|E;Richard FLIGELMAN|E;Jacques FRYDMAN|E;Marcel GUGENHEIM|E;René GUGENHEIM|E;Bernard GUGENHEIM|E;Gilles HAARBLEICHER|E;Henri KANTOR|E;Georges KOHN|E;Lionel LAMBERT|E;Pierre LEHMANN|E;Robert LEHMANN|E;Jean LEVY|E;Jacques MADURO|E;Eric MARXHEIMIER|E;Henri ROTTER|E;Klaus ROTTER|E;Thomas SCHIFF|E;Nathan SZPRAJREGEN|E;Roger ZERBIB|E;Pierre NELSON|E
+paris-16-ecole-15-bauches|Prosper BOUAZIZ|E;Marc LAMBERT|E
+paris-16-lycee-moliere|Irma ARNSTEIN|E;Jacqueline FEIFER|E;Georges GUTMAN|E;Eliane NEHAMA|E;Huguette NEHAMA|E;Janine STEPANSKI|E;Lucie ZAFERMAN|E
+paris-16-stele-square-lamartine|Danièle BAUER|S;Antoine BAUR|S;Francine BAUR|S;Micheline BENARROSCH|S;Denise BOUAZIZ|S;Edmond BOUAZIZ|S;Catherine GARDONI|S;Marie France LAMBERT|S;Tony LAMBERT|S;Berthe LANDO|S;Francine LOBEL|S;Juliana RAJCYN|S;Alexandre RIPP|S;Daniel STEPANSKI|S;Aristide WOHLGEMUTH|S
+paris-16-lycee-jean-de-la-fontaine|Gabrielle ASCHER|E;Berthe BAUMANN|E;Anna JANOWSKI|E;Louise Hélène PIKOVSKY|E;Lucie PIKOVSKY|E;Hélène POULIK|E;Francine AZOULAY|Qr;Dinura BIBERMAN|Qr
