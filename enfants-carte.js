@@ -322,8 +322,28 @@
       if (!found.has(key)) found.set(key, plaque(address, [lat, lon], key, row.commemore));
     }
     if (!found.size) throw Error();
-    const known = records.filter(record => record.paris && record.categories.includes('plaque'));
-    records.push(...[...found.values()].filter(item => !known.some(record => samePoint(record, item))));
+    function addressKey(address) {
+      const match = norm(address).match(/\b(\d{1,4}(?:\s*bis|\s*ter)?)[\s,]+((?:rue|place|avenue|boulevard|impasse|passage|allee|square)\s+.+?)\s+750(\d{2})\b/);
+      return match ? match.slice(1).join(' ').replace(/[^a-z0-9]/g, '') : null;
+    }
+    const known = records.filter(record => record.paris);
+    const schoolAddresses = new Map();
+    for (const record of known) {
+      if (!record.categories.includes('ecole')) continue;
+      const key = addressKey(record.address);
+      if (key) schoolAddresses.set(key, schoolAddresses.has(key) ? null : record);
+    }
+    for (const item of found.values()) {
+      if (known.some(record => record.categories.includes('plaque') && samePoint(record, item))) continue;
+      const school = schoolAddresses.get(addressKey(item.address));
+      if (school) {
+        school.point ||= item.point;
+        if (!school.categories.includes('plaque')) school.categories.push('plaque');
+        school.sources = [...new Set([...(school.sources || []), ...item.sources])];
+      } else {
+        records.push(item);
+      }
+    }
     status.textContent = countParisPlaques() + ' plaques parisiennes · corpus et Paris Data';
     draw();
     openChildHash();
