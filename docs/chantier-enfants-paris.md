@@ -227,3 +227,7 @@ Deux fiches existantes enrichies : Joseph Fikman (convoi 23, avec Ruchla, Jeanne
 - **Suite** : les 1 058 dossiers qui évoquent des enfants sans âge précis restent à exploiter (consulter la fiche de dossier pour l’âge) ; *Mémorial des 3 943 rescapés* pour les retours ; maisons de l’OSE.
 - **Contrôles** : `verifier-trains.py` 0 erreur ; `diagnostic-memo.py` sans ligne VIDE ; Mémo retrouve Yvette Goldberg, Andrée Poch, Cécile Bulwa (par son nom d’épouse Orfinger).
 - **Reproductible** : `python3 docs/recherches/enfants-sauves/construire.py [relevé Klarsfeld TSV]`.
+
+## Paris 20ᵉ — famille Befeler, 6 décembre 2026
+
+Trois fiches existantes enrichies d’après le [livret Jean-Baptiste-Clément](https://cdn.paris.fr/paris/2020/10/01/4a335d9371d0f64e63bf195050f40ec6.pdf#page=12) et la liste du convoi 13. Jankiel : fiche datée du 77 boulevard de Belleville reliée à Jean-Baptiste-Clément ; le doublon de plaque reste visible dans le corpus principal et pourra être consolidé séparément. Mayer : fiche de plaque reliée au boulevard de Belleville, convoi 13 et décès au 15 octobre 1942 selon le registre cité. Eva : fiche du socle enrichie de l’internement, de la séparation familiale et du convoi 23 ; la date de décès figurant dans l’acte cité est incompatible avec le départ. Totaux du lot : 61 fiches enrichies, 18 repères scolaires, aucune création. [Commit des données](https://github.com/cdsg-jean-giono-Orange/N-oublions-pas/commit/d184345135e7c29b02118b08b69fe75a9430fa0d). Affichage public à vérifier.
