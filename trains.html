@@ -290,6 +290,26 @@ function sourceNominative(t){
     :'Dans « Numéro de convoi ou de liste », choisissez '+numero[1]+'.';
   return ['https://stevemorse.org/france/','Mémorial de Serge Klarsfeld et Jean-Pierre Stroweis · '+indication];
 }
+const parcoursFamille = {
+  'convoi-48-1943': [['Léa Cherkasky', 'lea-cherkasky']],
+  'convoi-71-1944': [
+    ['Léon Cherkasky', 'leon-cherkasky'], ['Ginette Kolinka', 'ginette-kolinka'],
+    ['Gilbert Cherkasky', 'gilbert-cherkasky'], ['Georges Marcou', 'georges-marcou']
+  ]
+};
+function liensCherkasky(t){
+  const personnes = parcoursFamille[t.id];
+  if(!personnes) return null;
+  const bloc = el('div',null,'liens');
+  for(const [nom,id] of [...personnes,['Chronologie de la famille','']]){
+    const a=el('a',nom);
+    a.href='enfants.html#'+(id?'enfant-avignon-famille-cherkasky-'+id:'lieu-avignon-famille-cherkasky');
+    a.target='_blank';
+    a.rel='noopener noreferrer';
+    bloc.append(a);
+  }
+  return bloc;
+}
 function fiche(t){
   const art = el('article',null,'fiche'); art.id=t.id; art.classList.toggle('active',t===trainActif); art.style.setProperty('--couleur',couleurs[t.famille]);
   art.append(el('h3',titre(t)));
@@ -314,6 +334,8 @@ function fiche(t){
   for(const id of t.liens||[]){const a=el('a','Fiche liée : '+id.replace(/-/g,' ')+' →');a.href='rafles.html#'+id;liens.append(a);}
   if(t.id==='train-fantome-1944'){const a=el('a','Les femmes et les hommes du Train fantôme →');a.href='index.html#personnes';liens.append(a);}
   if(liens.childNodes.length) art.append(liens);
+  const famille = liensCherkasky(t);
+  if(famille) art.append(el('h4','Famille Cherkasky–Marcou'),famille);
   const d = document.createElement('details'); d.append(el('summary','Sources'));
   const ul = el('ul'); for(const s of t.sources.filter(sourceDediee)){const li=el('li'),a=el('a',s.titre+' ↗');a.href=s.url;a.target='_blank';a.rel='noopener';li.append(a);ul.append(li);}
   d.append(ul); art.append(d);
@@ -419,6 +441,8 @@ function animer(t,defiler){
   panneau.append(el('h3',titre(t)),el('div',dateFr(t.dateDepart)+(t.dateArrivee?' → '+dateFr(t.dateArrivee):''),'note'));
   const ol=el('ol'); const lis=t.etapes.map((e,k)=>{const li=el('li');li.append(e.lieu+(e.date?' — '+dateFr(e.date):''));if(e.note) li.append(el('small',e.note));if(e.lien){const a=el('a','Lire sa fiche →');a.href=e.lien;a.onclick=ev=>ev.stopPropagation();const s=el('small');s.append(a);li.append(s);}li.title='Placer le train à cette étape';li.onclick=()=>allerEtape(k);ol.append(li);return li;});
   panneau.append(ol);
+  const famille = liensCherkasky(t);
+  if(famille) panneau.append(famille);
   const bt=el('div',null,'boutons'); const rejouer=el('button','↺ Rejouer'); rejouer.type='button'; rejouer.onclick=()=>animer(t,false);
   const fiche=el('button','Lire la fiche'); fiche.type='button'; fiche.onclick=()=>{const a=document.getElementById(t.id); if(!a){famillesActives.add(t.famille);annee=0;filtreCamp.value='';choisirAnnee(0);} afficherFicheConvoi(t,true);};
   bt.append(rejouer,fiche); panneau.append(bt);

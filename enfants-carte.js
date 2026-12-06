@@ -277,7 +277,19 @@
         card.append(line);
       }
     }
-    section('Lieu associé', [record.name, record.faits, child.recoupement ? 'Recoupement — ' + child.recoupement : '']);
+    if (child.documents?.length) {
+      card.append(el('h3', 'Documents d’archives'));
+      for (const doc of child.documents) {
+        const line = el('p', '');
+        line.append(newTabLink(doc.legende, doc.url), ' · ' + doc.source);
+        card.append(line);
+      }
+    }
+    section('Lieu associé', [child.lieu_personnel || record.name, child.lieu_personnel ? '' : record.faits,
+      child.recoupement ? 'Recoupement — ' + child.recoupement : '']);
+    if (record.chronologie?.length) {
+      card.append(newTabLink('Ouvrir la chronologie de toute la famille', 'enfants.html#lieu-' + record.id));
+    }
     for (const id of child.lieux_associes || []) {
       const other = records.find(item => item.id === id);
       if (!other) continue;
@@ -285,7 +297,7 @@
       p.append(newTabLink(other.name, 'enfants.html#lieu-' + other.id));
       card.append(p);
     }
-    appendLocation(card, record);
+    if (!child.lieu_personnel) appendLocation(card, record);
     appendSources(card, [...new Set([...(child.sources || []), ...(record.sources || [])])]);
     if (!dialog.open) dialog.showModal();
     dialog.scrollTop = 0;
@@ -306,6 +318,23 @@
     if (record.faits) card.append(el('p', record.faits));
     if (record.categories.includes('plaque')) {
       card.append(el('p', 'Adresse de la plaque. Le lieu de l’arrestation et les noms restent à établir lorsqu’ils ne sont pas documentés.'));
+    }
+    if (record.chronologie?.length) {
+      const timeline = el('ol', '');
+      for (const entry of record.chronologie) {
+        const item = el('li', '');
+        item.append(el('strong', entry.date), ' · ' + entry.texte);
+        if (entry.convoi) item.append(' ', newTabLink('Fiche du convoi', 'trains.html#' + entry.convoi));
+        if (entry.source) item.append(' · ', newTabLink(entry.source.nom, entry.source.url));
+        timeline.append(item);
+      }
+      card.append(el('h4', 'Chronologie de la famille Cherkasky–Marcou'), timeline);
+      const family = el('p', 'Fiches de la famille : ');
+      [...(record.enfants || []), ...(record.proches || [])].forEach((person, i) => {
+        if (i) family.append(' · ');
+        family.append(newTabLink(nameOf(person), 'enfants.html#' + childId(record, person)));
+      });
+      card.append(family);
     }
     appendJustes(card, record);
     const children = childrenInYear(record);

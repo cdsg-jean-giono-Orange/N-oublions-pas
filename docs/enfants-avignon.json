@@ -65,6 +65,22 @@
                 "nom": "Mémorial de la Shoah",
                 "url": "https://drancy.memorialdelashoah.org/exposition-ginette-kolinka-itineraire-dune-survivante-dauschwitz.html"
               }
+            },
+            {
+              "nom": "Berthe Fairstin",
+              "relation": "Mère",
+              "source": {
+                "nom": "Dossier pédagogique Les Immortels",
+                "url": "https://www.dilcrah.gouv.fr/files/2026-01/Film%20Les%20Immortels%20-%20Dossier%20p%C3%A9dagogique_0.pdf#page=9"
+              }
+            },
+            {
+              "nom": "Léa Cherkasky",
+              "relation": "Sœur",
+              "source": {
+                "nom": "Mémorial de la Shoah",
+                "url": "https://drancy.memorialdelashoah.org/exposition-ginette-kolinka-itineraire-dune-survivante-dauschwitz.html"
+              }
             }
           ],
           "photos": [
@@ -118,6 +134,22 @@
                 "nom": "Mémorial de la Shoah",
                 "url": "https://drancy.memorialdelashoah.org/exposition-ginette-kolinka-itineraire-dune-survivante-dauschwitz.html"
               }
+            },
+            {
+              "nom": "Berthe Fairstin",
+              "relation": "Grand-mère",
+              "source": {
+                "nom": "Dossier pédagogique Les Immortels",
+                "url": "https://www.dilcrah.gouv.fr/files/2026-01/Film%20Les%20Immortels%20-%20Dossier%20p%C3%A9dagogique_0.pdf#page=9"
+              }
+            },
+            {
+              "nom": "Léa Cherkasky",
+              "relation": "Mère",
+              "source": {
+                "nom": "Mémorial de la Shoah",
+                "url": "https://drancy.memorialdelashoah.org/exposition-ginette-kolinka-itineraire-dune-survivante-dauschwitz.html"
+              }
             }
           ],
           "photos": [
@@ -139,7 +171,7 @@
           "age_evenement": 19,
           "age_repere": "à l’arrestation",
           "statut": "Arrêtée à Avignon le 13 mars 1944 avec son père, son frère Gilbert et son neveu Georges.",
-          "parcours": "Les Baumettes, Drancy, convoi 71 vers Auschwitz-Birkenau. Elle est ensuite transférée à Bergen-Belsen, Raguhn, puis à Theresienstadt.",
+          "parcours": "Élève de l’école de la rue Amelot à Paris, où elle obtient son certificat d’études. Après l’arrestation à Avignon : les Baumettes, Drancy, convoi 71 vers Auschwitz-Birkenau. Elle est ensuite transférée à Bergen-Belsen, à Raguhn, puis à Terezín.",
           "devenir": "Survit à la déportation.",
           "retour": "Rapatriée à Lyon le 3 juin 1945. Elle retrouve sa mère et quatre de ses sœurs à Paris.",
           "sources": [
@@ -172,6 +204,22 @@
                 "nom": "Mémorial de la Shoah",
                 "url": "https://drancy.memorialdelashoah.org/exposition-ginette-kolinka-itineraire-dune-survivante-dauschwitz.html"
               }
+            },
+            {
+              "nom": "Berthe Fairstin",
+              "relation": "Mère",
+              "source": {
+                "nom": "Dossier pédagogique Les Immortels",
+                "url": "https://www.dilcrah.gouv.fr/files/2026-01/Film%20Les%20Immortels%20-%20Dossier%20p%C3%A9dagogique_0.pdf#page=9"
+              }
+            },
+            {
+              "nom": "Léa Cherkasky",
+              "relation": "Sœur",
+              "source": {
+                "nom": "Mémorial de la Shoah",
+                "url": "https://drancy.memorialdelashoah.org/exposition-ginette-kolinka-itineraire-dune-survivante-dauschwitz.html"
+              }
             }
           ],
           "photos": [
@@ -180,7 +228,8 @@
               "url": "https://www.dilcrah.gouv.fr/files/2026-01/Film%20Les%20Immortels%20-%20Dossier%20p%C3%A9dagogique_0.pdf#page=9",
               "source": "Mémorial de la Shoah, collection Ginette Kolinka · dossier pédagogique Les Immortels"
             }
-          ]
+          ],
+          "scolarite": "École de la rue Amelot, à Paris. Elle y obtient son certificat d’études."
         },
         {
           "prenom": "Léon",
@@ -192,7 +241,8 @@
           "sources": [
             "https://drancy.memorialdelashoah.org/exposition-ginette-kolinka-itineraire-dune-survivante-dauschwitz.html",
             "https://netboardme-cf1.s3.amazonaws.com/published/206365/files/1a1814739f1efb64c72d30cbd83e5efe.pdf#page=60",
-            "https://lettres-histoire.ac-normandie.fr/sites/porte-normandie.lycee.ac-normandie.fr/IMG/article_PDF/Rencontre-avec-Ginette-Kolinka_a721.pdf#page=2"
+            "https://lettres-histoire.ac-normandie.fr/sites/porte-normandie.lycee.ac-normandie.fr/IMG/article_PDF/Rencontre-avec-Ginette-Kolinka_a721.pdf#page=2",
+            "https://www.dilcrah.gouv.fr/files/2026-01/Film%20Les%20Immortels%20-%20Dossier%20p%C3%A9dagogique_0.pdf#page=9"
           ],
           "convoi": 71,
           "camp": "Auschwitz-Birkenau",
@@ -220,8 +270,186 @@
                 "nom": "Mémorial de la Shoah",
                 "url": "https://drancy.memorialdelashoah.org/exposition-ginette-kolinka-itineraire-dune-survivante-dauschwitz.html"
               }
+            },
+            {
+              "nom": "Berthe Fairstin",
+              "relation": "Épouse",
+              "source": {
+                "nom": "Dossier pédagogique Les Immortels",
+                "url": "https://www.dilcrah.gouv.fr/files/2026-01/Film%20Les%20Immortels%20-%20Dossier%20p%C3%A9dagogique_0.pdf#page=9"
+              }
+            }
+          ],
+          "alias": "Léon Youda Cherkasky",
+          "naissance": "1883",
+          "lieu_naissance": "Paris",
+          "documents": [
+            {
+              "legende": "Voir la fiche d’internement à Drancy et la liste du convoi 71",
+              "url": "https://drancy.memorialdelashoah.org/exposition-ginette-kolinka-itineraire-dune-survivante-dauschwitz.html#:~:text=Le%20camp%20de%20Drancy",
+              "source": "Mémorial de la Shoah, Archives nationales (F/9/5685)"
             }
           ]
+        },
+        {
+          "prenom": "Léa",
+          "nom": "Cherkasky",
+          "statut": "Arrêtée à Paris le 16 janvier 1943.",
+          "famille": "Fille de Léon Cherkasky et de Berthe Fairstin. Sœur de Ginette et de Gilbert, mère de Georges Marcou.",
+          "naissance": "1909",
+          "convoi": 48,
+          "camp": "Auschwitz-Birkenau",
+          "devenir": "Meurt à Auschwitz-Birkenau.",
+          "retour": "Aucun retour de déportation.",
+          "sources": [
+            "https://www.dilcrah.gouv.fr/files/2026-01/Film%20Les%20Immortels%20-%20Dossier%20p%C3%A9dagogique_0.pdf#page=9",
+            "https://www.memorialdelashoah.org/wp-content/uploads/2023/09/dp_ginette2509_web.pdf#page=6",
+            "https://klarsfeldfoundation.org/publications/ADDITIF%2011.pdf#page=19"
+          ],
+          "fiches_liees": [
+            {
+              "nom": "Georges Marcou",
+              "relation": "Fils",
+              "source": {
+                "nom": "Mémorial de la Shoah",
+                "url": "https://drancy.memorialdelashoah.org/exposition-ginette-kolinka-itineraire-dune-survivante-dauschwitz.html"
+              }
+            },
+            {
+              "nom": "Berthe Fairstin",
+              "relation": "Mère",
+              "source": {
+                "nom": "Dossier pédagogique Les Immortels",
+                "url": "https://www.dilcrah.gouv.fr/files/2026-01/Film%20Les%20Immortels%20-%20Dossier%20p%C3%A9dagogique_0.pdf#page=9"
+              }
+            }
+          ],
+          "lieu_personnel": "Paris · Lieu de l’arrestation de Léa Cherkasky"
+        },
+        {
+          "prenom": "Berthe",
+          "nom": "Fairstin",
+          "alias": "Berthe Cherkasky",
+          "naissance": "1889",
+          "lieu_naissance": "Pitești, Roumanie",
+          "statut": "Couturière, mère de Ginette Kolinka, de Gilbert et de leurs cinq sœurs.",
+          "famille": "Épouse de Léon Cherkasky, grand-mère de Georges Marcou.",
+          "parcours": "En 1942, la famille se réfugie à Avignon. Ginette retrouve sa mère à Paris en juin 1945, au retour de déportation.",
+          "sources": [
+            "https://www.dilcrah.gouv.fr/files/2026-01/Film%20Les%20Immortels%20-%20Dossier%20p%C3%A9dagogique_0.pdf#page=9",
+            "https://www.memorialdelashoah.org/wp-content/uploads/2023/09/dp_ginette2509_web.pdf#page=6"
+          ],
+          "fiches_liees": [
+            {
+              "nom": "Léon Cherkasky",
+              "relation": "Époux",
+              "source": {
+                "nom": "Mémorial de la Shoah",
+                "url": "https://www.memorialdelashoah.org/wp-content/uploads/2023/09/dp_ginette2509_web.pdf#page=6"
+              }
+            },
+            {
+              "nom": "Léa Cherkasky",
+              "relation": "Fille",
+              "source": {
+                "nom": "Mémorial de la Shoah",
+                "url": "https://drancy.memorialdelashoah.org/exposition-ginette-kolinka-itineraire-dune-survivante-dauschwitz.html"
+              }
+            },
+            {
+              "nom": "Ginette Kolinka",
+              "relation": "Fille",
+              "source": {
+                "nom": "Mémorial de la Shoah",
+                "url": "https://drancy.memorialdelashoah.org/exposition-ginette-kolinka-itineraire-dune-survivante-dauschwitz.html"
+              }
+            },
+            {
+              "nom": "Gilbert Cherkasky",
+              "relation": "Fils",
+              "source": {
+                "nom": "Mémorial de la Shoah",
+                "url": "https://drancy.memorialdelashoah.org/exposition-ginette-kolinka-itineraire-dune-survivante-dauschwitz.html"
+              }
+            },
+            {
+              "nom": "Georges Marcou",
+              "relation": "Petit-fils",
+              "source": {
+                "nom": "Mémorial de la Shoah",
+                "url": "https://drancy.memorialdelashoah.org/exposition-ginette-kolinka-itineraire-dune-survivante-dauschwitz.html"
+              }
+            }
+          ],
+          "lieu_personnel": "Paris et Avignon · Parcours familial"
+        }
+      ],
+      "chronologie": [
+        {
+          "date": "Avant 1942",
+          "texte": "Léon Youda Cherkasky, fabricant d’imperméables, et Berthe Fairstin, couturière, ont sept enfants : Léa, Suzanne, Sophie, Lucienne, Jacqueline, Ginette et Gilbert. La famille vit à Paris. Georges Marcou est le fils de Léa.",
+          "source": {
+            "nom": "Mémorial de la Shoah · dossier de l’exposition",
+            "url": "https://www.memorialdelashoah.org/wp-content/uploads/2023/09/dp_ginette2509_web.pdf#page=6"
+          }
+        },
+        {
+          "date": "1935–1936",
+          "texte": "Au Portel, une photographie réunit notamment Jacqueline, Ginette, Georges (dit Jojo) et Gilbert.",
+          "source": {
+            "nom": "Photographie · collection Ginette Kolinka",
+            "url": "https://www.memorialdelashoah.org/wp-content/uploads/2023/09/dp_ginette2509_web.pdf#page=6"
+          }
+        },
+        {
+          "date": "Juillet 1942",
+          "texte": "La famille quitte Paris, franchit clandestinement la ligne de démarcation et se réfugie à Avignon, où elle travaille notamment sur les marchés.",
+          "source": {
+            "nom": "Mémorial de la Shoah",
+            "url": "https://drancy.memorialdelashoah.org/exposition-ginette-kolinka-itineraire-dune-survivante-dauschwitz.html"
+          }
+        },
+        {
+          "date": "16 janvier 1943",
+          "texte": "Léa est arrêtée à Paris. Elle est déportée le 13 février par le convoi 48 et meurt à Auschwitz-Birkenau.",
+          "convoi": "convoi-48-1943",
+          "source": {
+            "nom": "Dossier pédagogique Les Immortels",
+            "url": "https://www.dilcrah.gouv.fr/files/2026-01/Film%20Les%20Immortels%20-%20Dossier%20p%C3%A9dagogique_0.pdf#page=9"
+          }
+        },
+        {
+          "date": "13 mars 1944",
+          "texte": "À Avignon, Léon, Ginette, Gilbert et Georges sont arrêtés au domicile familial. Après leur détention aux Baumettes à Marseille, ils sont conduits à Drancy.",
+          "source": {
+            "nom": "Mémorial de la Shoah",
+            "url": "https://drancy.memorialdelashoah.org/exposition-ginette-kolinka-itineraire-dune-survivante-dauschwitz.html"
+          }
+        },
+        {
+          "date": "13–16 avril 1944",
+          "texte": "Départ de Bobigny par le convoi 71 le 13 avril et arrivée à Auschwitz dans la nuit du 15 au 16. Léon et Gilbert sont assassinés à l’arrivée. Georges est dirigé vers le camp des hommes et ne revient pas. Ginette est sélectionnée pour le travail forcé.",
+          "convoi": "convoi-71-1944",
+          "source": {
+            "nom": "Mémorial de la Shoah",
+            "url": "https://drancy.memorialdelashoah.org/exposition-ginette-kolinka-itineraire-dune-survivante-dauschwitz.html"
+          }
+        },
+        {
+          "date": "Octobre 1944 – mai 1945",
+          "texte": "Ginette est transférée à Bergen-Belsen, puis à Raguhn et à Terezín. Elle est libérée le 9 mai 1945.",
+          "source": {
+            "nom": "Dossier pédagogique Les Immortels",
+            "url": "https://www.dilcrah.gouv.fr/files/2026-01/Film%20Les%20Immortels%20-%20Dossier%20p%C3%A9dagogique_0.pdf#page=9"
+          }
+        },
+        {
+          "date": "Juin 1945",
+          "texte": "Ginette est rapatriée à Lyon le 3 juin et rentre à Paris le 6 juin, où elle retrouve Berthe et quatre de ses sœurs.",
+          "source": {
+            "nom": "Dossier pédagogique Les Immortels",
+            "url": "https://www.dilcrah.gouv.fr/files/2026-01/Film%20Les%20Immortels%20-%20Dossier%20p%C3%A9dagogique_0.pdf#page=9"
+          }
         }
       ]
     }
