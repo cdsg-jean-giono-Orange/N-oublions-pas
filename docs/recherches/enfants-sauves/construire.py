@@ -1,8 +1,12 @@
 # Construit docs/enfants-sauves.json à partir des lots de recherche sur les Justes (docs/recherches/lot_*.json) :
 #   python3 docs/recherches/enfants-sauves/construire.py
-# Règle de prudence : un enfant n’est retenu que si
-#   1) son prénom figure dans les « personnes aidées » du dossier (on écarte ainsi les enfants des Justes eux-mêmes) ;
-#   2) le récit lui donne un âge (moins de 18 ans) ou une année de naissance (1924 ou après) dans la même phrase.
+# Règle : un enfant est retenu si son prénom figure dans les « personnes aidées » du dossier (on écarte ainsi les
+# enfants des Justes eux-mêmes) et si
+#   a) le récit lui donne un âge (moins de 18 ans) ou une année de naissance (1924 ou après), ou
+#   b) le récit ou la liste le désigne comme enfant (« sa fille Muguette », « leurs enfants Henri… », « la petite
+#      Simone ») : il est alors marqué « âge non documenté ».
+# Sont écartés : les homonymes du Mémorial des enfants déportés (Klarsfeld), les personnes décrites par un rôle
+# d’adulte (assistante sociale, agent, docteur…), les « prénoms » qui ne sont pas des prénoms attestés.
 # Les cas incertains (âges groupés, nom de famille introuvable, homonyme déporté) vont dans a-verifier.json, non publié.
 import csv, glob, json, os, re, sys, unicodedata
 
@@ -18,6 +22,42 @@ MOTS_NON_PRENOMS = {'Le', 'La', 'Les', 'Leur', 'Leurs', 'Sa', 'Son', 'Ses', 'En'
                     'Madame', 'Monsieur', 'Mlle', 'Puis', 'Dès', 'Quand', 'Lorsque', 'Après', 'Avec', 'Chez', 'Pendant', 'Fin', 'Début', 'Une', 'Un'}
 # « Prénom (Nom), née en 1936 » ou « Prénom, 10 ans » (dans la même proposition)
 MOTIF = re.compile(r'(?P<prenom>' + MAJ + r')(?: (?P<nom>' + MAJ + r'))?,? (?:(?:qui a |âgée? de )?(?P<age>\d{1,2}) ans|n[ée]e? en (?P<an>19\d\d))\b')
+
+
+# Mots qui désignent un enfant juste avant son prénom (« sa fille Muguette », « leurs enfants Henri, Suzanne… »,
+# « la petite Simone ») : l’enfant est retenu même sans âge, marqué « âge non documenté ».
+MOTS_ENFANT = re.compile(r"\b(?:fils|filles?|fillettes?|gar[çc]onnets?|gar[çc]ons?|enfants?|b[ée]b[ée]s?|nourrissons?|[ée]coli[èe]re?s?|"
+                         r"[ée]l[èe]ves?|adolescente?s?|orphelin(?:e|es|s)?|petite?s?|cadet(?:te)?|benjamine?|jumeaux|jumelles?|"
+                         r"pupilles?)\b", re.I)
+MOTS_ADULTE = re.compile(r"\b(?:mari|épou(?:x|se)|veuve|veuf|parents|mère|père|grand-m[èe]re|grand-p[èe]re|belle-m[èe]re|beau-p[èe]re)\b", re.I)
+
+
+ROLE_ADULTE = re.compile(r"\b(?:docteur|dr|assistante?s? sociale?s?|infirmi[èe]re|institut(?:eur|rice)|professeur|monit(?:eur|rice)|"
+                         r"direct(?:eur|rice)|responsable|r[ée]sistante?|militante?|avocate?|m[ée]decin|ouvri[èe]re|rabbin|veuve|mari[ée]e?|agente?s?|chef|secr[ée]taire|employée?)\b", re.I)
+
+
+def role_adulte(texte, prenom):
+    return any(ROLE_ADULTE.search(texte[max(0, m.start() - 30):m.end() + 60]) for m in re.finditer(r'\b' + re.escape(prenom) + r'\b', texte))
+
+
+NOMBRES = {'un': 1, 'deux': 2, 'trois': 3, 'quatre': 4, 'cinq': 5, 'six': 6, 'sept': 7, 'huit': 8, 'neuf': 9, 'dix': 10,
+           'onze': 11, 'douze': 12, 'treize': 13, 'quatorze': 14, 'quinze': 15, 'seize': 16, 'dix-sept': 17}
+
+
+def designe_enfant(texte, prenom):
+    """Vrai si un mot d’enfance précède le prénom dans la même phrase, à moins de 70 caractères,
+    sans mot d’adulte (« mère », « père »…) entre les deux."""
+    for m in re.finditer(r'\b' + re.escape(prenom) + r'\b', texte):
+        debut = max(texte.rfind('. ', 0, m.start()), texte.rfind('; ', 0, m.start()), m.start() - 70)
+        avant = texte[max(debut, 0):m.start()]
+        dernier = None
+        for mot in MOTS_ENFANT.finditer(avant):
+            if re.search(r'ancien(?:ne)?s?\s*$', avant[:mot.start()]):
+                continue
+            dernier = mot
+        if dernier and not MOTS_ADULTE.search(avant[dernier.end():]):
+            return True
+    return False
 
 
 # Communes et repères (centre de la commune) quand le lieu du dossier n'est pas une commune de justes-carte.json
@@ -50,6 +90,12 @@ def personnes(aidees):
     prénom est rattaché au morceau suivant."""
     res = {}
     groupes = []
+    # « Enfants Tuchband (Marcel, Georges, Émile) » / « Famille Tzéhoval (Nison, Hasel) » -> prénoms rattachés au nom
+    for m in re.finditer(r'(?:[Ee]nfants|[Ff]amille|[Ff]rères|[Ss]œurs)\s+(' + MAJ + r')\s*\(([^)]*)\)', aidees or ''):
+        for p_ in re.findall(MAJ, m.group(2)):
+            if p_ not in MOTS_NON_PRENOMS:
+                res.setdefault(p_, (m.group(1), None))
+    aidees = re.sub(r'(?:[Ee]nfants|[Ff]amille|[Ff]rères|[Ss]œurs)\s+' + MAJ + r'\s*\([^)]*\)', '', aidees or '')
     for bloc in re.split(r'\s*;\s*', aidees or ''):
         attente = ''
         for morceau in re.split(r',\s*(?![^()]*\))', bloc):
@@ -63,8 +109,16 @@ def personnes(aidees):
             attente = ''
         if attente:
             groupes.append(attente)
-    for groupe in groupes:
-        naissance = re.search(r'\(née? (' + MAJ + r')\)', groupe)
+    eclates = []
+    for groupe in groupes:   # « Georges Miliband et Robert Frank » : deux personnes complètes
+        parts = re.split(r'\s+et\s+', groupe)
+        if len(parts) > 1 and all(len([n for n in re.findall(MAJ, re.sub(r'\([^)]*\)', '', q)) if n not in MOTS_NON_PRENOMS]) >= 2 for q in parts):
+            eclates += parts
+        else:
+            eclates.append(groupe)
+    for groupe in eclates:
+        naissance = re.search(r'\(née? (' + MAJ + r')\)', groupe) or \
+            (re.search(r'^\s*' + MAJ + r'(?:\s+' + MAJ + r')+\s*\((' + MAJ + r')\)\s*$', groupe) if not re.search(r'\bdite?\b|alias', groupe) else None)
         base = re.sub(r'\([^)]*\)', '', groupe)
         noms = [n for n in re.findall(MAJ, base) if n not in MOTS_NON_PRENOMS]
         if not noms:
@@ -102,6 +156,25 @@ def phrase_de(recit, pos):
     return recit[max(debut, 0):fin]
 
 
+def prenoms_connus():
+    """Prénoms attestés (Mémorial Klarsfeld et corpus) : écarte les noms de famille pris pour des prénoms."""
+    out = set()
+    if KLARSFELD and os.path.exists(KLARSFELD):
+        for r in csv.DictReader(open(KLARSFELD, encoding='utf-8'), delimiter='\t'):
+            out.update(norm(r['prenom']).split())
+    for fichier in ('enfants-corpus-pilote.json', 'enfants-avignon.json'):
+        for r in json.load(open(os.path.join(REPO, 'docs', fichier), encoding='utf-8')).get('records', []):
+            for c in r.get('enfants', []):
+                out.update(norm(c.get('prenom')).split())
+    return out
+
+
+def noms_klarsfeld():
+    if not KLARSFELD or not os.path.exists(KLARSFELD):
+        return set()
+    return {norm(r['nom']) for r in csv.DictReader(open(KLARSFELD, encoding='utf-8'), delimiter='\t')}
+
+
 def deportes():
     if not KLARSFELD or not os.path.exists(KLARSFELD):
         return set()
@@ -119,6 +192,15 @@ def main():
     for cle, pt in coords.items():
         par_commune.setdefault(norm(cle.split('|')[0]), pt)
     dep = deportes()
+    # repli : commune de l’index des Justes (justes-france.json) pour le dossier -> point de justes-carte.json
+    par_dossier = {}
+    for pers in json.load(open(os.path.join(REPO, 'justes-france.json'), encoding='utf-8'))['personnes']:
+        cle_c = f"{pers[5]}|{pers[7]}"
+        if pers[4] and cle_c in coords:
+            par_dossier.setdefault(str(pers[4]).upper(), (pers[5], coords[cle_c]))
+    dep_sans_annee = {(a, b) for a, b, _c in dep}
+    PRENOMS = prenoms_connus()
+    NOMS_K = noms_klarsfeld()
     # enfants déjà présents dans le corpus principal hors déportation (refuges) : ne pas dupliquer
     deja = set()
     for fichier in ('enfants-corpus-pilote.json', 'enfants-avignon.json'):
@@ -144,6 +226,17 @@ def main():
             if m.group('prenom') in aidees:
                 candidats.append((m.group('prenom'), int(m.group('age')) if m.group('age') else None,
                                   int(m.group('an')) if m.group('an') else None, m.group('nom'), m.start(), None))
+        trouves = {c[0] for c in candidats}
+        for prenom_e, (famille_e, _n) in aidees.items():
+            if prenom_e in trouves or not famille_e or (PRENOMS and norm(prenom_e).split()[0] not in PRENOMS) \
+                    or (PRENOMS and norm(famille_e) in PRENOMS and norm(famille_e) not in NOMS_K):
+                continue
+            if (designe_enfant(x.get('personnes_aidees') or '', prenom_e) or designe_enfant(recit, prenom_e)) \
+                    and not role_adulte(recit, prenom_e):
+                age_ex = re.search(r'\b' + re.escape(prenom_e) + r'\b[^.;]{0,40}?\b(\d{1,2}|' + '|'.join(sorted(NOMBRES, key=len, reverse=True)) + r') ans', recit)
+                an_ex = re.search(r'\b' + re.escape(prenom_e) + r'\b[^.;]{0,40}?n[ée]e? (?:le [^.;]{0,20})?en (19\d\d)', recit)
+                candidats.append((prenom_e, (int(age_ex.group(1)) if age_ex.group(1).isdigit() else NOMBRES[age_ex.group(1)]) if age_ex else None, int(an_ex.group(1)) if an_ex else None,
+                                  None, max(recit.find(prenom_e), 0), None))
         manuels = MANUELS.get(str(x.get('numero')), [])
         if manuels:   # dossier relu à la main : seules les entrées vérifiées comptent
             candidats = []
@@ -161,13 +254,17 @@ def main():
                 cas['motif'] = 'nom de famille introuvable'
                 controle.append(cas)
                 continue
-            if any((norm(nom), t, str(an or '')) in dep for t in norm(prenom).split()) and an:
+            if (an and any((norm(nom), t, str(an)) in dep for t in norm(prenom).split())) or \
+               (not an and age is None and any((norm(nom), t) in dep_sans_annee for t in norm(prenom).split())):
                 cas['motif'] = 'homonyme déporté (même nom, prénom et année) dans le Mémorial de Serge Klarsfeld'
                 controle.append(cas)
                 continue
             if (norm(nom), norm(prenom).split(' ')[0]) in deja:
                 continue
             cle = (norm(prenom), norm(nom), an or age)
+            meme_nom = [k for k in vus if k[:2] == cle[:2]]
+            if meme_nom and (cle[2] is None or any(k[2] is None for k in meme_nom)):
+                cle = meme_nom[0]
             rid = 'sauves-dossier-' + re.sub(r'[^0-9a-z]+', '-', str(x.get('numero')).lower())
             if cle in vus:   # même enfant dans un autre dossier (Justes différents) : une seule fiche, lieu associé
                 premier = vus[cle]
@@ -189,6 +286,8 @@ def main():
             if age is not None:
                 e['age_evenement'] = age
                 e['age_repere'] = REPERES.get((str(x.get('numero')), prenom)) or 'au moment du sauvetage'
+            if age is None and not an and (str(x.get('numero')), prenom) not in NAISSANCES_TEXTE:
+                e['age_non_documente'] = True
             e['statut'] = 'Enfant caché et sauvé, protégé par ' + (x.get('justes') or 'des Justes parmi les Nations') + \
                           f" (Justes parmi les Nations, dossier {x.get('numero')})."
             e['sources'] = [x.get('source')]
@@ -205,6 +304,10 @@ def main():
         if not enfants and not lie:
             continue
         lieu = x.get('lieu') or ''
+        if re.search(r'\((?:Italie|Belgique|Hongrie|Croatie|Pays-Bas|Suisse|Allemagne|Pologne|Grèce|Lituanie|Ukraine|Serbie|Roumanie)\)\s*$', lieu):
+            for e in enfants:
+                vus.pop(next(k for k, v in vus.items() if v is e), None)
+            continue   # sauvetage hors de France : hors du périmètre de la page
         commune = re.split(r'\s*[(,]|\s+et\s+', lieu)[0].strip()
         _fixe = COMMUNES_DOSSIER.get(str(x.get('numero')).lower())
         if _fixe and str(x.get('numero')).lower() in ('10589a', '14662', '9977'):
@@ -221,6 +324,8 @@ def main():
                                      'url': x.get('source')} for p in photos]
         rec['dossier'] = str(x.get('numero'))
         pt = par_commune.get(norm(commune))
+        if not pt and rec['dossier'].upper() in par_dossier:
+            commune, pt = par_dossier[rec['dossier'].upper()]
         fixe = COMMUNES_DOSSIER.get(rec['dossier'].lower())
         if fixe:
             commune, pt = fixe
