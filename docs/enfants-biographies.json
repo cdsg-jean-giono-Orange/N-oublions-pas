@@ -698,5 +698,91 @@
         "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-enfants/"
       ]
     }
+  },
+  "paris-hospitalieres-migneret": {
+    "Sarah Traube": {
+      "justes_lies": [
+        {
+          "nom": "Joseph Migneret",
+          "dossier": "4628"
+        }
+      ]
+    },
+    "Adolphe Korman": {
+      "justes_lies": [
+        {
+          "nom": "Joseph Migneret",
+          "dossier": "4628"
+        }
+      ]
+    },
+    "René Szpindel": {
+      "justes_lies": [
+        {
+          "nom": "Joseph Migneret",
+          "dossier": "4628"
+        }
+      ]
+    },
+    "Joseph Schulman": {
+      "justes_lies": [
+        {
+          "nom": "Joseph Migneret",
+          "dossier": "4628"
+        }
+      ]
+    }
+  },
+  "delavenna-levy": {
+    "Anne-Marie Lévy": {
+      "justes_lies": [
+        {
+          "nom": "Émile et Henriette Delavenna",
+          "dossier": "4734"
+        }
+      ]
+    },
+    "Lucette Lévy": {
+      "justes_lies": [
+        {
+          "nom": "Émile et Henriette Delavenna",
+          "dossier": "4734"
+        }
+      ]
+    }
+  },
+  "clamart-segaux": {
+    "Isaac Cohen": {
+      "justes_lies": [
+        {
+          "nom": "Maurice et Jacques Ségaux",
+          "dossier": "3468"
+        }
+      ]
+    },
+    "Maurice Cohen": {
+      "justes_lies": [
+        {
+          "nom": "Maurice et Jacques Ségaux",
+          "dossier": "3468"
+        }
+      ]
+    },
+    "Jacques Torros": {
+      "justes_lies": [
+        {
+          "nom": "Maurice et Jacques Ségaux",
+          "dossier": "3468"
+        }
+      ]
+    },
+    "Victor Wyzkowski": {
+      "justes_lies": [
+        {
+          "nom": "Maurice et Jacques Ségaux",
+          "dossier": "3468"
+        }
+      ]
+    }
   }
 }

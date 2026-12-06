@@ -2,6 +2,8 @@
   const panel = document.getElementById('enfant-list');
   const results = document.getElementById('lieux');
   const search = document.getElementById('enfant-q');
+  const firstName = document.getElementById('enfant-prenom');
+  const firstNameChoice = document.getElementById('enfant-prenom-choix');
   const dialog = document.getElementById('enfant-fiche');
   const dialogName = document.getElementById('enfant-fiche-nom');
   const dialogContent = document.getElementById('enfant-fiche-contenu');
@@ -178,6 +180,16 @@
       if (relative.source) line.append(' · ', newTabLink(relative.source.nom, relative.source.url));
       card.append(line);
     }
+    if (child.justes_lies?.length) {
+      card.append(el('h3', 'Justes liés à cet enfant'));
+      for (const juste of child.justes_lies) {
+        const line = el('p', '');
+        line.append(newTabLink(juste.nom, './?vue=justes&dossier=' + encodeURIComponent(juste.dossier) + '#justes'));
+        line.append(' · ', newTabLink('Source : Comité français pour Yad Vashem',
+          'https://yadvashem-france.org/dossier/nom/' + encodeURIComponent(juste.dossier) + '/'));
+        card.append(line);
+      }
+    }
     section('Parcours', [child.parcours]);
     const convoy = String(child.convoi ?? '');
     const date = convoyDates.get(convoy);
@@ -229,7 +241,6 @@
       p.append(newTabLink(other.name, 'enfants.html#lieu-' + other.id));
       card.append(p);
     }
-    appendJustes(card, record);
     appendLocation(card, record);
     appendSources(card, [...new Set([...(child.sources || []), ...(record.sources || [])])]);
     if (!dialog.open) dialog.showModal();
@@ -267,8 +278,21 @@
     return card;
   }
 
+  function firstNamesOf(child) {
+    const written = child.prenom || '';
+    const name = written.replace(/\([^)]*\)/g, '').trim();
+    const aliases = [...written.matchAll(/\(([\p{L}-]+)\)/gu)].map(match => match[1]);
+    return name ? [...new Set([name, ...name.split(/\s+/), ...aliases])] : [];
+  }
+
+  function updateFirstNameChoice() {
+    firstNameChoice.hidden = !criteriaInputs.some(input => input.value === 'prenom' && input.checked);
+    if (firstNameChoice.hidden) firstName.value = '';
+  }
+
   function setCriteria(value) {
     for (const input of criteriaInputs) input.checked = input.value === value;
+    updateFirstNameChoice();
   }
 
   function matchingResults(record, criteria, words) {
@@ -277,8 +301,14 @@
       return words.every(word => normalized.includes(word));
     };
     const locationText = [record.name, record.address, record.departement].join(' ');
-    const children = childrenInYear(record).filter(({ child }) =>
-      criteria.has('nom') && matches([nameOf(child), child.alias].join(' ')));
+    const children = childrenInYear(record).filter(({ child }) => {
+      const byName = criteria.has('nom') && matches([nameOf(child), child.alias].join(' '));
+      const byFirstName = criteria.has('prenom') && (firstName.value
+        ? firstNamesOf(child).some(name => norm(name) === firstName.value)
+        : matches(child.prenom || ''));
+      if (criteria.has('prenom') && firstName.value) return byFirstName && (!words.length || byName || matches(child.prenom || ''));
+      return byName || byFirstName;
+    });
     const place = criteria.has('lieu') && matches(locationText);
     const plaque = criteria.has('plaque') && record.categories.includes('plaque') &&
       matches([locationText, record.faits, 'plaque commémorative'].join(' '));
@@ -318,7 +348,7 @@
       .sort((a, b) => a.name.localeCompare(b.name, 'fr'));
 
     const counts = [];
-    if (criteriaInputs.some(input => input.checked && input.value === 'nom') || place) {
+    if (criteriaInputs.some(input => input.checked && ['nom', 'prenom'].includes(input.value)) || place) {
       counts.push(children.length + (children.length === 1 ? ' fiche nominative' : ' fiches nominatives'));
     }
     if (criteriaInputs.some(input => input.checked && input.value === 'lieu')) counts.push(places.length + ' lieu(x)');
@@ -458,7 +488,11 @@
     draw();
   }
   search.addEventListener('input', updateSearch);
-  criteriaInputs.forEach(input => input.addEventListener('change', updateSearch));
+  criteriaInputs.forEach(input => input.addEventListener('change', () => {
+    updateFirstNameChoice();
+    updateSearch();
+  }));
+  firstName.addEventListener('change', updateSearch);
   document.querySelectorAll('.mapfilters input').forEach(input => input.addEventListener('change', draw));
   document.getElementById('zoom-paris').onclick = () => reset('paris', 'plaque', paris, 12);
   document.getElementById('zoom-france').onclick = () => reset('france', 'lieu', france, 6);
@@ -491,7 +525,10 @@
     id: 'chambon-darcissac', name: 'Établissement de Roger Darcissac · Le Chambon-sur-Lignon',
     address: 'Le Chambon-sur-Lignon, Haute-Loire', approximate: true, categories: ['ecole', 'refuge'],
     faits: 'Roger Darcissac scolarise et protège Serge Sobelman au Chambon-sur-Lignon.',
-    enfants: [{ prenom: 'Serge', nom: 'Sobelman', statut: 'Protégé et scolarisé.' }],
+    enfants: [{
+      prenom: 'Serge', nom: 'Sobelman', statut: 'Protégé et scolarisé.',
+      justes_lies: [{ nom: 'Roger Darcissac', dossier: '3905' }]
+    }],
     justes: ['Roger Darcissac'], sources: ['https://yadvashem-france.org/dossier/nom/3905/']
   };
   try {
@@ -550,6 +587,20 @@
   const parisCurated = records.filter(record => record.paris && !fallback.includes(record));
   records = records.filter(record => !fallback.includes(record) ||
     !parisCurated.some(curated => curated.categories.includes('plaque') && samePoint(curated, record)));
+  const names = new Map();
+  for (const record of records) {
+    for (const child of record.enfants || []) {
+      for (const name of firstNamesOf(child)) {
+        const key = norm(name);
+        if (!names.has(key)) names.set(key, name);
+      }
+    }
+  }
+  for (const [key, name] of [...names].sort((a, b) => a[1].localeCompare(b[1], 'fr'))) {
+    const option = el('option', name);
+    option.value = key;
+    firstName.append(option);
+  }
   const countParisPlaques = () => records.filter(record => record.paris && record.categories.includes('plaque')).length;
   draw();
   openChildHash();
