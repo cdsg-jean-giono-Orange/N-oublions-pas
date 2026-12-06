@@ -37,7 +37,8 @@
             "https://drancy.memorialdelashoah.org/exposition-ginette-kolinka-itineraire-dune-survivante-dauschwitz.html",
             "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml",
             "https://lettres-histoire.ac-normandie.fr/sites/porte-normandie.lycee.ac-normandie.fr/IMG/article_PDF/Rencontre-avec-Ginette-Kolinka_a721.pdf#page=2",
-            "https://www.levendel.com/AMEJDV.htm"
+            "https://www.levendel.com/AMEJDV.htm",
+            "https://www.lesmortsdanslescamps.com/pdf/1987/JO1987p13737-13739-image.pdf#page=1"
           ],
           "convoi": 71,
           "camp": "Auschwitz-Birkenau",
@@ -89,13 +90,14 @@
               "url": "https://www.memorialdelashoah.org/wp-content/uploads/2023/09/dp_ginette2509_web.pdf#page=6",
               "source": "Mémorial de la Shoah, collection Ginette Kolinka"
             }
-          ]
+          ],
+          "recoupement": "Le Journal officiel a retenu le 18 avril 1944 comme date de décès. Le Mémorial de la Shoah situe l’assassinat à l’arrivée du convoi à Auschwitz-Birkenau."
         },
         {
           "prenom": "Georges",
           "nom": "Marcou",
           "naissance": "1929-05-21",
-          "lieu_naissance": "Paris",
+          "lieu_naissance": "Paris, 4ᵉ arrondissement",
           "age_evenement": 14,
           "age_repere": "à l’arrestation",
           "statut": "Arrêté à Avignon le 13 mars 1944. Après une détention aux Baumettes, transféré à Drancy puis déporté à Auschwitz-Birkenau le 13 avril 1944 par le convoi 71.",
@@ -106,7 +108,9 @@
             "https://drancy.memorialdelashoah.org/exposition-ginette-kolinka-itineraire-dune-survivante-dauschwitz.html",
             "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml",
             "https://netboardme-cf1.s3.amazonaws.com/published/206365/files/1a1814739f1efb64c72d30cbd83e5efe.pdf#page=60",
-            "https://lettres-histoire.ac-normandie.fr/sites/porte-normandie.lycee.ac-normandie.fr/IMG/article_PDF/Rencontre-avec-Ginette-Kolinka_a721.pdf#page=2"
+            "https://lettres-histoire.ac-normandie.fr/sites/porte-normandie.lycee.ac-normandie.fr/IMG/article_PDF/Rencontre-avec-Ginette-Kolinka_a721.pdf#page=2",
+            "https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000029774818",
+            "https://www.stiftung-bg.de/presse/presseinformationen/26-24-die-gedenkstaette-lieberose-in-jamlitz-erinnert-an-den-80-jahrestag-des-ersten-transports-juedischer-haeftlinge-aus-dem-kz-auschwitz-birkenau-in-das-kz-aussenlager-lieberose/"
           ],
           "convoi": 71,
           "camp": "Auschwitz-Birkenau",
@@ -157,6 +161,19 @@
               "legende": "Voir la photo de groupe au Portel, 1935–1936 · Georges, dit Jojo, est le cinquième en partant de la gauche",
               "url": "https://www.memorialdelashoah.org/wp-content/uploads/2023/09/dp_ginette2509_web.pdf#page=6",
               "source": "Mémorial de la Shoah, collection Ginette Kolinka"
+            }
+          ],
+          "recoupement": "Le Journal officiel fixe son décès au 18 avril 1944 à Auschwitz. Une liste manuscrite conservée dans le dossier transmis par Ginette Kolinka mentionne Georges Marcou à Lieberose. Le mémorial de Jamlitz date du 5 juin 1944 le premier transport de détenus juifs d’Auschwitz vers ce camp. Le passage à Lieberose et les circonstances exactes de son décès restent à établir.",
+          "documents": [
+            {
+              "legende": "Voir la mention « Mort en déportation » de Georges Marcou",
+              "url": "https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000029774818",
+              "source": "Journal officiel, arrêté du 9 octobre 2014"
+            },
+            {
+              "legende": "Voir la date du premier transport Auschwitz–Lieberose",
+              "url": "https://www.stiftung-bg.de/presse/presseinformationen/26-24-die-gedenkstaette-lieberose-in-jamlitz-erinnert-an-den-80-jahrestag-des-ersten-transports-juedischer-haeftlinge-aus-dem-kz-auschwitz-birkenau-in-das-kz-aussenlager-lieberose/",
+              "source": "Fondation des mémoriaux du Brandebourg"
             }
           ]
         }
@@ -242,7 +259,8 @@
             "https://drancy.memorialdelashoah.org/exposition-ginette-kolinka-itineraire-dune-survivante-dauschwitz.html",
             "https://netboardme-cf1.s3.amazonaws.com/published/206365/files/1a1814739f1efb64c72d30cbd83e5efe.pdf#page=60",
             "https://lettres-histoire.ac-normandie.fr/sites/porte-normandie.lycee.ac-normandie.fr/IMG/article_PDF/Rencontre-avec-Ginette-Kolinka_a721.pdf#page=2",
-            "https://www.dilcrah.gouv.fr/files/2026-01/Film%20Les%20Immortels%20-%20Dossier%20p%C3%A9dagogique_0.pdf#page=9"
+            "https://www.dilcrah.gouv.fr/files/2026-01/Film%20Les%20Immortels%20-%20Dossier%20p%C3%A9dagogique_0.pdf#page=9",
+            "https://www.lesmortsdanslescamps.com/pdf/1987/JO1987p13737-13739-image.pdf#page=1"
           ],
           "convoi": 71,
           "camp": "Auschwitz-Birkenau",
@@ -281,30 +299,32 @@
             }
           ],
           "alias": "Léon Youda Cherkasky",
-          "naissance": "1883",
-          "lieu_naissance": "Paris",
+          "naissance": "1883-08-10",
+          "lieu_naissance": "Paris, 18ᵉ arrondissement",
           "documents": [
             {
               "legende": "Voir la fiche d’internement à Drancy et la liste du convoi 71",
               "url": "https://drancy.memorialdelashoah.org/exposition-ginette-kolinka-itineraire-dune-survivante-dauschwitz.html#:~:text=Le%20camp%20de%20Drancy",
               "source": "Mémorial de la Shoah, Archives nationales (F/9/5685)"
             }
-          ]
+          ],
+          "recoupement": "Le Journal officiel a retenu le 18 avril 1944 comme date de décès. Le Mémorial de la Shoah situe l’assassinat à l’arrivée du convoi à Auschwitz-Birkenau."
         },
         {
           "prenom": "Léa",
           "nom": "Cherkasky",
           "statut": "Arrêtée à Paris le 16 janvier 1943.",
           "famille": "Fille de Léon Cherkasky et de Berthe Fairstin. Sœur de Ginette et de Gilbert, mère de Georges Marcou.",
-          "naissance": "1909",
+          "naissance": "1909-04-06",
           "convoi": 48,
           "camp": "Auschwitz-Birkenau",
-          "devenir": "Meurt à Auschwitz-Birkenau.",
+          "devenir": "Meurt à Auschwitz. L’arrêté du 9 octobre 2014 retient la date du 18 février 1943.",
           "retour": "Aucun retour de déportation.",
           "sources": [
             "https://www.dilcrah.gouv.fr/files/2026-01/Film%20Les%20Immortels%20-%20Dossier%20p%C3%A9dagogique_0.pdf#page=9",
             "https://www.memorialdelashoah.org/wp-content/uploads/2023/09/dp_ginette2509_web.pdf#page=6",
-            "https://klarsfeldfoundation.org/publications/ADDITIF%2011.pdf#page=19"
+            "https://klarsfeldfoundation.org/publications/ADDITIF%2011.pdf#page=19",
+            "https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000029774818"
           ],
           "fiches_liees": [
             {
@@ -324,7 +344,9 @@
               }
             }
           ],
-          "lieu_personnel": "Paris · Lieu de l’arrestation de Léa Cherkasky"
+          "lieu_personnel": "Paris · Lieu de l’arrestation de Léa Cherkasky",
+          "lieu_naissance": "Paris, 12ᵉ arrondissement",
+          "alias": "Léa Marcou, née Cherkasky"
         },
         {
           "prenom": "Berthe",
@@ -428,7 +450,7 @@
         },
         {
           "date": "13–16 avril 1944",
-          "texte": "Départ de Bobigny par le convoi 71 le 13 avril et arrivée à Auschwitz dans la nuit du 15 au 16. Léon et Gilbert sont assassinés à l’arrivée. Georges est dirigé vers le camp des hommes et ne revient pas. Ginette est sélectionnée pour le travail forcé.",
+          "texte": "Départ de Bobigny par le convoi 71 le 13 avril et arrivée à Auschwitz dans la nuit du 15 au 16. Léon et Gilbert sont assassinés à l’arrivée. Georges est dirigé vers le camp des hommes et ne revient pas. Sa fiche détaille la contradiction entre la date de décès retenue par le Journal officiel et la mention de Lieberose dans le dossier transmis par Ginette. Ginette est sélectionnée pour le travail forcé.",
           "convoi": "convoi-71-1944",
           "source": {
             "nom": "Mémorial de la Shoah",
