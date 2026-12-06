@@ -703,11 +703,14 @@ def _ancre_enfant(nom_complet):
 
 def notices_enfants():
     """Onglet Enfants : une notice par lieu et une par enfant (docs/enfants-corpus-pilote.json)."""
-    lieux = []
+    lieux, complements = [], {}
     # Mêmes fichiers que la page enfants.html (enfants-carte.js) : corpus commun puis lots régionaux.
-    for fichier in ("enfants-corpus-pilote.json", "enfants-avignon.json", "enfants-memorial.json"):
+    for fichier in ("enfants-corpus-pilote.json", "enfants-avignon.json", "enfants-memorial.json", "enfants-paris-20.json"):
         try:
-            lieux += json.loads((HERE / "docs" / fichier).read_text(encoding="utf-8")).get("records", [])
+            lot = json.loads((HERE / "docs" / fichier).read_text(encoding="utf-8"))
+            lieux += lot.get("records", [])
+            for lieu_id, fiches in (lot.get("biographies") or {}).items():
+                complements.setdefault(lieu_id, {}).update(fiches)
         except (OSError, ValueError, AttributeError):
             LOGGER.warning("Fichier des enfants indisponible : %s", fichier)
     if not lieux:
@@ -716,6 +719,9 @@ def notices_enfants():
         biographies = json.loads((HERE / "docs" / "enfants-biographies.json").read_text(encoding="utf-8"))
     except (OSError, ValueError):
         biographies = {}
+    for lieu_id, fiches in complements.items():   # rattachements scolaires des lots (ex. 20e)
+        for nom, fiche in fiches.items():
+            biographies.setdefault(lieu_id, {}).setdefault(nom, {}).update(fiche)
     convois = {}
     try:
         trains = json.loads((HERE / "trains-deportation.json").read_text(encoding="utf-8"))
@@ -752,7 +758,7 @@ def notices_enfants():
             bio = {**e, **((biographies.get(r["id"]) or {}).get(nom) or {})}
             convoi = str(e.get("convoi") or bio.get("convoi") or "")
             train, destinations = convois.get(convoi, (None, ""))
-            autres = [noms_lieux.get(i, i) for i in e.get("lieux_associes", []) if i != r["id"]]
+            autres = [noms_lieux.get(i, i) for i in bio.get("lieux_associes", []) if i != r["id"]]
             faits = " · ".join(filter(None, (
                 e.get("statut"),
                 ("Naissance : " + (_date_fr(e["naissance"]) if re.match(r"^\d{4}-\d\d-\d\d$", str(e["naissance"])) else e["naissance"])
