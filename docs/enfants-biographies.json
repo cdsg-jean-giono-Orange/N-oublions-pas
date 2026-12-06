@@ -1,0 +1,621 @@
+{
+  "izieu": {
+    "Sami Adelsheimer": {
+      "age_evenement": 5,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "Mannheim, Allemagne",
+      "convoi": "71",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau. La BnF indique le 18 avril 1944 comme date de décès.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://catalogue.bnf.fr/ark:/12148/cb178861702",
+        "https://www.ajpn.org/commune-Izieu-1193.html",
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ],
+      "naissance": "1938-10-30",
+      "famille": "Sa mère, Laura Adelsheimer, est déportée à Auschwitz par le convoi 62 du 20 novembre 1943.",
+      "parcours": "Expulsé de Mannheim vers Gurs en octobre 1940, Sami est ensuite interné à Rivesaltes. En mai 1942, il est accueilli dans la maison de l’OSE à Palavas-les-Flots, puis à Izieu à partir du 3 juillet 1943. Après la rafle du 6 avril 1944, il passe par Lyon puis Drancy."
+    },
+    "Hans Ament": {
+      "age_evenement": 10,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "Autriche",
+      "convoi": "75",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ]
+    },
+    "Nina (Mina) Aronowicz": {
+      "age_evenement": 11,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "Bruxelles, Belgique",
+      "convoi": "71",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/wp-content/uploads/2022-dp-maison-izieu-expobnf-v3-web.pdf#page=6",
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ],
+      "naissance": "1932-11-28",
+      "famille": "Ses parents, Miecka Seiler et Szie-Leib Aronowicz, sont déportés à Auschwitz-Birkenau par les convois 31 et 64.",
+      "parcours": "Réfugiée avec ses parents à Palavas-les-Flots, Nina est ensuite hébergée par une famille à Lunel, puis à la maison de Campestre à Lodève. Elle arrive à Izieu le 7 juin 1943. Après la rafle, elle passe par Montluc et Drancy."
+    },
+    "Max-Marcel Balsam": {
+      "age_evenement": 12,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "France",
+      "convoi": "71",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ]
+    },
+    "Jean-Paul Balsam": {
+      "age_evenement": 10,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "France",
+      "convoi": "71",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ]
+    },
+    "Esther Benassayag": {
+      "age_evenement": 12,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "Algérie",
+      "convoi": "71",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ]
+    },
+    "Élie Benassayag": {
+      "age_evenement": 10,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "Algérie",
+      "convoi": "71",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ]
+    },
+    "Jacob Benassayag": {
+      "age_evenement": 8,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "Algérie",
+      "convoi": "71",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ]
+    },
+    "Jacques Benguigui": {
+      "age_evenement": 12,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "Algérie",
+      "convoi": "71",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ]
+    },
+    "Jean-Claude Benguigui": {
+      "age_evenement": 5,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "Algérie",
+      "convoi": "71",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ]
+    },
+    "Richard Benguigui": {
+      "age_evenement": 7,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "Algérie",
+      "convoi": "71",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ]
+    },
+    "Barouk-Raoul Bentitou": {
+      "age_evenement": 12,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "Algérie",
+      "convoi": "71",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ]
+    },
+    "Majer (Marcel) Bulka": {
+      "age_evenement": 13,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "Pologne",
+      "convoi": "71",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ]
+    },
+    "Albert Bulka": {
+      "age_evenement": 4,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "Belgique",
+      "convoi": "71",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ]
+    },
+    "Lucienne Friedler": {
+      "age_evenement": 5,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "Belgique",
+      "convoi": "76",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ]
+    },
+    "Egon (Edmond) Gamiel": {
+      "age_evenement": 9,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "Allemagne",
+      "convoi": "71",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ]
+    },
+    "Liliane Gerenstein": {
+      "age_evenement": 11,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "Nice, France",
+      "convoi": "71",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/wp-content/uploads/2022-dp-maison-izieu-expobnf-v3-web.pdf#page=6",
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ],
+      "naissance": "1933-01-13",
+      "famille": "Les deux enfants de Chendra Entine et de Chapse Alexandre Gerenstein sont accueillis ensemble à Izieu. Leurs parents sont déportés à Auschwitz par le convoi 62. Leur père survit à la déportation.",
+      "parcours": "La famille quitte Paris pour Évian en 1942. Liliane et Maurice rejoignent la colonie d’Izieu en décembre 1943. Après la rafle, ils passent par Montluc puis Drancy."
+    },
+    "Maurice Gerenstein": {
+      "age_evenement": 13,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "Paris, France",
+      "convoi": "71",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/wp-content/uploads/2022-dp-maison-izieu-expobnf-v3-web.pdf#page=6",
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ],
+      "naissance": "1931-01-03",
+      "famille": "Les deux enfants de Chendra Entine et de Chapse Alexandre Gerenstein sont accueillis ensemble à Izieu. Leurs parents sont déportés à Auschwitz par le convoi 62. Leur père survit à la déportation.",
+      "parcours": "La famille quitte Paris pour Évian en 1942. Liliane et Maurice rejoignent la colonie d’Izieu en décembre 1943. Après la rafle, ils passent par Montluc puis Drancy.",
+      "scolarite": "Collège moderne de Belley."
+    },
+    "Chaïm (Henri) Goldberg": {
+      "age_evenement": 13,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "France",
+      "convoi": "71",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ]
+    },
+    "Joseph Goldberg": {
+      "age_evenement": 12,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "France",
+      "convoi": "71",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ]
+    },
+    "Claudine Halaunbrenner": {
+      "age_evenement": 5,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "France",
+      "convoi": "76",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ]
+    },
+    "Mina Halaunbrenner": {
+      "age_evenement": 8,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "France",
+      "convoi": "76",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ]
+    },
+    "Georgy Halpern": {
+      "age_evenement": 8,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "Vienne, Autriche",
+      "convoi": "71",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-enfants/",
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ],
+      "naissance": "1935-10-30",
+      "scolarite": "Cours élémentaire dans la classe de Gabrielle Perrier, à Izieu, à partir de la rentrée d’octobre 1943.",
+      "famille": "Fils de Julius Halpern et de Séraphine Friedmann. Ses parents survivent et poursuivent leurs recherches bien après la guerre.",
+      "parcours": "Accueilli dans plusieurs maisons de l’OSE et interné à Rivesaltes en octobre 1942. Arrive à Izieu en mai 1943. Ses lettres et dessins à ses parents racontent sa vie dans la colonie."
+    },
+    "Arnold (BARREAU Jean-Pierre) Hirsch": {
+      "age_evenement": 17,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "Allemagne",
+      "convoi": "73",
+      "camp": "Reval (Tallinn), Estonie",
+      "devenir": "Fusillé à Tallinn à l’été 1944.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ]
+    },
+    "Isidore Kargeman": {
+      "age_evenement": 10,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "France",
+      "convoi": "71",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ]
+    },
+    "Liane Krochmal": {
+      "age_evenement": 6,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "Autriche",
+      "convoi": "71",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ]
+    },
+    "Renate Krochmal": {
+      "age_evenement": 8,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "Autriche",
+      "convoi": "71",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ]
+    },
+    "Max Leiner": {
+      "age_evenement": 8,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "Allemagne",
+      "convoi": "71",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ]
+    },
+    "Claude Levan-Reifman": {
+      "age_evenement": 10,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "France",
+      "convoi": "71",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ]
+    },
+    "Fritz Loebmann": {
+      "age_evenement": 15,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "Allemagne",
+      "convoi": "71",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ]
+    },
+    "Alice-Jacqueline Luzgart": {
+      "age_evenement": 10,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "France",
+      "convoi": "75",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ]
+    },
+    "Marcel Mermelstein": {
+      "age_evenement": 7,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "Belgique",
+      "convoi": "74",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ]
+    },
+    "Paula Mermelstein": {
+      "age_evenement": 10,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "Belgique",
+      "convoi": "74",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ]
+    },
+    "Theodor Reis": {
+      "age_evenement": 16,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "Allemagne",
+      "convoi": "73",
+      "camp": "Reval (Tallinn), Estonie",
+      "devenir": "Fusillé à Tallinn à l’été 1944.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ]
+    },
+    "Gilles Sadowski": {
+      "age_evenement": 8,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "France",
+      "convoi": "71",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ]
+    },
+    "Martha Spiegel": {
+      "age_evenement": 10,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "Autriche",
+      "convoi": "71",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ]
+    },
+    "Senta Spiegel": {
+      "age_evenement": 9,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "Autriche",
+      "convoi": "71",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ]
+    },
+    "Sigmund Springer": {
+      "age_evenement": 8,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "Autriche",
+      "convoi": "71",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ]
+    },
+    "Sarah (Suzanne) Szulklaper": {
+      "age_evenement": 11,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "France",
+      "convoi": "71",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ]
+    },
+    "Herman Tetelbaum": {
+      "age_evenement": 10,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "Belgique",
+      "convoi": "71",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/wp-content/uploads/2022-dp-maison-izieu-expobnf-v3-web.pdf#page=6",
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ],
+      "naissance": "1933-11-01",
+      "famille": "Enfant de Sefa Silberberg et de Jankel Tetelbaum. Leur père est arrêté et déporté vers l’Est. Max et Herman sont accueillis ensemble à Izieu.",
+      "parcours": "Les deux frères sont placés à la colonie après l’installation de leur mère à Chambéry en septembre 1943. Après la rafle, ils passent par Montluc puis sont envoyés à Drancy."
+    },
+    "Max Tetelbaum": {
+      "age_evenement": 12,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "Belgique",
+      "convoi": "71",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/wp-content/uploads/2022-dp-maison-izieu-expobnf-v3-web.pdf#page=6",
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ],
+      "naissance": "1931-08-14",
+      "famille": "Enfant de Sefa Silberberg et de Jankel Tetelbaum. Leur père est arrêté et déporté vers l’Est. Max et Herman sont accueillis ensemble à Izieu.",
+      "parcours": "Les deux frères sont placés à la colonie après l’installation de leur mère à Chambéry en septembre 1943. Après la rafle, ils passent par Montluc puis sont envoyés à Drancy."
+    },
+    "Charles Weltner": {
+      "age_evenement": 9,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "France",
+      "convoi": "75",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ]
+    },
+    "Otto (WERMET Octave) Wertheimer": {
+      "age_evenement": 12,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "Allemagne",
+      "convoi": "71",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/wp-content/uploads/2022-dp-maison-izieu-expobnf-v3-web.pdf#page=6",
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ],
+      "famille": "Ses parents sont déportés par le convoi 20 du 17 août 1942 et assassinés à Auschwitz.",
+      "parcours": "Interné à Gurs puis à l’hôtel Bompard à Marseille avec sa mère, Otto passe ensuite par le château de Montintin. Il arrive à Izieu le 10 juin 1943 sous le nom d’Octave Wermet. Des dessins signés de ce prénom sont conservés."
+    },
+    "Émile Zuckerberg": {
+      "age_evenement": 5,
+      "age_repere": "à la rafle du 6 avril 1944",
+      "lieu_naissance": "Belgique",
+      "convoi": "71",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "retour": "Aucun retour de déportation.",
+      "sources": [
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ]
+    },
+    "Samuel Pintel": {
+      "age_evenement": 6,
+      "age_repere": "à son arrivée à Izieu",
+      "famille": "Sa mère, Thérèse (Tauba) Pintel, est arrêtée lors de la rafle des Marquisats à Annecy le 16 novembre 1943. Elle parvient à le confier à une jeune femme.",
+      "parcours": "Pris en charge à Chambéry, il arrive à Izieu le 18 novembre 1943. Il quitte la colonie au début de 1944, avant la rafle, et est recueilli à Paris par Mme Bosselut, ancienne voisine.",
+      "devenir": "Survit à la guerre et s’engage ensuite dans l’association de la Maison d’Izieu.",
+      "sources": [
+        "https://www.memorializieu.eu/wp-content/uploads/dp-expo-colonie-ete-1943-v7-web.pdf#page=16",
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-enfants/"
+      ]
+    }
+  }
+}

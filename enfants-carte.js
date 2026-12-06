@@ -2,6 +2,9 @@
   const panel = document.getElementById('enfant-list');
   const results = document.getElementById('lieux');
   const search = document.getElementById('enfant-q');
+  const dialog = document.getElementById('enfant-fiche');
+  const dialogName = document.getElementById('enfant-fiche-nom');
+  const dialogContent = document.getElementById('enfant-fiche-contenu');
   const selection = document.getElementById('enfant-selection');
   const year = document.getElementById('enfant-annee');
   const yearLabel = document.getElementById('enfant-annee-texte');
@@ -133,32 +136,59 @@
   }
 
   function childCard(record, child) {
-    const card = el('details', '');
-    card.id = childId(record, child);
-    card.append(el('summary', nameOf(child)), el('p', child.statut || 'Parcours individuel à compléter.'));
-    if (child.alias) card.append(el('p', 'Autre nom ou graphie : ' + child.alias));
-    if (child.naissance) card.append(el('p', 'Naissance : ' + child.naissance));
-    if (child.age) card.append(el('p', 'Âge indiqué sur la plaque : ' + child.age + ' ans.'));
-    if (child.convoi) {
-      const date = convoyDates.get(String(child.convoi));
-      card.append(el('p', 'Convoi n° ' + child.convoi + (date ? ' · départ le ' + formatDate(date) : '')));
+    const button = el('button', nameOf(child) + (child.age_evenement ? ' · ' + child.age_evenement + ' ans' : ''));
+    button.type = 'button';
+    button.className = 'enfant-resultat';
+    button.id = childId(record, child);
+    button.setAttribute('aria-haspopup', 'dialog');
+    button.onclick = () => openBiography(record, child);
+    return button;
+  }
+
+  function openBiography(record, child) {
+    dialogName.textContent = nameOf(child);
+    const card = dialogContent;
+    card.replaceChildren(el('p', child.statut || 'Parcours individuel à compléter.'));
+
+    function section(title, values) {
+      const known = values.filter(Boolean);
+      if (known.length) card.append(el('h3', title), ...known.map(value => el('p', value)));
     }
-    if (child.recoupement) card.append(el('p', 'Vérification : ' + child.recoupement));
-    card.append(el('p', record.name));
+
+    const birth = /^\d{4}-\d{2}-\d{2}$/.test(child.naissance || '') ? formatDate(child.naissance) : child.naissance;
+    section('Identité', [
+      birth || child.lieu_naissance ? 'Naissance — ' + [birth, child.lieu_naissance].filter(Boolean).join(' · ') : '',
+      child.age_evenement ? 'Âge ' + child.age_repere + ' — ' + child.age_evenement + ' ans' : '',
+      child.age ? 'Âge indiqué sur la plaque — ' + child.age + ' ans' : '',
+      child.alias ? 'Autre nom ou graphie — ' + child.alias : ''
+    ]);
+    section('École et classe', [child.scolarite]);
+    section('Famille', [child.famille]);
+    section('Parcours', [child.parcours]);
+    const date = convoyDates.get(String(child.convoi));
+    section('Déportation et devenir', [
+      child.convoi ? 'Convoi n° ' + child.convoi + (date ? ' · départ le ' + formatDate(date) : '') : '',
+      child.camp ? 'Camp ou destination — ' + child.camp : '',
+      child.devenir,
+      child.retour,
+      child.apres_guerre
+    ]);
+    section('Lieu associé', [record.name, record.faits, child.recoupement ? 'Recoupement — ' + child.recoupement : '']);
     for (const id of child.lieux_associes || []) {
       const other = records.find(item => item.id === id);
       if (!other) continue;
       const link = el('a', other.name);
       link.href = '#lieu-' + other.id;
+      link.onclick = () => dialog.close();
       const p = el('p', 'Autre lieu documenté : ');
       p.append(link);
       card.append(p);
     }
-    if (record.faits) card.append(el('p', 'Contexte du lieu : ' + record.faits));
     appendJustes(card, record);
     appendLocation(card, record);
     appendSources(card, [...new Set([...(child.sources || []), ...(record.sources || [])])]);
-    return card;
+    if (!dialog.open) dialog.showModal();
+    dialog.scrollTop = 0;
   }
 
   function formatDate(date) {
@@ -261,7 +291,7 @@
       more.onclick = () => {
         childLimit += pageSize;
         renderPanel();
-        document.getElementById(childId(next.record, next.child))?.querySelector('summary')?.focus();
+        document.getElementById(childId(next.record, next.child))?.focus();
       };
       panel.append(more);
     }
@@ -361,11 +391,8 @@
       if (record.categories.includes(input.value)) input.checked = true;
     }
     draw();
-    const card = document.getElementById(id);
-    if (card) {
-      card.open = true;
-      card.scrollIntoView({ block: 'nearest' });
-    }
+    document.getElementById(id)?.scrollIntoView({ block: 'nearest' });
+    openBiography(record, record.enfants.find(child => childId(record, child) === id));
   }
 
   function reset(nextScope, criterion, center, zoom) {
@@ -444,12 +471,21 @@
 
   records = [lyon, chambon, ...fallback];
   try {
-    const response = await fetch('docs/enfants-corpus-pilote.json');
+    const [response, biographies] = await Promise.all([
+      fetch('docs/enfants-corpus-pilote.json'),
+      fetch('docs/enfants-biographies.json')
+        .then(result => result.ok ? result.json() : {})
+        .catch(() => ({}))
+    ]);
     if (!response.ok) throw Error();
     const data = await response.json();
     records.unshift(...data.records.map(item => ({
       ...item, categories: ['lieu_accueil', 'ecole', 'institution_scolaire'].includes(item.type) ? ['refuge'] : ['ecole'],
-      ...metadata[item.id], ...item, name: item.name || metadata[item.id]?.name || item.lieu || 'Lieu à identifier'
+      ...metadata[item.id], ...item, name: item.name || metadata[item.id]?.name || item.lieu || 'Lieu à identifier',
+      enfants: (item.enfants || []).map(child => {
+        const biography = biographies[item.id]?.[nameOf(child)];
+        return biography ? { ...child, ...biography, sources: [...(biography.sources || []), ...(child.sources || [])] } : child;
+      })
     })));
   } catch {
     results.before(el('p', 'Les fiches du corpus pilote sont temporairement indisponibles.'));
