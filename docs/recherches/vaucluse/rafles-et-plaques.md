@@ -1,0 +1,27 @@
+# Vaucluse — Arrestations, établissements scolaires et plaques
+
+Premier relevé sur cinq communes. Les mentions « à vérifier » désignent des pistes d’archives. Les propositions de plaque relèvent du projet pédagogique.
+
+| Commune | État des sources | Repère cartographique | Recherche scolaire |
+| --- | --- | --- | --- |
+| Orange (84087) | La synthèse régionale cite Orange parmi les communes touchées. Un rapport de la gendarmerie, signé à Orange le 28 août 1942, documente l’opération départementale commencée le 26 août. | Commune, arrestations signalées dans la synthèse. Le lieu de signature du rapport ne localise pas une arrestation. | Retrouver la liste annexée à la note préfectorale n° 1074 du 24 août 1942, puis rapprocher les noms des registres scolaires. |
+| Gargas (84047) | Aucune arrestation antisémite ni plaque scolaire identifiée dans les sources consultées. | Commune à documenter, sans point d’arrestation. | Vérifier les listes préfectorales et les registres de Gargas, puis les établissements d’Apt fréquentés par les enfants de Gargas si les dossiers le justifient. |
+| Sorgues (84129) | Ida Weil, née Marxsohn, réfugiée à Sorgues, arrêtée le 24 août 1942 selon l’AJPN, transférée aux Milles le 26 août, puis à Drancy et déportée par le convoi 27. | Arrestation d’une adulte, au niveau communal. Dossier distinct du Train fantôme. | Vérifier le mémoire de David Sourimant et sa référence ADV 3 W art. 18. Chercher des enfants associés à d’autres dossiers avant tout repère scolaire. |
+| Apt (84003) | Plaque aux familles juives déportées, inaugurée le 1er décembre 2019. Simon Gostynski, Francine et Lazare Praszker sont cités lors de la cérémonie et dans le relevé de l’AMEJD comme déportés par le convoi 74. | Plaque existante : placer provisoirement le repère à l’échelle de la commune, en attendant l’adresse exacte. | Priorité : retrouver l’établissement ou les établissements des trois enfants dans les registres matricules et les listes de classe. Si une école est attestée et sans plaque propre, la proposer comme projet. |
+| Cadenet (84026) | Cadenet figure parmi les communes touchées dans la synthèse régionale. Les rubriques nominatives de l’AJPN ne sont pas renseignées. | Commune, arrestations signalées par une synthèse ; identités, lieu précis et dates à établir. | Identifier d’abord les personnes dans les listes et rapports préfectoraux, puis consulter les registres scolaires. |
+
+## Règles de cartographie
+
+- Identifier séparément la commune, le lieu d’arrestation, l’établissement fréquenté et le lieu de mémoire. À l’échelle communale, signaler la précision du repère.
+- Afficher trois statuts pour la mémoire scolaire : **Plaque existante**, **Projet de plaque** et **Recherche en cours**. Réserver « Projet de plaque » à une école attestée dont l’inventaire et la mairie permettent de vérifier qu’aucune plaque équivalente n’est recensée.
+- Un élève peut avoir été arrêté chez lui, ailleurs dans la commune ou dans une autre ville. Employer « école fréquentée par un enfant arrêté ou déporté » sauf si une arrestation dans l’établissement est documentée.
+- Pour chaque enfant, reprendre l’identifiant de la fiche existante et le lien vers le convoi. Noter la cote dont provient chaque information et les variantes à recouper.
+
+## Sources de départ
+
+- [Synthèse Les Justes parmi les Nations en Provence-Alpes-Côte d’Azur, p. 28-29, Orange et Cadenet](https://museedelaresistanceenligne.org/musee/doc/pdf/299b.pdf#page=17)
+- [Rapport de gendarmerie du 28 août 1942, reproduit dans le dossier sur Bollène](https://www.pedagogie.ac-nice.fr/cnrd/wp-content/uploads/sites/34/2023/01/lycee_lucie_aubrac_-_justes_de_bollene.pdf#page=14)
+- [AJPN, Sorgues](https://www.ajpn.org/commune-Sorgues-84129.html) · [AJPN, Cadenet](https://www.ajpn.org/commune-Cadenet-84026.html)
+- [Cérémonie de la plaque d’Apt, 1er décembre 2019](https://umfrance.fr/ceremonie-dapposition-dune-plaque-commemorative-a-la-memoire-des-familles-juives-deportees-dapt-victimes-de-la-shoah/7/)
+- [AMEJD Vaucluse, relevé nominatif](https://www.levendel.com/AMEJDV.htm) · [Klarsfeld, convoi 74](https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C74.shtml)
+- [Archives départementales de Vaucluse](https://archives.vaucluse.fr)
