@@ -705,7 +705,7 @@ def notices_enfants():
     """Onglet Enfants : une notice par lieu et une par enfant (docs/enfants-corpus-pilote.json)."""
     lieux = []
     # Mêmes fichiers que la page enfants.html (enfants-carte.js) : corpus commun puis lots régionaux.
-    for fichier in ("enfants-corpus-pilote.json", "enfants-avignon.json"):
+    for fichier in ("enfants-corpus-pilote.json", "enfants-avignon.json", "enfants-memorial.json"):
         try:
             lieux += json.loads((HERE / "docs" / fichier).read_text(encoding="utf-8")).get("records", [])
         except (OSError, ValueError, AttributeError):

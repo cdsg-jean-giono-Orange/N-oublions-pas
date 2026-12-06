@@ -20,8 +20,8 @@
   const france = [46.6, 2.4];
   const paris = [48.8566, 2.3522];
   const parisSource = 'https://opendata.paris.fr/explore/dataset/plaques_commemoratives_1939-1945/';
-  const colors = { plaque: '#2563eb', rafle: '#b91c1c', ecole: '#d97706', refuge: '#16803d' };
-  const labels = { plaque: 'Plaque commémorative', rafle: 'Arrestation ou rafle', ecole: 'Établissement', refuge: 'Refuge ou lieu de sauvetage' };
+  const colors = { plaque: '#2563eb', rafle: '#b91c1c', ecole: '#d97706', refuge: '#16803d', domicile: '#6b7280' };
+  const labels = { plaque: 'Plaque commémorative', rafle: 'Arrestation ou rafle', ecole: 'Établissement', refuge: 'Refuge ou lieu de sauvetage', domicile: 'Dernière adresse connue (commune)' };
   const metadata = {
     izieu: { name: 'Maison d’Izieu', categories: ['rafle', 'ecole', 'refuge'], point: [45.65, 5.63], approximate: true },
     'perigueux-saint-jean': { name: 'École Saint-Jean · Périgueux', categories: ['ecole', 'refuge'], point: [45.184, 0.721], approximate: true },
@@ -642,10 +642,11 @@
   records = [lyon, chambon, ...fallback];
   try {
     const optionalJSON = path => fetch(path).then(result => result.ok ? result.json() : {}).catch(() => ({}));
-    const [response, biographies, avignon] = await Promise.all([
+    const [response, biographies, avignon, memorial] = await Promise.all([
       fetch('docs/enfants-corpus-pilote.json'),
       optionalJSON('docs/enfants-biographies.json'),
-      optionalJSON('docs/enfants-avignon.json')
+      optionalJSON('docs/enfants-avignon.json'),
+      optionalJSON('docs/enfants-memorial.json')
     ]);
     if (!response.ok) throw Error();
     const data = await response.json();
@@ -653,6 +654,7 @@
       ...item, categories: ['lieu_accueil', 'ecole', 'institution_scolaire'].includes(item.type) ? ['refuge'] : ['ecole'],
       ...metadata[item.id], ...item, name: item.name || metadata[item.id]?.name || item.lieu || 'Lieu à identifier'
     })), ...(avignon.records || []));
+    records.push(...(memorial.records || []));
     for (const record of records) {
       for (const child of record.enfants || []) {
         const biography = biographies[record.id]?.[nameOf(child)];
