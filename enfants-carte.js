@@ -235,7 +235,6 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
       const img = el('img', '');
       img.src = photo.image;
       img.alt = 'Photographie de ' + (photo.legende || 'Juste parmi les Nations');
-      img.loading = 'lazy';
       img.style.cssText = 'width:100%;height:auto;display:block';
       const caption = el('figcaption', photo.legende || '');
       caption.style.fontSize = '.75rem';
