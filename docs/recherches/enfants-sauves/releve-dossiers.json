@@ -28,7 +28,23 @@
   "2698G",
   "2714",
   "3979",
-  "5579"
+  "5579",
+  "11206",
+  "12390",
+  "4827",
+  "9621",
+  "8613",
+  "9992",
+  "11998",
+  "1234",
+  "4039",
+  "466",
+  "5637",
+  "708",
+  "8672",
+  "9779",
+  "3128",
+  "10941"
  ],
  "enfants": [
   {
@@ -186,6 +202,81 @@
    "age": 1,
    "repere": "au moment du sauvetage (moins de deux ans)",
    "preuve": "qui n’avait pas encore deux ans"
+  },
+  {
+   "dossier": "11206",
+   "prenom": "Jeanine",
+   "nom": "Mandelsweig",
+   "alias": "Jeanine Georgieff",
+   "annee": 1937,
+   "preuve": "Ils ont eu deux enfants : Georges, né en 1931, et Jeanine, née en 1937"
+  },
+  {
+   "dossier": "4827",
+   "prenom": "Jean-Yves",
+   "nom": "Laneurie",
+   "age": 3,
+   "preuve": "Jean-Yves, un garçonnet asthmatique de trois ans, fils de Juifs parisiens (adopté par ses Justes ; nom de naissance non indiqué)"
+  },
+  {
+   "dossier": "9992",
+   "prenom": "Henri",
+   "nom": "Herscovici",
+   "age": 11,
+   "repere": "en 1942",
+   "preuve": "Henri et André Herscovici, 11 et 9 ans (vacances de 1942)"
+  },
+  {
+   "dossier": "9992",
+   "prenom": "André",
+   "nom": "Herscovici",
+   "age": 9,
+   "repere": "en 1942",
+   "preuve": "idem"
+  },
+  {
+   "dossier": "11998",
+   "prenom": "Solange",
+   "nom": "Korenbaum",
+   "alias": "Solange Lourié",
+   "annee": 1943,
+   "preuve": "Solange naît le 18 mars 1943 à Châteauroux"
+  },
+  {
+   "dossier": "466",
+   "prenom": "Annie",
+   "nom": "Klubsky",
+   "age": 11,
+   "preuve": "La fille de Maurice, Annie, âgée de onze ans, fut hébergée chez Pierre Dubuis"
+  },
+  {
+   "dossier": "708",
+   "prenom": "Félice",
+   "nom": "Zimmern",
+   "alias": "Félicie Zimmern",
+   "age": 4,
+   "preuve": "la petite Félicie Zimmern, âgée alors de quatre ans ; deux filles nées en Allemagne en 1937 et 1939"
+  },
+  {
+   "dossier": "708",
+   "prenom": "Béate",
+   "nom": "Zimmern",
+   "annee_texte": "1937 ou 1939",
+   "preuve": "avec ses deux filles nées en Allemagne en 1937 et 1939"
+  },
+  {
+   "dossier": "8672",
+   "prenom": "Edouard",
+   "nom": "Rusinowitch",
+   "age": 15,
+   "preuve": "les frères Edouard 15 ans et Henri 14 ans Rusinowitch"
+  },
+  {
+   "dossier": "8672",
+   "prenom": "Henri",
+   "nom": "Rusinowitch",
+   "age": 14,
+   "preuve": "idem"
   }
  ],
  "a_verifier": [
@@ -212,6 +303,22 @@
   {
    "dossier": "3979",
    "note": "Sylvie, 11 ans, absente de la liste officielle (Majer Landau)"
+  },
+  {
+   "dossier": "11206",
+   "note": "Georges, né en 1931 : inscrit « Maurel Georges » dans la liste officielle (nom changé ?)"
+  },
+  {
+   "dossier": "8613",
+   "note": "« un gamin de 7 ans » : probablement Simon Ryback, à confirmer"
+  },
+  {
+   "dossier": "5637",
+   "note": "bébé de trois ans de la famille Copel, non nommé"
+  },
+  {
+   "dossier": "3128",
+   "note": "petit garçon Knopf de quatre ans, non nommé dans la liste"
   }
  ]
 }

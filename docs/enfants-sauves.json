@@ -2369,6 +2369,103 @@
    "approximate": true
   },
   {
+   "id": "sauves-dossier-11206",
+   "name": "Massœuvre · enfants protégés par Hélène Zemmour née Cornu (avec Louis Martin)",
+   "lieu": "Massœuvre, près de Saint-Florent-sur-Cher (Cher)",
+   "departement": "Cher",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Accueillir une grand-mère et ses petits-enfants · Automne 1943–août 1944",
+   "justes": [
+    "Hélène Zemmour née Cornu (avec Louis Martin)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/11206/"
+   ],
+   "enfants": [
+    {
+     "nom": "Mandelsweig",
+     "prenom": "Jeanine",
+     "alias": "Jeanine Georgieff",
+     "naissance": "1937",
+     "statut": "Enfant caché et sauvé, protégé par Hélène Zemmour née Cornu (avec Louis Martin) (Justes parmi les Nations, dossier 11206).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/11206/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Hélène Zemmour née Cornu (avec Louis Martin)",
+       "dossier": "11206"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2021/11/dossier-N°11206-photo-01.jpg",
+     "legende": "Photographie publiée dans le dossier",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11206/"
+    }
+   ],
+   "dossier": "11206"
+  },
+  {
+   "id": "sauves-dossier-4827",
+   "name": "Saint-Amand-Montrond · enfants protégés par Pierre-Aimé Laneurie ; Juliette Laneurie",
+   "lieu": "Saint-Amand-Montrond (Cher)",
+   "departement": "Cher",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Adopter un petit garçon juif · 1943–1944",
+   "justes": [
+    "Pierre-Aimé Laneurie ; Juliette Laneurie"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/4827/"
+   ],
+   "enfants": [
+    {
+     "nom": "Laneurie",
+     "prenom": "Jean-Yves",
+     "age_evenement": 3,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Pierre-Aimé Laneurie ; Juliette Laneurie (Justes parmi les Nations, dossier 4827).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/4827/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Pierre-Aimé Laneurie ; Juliette Laneurie",
+       "dossier": "4827"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2023/05/Pierre-Aimé-Laneurie.jpg",
+     "legende": "Pierre-Aimé Laneurie",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/4827/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2023/05/Juliette-Laneurie.jpg",
+     "legende": "Juliette Laneurie",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/4827/"
+    }
+   ],
+   "dossier": "4827",
+   "point": [
+    46.724,
+    2.517
+   ],
+   "approximate": true
+  },
+  {
    "id": "sauves-dossier-11201",
    "name": "Courtalain · enfants protégés par Henri Bagault ; Marcelle Bagault née Baillon",
    "lieu": "Courtalain (Eure-et-Loir)",
@@ -2570,6 +2667,77 @@
    "approximate": true
   },
   {
+   "id": "sauves-dossier-9992",
+   "name": "Préventorium du château de Beaurouvre · enfants protégés par Paul Coche ; Marthe Coche née Carré",
+   "lieu": "Préventorium du château de Beaurouvre, Blandainville (Eure-et-Loir)",
+   "departement": "Eure-et-Loir",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Garder des enfants juifs dans un préventorium · Été 1942–Libération",
+   "justes": [
+    "Paul Coche ; Marthe Coche née Carré"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/9992/"
+   ],
+   "enfants": [
+    {
+     "nom": "Herscovici",
+     "prenom": "Henri",
+     "age_evenement": 11,
+     "age_repere": "en 1942",
+     "statut": "Enfant caché et sauvé, protégé par Paul Coche ; Marthe Coche née Carré (Justes parmi les Nations, dossier 9992).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/9992/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Paul Coche ; Marthe Coche née Carré",
+       "dossier": "9992"
+      }
+     ]
+    },
+    {
+     "nom": "Herscovici",
+     "prenom": "André",
+     "age_evenement": 9,
+     "age_repere": "en 1942",
+     "statut": "Enfant caché et sauvé, protégé par Paul Coche ; Marthe Coche née Carré (Justes parmi les Nations, dossier 9992).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/9992/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Paul Coche ; Marthe Coche née Carré",
+       "dossier": "9992"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/1ed5360463895b41848d3d2e0b8ab242.jpg",
+     "legende": "Photographie publiée dans le dossier",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/9992/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/71dcdd67558b1e06b9283606f47ba2b5.jpg",
+     "legende": "Paul Coche, avec Gérard, Raymond et Pitchi",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/9992/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/aeeb345219a8884e9b7b248677e4b4e3.jpg",
+     "legende": "Paulette, Paul et Roger Coche",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/9992/"
+    }
+   ],
+   "dossier": "9992"
+  },
+  {
    "id": "sauves-dossier-10887",
    "name": "Saint-Pierre-de-Lamps · enfants protégés par Henriette Le Pelley du Manoir",
    "lieu": "Saint-Pierre-de-Lamps et Martinay (Indre)",
@@ -2670,6 +2838,66 @@
    "point": [
     47.056,
     1.573
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-11998",
+   "name": "Ardentes · enfants protégés par Hubert Mayeux ; Emilia Mayeux",
+   "lieu": "Ardentes (Indre)",
+   "departement": "Indre",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Cacher une mère et son bébé dans une mansarde · 1943–1946",
+   "justes": [
+    "Hubert Mayeux ; Emilia Mayeux"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/11998/"
+   ],
+   "enfants": [
+    {
+     "nom": "Korenbaum",
+     "prenom": "Solange",
+     "alias": "Solange Lourié",
+     "naissance": "1943",
+     "statut": "Enfant caché et sauvé, protégé par Hubert Mayeux ; Emilia Mayeux (Justes parmi les Nations, dossier 11998).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/11998/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Hubert Mayeux ; Emilia Mayeux",
+       "dossier": "11998"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/90499a594fd94d7fe7e1c3a6f202904b.jpg",
+     "legende": "Photographie publiée dans le dossier",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11998/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/83e22908a2f962d633e8bea4f43b9877.jpg",
+     "legende": "Mme Mayeux avec la médaille des Justes",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11998/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/72aecbd87c5235a25dfbfd7b8dc0cc4e.jpg",
+     "legende": "Mme Mayeux et Solange Lourie née Korenbaum",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11998/"
+    }
+   ],
+   "dossier": "11998",
+   "point": [
+    46.737,
+    1.815
    ],
    "approximate": true
   },
@@ -2837,6 +3065,151 @@
     1.421
    ],
    "approximate": true
+  },
+  {
+   "id": "sauves-dossier-466",
+   "name": "Cinéma Select · enfants protégés par Pierre Dubuis",
+   "lieu": "Cinéma Select, Saint-Gaultier ; Thenay (Indre)",
+   "departement": "Indre",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Cacher des Juifs derrière l’écran de son cinéma et leur procurer de faux papiers · 1941–1944",
+   "justes": [
+    "Pierre Dubuis"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/466/"
+   ],
+   "enfants": [
+    {
+     "nom": "Klubsky",
+     "prenom": "Annie",
+     "age_evenement": 11,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Pierre Dubuis (Justes parmi les Nations, dossier 466).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/466/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Pierre Dubuis",
+       "dossier": "466"
+      }
+     ]
+    }
+   ],
+   "dossier": "466"
+  },
+  {
+   "id": "sauves-dossier-708",
+   "name": "Vendœuvres · enfants protégés par Gaston Patoux ; Juliette Patoux",
+   "lieu": "Vendœuvres (Indre)",
+   "departement": "Indre",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Cacher une fillette confiée par l’OSE · Fin 1943–novembre 1945",
+   "justes": [
+    "Gaston Patoux ; Juliette Patoux"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/708/"
+   ],
+   "enfants": [
+    {
+     "nom": "Zimmern",
+     "prenom": "Félice",
+     "alias": "Félicie Zimmern",
+     "age_evenement": 4,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Gaston Patoux ; Juliette Patoux (Justes parmi les Nations, dossier 708).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/708/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Gaston Patoux ; Juliette Patoux",
+       "dossier": "708"
+      }
+     ]
+    },
+    {
+     "nom": "Zimmern",
+     "prenom": "Béate",
+     "naissance": "1937 ou 1939",
+     "statut": "Enfant caché et sauvé, protégé par Gaston Patoux ; Juliette Patoux (Justes parmi les Nations, dossier 708).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/708/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Gaston Patoux ; Juliette Patoux",
+       "dossier": "708"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2025/02/1242578628_Juliette_Felicie.jpg",
+     "legende": "Juliette Patoux et Felice Zimmern en 1943",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/708/"
+    }
+   ],
+   "dossier": "708"
+  },
+  {
+   "id": "sauves-dossier-8672",
+   "name": "Collège moderne · enfants protégés par Camille Viollette",
+   "lieu": "Collège moderne et technique d’Argenton-sur-Creuse (Indre)",
+   "departement": "Indre",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Protéger des élèves juifs et organiser un passage en Suisse · 1943–mai 1944",
+   "justes": [
+    "Camille Viollette"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/8672/"
+   ],
+   "enfants": [
+    {
+     "nom": "Rusinowitch",
+     "prenom": "Edouard",
+     "age_evenement": 15,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Camille Viollette (Justes parmi les Nations, dossier 8672).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/8672/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Camille Viollette",
+       "dossier": "8672"
+      }
+     ]
+    },
+    {
+     "nom": "Rusinowitch",
+     "prenom": "Henri",
+     "age_evenement": 14,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Camille Viollette (Justes parmi les Nations, dossier 8672).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/8672/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Camille Viollette",
+       "dossier": "8672"
+      }
+     ]
+    }
+   ],
+   "dossier": "8672"
   },
   {
    "id": "sauves-dossier-8257",

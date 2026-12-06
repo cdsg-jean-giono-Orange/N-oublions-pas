@@ -65,9 +65,12 @@ MANUELS = {
 # Relevé fait sur les fiches de dossiers du Comité (âge ou année tirés du texte complet, enfant présent dans la liste officielle).
 RELEVE = json.load(open(os.path.join(ICI, 'releve-dossiers.json'), encoding='utf-8')) if os.path.exists(os.path.join(ICI, 'releve-dossiers.json')) else {'enfants': []}
 REPERES = {}
+NAISSANCES_TEXTE = {}
 for _e in RELEVE['enfants']:
     MANUELS.setdefault(_e['dossier'], []).append((_e['prenom'], _e['nom'], _e.get('age'), _e.get('annee'), _e.get('alias') or ''))
     REPERES[(_e['dossier'], _e['prenom'])] = _e.get('repere')
+    if _e.get('annee_texte'):
+        NAISSANCES_TEXTE[(_e['dossier'], _e['prenom'])] = _e['annee_texte']
 
 
 def phrase_de(recit, pos):
@@ -158,6 +161,8 @@ def main():
                 e['alias'] = alias_manuel
             if an:
                 e['naissance'] = str(an)
+            elif (str(x.get('numero')), prenom) in NAISSANCES_TEXTE:
+                e['naissance'] = NAISSANCES_TEXTE[(str(x.get('numero')), prenom)]
             if age is not None:
                 e['age_evenement'] = age
                 e['age_repere'] = REPERES.get((str(x.get('numero')), prenom)) or 'au moment du sauvetage'
