@@ -9,6 +9,7 @@
   const year = document.getElementById('enfant-annee');
   const yearLabel = document.getElementById('enfant-annee-texte');
   const convoyDates = new Map();
+  const convoyRoutes = new Map();
   const allYears = year.min;
   const criteriaInputs = [...document.querySelectorAll('input[name=enfant-critere]')];
   const total = document.getElementById('enfant-count');
@@ -165,14 +166,50 @@
     section('École et classe', [child.scolarite]);
     section('Famille', [child.famille]);
     section('Parcours', [child.parcours]);
-    const date = convoyDates.get(String(child.convoi));
-    section('Déportation et devenir', [
-      child.convoi ? 'Convoi n° ' + child.convoi + (date ? ' · départ le ' + formatDate(date) : '') : '',
-      child.camp ? 'Camp ou destination — ' + child.camp : '',
+    const convoy = String(child.convoi ?? '');
+    const date = convoyDates.get(convoy);
+    const route = convoyRoutes.get(convoy);
+    section('Déportation', [
+      convoy ? 'Convoi n° ' + convoy + (date ? ' · départ le ' + formatDate(date) : '') : '',
+      route?.destinations.length ? 'Destination du convoi — ' + route.destinations.join(', ') : '',
+      child.camp ? 'Camp ou lieu attesté pour cet enfant — ' + child.camp :
+        convoy ? 'Camp ou lieu individuel à documenter.' : ''
+    ]);
+    if (route) {
+      const link = el('a', 'Ouvrir la fiche du convoi');
+      link.href = 'trains.html#' + encodeURIComponent(route.id);
+      card.append(link);
+    }
+    section('Devenir et retour', [
       child.devenir,
       child.retour,
-      child.apres_guerre
+      child.apres_guerre,
+      convoy && !child.retour && !child.devenir ? 'Devenir individuel à documenter.' : ''
     ]);
+
+    const companions = convoy ? childrenAt(record).filter(({ child: other }) =>
+      other !== child && String(other.convoi) === convoy) : [];
+    if (companions.length) {
+      const group = el('details', '');
+      group.append(el('summary', 'Même lieu et même convoi · ' + companions.length + ' autres fiches'));
+      for (const { record: origin, child: other } of companions) {
+        const button = el('button', nameOf(other));
+        button.type = 'button';
+        button.className = 'enfant-resultat';
+        button.onclick = () => openBiography(origin, other);
+        group.append(button);
+      }
+      card.append(group);
+    }
+
+    if (child.photos?.length) {
+      card.append(el('h3', 'Photographies d’archives'));
+      for (const photo of child.photos) {
+        const line = el('p', '');
+        line.append(externalLink(photo.legende, photo.url), ' · ' + photo.source);
+        card.append(line);
+      }
+    }
     section('Lieu associé', [record.name, record.faits, child.recoupement ? 'Recoupement — ' + child.recoupement : '']);
     for (const id of child.lieux_associes || []) {
       const other = records.find(item => item.id === id);
@@ -457,12 +494,18 @@
     const response = await fetch('trains-deportation.json');
     if (!response.ok) throw Error();
     const data = await response.json();
+    const campNames = new Map(data.camps.map(camp => [camp.id, camp.nom]));
     for (const train of data.trains) {
       if (train.famille !== 'juifs') continue;
       const number = train.numero.match(/^Convoi n° (\d+)(?: \((\d+)\))?$/);
       for (const key of number?.slice(1).filter(Boolean) || []) {
         const previous = convoyDates.get(key);
         convoyDates.set(key, previous === undefined || previous === train.dateDepart ? train.dateDepart : null);
+        const previousRoute = convoyRoutes.get(key);
+        convoyRoutes.set(key, previousRoute === undefined || previousRoute?.id === train.id ? {
+          id: train.id,
+          destinations: (train.destinations || []).map(id => campNames.get(id)).filter(Boolean)
+        } : null);
       }
     }
   } catch {

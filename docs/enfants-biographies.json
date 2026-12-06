@@ -12,11 +12,19 @@
         "https://catalogue.bnf.fr/ark:/12148/cb178861702",
         "https://www.ajpn.org/commune-Izieu-1193.html",
         "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
-        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+        "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/",
+        "https://irg-baden.de/files/download/irg%20baden/IRG-210525-IRG-Baden-Hrsg-Dokumentation-Br%C3%A4ndle-Gurs-Gerettete-und-ihre-Retterinnen-online.pdf#page=71"
       ],
       "naissance": "1938-10-30",
-      "famille": "Sa mère, Laura Adelsheimer, est déportée à Auschwitz par le convoi 62 du 20 novembre 1943.",
-      "parcours": "Expulsé de Mannheim vers Gurs en octobre 1940, Sami est ensuite interné à Rivesaltes. En mai 1942, il est accueilli dans la maison de l’OSE à Palavas-les-Flots, puis à Izieu à partir du 3 juillet 1943. Après la rafle du 6 avril 1944, il passe par Lyon puis Drancy."
+      "famille": "Sami et sa mère Laura Adelsheimer sont expulsés de Mannheim vers Gurs en octobre 1940. Laura est ensuite déportée à Auschwitz par le convoi 62 du 20 novembre 1943.",
+      "parcours": "Expulsé de Mannheim vers Gurs en octobre 1940, Sami est ensuite interné à Rivesaltes. En mai 1942, il est accueilli dans la maison de l’OSE à Palavas-les-Flots, puis à Izieu à partir du 3 juillet 1943. Après la rafle du 6 avril 1944, il passe par Lyon puis Drancy.",
+      "photos": [
+        {
+          "legende": "Voir Sami Adelsheimer à Izieu en 1943",
+          "url": "https://irg-baden.de/files/download/irg%20baden/IRG-210525-IRG-Baden-Hrsg-Dokumentation-Br%C3%A4ndle-Gurs-Gerettete-und-ihre-Retterinnen-online.pdf#page=71",
+          "source": "Documentation publiée par l’IRG Baden"
+        }
+      ]
     },
     "Hans Ament": {
       "age_evenement": 10,
@@ -46,7 +54,14 @@
       ],
       "naissance": "1932-11-28",
       "famille": "Ses parents, Miecka Seiler et Szie-Leib Aronowicz, sont déportés à Auschwitz-Birkenau par les convois 31 et 64.",
-      "parcours": "Réfugiée avec ses parents à Palavas-les-Flots, Nina est ensuite hébergée par une famille à Lunel, puis à la maison de Campestre à Lodève. Elle arrive à Izieu le 7 juin 1943. Après la rafle, elle passe par Montluc et Drancy."
+      "parcours": "Réfugiée avec ses parents à Palavas-les-Flots, Nina est ensuite hébergée par une famille à Lunel, puis à la maison de Campestre à Lodève. Elle arrive à Izieu le 7 juin 1943. Après la rafle, elle passe par Montluc et Drancy.",
+      "photos": [
+        {
+          "legende": "Voir la photographie de groupe sur la terrasse d’Izieu",
+          "url": "https://catalogue.bnf.fr/ark:/12148/cb46611213p",
+          "source": "Bibliothèque nationale de France, collection Sabine Zlatin"
+        }
+      ]
     },
     "Max-Marcel Balsam": {
       "age_evenement": 12,
@@ -59,6 +74,13 @@
       "sources": [
         "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
         "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ],
+      "photos": [
+        {
+          "legende": "Voir la photographie de groupe sur la terrasse d’Izieu",
+          "url": "https://catalogue.bnf.fr/ark:/12148/cb46611213p",
+          "source": "Bibliothèque nationale de France, collection Sabine Zlatin"
+        }
       ]
     },
     "Jean-Paul Balsam": {
@@ -215,6 +237,13 @@
       "sources": [
         "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-adultes/#:~:text=Noms%20des%2044%20enfants",
         "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+      ],
+      "photos": [
+        {
+          "legende": "Voir la photographie de groupe sur la terrasse d’Izieu",
+          "url": "https://catalogue.bnf.fr/ark:/12148/cb46611213p",
+          "source": "Bibliothèque nationale de France, collection Sabine Zlatin"
+        }
       ]
     },
     "Liliane Gerenstein": {
@@ -320,7 +349,19 @@
       "naissance": "1935-10-30",
       "scolarite": "Cours élémentaire dans la classe de Gabrielle Perrier, à Izieu, à partir de la rentrée d’octobre 1943.",
       "famille": "Fils de Julius Halpern et de Séraphine Friedmann. Ses parents survivent et poursuivent leurs recherches bien après la guerre.",
-      "parcours": "Accueilli dans plusieurs maisons de l’OSE et interné à Rivesaltes en octobre 1942. Arrive à Izieu en mai 1943. Ses lettres et dessins à ses parents racontent sa vie dans la colonie."
+      "parcours": "Accueilli dans plusieurs maisons de l’OSE et interné à Rivesaltes en octobre 1942. Arrive à Izieu en mai 1943. Ses lettres et dessins à ses parents racontent sa vie dans la colonie.",
+      "photos": [
+        {
+          "legende": "Voir le portrait de Georgy Halpern",
+          "url": "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-enfants/#:~:text=Le%20parcours%20de%20Georgy%20Halpern",
+          "source": "Maison d’Izieu, collection Henry Alexander"
+        },
+        {
+          "legende": "Voir Georgy Halpern avec ses parents",
+          "url": "https://www.memorializieu.eu/wp-content/uploads/2022-dp-maison-izieu-expogeorgy-web.pdf#page=8",
+          "source": "Dossier d’exposition de la Maison d’Izieu"
+        }
+      ]
     },
     "Arnold (BARREAU Jean-Pierre) Hirsch": {
       "age_evenement": 17,
