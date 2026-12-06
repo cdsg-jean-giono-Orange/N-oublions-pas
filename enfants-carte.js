@@ -99,6 +99,14 @@
     return 'enfant-' + record.id + '-' + norm(nameOf(child)).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   }
 
+  function childrenAt(record) {
+    const direct = (record.enfants || []).map(child => ({ record, child }));
+    const linked = records.flatMap(origin => (origin.enfants || [])
+      .filter(child => child.lieux_associes?.includes(record.id))
+      .map(child => ({ record: origin, child })));
+    return direct.concat(linked);
+  }
+
   function childCard(record, child) {
     const card = el('details', '');
     card.id = childId(record, child);
@@ -109,6 +117,15 @@
     if (child.convoi) card.append(el('p', 'Convoi n° ' + child.convoi));
     if (child.recoupement) card.append(el('p', 'Vérification : ' + child.recoupement));
     card.append(el('p', record.name));
+    for (const id of child.lieux_associes || []) {
+      const other = records.find(item => item.id === id);
+      if (!other) continue;
+      const link = el('a', other.name);
+      link.href = '#lieu-' + other.id;
+      const p = el('p', 'Autre lieu documenté : ');
+      p.append(link);
+      card.append(p);
+    }
     if (record.faits) card.append(el('p', 'Contexte du lieu : ' + record.faits));
     appendJustes(card, record);
     appendLocation(card, record);
@@ -129,12 +146,13 @@
       card.append(el('p', 'Adresse de la plaque. Le lieu de l’arrestation et les noms restent à établir lorsqu’ils ne sont pas documentés.'));
     }
     appendJustes(card, record);
-    if (record.enfants?.length) {
+    const children = childrenAt(record);
+    if (children.length) {
       const p = el('p', 'Fiches nominatives : ');
-      record.enfants.forEach((child, i) => {
+      children.forEach(({ record: origin, child }, i) => {
         if (i) p.append(' · ');
         const link = el('a', nameOf(child));
-        link.href = '#' + childId(record, child);
+        link.href = '#' + childId(origin, child);
         p.append(link);
       });
       card.append(p);
@@ -155,7 +173,9 @@
     panel.replaceChildren();
     const shortlist = selected ? visible.filter(record => record.id === selected) : visible;
     if (mode.value === 'enfants') {
-      const children = shortlist.flatMap(record => (record.enfants || []).map(child => ({ record, child })))
+      const entries = selected && shortlist.length ? childrenAt(shortlist[0]) :
+        shortlist.flatMap(record => (record.enfants || []).map(child => ({ record, child })));
+      const children = entries
         .filter(({ record, child }) => matches(record, child))
         .sort((a, b) => [a.child.nom, a.child.prenom].join(' ').localeCompare([b.child.nom, b.child.prenom].join(' '), 'fr'));
       total.textContent = children.length + ' fiche(s) nominative(s)';
@@ -201,7 +221,7 @@
       marker.on('click', () => {
         selected = record.id;
         search.value = '';
-        if (mode.value === 'enfants' && !record.enfants?.length) mode.value = 'lieux';
+        if (mode.value === 'enfants' && !childrenAt(record).length) mode.value = 'lieux';
         renderPanel();
       });
       markers.set(record.id, marker);
@@ -211,6 +231,18 @@
 
   function openChildHash() {
     const id = location.hash.slice(1);
+    if (id.startsWith('lieu-')) {
+      const record = records.find(item => 'lieu-' + item.id === id);
+      if (!record) return;
+      if (!visible.includes(record)) {
+        scope = 'france';
+        mode.value = 'lieux';
+        document.querySelectorAll('.mapfilters input').forEach(input => { input.checked = true; });
+        draw();
+      }
+      document.getElementById(id)?.scrollIntoView({ block: 'nearest' });
+      return;
+    }
     if (!id.startsWith('enfant-')) return;
     const record = records.find(item => item.enfants?.some(child => childId(item, child) === id));
     if (!record) return;
