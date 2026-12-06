@@ -339,11 +339,16 @@
     appendJustes(card, record);
     const children = childrenInYear(record);
     if (children.length) {
+      // Au-delà de 40 noms, la liste complète est dans le panneau (paginé) : évite de recréer des milliers de liens à chaque filtre.
       const p = el('p', 'Fiches nominatives : ');
-      children.forEach(({ record: origin, child }, i) => {
+      children.slice(0, 40).forEach(({ record: origin, child }, i) => {
         if (i) p.append(' · ');
         p.append(newTabLink(nameWithAge(child), 'enfants.html#' + childId(origin, child)));
       });
+      if (children.length > 40) {
+        p.append(' … ');
+        p.append(newTabLink('voir les ' + children.length + ' fiches', 'enfants.html#lieu-' + record.id));
+      }
       card.append(p);
     }
     appendLocation(card, record);
