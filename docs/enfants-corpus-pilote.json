@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "statut": "corpus expérimental, non validé pour publication éditoriale",
+  "version": 2,
+  "statut": "Corpus en cours d’enrichissement, avec sources et statuts par fiche.",
   "droits": "Liens et résumés factuels uniquement. Aucune photographie reproduite. Vérifier les autorisations avant import massif.",
   "records": [
     {
@@ -9,24 +9,857 @@
       "lieu": "Izieu",
       "departement": "01",
       "date": "1944-04-06",
-      "faits": "Arrestation collective dans la colonie d'enfants réfugiés. Enseignement organisé sur place.",
+      "faits": "La colonie a accueilli des enfants en 1943 et 1944. Le 6 avril 1944, 44 enfants juifs et sept adultes juifs sont arrêtés puis déportés.",
       "sources": [
         "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/le-6-avril-1944/",
-        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-enfants/"
+        "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-enfants/",
+        "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+        "https://www.memorialdelashoah.org/wp-content/uploads/2024/11/journal-de-la-region-idf-2019.pdf#page=3"
       ],
       "enfants": [
         {
+          "nom": "Adelsheimer",
+          "prenom": "Sami",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Adler",
+          "prenom": "Edmond",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Adler",
+          "prenom": "Asher Alfred (Oscar)",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Alexander",
+          "prenom": "Heinz (Henry)",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Allouch",
+          "prenom": "Huguette",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Allouch",
+          "prenom": "Renée",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Ament",
+          "prenom": "Hans",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Aronowicz",
+          "prenom": "Nina (Mina)",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Avidor",
+          "prenom": "Violette",
+          "statut": "A quitté la colonie avant la rafle d’Izieu. Déportée par le convoi n° 74, le 20 mai 1944.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-enfants/"
+          ],
+          "convoi": 74
+        },
+        {
+          "nom": "Balsam",
+          "prenom": "Jean-Paul",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Balsam",
+          "prenom": "Max-Marcel",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Benassayag",
+          "prenom": "Élie",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Benassayag",
+          "prenom": "Esther",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Benassayag",
+          "prenom": "Jacob",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Benguigui",
+          "prenom": "Jacques",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Benguigui",
+          "prenom": "Jean-Claude",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Benguigui",
+          "prenom": "Richard",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Benguigui",
+          "prenom": "Yvette",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Bentitou",
+          "prenom": "Barouk-Raoul",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Bergman",
+          "prenom": "Alec",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Bernard",
+          "prenom": "Paulette",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Boudon",
+          "prenom": "Pierre",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Boudon",
+          "prenom": "Roger",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Broun",
+          "prenom": "Georges",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Bulka",
+          "prenom": "Albert",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Bulka",
+          "prenom": "Majer (Marcel)",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Byk",
+          "prenom": "Bernadette",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Charbit",
+          "prenom": "Georges",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Choukroun",
+          "prenom": "Sauveur",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Dufourg",
+          "prenom": "Daniel",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Elert",
+          "prenom": "Charles",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Elert",
+          "prenom": "Léon",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Elert",
+          "prenom": "Michel Angel",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Elert",
+          "prenom": "Rose",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Frainnet",
+          "prenom": "Michèle Suzanne",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Friedler",
+          "prenom": "Lucienne",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Gamiel",
+          "prenom": "Egon (Edmond)",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Gerenstein",
+          "prenom": "Liliane",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Gerenstein",
+          "prenom": "Maurice",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Goldberg",
+          "prenom": "Chaïm (Henri)",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Goldberg",
+          "prenom": "Joseph",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Grinblatt",
+          "prenom": "Marcel",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Halaunbrenner",
+          "prenom": "Claudine",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Halaunbrenner",
+          "prenom": "Mina",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
           "nom": "Halpern",
           "prenom": "Georgy",
-          "statut": "déporté",
+          "statut": "Arrêté à Izieu le 6 avril 1944 ; déporté de Drancy à Auschwitz le 13 avril 1944.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-enfants/"
+          ],
+          "alias": "Georges Halpern",
           "convoi": 71
+        },
+        {
+          "nom": "Haug",
+          "prenom": "Miquette",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Heber",
+          "prenom": "Paulette",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Hirsch",
+          "prenom": "Arnold (BARREAU Jean-Pierre)",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944 ; déporté en Estonie et fusillé à Reval (Tallinn).",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+          ],
+          "convoi": 73
+        },
+        {
+          "nom": "Hirtz",
+          "prenom": "Georges",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Ittah",
+          "prenom": "Jacqueline",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Ittah",
+          "prenom": "Josiane",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Kargeman",
+          "prenom": "Isidore",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Kaufman",
+          "prenom": "Henri",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Krochmal",
+          "prenom": "Liane",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Krochmal",
+          "prenom": "Renate",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Lamiche",
+          "prenom": "Jacqueline",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Lamiche",
+          "prenom": "Suzanne",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Leiner",
+          "prenom": "Max",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Lekmaaker",
+          "prenom": "Jules",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Levan-Reifman",
+          "prenom": "Claude",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Loeb",
+          "prenom": "Marcel",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Loebmann",
+          "prenom": "Fritz",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Luzgart",
+          "prenom": "Alice-Jacqueline",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Markielewiecz",
+          "prenom": "Bernard",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Mathieu-Daude",
+          "prenom": "Jacques",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Mathieu-Daude",
+          "prenom": "Pierre",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Mermelstein",
+          "prenom": "Marcel",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Mermelstein",
+          "prenom": "Paula",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Niedermann",
+          "prenom": "Paul",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Pallares",
+          "prenom": "Guy",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
         },
         {
           "nom": "Pintel",
           "prenom": "Samuel",
-          "statut": "ancien pensionnaire; parcours à compléter"
+          "statut": "Ancien pensionnaire de la colonie, parti avant la rafle du 6 avril 1944.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Popowski",
+          "prenom": "Diane",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Pruede",
+          "prenom": "Jean",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Pruede",
+          "prenom": "Marie-Louise",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Raiz",
+          "prenom": "Claude",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Reis",
+          "prenom": "Theodor",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944 ; déporté en Estonie et fusillé à Reval (Tallinn).",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+          ],
+          "convoi": 73
+        },
+        {
+          "nom": "Sadowski",
+          "prenom": "Gilles",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Souriant",
+          "prenom": "Henri",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Spiegel",
+          "prenom": "Martha",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Spiegel",
+          "prenom": "Senta",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Spitz",
+          "prenom": "Claude",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Springer",
+          "prenom": "Sigmund",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Stern",
+          "prenom": "Samuel",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Szarf",
+          "prenom": "Émile",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Szarf",
+          "prenom": "Sara",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Szarf",
+          "prenom": "Simon",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Szulklaper",
+          "prenom": "Sarah (Suzanne)",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Teboul",
+          "prenom": "Jacqueline",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Tetelbaum",
+          "prenom": "Herman",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Tetelbaum",
+          "prenom": "Max",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Traube",
+          "prenom": "Georges",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Verdier",
+          "prenom": "Henri",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Vieu",
+          "prenom": "Francis",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Vieu",
+          "prenom": "Jean-Louis",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Waysenson",
+          "prenom": "Adolphe",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Waysenson",
+          "prenom": "Bernard",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Waysenson",
+          "prenom": "Hélène",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Weltner",
+          "prenom": "Charles",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Wertheimer",
+          "prenom": "Otto (WERMET Octave)",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Wolf",
+          "prenom": "Helga",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Wolman",
+          "prenom": "Henri",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Wolman",
+          "prenom": "Roger",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Wucher",
+          "prenom": "René-Michel",
+          "statut": "Enfant accueilli à la colonie d’Izieu ; parcours individuel à documenter.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
+        },
+        {
+          "nom": "Zuckerberg",
+          "prenom": "Émile",
+          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "sources": [
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+          ]
         }
-      ]
+      ],
+      "address": "70 route de Lambraz, 01300 Izieu"
     },
     {
       "id": "perigueux-saint-jean",
@@ -127,6 +960,459 @@
       ],
       "sources": [
         "https://yadvashem-france.org/dossier/nom/4002/"
+      ]
+    },
+    {
+      "id": "paris-jean-baptiste-clement",
+      "name": "Plaque du collège Jean-Baptiste-Clément · Paris 20e",
+      "lieu": "Paris",
+      "departement": "75",
+      "address": "82 rue de Ménilmontant, 75020 Paris",
+      "paris": true,
+      "point": [
+        48.868896,
+        2.390797
+      ],
+      "categories": [
+        "plaque",
+        "ecole"
+      ],
+      "faits": "La plaque rappelle les noms de 42 élèves ou anciens élèves de l’école, déportés et assassinés.",
+      "enfants": [
+        {
+          "nom": "Aksenhaus",
+          "prenom": "Joseph",
+          "age": 13,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Payouk",
+          "prenom": "Joseph",
+          "age": 15,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Aronovitch",
+          "prenom": "Roger",
+          "age": 11,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Proszower",
+          "prenom": "Raymond",
+          "age": 12,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Baranczyk",
+          "prenom": "Bernard",
+          "age": 11,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Rosenberg",
+          "prenom": "Marcel",
+          "age": 16,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Befeler",
+          "prenom": "Jankiel",
+          "age": 15,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Rosenthal",
+          "prenom": "Aaron",
+          "age": 16,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Befeler",
+          "prenom": "Mayer",
+          "age": 16,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Rosenthal",
+          "prenom": "Henri",
+          "age": 16,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Bekirmajster",
+          "prenom": "Henri",
+          "age": 14,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Rosenthal",
+          "prenom": "Maurice",
+          "age": 16,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Bekurmajster",
+          "prenom": "Szlama",
+          "age": 17,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Ryba",
+          "prenom": "Abraham",
+          "age": 12,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Boruchowicz",
+          "prenom": "Paul",
+          "age": 10,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Simenhaus",
+          "prenom": "Moszek",
+          "age": 13,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Cattan",
+          "prenom": "Edgard",
+          "age": 16,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Sztajnberg",
+          "prenom": "Koel",
+          "age": 13,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Drucker",
+          "prenom": "Salomon",
+          "age": 14,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Szwarc",
+          "prenom": "Isidore",
+          "age": 8,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Endel",
+          "prenom": "David",
+          "age": 13,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Szyjka",
+          "prenom": "Léon",
+          "age": 11,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Epsztejn",
+          "prenom": "Abraham",
+          "age": 7,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Wach",
+          "prenom": "Szlama",
+          "age": 14,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Felner",
+          "prenom": "Simon",
+          "age": 8,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Wergrowski",
+          "prenom": "Joseph",
+          "age": 11,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Fikman",
+          "prenom": "Joseph",
+          "age": 12,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Wietrachny",
+          "prenom": "Gabriel",
+          "age": 9,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Finkielstejn",
+          "prenom": "Henri",
+          "age": 16,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Wirzonski",
+          "prenom": "Léon",
+          "age": 12,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Finkielstejn",
+          "prenom": "Joseph",
+          "age": 12,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Wirzonski",
+          "prenom": "Marcel",
+          "age": 15,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Grynberg",
+          "prenom": "Mayer",
+          "age": 16,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Wodka",
+          "prenom": "Charles",
+          "age": 9,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Handfus",
+          "prenom": "Robert",
+          "age": 8,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Wodka",
+          "prenom": "Jacques",
+          "age": 7,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Lyskiewiez",
+          "prenom": "Nechuna",
+          "age": 17,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Zawoznik",
+          "prenom": "Michel",
+          "age": 15,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Nadelhaft",
+          "prenom": "Samuel",
+          "age": 15,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Zerman",
+          "prenom": "Maurice",
+          "age": 9,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Nudel",
+          "prenom": "Nathan",
+          "age": 11,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        },
+        {
+          "nom": "Zyschole",
+          "prenom": "Juda",
+          "age": 17,
+          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
+          "sources": [
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
+          ]
+        }
+      ],
+      "sources": [
+        "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1",
+        "https://e-steles.memorialdelashoah.org/"
+      ]
+    },
+    {
+      "id": "delavenna-levy",
+      "name": "Refuge chez Émile et Henriette Delavenna",
+      "lieu": null,
+      "categories": [
+        "refuge"
+      ],
+      "faits": "Émile et Henriette Delavenna accueillent les deux fillettes en avril 1943 et les protègent sous des noms d’emprunt jusqu’en juin 1945. Le récit du dossier et son index donnent des indications différentes sur la commune ; le lieu exact reste à vérifier.",
+      "justes": [
+        "Émile Delavenna",
+        "Henriette Delavenna"
+      ],
+      "enfants": [
+        {
+          "nom": "Lévy",
+          "prenom": "Anne-Marie",
+          "statut": "Protégée sous un nom d’emprunt.",
+          "sources": [
+            "https://yadvashem-france.org/dossier/nom/4734/"
+          ]
+        },
+        {
+          "nom": "Lévy",
+          "prenom": "Lucette",
+          "statut": "Protégée sous un nom d’emprunt.",
+          "sources": [
+            "https://yadvashem-france.org/dossier/nom/4734/"
+          ]
+        }
+      ],
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/4734/"
+      ]
+    },
+    {
+      "id": "paris-ugif-vauquelin",
+      "name": "Maison de l’UGIF de la rue Vauquelin · Paris 5e",
+      "lieu": "Paris",
+      "departement": "75",
+      "address": "9 rue Vauquelin, 75005 Paris",
+      "paris": true,
+      "date": "1944-07-22",
+      "categories": [
+        "rafle",
+        "ecole"
+      ],
+      "faits": "Ce centre de l’UGIF est raflé dans la nuit du 21 au 22 juillet 1944, lors des arrestations visant les maisons d’enfants de la région parisienne.",
+      "sources": [
+        "https://www.memorialdelashoah.org/liberation-du-camp-de-drancy.html",
+        "https://convoi77.org/deporte_bio/necha-goldsztejn/"
       ]
     }
   ]
