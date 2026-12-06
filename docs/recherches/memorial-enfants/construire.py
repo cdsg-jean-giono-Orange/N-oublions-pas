@@ -130,7 +130,9 @@ def main(tsv):
                 for n in noms:
                     if iso:
                         connus.add((n, iso))
-                    else:   # fiche sans date (Izieu…) : reconnue par nom + l’un des prénoms
+                    elif c.get('convoi') is not None or re.search(r'd[ée]port|arr[êe]t[ée]|raf?l[ée]', c.get('statut') or ''):
+                        # fiche sans date d’un enfant déjà connu comme déporté : reconnue par nom + l’un des prénoms.
+                        # Une fiche « accueilli » sans date n’absorbe pas un homonyme déporté (ex. Izieu : Charbit, Elert).
                         connus_sans_date.update((n, t) for t in prenoms)
 
     lieux, deja, sans_date = {}, 0, 0

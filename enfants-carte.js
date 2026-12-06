@@ -36,6 +36,7 @@
   let records = [];
   const linkedChildren = new Map();
   let visible = [];
+  let activeCategories = new Set(['rafle', 'ecole', 'refuge', 'plaque', 'domicile']);
   const pageSize = 100;
   let childLimit = pageSize;
   let map = null;
@@ -145,6 +146,20 @@
 
   function childrenInYear(record) {
     return childrenAt(record).filter(({ record: origin, child }) => childInYear(origin, child));
+  }
+
+  // Catégories propres à chaque enfant : un enfant arrêté ou déporté ne compte pas parmi les « sauvetages »
+  // même si son lieu en est un (Izieu) ; un enfant accueilli et non arrêté ne compte pas parmi les arrestations.
+  function childCategories(origin, child) {
+    const text = [child.statut, child.devenir, child.parcours, child.retour].filter(Boolean).join(' ');
+    const caught = child.convoi != null || /d[ée]port|arr[êe]t[ée]|raf?l[ée]|intern[ée]|mort dans un camp|tu[ée] en France/i.test(text);
+    const cats = new Set(origin.categories || []);
+    if (caught) cats.delete('refuge'); else if (cats.has('refuge')) cats.delete('rafle');
+    return cats;
+  }
+
+  function childMatchesFilters({ record: origin, child }) {
+    return [...childCategories(origin, child)].some(category => activeCategories.has(category));
   }
 
   function updateYearLabel() {
@@ -348,7 +363,7 @@
       card.append(family);
     }
     appendJustes(card, record);
-    const children = childrenInYear(record);
+    const children = childrenInYear(record).filter(childMatchesFilters);
     if (children.length) {
       // Au-delà de 40 noms, la liste complète est dans le panneau (paginé) : évite de recréer des milliers de liens à chaque filtre.
       const p = el('p', 'Fiches nominatives : ');
@@ -396,7 +411,7 @@
       const normalized = normalizeName(text);
       return nameWords.every(word => normalized.includes(word));
     };
-    const children = childrenInYear(record).filter(({ child }) => {
+    const children = childrenInYear(record).filter(childMatchesFilters).filter(({ child }) => {
       const givenNames = firstNamesOf(child);
       const byName = criteria.has('nom') && matchesName([...givenNames, nameOf(child), child.alias].join(' '));
       const matchesFirstName = matchesName(givenNames.join(' '));
@@ -434,7 +449,7 @@
     const people = new Map();
     for (const record of shortlist) {
       const matches = matchesByPlace.get(record);
-      const entries = place && (matches.place || matches.plaque) && !search.value.trim() ? childrenInYear(record) : matches.children;
+      const entries = place && (matches.place || matches.plaque) && !search.value.trim() ? childrenInYear(record).filter(childMatchesFilters) : matches.children;
       for (const entry of entries) people.set(entry.child, entry);
     }
     const children = [...people.values()].sort((a, b) =>
@@ -487,6 +502,7 @@
 
   function draw() {
     const active = new Set([...document.querySelectorAll('.mapfilters input:checked')].map(input => input.value));
+    activeCategories = active;
     const criteria = new Set(criteriaInputs.filter(input => input.checked).map(input => input.value));
     const words = norm(search.value).trim().split(/\s+/).filter(Boolean);
     matchesByPlace = new Map();
