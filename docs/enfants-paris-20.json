@@ -197,6 +197,114 @@
         "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6"
       ],
       "enfants": []
+    },
+    {
+      "id": "paris-20-ecole-olivier-metra",
+      "name": "Écoles de la rue Olivier-Métra · Paris 20ᵉ",
+      "address": "Rue Olivier-Métra, 75020 Paris",
+      "lieu": "Paris 20ᵉ",
+      "departement": "75",
+      "paris": true,
+      "categories": [
+        "ecole",
+        "plaque"
+      ],
+      "faits": "Le Comité Tlemcen indique cette rue. L’inventaire municipal mentionne les numéros 22 ou 24 ; l’établissement exact reste à déterminer.",
+      "sources": [
+        "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+        "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6"
+      ],
+      "enfants": []
+    },
+    {
+      "id": "paris-20-ecole-levert",
+      "name": "École de la rue Levert · Paris 20ᵉ",
+      "address": "1 rue Levert, 75020 Paris",
+      "lieu": "Paris 20ᵉ",
+      "departement": "75",
+      "paris": true,
+      "categories": [
+        "ecole",
+        "plaque"
+      ],
+      "faits": "École indiquée dans le relevé du Comité Tlemcen. Adresse recoupée avec l’inventaire municipal.",
+      "sources": [
+        "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+        "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6"
+      ],
+      "enfants": []
+    },
+    {
+      "id": "paris-20-ecole-plaine",
+      "name": "Écoles de la rue de la Plaine · Paris 20ᵉ",
+      "address": "Rue de la Plaine, 75020 Paris",
+      "lieu": "Paris 20ᵉ",
+      "departement": "75",
+      "paris": true,
+      "categories": [
+        "ecole",
+        "plaque"
+      ],
+      "faits": "Le Comité Tlemcen indique cette rue. L’inventaire municipal mentionne les numéros 9 ou 11 ; l’établissement exact reste à déterminer.",
+      "sources": [
+        "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+        "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6"
+      ],
+      "enfants": []
+    },
+    {
+      "id": "paris-20-ecole-eugene-reisz",
+      "name": "Écoles de la rue Eugène-Reisz · Paris 20ᵉ",
+      "address": "Rue Eugène-Reisz, 75020 Paris",
+      "lieu": "Paris 20ᵉ",
+      "departement": "75",
+      "paris": true,
+      "categories": [
+        "ecole",
+        "plaque"
+      ],
+      "faits": "Le Comité Tlemcen indique cette rue. L’inventaire municipal mentionne les numéros 2, 4 ou 6 ; l’établissement exact reste à déterminer.",
+      "sources": [
+        "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+        "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6"
+      ],
+      "enfants": []
+    },
+    {
+      "id": "paris-20-ecole-40-pyrenees",
+      "name": "École du 40 rue des Pyrénées · Paris 20ᵉ",
+      "address": "40 rue des Pyrénées, 75020 Paris",
+      "lieu": "Paris 20ᵉ",
+      "departement": "75",
+      "paris": true,
+      "categories": [
+        "ecole",
+        "plaque"
+      ],
+      "faits": "École indiquée dans le relevé du Comité Tlemcen. Adresse recoupée avec l’inventaire municipal.",
+      "sources": [
+        "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+        "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6"
+      ],
+      "enfants": []
+    },
+    {
+      "id": "paris-20-ecole-tourtille",
+      "name": "Écoles de la rue de Tourtille · Paris 20ᵉ",
+      "address": "Rue de Tourtille, 75020 Paris",
+      "lieu": "Paris 20ᵉ",
+      "departement": "75",
+      "paris": true,
+      "categories": [
+        "ecole",
+        "plaque"
+      ],
+      "faits": "Le Comité Tlemcen indique cette rue. L’inventaire municipal mentionne les numéros 38 ou 39 ; l’établissement exact reste à déterminer.",
+      "sources": [
+        "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+        "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6"
+      ],
+      "enfants": []
     }
   ],
   "biographies": {
@@ -432,6 +540,151 @@
           "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
           "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C53.shtml"
         ]
+      },
+      "Chaïm Burzny": {
+        "lieux_associes": [
+          "paris-20-ecole-olivier-metra"
+        ],
+        "scolarite": "Écoles de la rue Olivier-Métra (relevé du Comité Tlemcen).",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C20.shtml"
+        ]
+      },
+      "Fanny Burzny": {
+        "lieux_associes": [
+          "paris-20-ecole-olivier-metra"
+        ],
+        "scolarite": "Écoles de la rue Olivier-Métra (relevé du Comité Tlemcen).",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C20.shtml"
+        ]
+      },
+      "Jacques Burzny": {
+        "lieux_associes": [
+          "paris-20-ecole-levert"
+        ],
+        "scolarite": "École de la rue Levert (relevé du Comité Tlemcen).",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C16.shtml"
+        ]
+      },
+      "Arlette Chajmowicz": {
+        "lieux_associes": [
+          "paris-20-ecole-plaine"
+        ],
+        "scolarite": "Écoles de la rue de la Plaine (relevé du Comité Tlemcen).",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C20.shtml"
+        ]
+      },
+      "Jacques Chajmowicz": {
+        "lieux_associes": [
+          "paris-20-ecole-plaine"
+        ],
+        "scolarite": "Écoles de la rue de la Plaine (relevé du Comité Tlemcen).",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C24.shtml"
+        ]
+      },
+      "Bernard Czarnobroda": {
+        "lieux_associes": [
+          "paris-20-ecole-plaine"
+        ],
+        "scolarite": "Écoles de la rue de la Plaine (relevé du Comité Tlemcen).",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C24.shtml"
+        ]
+      },
+      "Marie Czarnobroda": {
+        "lieux_associes": [
+          "paris-20-ecole-plaine"
+        ],
+        "scolarite": "Écoles de la rue de la Plaine (relevé du Comité Tlemcen).",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C14.shtml"
+        ]
+      },
+      "Albert Capsuto": {
+        "lieux_associes": [
+          "paris-20-ecole-40-pyrenees",
+          "paris-20-ecole-eugene-reisz"
+        ],
+        "scolarite": "École du 40 rue des Pyrénées et Écoles de la rue Eugène-Reisz (relevé du Comité Tlemcen).",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C67.shtml"
+        ]
+      },
+      "Jean Capsuto": {
+        "lieux_associes": [
+          "paris-20-ecole-eugene-reisz"
+        ],
+        "scolarite": "Écoles de la rue Eugène-Reisz (relevé du Comité Tlemcen).",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C67.shtml"
+        ]
+      },
+      "Raphaelle Chelbluns": {
+        "lieux_associes": [
+          "paris-20-ecole-dolet",
+          "paris-20-ecole-tourtille"
+        ],
+        "scolarite": "École de la rue Étienne-Dolet et Écoles de la rue de Tourtille (relevé du Comité Tlemcen).",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C77.shtml"
+        ]
+      },
+      "Esther Buks": {
+        "lieux_associes": [
+          "paris-20-ecole-tourtille"
+        ],
+        "scolarite": "Écoles de la rue de Tourtille (relevé du Comité Tlemcen).",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C14.shtml"
+        ]
+      },
+      "Herz Czerniewicz": {
+        "lieux_associes": [
+          "paris-20-ecole-olivier-metra"
+        ],
+        "scolarite": "Écoles de la rue Olivier-Métra (relevé du Comité Tlemcen).",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C21.shtml"
+        ]
+      },
+      "Jerachmiel Chalupka": {
+        "lieux_associes": [
+          "paris-20-ecole-julien-lacroix"
+        ],
+        "scolarite": "École de la rue Julien-Lacroix (relevé du Comité Tlemcen).",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C21.shtml"
+        ]
       }
     },
     "paris-16ruevicqdazir75010paris": {
@@ -485,6 +738,18 @@
           "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C21.shtml"
         ],
         "recoupement": "Le relevé scolaire du Comité Tlemcen le situe à Paris 20ᵉ. La liste du convoi donne Étais (Côte-d’Or) comme dernier lieu connu. Ces deux éléments documentent des étapes différentes."
+      }
+    },
+    "paris-11-lycee-voltaire": {
+      "Charles Czapkiewicz": {
+        "lieux_associes": [
+          "paris-20-ecole-olivier-metra"
+        ],
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C16.shtml"
+        ]
       }
     }
   }
