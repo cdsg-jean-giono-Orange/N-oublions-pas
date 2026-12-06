@@ -49,6 +49,15 @@
       maxZoom: 19
     }).addTo(map);
     layer = L.layerGroup().addTo(map);
+
+    // Ligne de démarcation (1940-1942), tracé du Département de l’Ain publié sur data.gouv.fr (Licence Ouverte).
+    fetch('docs/ligne-demarcation-1940.json').then(r => r.ok ? r.json() : null).then(ligne => {
+      if (!ligne?.points) return;
+      map.attributionControl.addAttribution('Ligne de démarcation : <a href="' + ligne.url + '">Département de l’Ain</a>');
+      L.polyline(ligne.points, { color: '#7a1f1f', weight: 2.5, dashArray: '8 6', opacity: .85 })
+        .bindTooltip('Ligne de démarcation · ' + ligne.periode + ' : zone occupée au nord et à l’ouest, zone dite « libre » au sud', { sticky: true })
+        .addTo(map);
+    }).catch(() => {});
   } else {
     mapContainer.textContent = 'Carte interactive indisponible. Les fiches et les liens de localisation restent accessibles.';
   }
