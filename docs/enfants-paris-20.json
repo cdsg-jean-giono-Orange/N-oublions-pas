@@ -305,6 +305,24 @@
         "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6"
       ],
       "enfants": []
+    },
+    {
+      "id": "paris-20-ecole-bretonneau",
+      "name": "Écoles de la rue Bretonneau · Paris 20ᵉ",
+      "address": "Rue Bretonneau, 75020 Paris",
+      "lieu": "Paris 20ᵉ",
+      "departement": "75",
+      "paris": true,
+      "categories": [
+        "ecole",
+        "plaque"
+      ],
+      "faits": "Le relevé scolaire indique la rue. L’inventaire municipal mentionne les numéros 9 et 12 ; l’établissement exact reste à déterminer.",
+      "sources": [
+        "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+        "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6"
+      ],
+      "enfants": []
     }
   ],
   "biographies": {
@@ -684,6 +702,118 @@
           "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
           "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
           "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C21.shtml"
+        ]
+      },
+      "Chaim Cybula": {
+        "lieux_associes": [
+          "paris-20-ecole-julien-lacroix"
+        ],
+        "scolarite": "École de la rue Julien-Lacroix · Paris 20ᵉ (relevé du Comité Tlemcen).",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C15.shtml"
+        ]
+      },
+      "Jacques Cybula": {
+        "lieux_associes": [
+          "paris-20-ecole-julien-lacroix"
+        ],
+        "scolarite": "École de la rue Julien-Lacroix · Paris 20ᵉ (relevé du Comité Tlemcen).",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C22.shtml"
+        ]
+      },
+      "Thérèse Cybula": {
+        "lieux_associes": [
+          "paris-20-ecole-dolet"
+        ],
+        "scolarite": "École de la rue Étienne-Dolet · Paris 20ᵉ (relevé du Comité Tlemcen).",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C22.shtml"
+        ],
+        "recoupement": "Le relevé scolaire donne le prénom Téma ; la liste du convoi donne Thérèse. Le nom, le convoi, le dernier domicile et l’âge au départ concordent."
+      },
+      "Lucienne Cymerman": {
+        "lieux_associes": [
+          "paris-20-ecole-dolet"
+        ],
+        "scolarite": "École de la rue Étienne-Dolet · Paris 20ᵉ (relevé du Comité Tlemcen).",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C20.shtml"
+        ]
+      },
+      "Paul Cymerman": {
+        "lieux_associes": [
+          "paris-20-ecole-ramponneau"
+        ],
+        "scolarite": "École de la rue Ramponeau · Paris 20ᵉ (relevé du Comité Tlemcen).",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C16.shtml"
+        ]
+      },
+      "Théodore Cymerman": {
+        "lieux_associes": [
+          "paris-20-ecole-ramponneau"
+        ],
+        "scolarite": "École de la rue Ramponeau · Paris 20ᵉ (relevé du Comité Tlemcen).",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C23.shtml"
+        ]
+      },
+      "Hélène Czarny": {
+        "lieux_associes": [
+          "paris-20-ecole-tourtille"
+        ],
+        "scolarite": "Écoles de la rue de Tourtille · Paris 20ᵉ (relevé du Comité Tlemcen).",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C20.shtml"
+        ]
+      },
+      "Maurice Caller": {
+        "lieux_associes": [
+          "paris-20-ecole-ramponneau"
+        ],
+        "scolarite": "École de la rue Ramponeau · Paris 20ᵉ (relevé du Comité Tlemcen).",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C53.shtml"
+        ],
+        "recoupement": "Le relevé scolaire donne Caler et indique aussi un établissement au 77 boulevard de Belleville, à recouper. La liste du convoi donne Caller ; le prénom, l’âge, le convoi et le dernier domicile concordent."
+      },
+      "Jacques Cukier": {
+        "lieux_associes": [
+          "paris-20-ecole-bretonneau"
+        ],
+        "scolarite": "Écoles de la rue Bretonneau · Paris 20ᵉ (relevé du Comité Tlemcen).",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C24.shtml"
+        ]
+      },
+      "Marcel Cohen": {
+        "lieux_associes": [
+          "paris-20-ecole-eugene-reisz"
+        ],
+        "scolarite": "Écoles de la rue Eugène-Reisz · Paris 20ᵉ (relevé du Comité Tlemcen).",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C35.shtml"
         ]
       }
     },
