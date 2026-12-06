@@ -959,6 +959,35 @@
           "paris-20-ecole-tlemcen"
         ],
         "scolarite": "École de garçons du 104 rue de Belleville, puis école de garçons de la rue de Tlemcen au printemps 1937, avant son retour rue de Belleville. Le livret le nomme aussi Joseph Zaksenhaus."
+      },
+      "Joseph Fikman": {
+        "convoi": 23,
+        "camp": "Auschwitz",
+        "parcours": "Arrêté le 16 juillet 1942 avec sa mère Ruchla, sa sœur Jeanne et son frère Serge. Internés à Pithiviers, transférés à Drancy le 20 août, puis déportés ensemble le 24 août 1942.",
+        "devenir": "Assassiné à Auschwitz, selon le livret de l’établissement.",
+        "scolarite": "Maternelle de la rue des Maronites, puis école de garçons de la rue Julien-Lacroix (cours préparatoire).",
+        "lieux_associes": [
+          "paris-20-ecole-julien-lacroix"
+        ],
+        "sources": [
+          "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf"
+        ]
+      },
+      "Mayer Grynberg": {
+        "convoi": 7,
+        "camp": "Auschwitz",
+        "alias": "Icek-Majer Grynberg, Isidore Grynberg",
+        "naissance": "26 septembre 1925",
+        "parcours": "Arrêté seul dans sa famille le 16 juillet 1942, interné à Drancy et déporté le 19 juillet 1942.",
+        "devenir": "Non revenu de déportation. Le livret relève que les circonstances précises de son décès restent inconnues.",
+        "scolarite": "Entré au cours préparatoire à l’école du 104 rue de Belleville, puis inscrit en cours supérieur à l’école de garçons de la rue Levert en octobre 1937.",
+        "lieux_associes": [
+          "paris-20-ecole-104-belleville",
+          "paris-20-ecole-levert"
+        ],
+        "sources": [
+          "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf"
+        ]
       }
     }
   }
