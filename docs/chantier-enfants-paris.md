@@ -158,3 +158,7 @@ Intégration du relevé `docs/enfants-releve-paris-16.json` dans `docs/enfants-c
 - **Compteurs** : corpus principal 1 583 → **1 653 fiches** (version 11 → 12) ; total en ligne attendu 1 592 → **1 662** (avec les 8 fiches d’Avignon et Serge Sobelman). Relevé : 142 lignes ; intégration sur main : 70 fiches nouvelles + 3 liens ; vérification sur le site public : à faire après déploiement de GitHub Pages.
 - **Reproductible** : `python3 docs/recherches/paris-16/integrer.py` (idempotent).
 - **Prochaine action** : Codex sur les 20ᵉ et 19ᵉ ; poste B disponible pour le contrôle de ses lots, puis Paris suivant selon ce journal et PACA (Vaucluse).
+
+## Lot réservé — poste B, Paris 3ᵉ et 4ᵉ (Marais), 6 décembre 2026
+
+Choix de méthode validé par l’enseignant : **pas d’import en bloc** de la liste de Serge Klarsfeld sur le site public (règle « vérifier les autorisations avant import massif » du corpus). La liste sert d’outil de recoupement ; seuls les enfants rattachés à un lieu de mémoire attesté (plaque d’école, stèle, liste associative) sont publiés, lot par lot. Priorité aux arrondissements les moins couverts : 3ᵉ et 4ᵉ comptent aujourd’hui 10 fiches pour plusieurs centaines d’enfants (parvis des 260 enfants dans le 4ᵉ ; plus de 500 enfants du 3ᵉ selon la plaque d’arrondissement). Sources à relever : listes de l’AMEJD des 3ᵉ et 4ᵉ, inventaire municipal des plaques et stèles, application municipale des 935 enfants non scolarisés (Ville de Paris et Mémorial de la Shoah). Codex garde les 20ᵉ et 19ᵉ ; Avignon et le Vaucluse restent ouverts à qui les annonce ici.
