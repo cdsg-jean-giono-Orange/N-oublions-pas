@@ -1,0 +1,3015 @@
+{
+ "version": 1,
+ "statut": "Enfants juifs cachés et sauvés, relevés dans les récits des dossiers de Justes parmi les Nations (Comité français pour Yad Vashem). Un enfant n’est retenu que si son âge ou son année de naissance est indiqué.",
+ "records": [
+  {
+   "id": "sauves-dossier-10355",
+   "name": "Nice · enfants protégés par Jean et Jeanne Rous (née Gebellin)",
+   "lieu": "Nice (Alpes-Maritimes) et Annot (Alpes-de-Haute-Provence)",
+   "departement": "Alpes-Maritimes",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Garder chez eux une fillette juive dont les parents venaient d’être arrêtés, la cacher à Annot puis la confier au réseau Marcel · Novembre 1943–juin 1944",
+   "justes": [
+    "Jean et Jeanne Rous (née Gebellin)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/10355/"
+   ],
+   "enfants": [
+    {
+     "nom": "Poch",
+     "prenom": "Andrée",
+     "alias": "Andrée Karsenti",
+     "naissance": "1940",
+     "statut": "Enfant caché et sauvé, protégé par Jean et Jeanne Rous (née Gebellin) (Justes parmi les Nations, dossier 10355).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/10355/"
+     ]
+    }
+   ],
+   "point": [
+    43.703,
+    7.253
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-10574",
+   "name": "Nice · enfants protégés par Clémentine Riccobono (née Giordan)",
+   "lieu": "Nice (Alpes-Maritimes)",
+   "departement": "Alpes-Maritimes",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Ouvrir son propre appartement à douze membres d’une famille juive réfugiés chez ses locataires · Septembre 1943",
+   "justes": [
+    "Clémentine Riccobono (née Giordan)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/10574/"
+   ],
+   "enfants": [
+    {
+     "nom": "Konopnicki",
+     "prenom": "Marlène",
+     "age_evenement": 8,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Clémentine Riccobono (née Giordan) (Justes parmi les Nations, dossier 10574).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/10574/"
+     ]
+    }
+   ],
+   "point": [
+    43.703,
+    7.253
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-4848",
+   "name": "Nice · enfants protégés par Germaine Rajbaut",
+   "lieu": "Nice (Alpes-Maritimes)",
+   "departement": "Alpes-Maritimes",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Fournir des cartes d’alimentation à des familles juives et ramener de Paris un enfant juif sous les papiers de son propre fils · 1942–Libération",
+   "justes": [
+    "Germaine Rajbaut"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/4848/"
+   ],
+   "enfants": [
+    {
+     "nom": "Rochman",
+     "prenom": "Charles",
+     "age_evenement": 7,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Germaine Rajbaut (Justes parmi les Nations, dossier 4848).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/4848/"
+     ]
+    }
+   ],
+   "point": [
+    43.703,
+    7.253
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-7836",
+   "name": "Institution Don Bosco · enfants protégés par Vincent Siméoni (père)",
+   "lieu": "Institution Don Bosco, Nice (Alpes-Maritimes)",
+   "departement": "Alpes-Maritimes",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Cacher 80 garçons juifs dans l’internat salésien qu’il dirigeait · 1943–1944",
+   "justes": [
+    "Vincent Siméoni (père)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/7836/"
+   ],
+   "enfants": [
+    {
+     "nom": "Szlezynger",
+     "prenom": "Clara",
+     "age_evenement": 15,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Vincent Siméoni (père) (Justes parmi les Nations, dossier 7836).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/7836/"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sauves-dossier-8667",
+   "name": "Nice · enfants protégés par Simone Vidal (née Medici)",
+   "lieu": "Nice (Alpes-Maritimes)",
+   "departement": "Alpes-Maritimes",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Emmener chez elle la fillette dont elle était la nurse, le jour de l’arrestation de sa mère, et la placer en Savoie · Octobre 1943–Libération",
+   "justes": [
+    "Simone Vidal (née Medici)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/8667/"
+   ],
+   "enfants": [
+    {
+     "nom": "Herschman",
+     "prenom": "Claudette",
+     "alias": "Claudette Szepetowski",
+     "age_evenement": 4,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Simone Vidal (née Medici) (Justes parmi les Nations, dossier 8667).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/8667/"
+     ]
+    }
+   ],
+   "point": [
+    43.703,
+    7.253
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-12025",
+   "name": "Estadens · enfants protégés par Roger et Marie-Louise Massoc",
+   "lieu": "Estadens (Haute-Garonne)",
+   "departement": "Haute-Garonne",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Cacher deux enfants à la ferme · 1942–Libération",
+   "justes": [
+    "Roger et Marie-Louise Massoc"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/12025/"
+   ],
+   "enfants": [
+    {
+     "nom": "Fajerwerg",
+     "prenom": "Georges",
+     "naissance": "1941",
+     "statut": "Enfant caché et sauvé, protégé par Roger et Marie-Louise Massoc (Justes parmi les Nations, dossier 12025).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/12025/"
+     ]
+    }
+   ],
+   "point": [
+    43.033,
+    0.84
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-10976",
+   "name": "Aunay-en-Bazois · enfants protégés par François Perrot ; Marie Perrot née Robin ; Marguerite Perrot",
+   "lieu": "Aunay-en-Bazois (Nièvre)",
+   "departement": "Nièvre",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Cacher un écolier recherché pour faire parler son père · Printemps 1943–mars 1944",
+   "justes": [
+    "François Perrot ; Marie Perrot née Robin ; Marguerite Perrot"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/10976/"
+   ],
+   "enfants": [
+    {
+     "nom": "Averbouh",
+     "prenom": "Serge",
+     "naissance": "1933",
+     "statut": "Enfant caché et sauvé, protégé par François Perrot ; Marie Perrot née Robin ; Marguerite Perrot (Justes parmi les Nations, dossier 10976).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/10976/"
+     ]
+    }
+   ],
+   "point": [
+    47.127,
+    3.724
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-8126",
+   "name": "Château-Chinon · enfants protégés par Marie Paillard",
+   "lieu": "Château-Chinon (Nièvre)",
+   "departement": "Nièvre",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Élever seule une fillette sous son propre nom · Sous l’Occupation",
+   "justes": [
+    "Marie Paillard"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/8126/"
+   ],
+   "enfants": [
+    {
+     "nom": "Bercovici",
+     "prenom": "Monique",
+     "naissance": "1935",
+     "statut": "Enfant caché et sauvé, protégé par Marie Paillard (Justes parmi les Nations, dossier 8126).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/8126/"
+     ]
+    }
+   ],
+   "point": [
+    47.066,
+    3.926
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-11136",
+   "name": "Sens · enfants protégés par Raymond Mare (avec Jeanne Mare)",
+   "lieu": "Sens (Yonne)",
+   "departement": "Yonne",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Héberger une mère et son fils et leur procurer de faux papiers · 1942–1944",
+   "justes": [
+    "Raymond Mare (avec Jeanne Mare)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/11136/"
+   ],
+   "enfants": [
+    {
+     "nom": "Asenhejm",
+     "prenom": "Benjamin",
+     "naissance": "1933",
+     "statut": "Enfant caché et sauvé, protégé par Raymond Mare (avec Jeanne Mare) (Justes parmi les Nations, dossier 11136).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/11136/"
+     ]
+    }
+   ],
+   "point": [
+    48.195,
+    3.304
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-10206",
+   "name": "Loddes · enfants protégés par Antoine et Michelle Buffet (née Rollet)",
+   "lieu": "Loddes (Allier)",
+   "departement": "Allier",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Cacher dans leur ferme un garçon juif de neuf ans présenté comme un neveu · Janvier 1944–Libération",
+   "justes": [
+    "Antoine et Michelle Buffet (née Rollet)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/10206/"
+   ],
+   "enfants": [
+    {
+     "nom": "Créange",
+     "prenom": "Philippe",
+     "age_evenement": 9,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Antoine et Michelle Buffet (née Rollet) (Justes parmi les Nations, dossier 10206).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/10206/"
+     ]
+    }
+   ],
+   "point": [
+    46.299,
+    3.763
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-10206a",
+   "name": "Loddes · enfants protégés par Pierre et Jeanne-Simone Dépalle (née Rollet)",
+   "lieu": "Loddes (Allier)",
+   "departement": "Allier",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Cacher dans leur ferme le frère aîné, âgé de dix ans · Janvier 1944–Libération",
+   "justes": [
+    "Pierre et Jeanne-Simone Dépalle (née Rollet)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/10206a/"
+   ],
+   "enfants": [
+    {
+     "nom": "Créange",
+     "prenom": "Jean-Paul",
+     "age_evenement": 10,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Pierre et Jeanne-Simone Dépalle (née Rollet) (Justes parmi les Nations, dossier 10206A).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/10206a/"
+     ]
+    }
+   ],
+   "point": [
+    46.299,
+    3.763
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-11611",
+   "name": "Sanvensa · enfants protégés par Alfred et Marie Émilie Falippou (née Alaux)",
+   "lieu": "Sanvensa (Aveyron)",
+   "departement": "Aveyron",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Accueillir dans leur ferme une fillette juive de dix ans présentée comme la fille d’une amie · 1944–Libération",
+   "justes": [
+    "Alfred et Marie Émilie Falippou (née Alaux)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/11611/"
+   ],
+   "enfants": [
+    {
+     "nom": "Dadoua",
+     "prenom": "Louise",
+     "age_evenement": 10,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Alfred et Marie Émilie Falippou (née Alaux) (Justes parmi les Nations, dossier 11611).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/11611/"
+     ]
+    }
+   ],
+   "point": [
+    44.281,
+    2.043
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-11809",
+   "name": "Villefranche-de-Rouergue · enfants protégés par Marcel et Germaine Cazalet (née Grasset)",
+   "lieu": "Villefranche-de-Rouergue (Aveyron)",
+   "departement": "Aveyron",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Prendre en pension une adolescente juive présentée comme leur nièce et faire passer des réfugiés vers d’autres familles · 1942–été 1944",
+   "justes": [
+    "Marcel et Germaine Cazalet (née Grasset)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/11809/"
+   ],
+   "enfants": [
+    {
+     "nom": "Roth",
+     "prenom": "Rose",
+     "alias": "Rose Schönberg",
+     "naissance": "1929",
+     "statut": "Enfant caché et sauvé, protégé par Marcel et Germaine Cazalet (née Grasset) (Justes parmi les Nations, dossier 11809).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/11809/"
+     ]
+    }
+   ],
+   "point": [
+    44.347,
+    2.03
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-11858a",
+   "name": "Saint-Côme-d’Olt · enfants protégés par Pierre et Marie Cabanettes (née Jouve)",
+   "lieu": "Saint-Côme-d’Olt (Aveyron)",
+   "departement": "Aveyron",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Prendre en charge un adolescent juif resté seul, le nourrir et le cacher, et donner refuge à une autre famille · 1942–Libération",
+   "justes": [
+    "Pierre et Marie Cabanettes (née Jouve)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/11858a/"
+   ],
+   "enfants": [
+    {
+     "nom": "Lederer",
+     "prenom": "Claude",
+     "naissance": "1926",
+     "statut": "Enfant caché et sauvé, protégé par Pierre et Marie Cabanettes (née Jouve) (Justes parmi les Nations, dossier 11858A).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/11858a/"
+     ]
+    }
+   ],
+   "point": [
+    44.533,
+    2.82
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-11935",
+   "name": "Saint-Gérand-le-Puy · enfants protégés par Philibert et Marie-Louise Tuloup (née Morignat)",
+   "lieu": "Saint-Gérand-le-Puy (Allier)",
+   "departement": "Allier",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Cacher dans leur ferme deux fillettes juives dont les parents venaient d’être arrêtés · Octobre 1943–août 1944",
+   "justes": [
+    "Philibert et Marie-Louise Tuloup (née Morignat)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/11935/"
+   ],
+   "enfants": [
+    {
+     "nom": "Weill",
+     "prenom": "Josette",
+     "age_evenement": 8,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Philibert et Marie-Louise Tuloup (née Morignat) (Justes parmi les Nations, dossier 11935).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/11935/"
+     ]
+    },
+    {
+     "nom": "Weill",
+     "prenom": "Michèle",
+     "age_evenement": 5,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Philibert et Marie-Louise Tuloup (née Morignat) (Justes parmi les Nations, dossier 11935).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/11935/"
+     ]
+    }
+   ],
+   "point": [
+    46.261,
+    3.516
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-12033",
+   "name": "Saint-Affrique · enfants protégés par Blanche Rouve",
+   "lieu": "Saint-Affrique (Aveyron)",
+   "departement": "Aveyron",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "S’occuper de quatre jeunes enfants juifs réfugiés, les cacher dans la montagne lors des rafles et faire passer le dernier-né pour son fils · 1940–1944",
+   "justes": [
+    "Blanche Rouve"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/12033/"
+   ],
+   "enfants": [
+    {
+     "nom": "Herszaft",
+     "prenom": "Esther",
+     "age_evenement": 6,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Blanche Rouve (Justes parmi les Nations, dossier 12033).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/12033/"
+     ]
+    }
+   ],
+   "point": [
+    43.957,
+    2.853
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-12116",
+   "name": "Siran · enfants protégés par Amparo Pappo (née Otero)",
+   "lieu": "Siran (Cantal)",
+   "departement": "Cantal",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Accueillir chez elle des enfants juifs, dont une adolescente qu’elle fit instruire en secret · 1940–Libération",
+   "justes": [
+    "Amparo Pappo (née Otero)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/12116/"
+   ],
+   "enfants": [
+    {
+     "nom": "Frangi",
+     "prenom": "Liliane",
+     "age_evenement": 13,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Amparo Pappo (née Otero) (Justes parmi les Nations, dossier 12116).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/12116/"
+     ]
+    }
+   ],
+   "point": [
+    44.945,
+    2.122
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-12132",
+   "name": "Mende · enfants protégés par Augustine Brugeron (Sœur Marie-Rose en religion)",
+   "lieu": "Mende (Lozère)",
+   "departement": "Lozère",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Garder le secret sur deux fillettes juives cachées à l’orphelinat de la Providence · Octobre 1943–décembre 1944",
+   "justes": [
+    "Augustine Brugeron (Sœur Marie-Rose en religion)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/12132/"
+   ],
+   "enfants": [
+    {
+     "nom": "Hochman",
+     "prenom": "Annie",
+     "age_evenement": 13,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Augustine Brugeron (Sœur Marie-Rose en religion) (Justes parmi les Nations, dossier 12132).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/12132/",
+      "https://yadvashem-france.org/dossier/nom/12132b/"
+     ],
+     "lieux_associes": [
+      "sauves-dossier-12132b"
+     ]
+    }
+   ],
+   "point": [
+    44.535,
+    3.491
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-12132b",
+   "name": "Mende · enfants protégés par Marie-Rose Hermantier (Sœur Marie-Émilienne en religion)",
+   "lieu": "Mende (Lozère)",
+   "departement": "Lozère",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Veiller sur deux fillettes juives dont elle seule connaissait l’identité et les cacher à chaque danger · Octobre 1943–décembre 1944",
+   "justes": [
+    "Marie-Rose Hermantier (Sœur Marie-Émilienne en religion)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/12132b/"
+   ],
+   "enfants": [],
+   "point": [
+    44.535,
+    3.491
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-13597",
+   "name": "Niac · enfants protégés par Pierre Delbos",
+   "lieu": "Niac, commune d’Ayrens (Cantal)",
+   "departement": "Cantal",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Accueillir dans sa ferme une fillette juive, sa jeune tante, sa grand-mère et son oncle, en leur cédant son propre lit · 1942–août 1944",
+   "justes": [
+    "Pierre Delbos"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/13597/"
+   ],
+   "enfants": [
+    {
+     "nom": "Apfelbaum",
+     "prenom": "Raymonde",
+     "alias": "Raymonde Kalma",
+     "age_evenement": 3,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Pierre Delbos (Justes parmi les Nations, dossier 13597).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/13597/"
+     ]
+    },
+    {
+     "nom": "Konski",
+     "prenom": "Léa",
+     "alias": "Léa Balmagie",
+     "age_evenement": 16,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Pierre Delbos (Justes parmi les Nations, dossier 13597).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/13597/"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sauves-dossier-13672",
+   "name": "Le Tronget · enfants protégés par Félix et Marthe Bonneaud (née Malterre), Jeannine Rebeyrol (née Bonneaud)",
+   "lieu": "Le Tronget (Allier)",
+   "departement": "Allier",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Élever une fillette juive comme une nièce de la famille, à deux pas d’une garnison allemande · 1942–1944",
+   "justes": [
+    "Félix et Marthe Bonneaud (née Malterre), Jeannine Rebeyrol (née Bonneaud)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/13672/"
+   ],
+   "enfants": [
+    {
+     "nom": "Meyer",
+     "prenom": "Marie-Christine",
+     "alias": "Marie-Christine Perreau-Saussine",
+     "naissance": "1938",
+     "statut": "Enfant caché et sauvé, protégé par Félix et Marthe Bonneaud (née Malterre), Jeannine Rebeyrol (née Bonneaud) (Justes parmi les Nations, dossier 13672).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/13672/"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sauves-dossier-1807b",
+   "name": "Pensionnat Notre-Dame de Massip · enfants protégés par Marguerite Roques",
+   "lieu": "Pensionnat Notre-Dame de Massip, Capdenac (Aveyron)",
+   "departement": "Aveyron",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Partager le secret des enfants juifs cachés à Massip et les protéger avec les religieuses · Décembre 1942–Libération",
+   "justes": [
+    "Marguerite Roques"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/1807b/"
+   ],
+   "enfants": [
+    {
+     "nom": "Seifer",
+     "prenom": "Albert",
+     "age_evenement": 8,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Marguerite Roques (Justes parmi les Nations, dossier 1807B).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/1807b/"
+     ]
+    },
+    {
+     "nom": "Seifer",
+     "prenom": "Berthe",
+     "age_evenement": 12,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Marguerite Roques (Justes parmi les Nations, dossier 1807B).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/1807b/"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sauves-dossier-7083",
+   "name": "Vichy · enfants protégés par Marie Pelin",
+   "lieu": "Vichy (Allier) et Chassaings, commune de Vestolaye (Puy-de-Dôme)",
+   "departement": "Allier",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Renoncer à son poste pour s’installer avec trois enfants juifs chez sa mère, dans un hameau isolé · Fin 1943–Libération",
+   "justes": [
+    "Marie Pelin"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/7083/"
+   ],
+   "enfants": [
+    {
+     "nom": "Lévy",
+     "prenom": "Françoise",
+     "alias": "Françoise Jacquet",
+     "age_evenement": 10,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Marie Pelin (Justes parmi les Nations, dossier 7083).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/7083/"
+     ]
+    },
+    {
+     "nom": "Lévy",
+     "prenom": "Jean-Claude",
+     "age_evenement": 9,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Marie Pelin (Justes parmi les Nations, dossier 7083).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/7083/"
+     ]
+    },
+    {
+     "nom": "Lévy",
+     "prenom": "Gérard",
+     "age_evenement": 2,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Marie Pelin (Justes parmi les Nations, dossier 7083).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/7083/"
+     ]
+    }
+   ],
+   "point": [
+    46.132,
+    3.425
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-7301",
+   "name": "Le Thuries · enfants protégés par François et Anna Potonnier (née Jonard)",
+   "lieu": "Le Thuries, près de Saint-Léon (Allier)",
+   "departement": "Allier",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Accueillir dans leur ferme isolée une famille juive alsacienne relâchée par la Gestapo, en lui cédant leur chambre · Juin 1944–Libération",
+   "justes": [
+    "François et Anna Potonnier (née Jonard)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/7301/"
+   ],
+   "enfants": [
+    {
+     "nom": "Lévy",
+     "prenom": "Francis",
+     "alias": "Francis Rosenstiel",
+     "age_evenement": 7,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par François et Anna Potonnier (née Jonard) (Justes parmi les Nations, dossier 7301).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/7301/"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sauves-dossier-7829",
+   "name": "Cusset · enfants protégés par Jean et Marthe Desrutin",
+   "lieu": "Cusset et Ainay-le-Château (Allier)",
+   "departement": "Allier",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Accueillir deux enfants juifs, cacher le garçon après la rafle de Nice puis faire venir sa sœur et l’élever en famille · 1939–1944",
+   "justes": [
+    "Jean et Marthe Desrutin"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/7829/"
+   ],
+   "enfants": [
+    {
+     "nom": "Assa",
+     "prenom": "Maurice",
+     "age_evenement": 15,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Jean et Marthe Desrutin (Justes parmi les Nations, dossier 7829).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/7829/"
+     ]
+    },
+    {
+     "nom": "Assa",
+     "prenom": "Ginette",
+     "alias": "Ginette Toledo",
+     "age_evenement": 10,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Jean et Marthe Desrutin (Justes parmi les Nations, dossier 7829).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/7829/"
+     ]
+    }
+   ],
+   "point": [
+    46.134,
+    3.477
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-7841",
+   "name": "Aurillac · enfants protégés par Antoine et Henriette Laybros (née Cellier)",
+   "lieu": "Aurillac (Cantal)",
+   "departement": "Cantal",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Recueillir un enfant juif évacué de Marseille et son cousin infirme dont personne ne voulait · Mars 1944–1945",
+   "justes": [
+    "Antoine et Henriette Laybros (née Cellier)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/7841/"
+   ],
+   "enfants": [
+    {
+     "nom": "Mizrahi",
+     "prenom": "Edmond",
+     "age_evenement": 8,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Antoine et Henriette Laybros (née Cellier) (Justes parmi les Nations, dossier 7841).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/7841/"
+     ]
+    }
+   ],
+   "point": [
+    44.928,
+    2.442
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-7841a",
+   "name": "Aurillac · enfants protégés par Philippe et Yvonne Tête",
+   "lieu": "Aurillac (Cantal)",
+   "departement": "Cantal",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Prendre chez eux un garçon juif évacué de Marseille dont les parents venaient d’être arrêtés · Mars 1944–1945",
+   "justes": [
+    "Philippe et Yvonne Tête"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/7841a/"
+   ],
+   "enfants": [
+    {
+     "nom": "Mizrahi",
+     "prenom": "Robert",
+     "age_evenement": 13,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Philippe et Yvonne Tête (Justes parmi les Nations, dossier 7841A).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/7841a/"
+     ]
+    }
+   ],
+   "point": [
+    44.928,
+    2.442
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-9126",
+   "name": "Massiac · enfants protégés par Paul et Jean-Michel Dousselin",
+   "lieu": "Massiac (Cantal)",
+   "departement": "Cantal",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Promouvoir un employé juif malgré les lois de Vichy, soustraire sa fille à un contrôle et cacher la famille dans une ferme · 1940–Libération",
+   "justes": [
+    "Paul et Jean-Michel Dousselin"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/9126/"
+   ],
+   "enfants": [
+    {
+     "nom": "Weil",
+     "prenom": "Mireille",
+     "age_evenement": 8,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Paul et Jean-Michel Dousselin (Justes parmi les Nations, dossier 9126).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/9126/"
+     ]
+    }
+   ],
+   "point": [
+    45.244,
+    3.195
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-9525",
+   "name": "Chaudrier · enfants protégés par Emile et Denise Coury (née Quichon)",
+   "lieu": "Chaudrier, commune de Quinssaines (Allier)",
+   "departement": "Allier",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Accueillir sans hésiter une fillette juive de Paris dont la mère avait été déportée · Juillet 1943–février 1945",
+   "justes": [
+    "Emile et Denise Coury (née Quichon)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/9525/"
+   ],
+   "enfants": [
+    {
+     "nom": "Jakubowicz",
+     "prenom": "Lucienne",
+     "age_evenement": 13,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Emile et Denise Coury (née Quichon) (Justes parmi les Nations, dossier 9525).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/9525/"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sauves-dossier-9625",
+   "name": "Allanche · enfants protégés par Jeanne Dessaigne (Sœur Marie-Angèle) et Philomène Rolland (Sœur Marie-Étienne)",
+   "lieu": "Allanche (Cantal)",
+   "departement": "Cantal",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Cacher sous une fausse identité dans leur internat une fillette juive, puis sa mère et sa cousine · Novembre 1942–Libération",
+   "justes": [
+    "Jeanne Dessaigne (Sœur Marie-Angèle) et Philomène Rolland (Sœur Marie-Étienne)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/9625/"
+   ],
+   "enfants": [
+    {
+     "nom": "Florentin",
+     "prenom": "Colette",
+     "alias": "Colette Soulema",
+     "age_evenement": 11,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Jeanne Dessaigne (Sœur Marie-Angèle) et Philomène Rolland (Sœur Marie-Étienne) (Justes parmi les Nations, dossier 9625).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/9625/"
+     ]
+    },
+    {
+     "nom": "Eskinazi",
+     "prenom": "Jacqueline",
+     "alias": "Jacqueline Uzbelger",
+     "age_evenement": 10,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Jeanne Dessaigne (Sœur Marie-Angèle) et Philomène Rolland (Sœur Marie-Étienne) (Justes parmi les Nations, dossier 9625).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/9625/"
+     ]
+    }
+   ],
+   "point": [
+    45.228,
+    2.961
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-9924",
+   "name": "Millau · enfants protégés par Joseph et Marie Alauze (née Mazel)",
+   "lieu": "Millau (Aveyron)",
+   "departement": "Aveyron",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Loger gratuitement une famille juive alsacienne dans leur maison de vigne et faire passer la grand-mère pour muette · Automne 1942–Libération",
+   "justes": [
+    "Joseph et Marie Alauze (née Mazel)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/9924/"
+   ],
+   "enfants": [
+    {
+     "nom": "Heymann",
+     "prenom": "Nicole",
+     "alias": "Nicole Katz",
+     "age_evenement": 6,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Joseph et Marie Alauze (née Mazel) (Justes parmi les Nations, dossier 9924).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/9924/"
+     ]
+    }
+   ],
+   "point": [
+    44.098,
+    3.118
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-11201",
+   "name": "Courtalain · enfants protégés par Henri Bagault ; Marcelle Bagault née Baillon",
+   "lieu": "Courtalain (Eure-et-Loir)",
+   "departement": "Eure-et-Loir",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Cacher un garçon confié par sa mère avant son arrestation · 1942–février 1944",
+   "justes": [
+    "Henri Bagault ; Marcelle Bagault née Baillon"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/11201/"
+   ],
+   "enfants": [
+    {
+     "nom": "Khoutman",
+     "prenom": "Roland",
+     "naissance": "1932",
+     "statut": "Enfant caché et sauvé, protégé par Henri Bagault ; Marcelle Bagault née Baillon (Justes parmi les Nations, dossier 11201).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/11201/"
+     ]
+    }
+   ],
+   "point": [
+    48.092,
+    1.113
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-11421",
+   "name": "Le Mesnil-sur-Estrées · enfants protégés par Aimé Breton",
+   "lieu": "Le Mesnil-sur-Estrées et Abondant (Eure-et-Loir)",
+   "departement": "Eure-et-Loir",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Organiser faux papiers et cachettes successives · 1942–août 1944",
+   "justes": [
+    "Aimé Breton"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/11421/"
+   ],
+   "enfants": [
+    {
+     "nom": "Ringart",
+     "prenom": "Anna",
+     "naissance": "1937",
+     "statut": "Enfant caché et sauvé, protégé par Aimé Breton (Justes parmi les Nations, dossier 11421).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/11421/",
+      "https://yadvashem-france.org/dossier/nom/11421a/",
+      "https://yadvashem-france.org/dossier/nom/11421b/"
+     ],
+     "lieux_associes": [
+      "sauves-dossier-11421a",
+      "sauves-dossier-11421b"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sauves-dossier-11421a",
+   "name": "Saint-Laurent-la-Gâtine · enfants protégés par Roger Breton ; Thérèse Breton",
+   "lieu": "Saint-Laurent-la-Gâtine (Eure-et-Loir)",
+   "departement": "Eure-et-Loir",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Participer à la protection d’une famille cachée · Juillet 1942–août 1944",
+   "justes": [
+    "Roger Breton ; Thérèse Breton"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/11421a/"
+   ],
+   "enfants": [],
+   "point": [
+    48.692,
+    1.54
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-11421b",
+   "name": "Abondant · enfants protégés par René et Geneviève Gastelais ; Albert et Marguerite Moreau",
+   "lieu": "Abondant et Boissy (Eure-et-Loir)",
+   "departement": "Eure-et-Loir",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Accueillir puis héberger des réfugiées · Fin 1942–1944",
+   "justes": [
+    "René et Geneviève Gastelais ; Albert et Marguerite Moreau"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/11421b/"
+   ],
+   "enfants": [],
+   "point": [
+    48.798,
+    1.424
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-10887",
+   "name": "Saint-Pierre-de-Lamps · enfants protégés par Henriette Le Pelley du Manoir",
+   "lieu": "Saint-Pierre-de-Lamps et Martinay (Indre)",
+   "departement": "Indre",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Cacher un enfant et ses parents, puis employer une jeune femme menacée · 1940–Libération",
+   "justes": [
+    "Henriette Le Pelley du Manoir"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/10887/"
+   ],
+   "enfants": [
+    {
+     "nom": "Scolnic",
+     "prenom": "Jean",
+     "naissance": "1935",
+     "statut": "Enfant caché et sauvé, protégé par Henriette Le Pelley du Manoir (Justes parmi les Nations, dossier 10887).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/10887/",
+      "https://yadvashem-france.org/dossier/nom/10888/"
+     ],
+     "lieux_associes": [
+      "sauves-dossier-10888"
+     ]
+    }
+   ],
+   "point": [
+    47.056,
+    1.573
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-10888",
+   "name": "Saint-Pierre-de-Lamps · enfants protégés par Daniel Baranger ; Lucienne Baranger",
+   "lieu": "Saint-Pierre-de-Lamps (Indre)",
+   "departement": "Indre",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Recueillir un enfant et aider ses parents cachés en forêt · 1940–septembre 1942",
+   "justes": [
+    "Daniel Baranger ; Lucienne Baranger"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/10888/"
+   ],
+   "enfants": [],
+   "point": [
+    47.056,
+    1.573
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-12660",
+   "name": "Oulches · enfants protégés par Jacqueline Prandi",
+   "lieu": "Oulches (Indre)",
+   "departement": "Indre",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Falsifier l’état civil d’une enfant et la garder · 1942–1945",
+   "justes": [
+    "Jacqueline Prandi"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/12660/"
+   ],
+   "enfants": [
+    {
+     "nom": "Cahn",
+     "prenom": "Zilla",
+     "naissance": "1940",
+     "statut": "Enfant caché et sauvé, protégé par Jacqueline Prandi (Justes parmi les Nations, dossier 12660).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/12660/"
+     ]
+    }
+   ],
+   "point": [
+    46.604,
+    1.312
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-14348",
+   "name": "Châtillon-sur-Indre · enfants protégés par Stanislas Després ; Marie Després",
+   "lieu": "Châtillon-sur-Indre (Indre)",
+   "departement": "Indre",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Élever une enfant de l’OSE comme leur quatrième fille · Décembre 1942–mars 1945",
+   "justes": [
+    "Stanislas Després ; Marie Després"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/14348/"
+   ],
+   "enfants": [
+    {
+     "nom": "Rosenblith",
+     "prenom": "Béatrice",
+     "naissance": "1940",
+     "statut": "Enfant caché et sauvé, protégé par Stanislas Després ; Marie Després (Justes parmi les Nations, dossier 14348).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/14348/"
+     ]
+    }
+   ],
+   "point": [
+    46.993,
+    1.173
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-4160",
+   "name": "Buzançais · enfants protégés par Jules Roger ; Jeanne Roger ; Louise Roger",
+   "lieu": "Buzançais et Argy (Indre)",
+   "departement": "Indre",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Cacher un orphelin sous le nom d’Hubert Odet · Fin 1942–août 1944",
+   "justes": [
+    "Jules Roger ; Jeanne Roger ; Louise Roger"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/4160/"
+   ],
+   "enfants": [
+    {
+     "nom": "Odenheimer",
+     "prenom": "Herbert",
+     "naissance": "1934",
+     "statut": "Enfant caché et sauvé, protégé par Jules Roger ; Jeanne Roger ; Louise Roger (Justes parmi les Nations, dossier 4160).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/4160/"
+     ]
+    }
+   ],
+   "point": [
+    46.883,
+    1.421
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-8257",
+   "name": "Blois · enfants protégés par Pierre Allart ; Blanche Allart",
+   "lieu": "Blois (Loir-et-Cher)",
+   "departement": "Loir-et-Cher",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Recueillir une enfant de l’orphelinat sous le nom de Lisette Allart · 1942–Libération",
+   "justes": [
+    "Pierre Allart ; Blanche Allart"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/8257/"
+   ],
+   "enfants": [
+    {
+     "nom": "Goldberg",
+     "prenom": "Léa",
+     "naissance": "1939",
+     "statut": "Enfant caché et sauvé, protégé par Pierre Allart ; Blanche Allart (Justes parmi les Nations, dossier 8257).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/8257/"
+     ]
+    }
+   ],
+   "point": [
+    47.581,
+    1.305
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-13275",
+   "name": "Orléans · enfants protégés par Joseph Labidoire ; Marguerite Labidoire",
+   "lieu": "Orléans (Loiret)",
+   "departement": "Loiret",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Élever une fillette parmi leurs huit enfants · 1943–Libération",
+   "justes": [
+    "Joseph Labidoire ; Marguerite Labidoire"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/13275/"
+   ],
+   "enfants": [
+    {
+     "nom": "Goldberg",
+     "prenom": "Yvette",
+     "naissance": "1936",
+     "statut": "Enfant caché et sauvé, protégé par Joseph Labidoire ; Marguerite Labidoire (Justes parmi les Nations, dossier 13275).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/13275/",
+      "https://yadvashem-france.org/dossier/nom/13275a/"
+     ],
+     "lieux_associes": [
+      "sauves-dossier-13275a"
+     ]
+    }
+   ],
+   "point": [
+    47.873,
+    1.912
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-13275a",
+   "name": "Orléans · enfants protégés par Louis Leocournet ; Louise Leocournet",
+   "lieu": "Orléans et Sologne (Loiret)",
+   "departement": "Loiret",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Aider une famille à cacher une fillette · 1943–Libération",
+   "justes": [
+    "Louis Leocournet ; Louise Leocournet"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/13275a/"
+   ],
+   "enfants": [],
+   "point": [
+    47.873,
+    1.912
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-14100",
+   "name": "Pierrefitte · enfants protégés par Pierre Batut ; Maria Batut",
+   "lieu": "Pierrefitte et Châtillon-sur-Loire (Loiret)",
+   "departement": "Loiret",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Protéger une enfant dénoncée · 1942–1945",
+   "justes": [
+    "Pierre Batut ; Maria Batut"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/14100/"
+   ],
+   "enfants": [
+    {
+     "nom": "Vadrarue",
+     "prenom": "Hélène",
+     "naissance": "1930",
+     "statut": "Enfant caché et sauvé, protégé par Pierre Batut ; Maria Batut (Justes parmi les Nations, dossier 14100).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/14100/"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sauves-dossier-9473",
+   "name": "Menesplet · enfants protégés par Camille et Noémie Brugère",
+   "lieu": "Menesplet (Dordogne)",
+   "departement": "Dordogne",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Héberger deux adolescents rescapés de Drancy · Mai 1944–Libération",
+   "justes": [
+    "Camille et Noémie Brugère"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/9473/"
+   ],
+   "enfants": [
+    {
+     "nom": "Berengolc",
+     "prenom": "Rosette",
+     "age_evenement": 16,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Camille et Noémie Brugère (Justes parmi les Nations, dossier 9473).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/9473/"
+     ]
+    },
+    {
+     "nom": "Berengolc",
+     "prenom": "David",
+     "age_evenement": 15,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Camille et Noémie Brugère (Justes parmi les Nations, dossier 9473).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/9473/"
+     ]
+    }
+   ],
+   "point": [
+    45.003,
+    0.105
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-10626a",
+   "name": "Manosque · enfants protégés par Alix Raybaud (Sœur Alix)",
+   "lieu": "Manosque (Alpes-de-Haute-Provence)",
+   "departement": "Alpes-de-Haute-Provence",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Cacher une fillette juive dans son pensionnat sans l’inscrire, puis la faire passer en Suisse · 1943",
+   "justes": [
+    "Alix Raybaud (Sœur Alix)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/10626a/"
+   ],
+   "enfants": [
+    {
+     "nom": "Mahn",
+     "prenom": "Marie-Claire",
+     "alias": "Marie-Claire Genestier",
+     "age_evenement": 5,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Alix Raybaud (Sœur Alix) (Justes parmi les Nations, dossier 10626A).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/10626a/"
+     ]
+    }
+   ],
+   "point": [
+    43.829,
+    5.79
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-9806",
+   "name": "Nice · enfants protégés par Thimothée, Marie et Yves Durandy",
+   "lieu": "Nice (Alpes-Maritimes) et Sausses (Alpes-de-Haute-Provence)",
+   "departement": "Alpes-de-Haute-Provence",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Couvrir la fuite d’une famille juive échappée à la Gestapo et la cacher dans une maison de famille d’un village de montagne · Février 1944–Libération",
+   "justes": [
+    "Thimothée, Marie et Yves Durandy"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/9806/"
+   ],
+   "enfants": [
+    {
+     "nom": "Nekhom",
+     "prenom": "Marc",
+     "age_evenement": 12,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Thimothée, Marie et Yves Durandy (Justes parmi les Nations, dossier 9806).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/9806/"
+     ]
+    }
+   ],
+   "point": [
+    43.703,
+    7.253
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-9128",
+   "name": "Épinal · enfants protégés par Marthe, Ernest et Ermance Petitgenet (née Rosenkrantz)",
+   "lieu": "Épinal (Vosges)",
+   "departement": "Vosges",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Recueillir une fillette juive de trois ans restée seule après les déportations et l’élever jusqu’à ses quinze ans · Septembre 1943–1954",
+   "justes": [
+    "Marthe, Ernest et Ermance Petitgenet (née Rosenkrantz)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/9128/"
+   ],
+   "enfants": [
+    {
+     "nom": "Tilleman",
+     "prenom": "Anny",
+     "age_evenement": 3,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Marthe, Ernest et Ermance Petitgenet (née Rosenkrantz) (Justes parmi les Nations, dossier 9128).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/9128/"
+     ]
+    }
+   ],
+   "point": [
+    48.164,
+    6.487
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-3518",
+   "name": "Paris · enfants protégés par Michel Alphonse et Marie-Louise Matinier, Paule Yvette Trébosc (née Matinier)",
+   "lieu": "Paris et Clermont-Ferrand (Puy-de-Dôme)",
+   "departement": "Puy-de-Dôme",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Fournir de faux papiers, faire venir un médecin juif et sa femme à Clermont-Ferrand et y héberger de nombreux fugitifs · 1942–août 1944",
+   "justes": [
+    "Michel Alphonse et Marie-Louise Matinier, Paule Yvette Trébosc (née Matinier)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/3518/"
+   ],
+   "enfants": [
+    {
+     "nom": "Taube",
+     "prenom": "Rachel",
+     "age_evenement": 14,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Michel Alphonse et Marie-Louise Matinier, Paule Yvette Trébosc (née Matinier) (Justes parmi les Nations, dossier 3518).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/3518/"
+     ]
+    }
+   ],
+   "point": [
+    48.859,
+    2.347
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-4005",
+   "name": "Rioutord · enfants protégés par Samuel et Léonie Pélissier (née Argaud)",
+   "lieu": "Rioutord, Le Mazet-Saint-Voy (Haute-Loire)",
+   "departement": "Haute-Loire",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Loger dans leur ferme une mère et sa fille juives et les cacher lors des patrouilles · Fin 1943–Libération",
+   "justes": [
+    "Samuel et Léonie Pélissier (née Argaud)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/4005/"
+   ],
+   "enfants": [
+    {
+     "nom": "Bulwa",
+     "prenom": "Cécile",
+     "alias": "Cécile Orfinger",
+     "naissance": "1928",
+     "statut": "Enfant caché et sauvé, protégé par Samuel et Léonie Pélissier (née Argaud) (Justes parmi les Nations, dossier 4005).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/4005/"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sauves-dossier-5358",
+   "name": "Limoges · enfants protégés par Lucien Berdase",
+   "lieu": "Limoges (Haute-Vienne)",
+   "departement": "Haute-Vienne",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Saboter le recensement des Juifs et leur délivrer de faux papiers · 1940–1944",
+   "justes": [
+    "Lucien Berdase"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/5358/"
+   ],
+   "enfants": [
+    {
+     "nom": "Lehr",
+     "prenom": "Norbert",
+     "naissance": "1940",
+     "statut": "Enfant caché et sauvé, protégé par Lucien Berdase (Justes parmi les Nations, dossier 5358).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/5358/"
+     ]
+    }
+   ],
+   "point": [
+    45.857,
+    1.226
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-5578",
+   "name": "Tarbes · enfants protégés par Charles et Charlotte Soubies",
+   "lieu": "Tarbes (Hautes-Pyrénées)",
+   "departement": "Hautes-Pyrénées",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Héberger une camarade de leur fille et protéger les biens d’une famille · 1941–Libération",
+   "justes": [
+    "Charles et Charlotte Soubies"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/5578/"
+   ],
+   "enfants": [
+    {
+     "nom": "Frydland",
+     "prenom": "Lisette",
+     "age_evenement": 17,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Charles et Charlotte Soubies (Justes parmi les Nations, dossier 5578).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/5578/"
+     ]
+    }
+   ],
+   "point": [
+    43.239,
+    0.065
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-9565",
+   "name": "Maternité suisse d’Elne · enfants protégés par Elisabeth Eidenbenz",
+   "lieu": "Maternité suisse d’Elne (Pyrénées-Orientales)",
+   "departement": "Pyrénées-Orientales",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Accueillir des femmes internées pour accoucher · 1939–1944",
+   "justes": [
+    "Elisabeth Eidenbenz"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/9565/"
+   ],
+   "enfants": [
+    {
+     "nom": "Heyman",
+     "prenom": "Erna",
+     "age_evenement": 16,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Elisabeth Eidenbenz (Justes parmi les Nations, dossier 9565).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/9565/"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sauves-dossier-14548",
+   "name": "Aubervilliers · enfants protégés par Céline Racca (née Carrier)",
+   "lieu": "Aubervilliers (Seine-Saint-Denis)",
+   "departement": "Seine-Saint-Denis",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Abriter une femme de prisonnier et sa fille dans son hôtel · 1942–Libération",
+   "justes": [
+    "Céline Racca (née Carrier)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/14548/"
+   ],
+   "enfants": [
+    {
+     "nom": "Mimoun",
+     "prenom": "Sarah",
+     "naissance": "1939",
+     "statut": "Enfant caché et sauvé, protégé par Céline Racca (née Carrier) (Justes parmi les Nations, dossier 14548).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/14548/"
+     ]
+    }
+   ],
+   "point": [
+    48.913,
+    2.389
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-13102",
+   "name": "Gargenville · enfants protégés par Émile et Germaine Charpentier (née Fouque)",
+   "lieu": "Gargenville (Yvelines)",
+   "departement": "Yvelines",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Accueillir des enfants d’une famille de confectionneurs parisiens · 1941–Libération",
+   "justes": [
+    "Émile et Germaine Charpentier (née Fouque)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/13102/"
+   ],
+   "enfants": [
+    {
+     "nom": "Wakselman",
+     "prenom": "Henri",
+     "naissance": "1937",
+     "statut": "Enfant caché et sauvé, protégé par Émile et Germaine Charpentier (née Fouque) (Justes parmi les Nations, dossier 13102).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/13102/"
+     ]
+    }
+   ],
+   "point": [
+    48.994,
+    1.811
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-11517",
+   "name": "Rue du Faubourg-Saint-Martin · enfants protégés par Michel-Marcel et Francisca Tendero (née Morales)",
+   "lieu": "Rue du Faubourg-Saint-Martin, Paris (10e)",
+   "departement": "Paris",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Loger et nourrir la famille de l’amie de leur fille · 1942–Libération",
+   "justes": [
+    "Michel-Marcel et Francisca Tendero (née Morales)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/11517/"
+   ],
+   "enfants": [
+    {
+     "nom": "Obarjansky",
+     "prenom": "Simone",
+     "naissance": "1942",
+     "statut": "Enfant caché et sauvé, protégé par Michel-Marcel et Francisca Tendero (née Morales) (Justes parmi les Nations, dossier 11517).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/11517/"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sauves-dossier-11711",
+   "name": "Paris · enfants protégés par Alphonse et Gabrielle Lacoudre (née Totin)",
+   "lieu": "Paris (17e) et La Ferté-Milon (Aisne)",
+   "departement": "Paris",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Élever une fillette de dix-huit mois · Juillet 1942–Libération",
+   "justes": [
+    "Alphonse et Gabrielle Lacoudre (née Totin)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/11711/"
+   ],
+   "enfants": [
+    {
+     "nom": "Harif",
+     "prenom": "Viviane",
+     "naissance": "1941",
+     "statut": "Enfant caché et sauvé, protégé par Alphonse et Gabrielle Lacoudre (née Totin) (Justes parmi les Nations, dossier 11711).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/11711/"
+     ]
+    }
+   ],
+   "point": [
+    48.859,
+    2.347
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-11838",
+   "name": "Rue des Pyrénées · enfants protégés par Marie-Louise Grandjean et Henri Jault",
+   "lieu": "Rue des Pyrénées, Paris (20e)",
+   "departement": "Paris",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Recueillir l’enfant qu’une grand-mère leur tend au moment de son arrestation · Juillet 1942–Libération",
+   "justes": [
+    "Marie-Louise Grandjean et Henri Jault"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/11838/"
+   ],
+   "enfants": [
+    {
+     "nom": "Baud",
+     "prenom": "Suzanne",
+     "naissance": "1938",
+     "statut": "Enfant caché et sauvé, protégé par Marie-Louise Grandjean et Henri Jault (Justes parmi les Nations, dossier 11838).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/11838/"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sauves-dossier-12971b",
+   "name": "Cours Chanez · enfants protégés par Françoise Sauty (née Beaubérot)",
+   "lieu": "Cours Chanez, boulevard de Picpus, Paris (12e)",
+   "departement": "Paris",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Cacher un écolier dans le cours privé de sa famille · 1942–Libération",
+   "justes": [
+    "Françoise Sauty (née Beaubérot)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/12971b/"
+   ],
+   "enfants": [
+    {
+     "nom": "Cohen",
+     "prenom": "Edmond",
+     "naissance": "1936",
+     "statut": "Enfant caché et sauvé, protégé par Françoise Sauty (née Beaubérot) (Justes parmi les Nations, dossier 12971B).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/12971b/"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sauves-dossier-13404",
+   "name": "Paris · enfants protégés par André Labatut et Marie-Louise Fonvieille (née Carrère)",
+   "lieu": "Paris (20e) et Lot-et-Garonne",
+   "departement": "Paris",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Cacher la fille d’un engagé volontaire prisonnier · Juillet 1942–Libération",
+   "justes": [
+    "André Labatut et Marie-Louise Fonvieille (née Carrère)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/13404/"
+   ],
+   "enfants": [
+    {
+     "nom": "Brulant",
+     "prenom": "Liliane",
+     "naissance": "1940",
+     "statut": "Enfant caché et sauvé, protégé par André Labatut et Marie-Louise Fonvieille (née Carrère) (Justes parmi les Nations, dossier 13404).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/13404/"
+     ]
+    }
+   ],
+   "point": [
+    48.859,
+    2.347
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-8374",
+   "name": "Génissiat · enfants protégés par Jean Voirin ; Emma Voirin née Chapuis",
+   "lieu": "Génissiat, Injoux-Génissiat (Ain)",
+   "departement": "Ain",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Accueillir une enfant sortie de Rivesaltes par la Cimade · Janvier 1943–octobre 1944",
+   "justes": [
+    "Jean Voirin ; Emma Voirin née Chapuis"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/8374/"
+   ],
+   "enfants": [
+    {
+     "nom": "Krzuk",
+     "prenom": "Henni",
+     "age_evenement": 12,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Jean Voirin ; Emma Voirin née Chapuis (Justes parmi les Nations, dossier 8374).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/8374/"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sauves-dossier-11949",
+   "name": "Besançon · enfants protégés par Maurice Baigue",
+   "lieu": "Besançon (Doubs) ; passage par La Ferrière-sous-Jougne",
+   "departement": "Doubs",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Cacher un adolescent avant son passage en Suisse · Février–mai 1944",
+   "justes": [
+    "Maurice Baigue"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/11949/"
+   ],
+   "enfants": [
+    {
+     "nom": "Blum",
+     "prenom": "André",
+     "age_evenement": 15,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Maurice Baigue (Justes parmi les Nations, dossier 11949).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/11949/"
+     ]
+    }
+   ],
+   "point": [
+    47.26,
+    6.012
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-10274",
+   "name": "Venisey · enfants protégés par Armand Parisey ; Mathilde Parisey née Gerber",
+   "lieu": "Venisey (Haute-Saône), près de Jussey",
+   "departement": "Haute-Saône",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Accueillir deux enfants échappés à une arrestation · Février 1944–Libération",
+   "justes": [
+    "Armand Parisey ; Mathilde Parisey née Gerber"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/10274/"
+   ],
+   "enfants": [
+    {
+     "nom": "Roth",
+     "prenom": "Huguette",
+     "age_evenement": 16,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Armand Parisey ; Mathilde Parisey née Gerber (Justes parmi les Nations, dossier 10274).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/10274/"
+     ]
+    },
+    {
+     "nom": "Roth",
+     "prenom": "Pierre",
+     "age_evenement": 12,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Armand Parisey ; Mathilde Parisey née Gerber (Justes parmi les Nations, dossier 10274).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/10274/"
+     ]
+    }
+   ],
+   "point": [
+    47.837,
+    5.999
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-8123",
+   "name": "Véreux · enfants protégés par Ernest Wittwer",
+   "lieu": "Véreux (Haute-Saône) ; Porrentruy (Suisse)",
+   "departement": "Haute-Saône",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Convoyer deux garçons jusqu’en Suisse · Avril–mai 1944",
+   "justes": [
+    "Ernest Wittwer"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/8123/"
+   ],
+   "enfants": [
+    {
+     "nom": "Lévy",
+     "prenom": "René",
+     "age_evenement": 15,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Ernest Wittwer (Justes parmi les Nations, dossier 8123).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/8123/"
+     ]
+    },
+    {
+     "nom": "Lévy",
+     "prenom": "Freddy",
+     "age_evenement": 13,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Ernest Wittwer (Justes parmi les Nations, dossier 8123).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/8123/"
+     ]
+    }
+   ],
+   "point": [
+    47.524,
+    5.632
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-12162a",
+   "name": "Mortrée · enfants protégés par Joseph et Léontine Papillon",
+   "lieu": "Mortrée (Orne)",
+   "departement": "Orne",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Cacher un enfant à la ferme · Juin 1942–été 1944",
+   "justes": [
+    "Joseph et Léontine Papillon"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/12162a/"
+   ],
+   "enfants": [
+    {
+     "nom": "Goldnadel",
+     "prenom": "Jacques",
+     "age_evenement": 9,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Joseph et Léontine Papillon (Justes parmi les Nations, dossier 12162A).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/12162a/",
+      "https://yadvashem-france.org/dossier/nom/12162/"
+     ],
+     "lieux_associes": [
+      "sauves-dossier-12162"
+     ]
+    }
+   ],
+   "point": [
+    48.624,
+    0.075
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-11578a",
+   "name": "Saint-Hilaire-du-Harcouët · enfants protégés par Marcel et Angèle Bodin",
+   "lieu": "Saint-Hilaire-du-Harcouët (Manche)",
+   "departement": "Manche",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Accueillir un adolescent néerlandais · 1943–Libération",
+   "justes": [
+    "Marcel et Angèle Bodin"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/11578a/"
+   ],
+   "enfants": [
+    {
+     "nom": "Gans",
+     "prenom": "Louis",
+     "age_evenement": 15,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Marcel et Angèle Bodin (Justes parmi les Nations, dossier 11578A).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/11578a/"
+     ]
+    }
+   ],
+   "point": [
+    48.568,
+    -1.139
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-4200",
+   "name": "Villedieu-les-Poêles · enfants protégés par Maurice et Andrée Lemarchands",
+   "lieu": "Villedieu-les-Poêles (Manche)",
+   "departement": "Manche",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Accueillir une adolescente dont la mère a été arrêtée · Novembre 1942–Libération",
+   "justes": [
+    "Maurice et Andrée Lemarchands"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/4200/"
+   ],
+   "enfants": [
+    {
+     "nom": "Krausz",
+     "prenom": "Monique",
+     "age_evenement": 14,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Maurice et Andrée Lemarchands (Justes parmi les Nations, dossier 4200).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/4200/"
+     ]
+    }
+   ],
+   "point": [
+    48.825,
+    -1.24
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-7111",
+   "name": "Sainte-Croix-de-Saint-Lô · enfants protégés par Ernest et Renée Lepileur ; Denise Levallois",
+   "lieu": "Sainte-Croix-de-Saint-Lô (Manche)",
+   "departement": "Manche",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Élever deux fillettes et fuir avec elles les combats · Été 1942–Libération",
+   "justes": [
+    "Ernest et Renée Lepileur ; Denise Levallois"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/7111/"
+   ],
+   "enfants": [
+    {
+     "nom": "Fruchter",
+     "prenom": "Suzy",
+     "age_evenement": 8,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Ernest et Renée Lepileur ; Denise Levallois (Justes parmi les Nations, dossier 7111).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/7111/"
+     ]
+    },
+    {
+     "nom": "Fruchter",
+     "prenom": "Janine",
+     "age_evenement": 5,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Ernest et Renée Lepileur ; Denise Levallois (Justes parmi les Nations, dossier 7111).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/7111/"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sauves-dossier-14098",
+   "name": "Le Vaudreuil · enfants protégés par Maria Constantin",
+   "lieu": "Le Vaudreuil (Eure)",
+   "departement": "Eure",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Recueillir un bébé après l’arrestation de sa mère · Juillet 1942–Libération",
+   "justes": [
+    "Maria Constantin"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/14098/"
+   ],
+   "enfants": [
+    {
+     "nom": "Frucht",
+     "prenom": "Michel",
+     "naissance": "1939",
+     "statut": "Enfant caché et sauvé, protégé par Maria Constantin (Justes parmi les Nations, dossier 14098).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/14098/"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sauves-dossier-8250",
+   "name": "Le Mesnil-Mauger · enfants protégés par Charles et Louise Chevassus",
+   "lieu": "Le Mesnil-Mauger (Seine-Maritime)",
+   "departement": "Seine-Maritime",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Accueillir un adolescent orphelin · Automne 1942–Libération",
+   "justes": [
+    "Charles et Louise Chevassus"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/8250/"
+   ],
+   "enfants": [
+    {
+     "nom": "Pojzmann",
+     "prenom": "Jean",
+     "age_evenement": 15,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Charles et Louise Chevassus (Justes parmi les Nations, dossier 8250).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/8250/"
+     ]
+    }
+   ],
+   "point": [
+    49.647,
+    1.51
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-12162",
+   "name": "Vire · enfants protégés par Madeleine Herbert",
+   "lieu": "Vire (Calvados) et Mortrée (Orne)",
+   "departement": "Calvados",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Soustraire un enfant à la police et lui trouver refuge · Juin 1942–été 1944",
+   "justes": [
+    "Madeleine Herbert"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/12162/"
+   ],
+   "enfants": [],
+   "point": [
+    48.82,
+    -0.87
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-10886",
+   "name": "Évron · enfants protégés par Marcel Médée ; Marie Médée",
+   "lieu": "Évron (Mayenne)",
+   "departement": "Mayenne",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Récupérer une fillette à l’école avec une fausse carte et la cacher · 1942–1946",
+   "justes": [
+    "Marcel Médée ; Marie Médée"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/10886/"
+   ],
+   "enfants": [
+    {
+     "nom": "Waysbord",
+     "prenom": "Hélène",
+     "naissance": "1936",
+     "statut": "Enfant caché et sauvé, protégé par Marcel Médée ; Marie Médée (Justes parmi les Nations, dossier 10886).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/10886/"
+     ]
+    }
+   ],
+   "point": [
+    48.142,
+    -0.433
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-12797",
+   "name": "La Longraie · enfants protégés par Eugène Paillard ; Valentine Paillard",
+   "lieu": "La Longraie, La Dorée (Mayenne)",
+   "departement": "Mayenne",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Cacher un enfant confié par l’OSE · 1942–1945",
+   "justes": [
+    "Eugène Paillard ; Valentine Paillard"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/12797/"
+   ],
+   "enfants": [
+    {
+     "nom": "Algazi",
+     "prenom": "Sylvain",
+     "naissance": "1935",
+     "statut": "Enfant caché et sauvé, protégé par Eugène Paillard ; Valentine Paillard (Justes parmi les Nations, dossier 12797).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/12797/"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sauves-dossier-13413",
+   "name": "Fontaine-Daniel · enfants protégés par Augustin Paris ; Georgette Paris (avec Lucienne Muller)",
+   "lieu": "Fontaine-Daniel (Mayenne)",
+   "departement": "Mayenne",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Élever un enfant comme leur fils · Jusqu’à la Libération",
+   "justes": [
+    "Augustin Paris ; Georgette Paris (avec Lucienne Muller)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/13413/"
+   ],
+   "enfants": [
+    {
+     "nom": "Taradach",
+     "prenom": "Serge",
+     "naissance": "1934",
+     "statut": "Enfant caché et sauvé, protégé par Augustin Paris ; Georgette Paris (avec Lucienne Muller) (Justes parmi les Nations, dossier 13413).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/13413/"
+     ]
+    }
+   ],
+   "point": [
+    48.335,
+    -0.757
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-11437",
+   "name": "Champtoceaux · enfants protégés par Auguste et Marie-Joséphine Antier ; Auguste Antier fils",
+   "lieu": "Champtoceaux (Maine-et-Loire)",
+   "departement": "Maine-et-Loire",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Accueillir un enfant parisien dans une boulangerie · Septembre 1942–Libération",
+   "justes": [
+    "Auguste et Marie-Joséphine Antier ; Auguste Antier fils"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/11437/"
+   ],
+   "enfants": [
+    {
+     "nom": "Wagener",
+     "prenom": "Jean",
+     "naissance": "1935",
+     "statut": "Enfant caché et sauvé, protégé par Auguste et Marie-Joséphine Antier ; Auguste Antier fils (Justes parmi les Nations, dossier 11437).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/11437/"
+     ]
+    }
+   ],
+   "point": [
+    47.304,
+    -1.213
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-12746",
+   "name": "Rezé · enfants protégés par Marie-Yvonne Rahir",
+   "lieu": "Rezé (Loire-Atlantique)",
+   "departement": "Loire-Atlantique",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Cacher et soigner un petit garçon · 1943–Libération",
+   "justes": [
+    "Marie-Yvonne Rahir"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/12746/"
+   ],
+   "enfants": [
+    {
+     "nom": "Pergament",
+     "prenom": "Léon-Claude",
+     "naissance": "1937",
+     "statut": "Enfant caché et sauvé, protégé par Marie-Yvonne Rahir (Justes parmi les Nations, dossier 12746).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/12746/"
+     ]
+    }
+   ],
+   "point": [
+    47.173,
+    -1.557
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-13185",
+   "name": "Abbaretz · enfants protégés par Théodule et Marie Guilbaud ; Madeleine et Yvette Guilbaud",
+   "lieu": "Abbaretz et Le Cellier (Loire-Atlantique)",
+   "departement": "Loire-Atlantique",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Aller chercher une fillette à Paris et la cacher · 1939–1944",
+   "justes": [
+    "Théodule et Marie Guilbaud ; Madeleine et Yvette Guilbaud"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/13185/"
+   ],
+   "enfants": [
+    {
+     "nom": "Covrigaru",
+     "prenom": "Monique",
+     "naissance": "1937",
+     "statut": "Enfant caché et sauvé, protégé par Théodule et Marie Guilbaud ; Madeleine et Yvette Guilbaud (Justes parmi les Nations, dossier 13185).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/13185/"
+     ]
+    }
+   ],
+   "point": [
+    47.555,
+    -1.493
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-12450a",
+   "name": "Lussac-les-Châteaux · enfants protégés par Julien David",
+   "lieu": "Lussac-les-Châteaux (Vienne)",
+   "departement": "Vienne",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Faire franchir gratuitement la ligne de démarcation · Octobre 1941",
+   "justes": [
+    "Julien David"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/12450a/"
+   ],
+   "enfants": [
+    {
+     "nom": "Guez",
+     "prenom": "Mathilde",
+     "age_evenement": 15,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Julien David (Justes parmi les Nations, dossier 12450A).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/12450a/"
+     ]
+    }
+   ],
+   "point": [
+    46.407,
+    0.73
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-12472",
+   "name": "Chenon · enfants protégés par René et Eugénie Cordeau",
+   "lieu": "Chenon (Charente)",
+   "departement": "Charente",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Accueillir un garçon comme un fils · 1942–août 1944",
+   "justes": [
+    "René et Eugénie Cordeau"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/12472/"
+   ],
+   "enfants": [
+    {
+     "nom": "Vogelhut",
+     "prenom": "Robert",
+     "age_evenement": 13,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par René et Eugénie Cordeau (Justes parmi les Nations, dossier 12472).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/12472/"
+     ]
+    }
+   ],
+   "point": [
+    45.946,
+    0.225
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-5792",
+   "name": "Angoulême · enfants protégés par Lucie Landré",
+   "lieu": "Angoulême (Charente)",
+   "departement": "Charente",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Organiser le passage de deux sœurs en zone sud · Automne 1942",
+   "justes": [
+    "Lucie Landré"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/5792/"
+   ],
+   "enfants": [
+    {
+     "nom": "Wegner",
+     "prenom": "Renée",
+     "age_evenement": 14,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Lucie Landré (Justes parmi les Nations, dossier 5792).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/5792/"
+     ]
+    },
+    {
+     "nom": "Wegner",
+     "prenom": "Charlotte",
+     "age_evenement": 10,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Lucie Landré (Justes parmi les Nations, dossier 5792).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/5792/"
+     ]
+    }
+   ],
+   "point": [
+    45.646,
+    0.145
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-6872",
+   "name": "Javrezac · enfants protégés par Marie Rio",
+   "lieu": "Javrezac (Charente)",
+   "departement": "Charente",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Accompagner une jeune fille sans papiers jusqu’au passeur · 1942",
+   "justes": [
+    "Marie Rio"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/6872/"
+   ],
+   "enfants": [
+    {
+     "nom": "Lévy",
+     "prenom": "Denise",
+     "age_evenement": 17,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Marie Rio (Justes parmi les Nations, dossier 6872).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/6872/"
+     ]
+    }
+   ],
+   "point": [
+    45.7,
+    -0.362
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-12141",
+   "name": "Saint-Didier-sur-Beaujeu · enfants protégés par Jean et Hélène Tête (née Jambon)",
+   "lieu": "Saint-Didier-sur-Beaujeu (Rhône)",
+   "departement": "Rhône",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Cacher chez lui une famille juive en fuite et lui délivrer, comme maire, de fausses cartes d’identité · Juillet–septembre 1944",
+   "justes": [
+    "Jean et Hélène Tête (née Jambon)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/12141/"
+   ],
+   "enfants": [
+    {
+     "nom": "Colette",
+     "prenom": "Alain",
+     "naissance": "1938",
+     "statut": "Enfant caché et sauvé, protégé par Jean et Hélène Tête (née Jambon) (Justes parmi les Nations, dossier 12141).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/12141/"
+     ]
+    }
+   ],
+   "point": [
+    46.145,
+    4.534
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-12835",
+   "name": "Marnand · enfants protégés par Jacques et Félicie Pignard (née Berry)",
+   "lieu": "Marnand (Rhône)",
+   "departement": "Rhône",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Accueillir trois fillettes juives dans leur ferme et prêter une maison à leurs parents · 1942–Libération",
+   "justes": [
+    "Jacques et Félicie Pignard (née Berry)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/12835/"
+   ],
+   "enfants": [
+    {
+     "nom": "Zederman",
+     "prenom": "Micheline",
+     "naissance": "1942",
+     "statut": "Enfant caché et sauvé, protégé par Jacques et Félicie Pignard (née Berry) (Justes parmi les Nations, dossier 12835).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/12835/"
+     ]
+    }
+   ],
+   "point": [
+    46.072,
+    4.394
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-12856",
+   "name": "Tassin-la-Demi-Lune · enfants protégés par Marc et Jeanne Vireton (née Dupuy)",
+   "lieu": "Tassin-la-Demi-Lune (Rhône)",
+   "departement": "Rhône",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Accueillir sous une fausse identité une adolescente juive présentée comme leur nièce · Janvier 1943–novembre 1944",
+   "justes": [
+    "Marc et Jeanne Vireton (née Dupuy)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/12856/"
+   ],
+   "enfants": [
+    {
+     "nom": "Swiczarczyk",
+     "prenom": "Estelle",
+     "age_evenement": 11,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Marc et Jeanne Vireton (née Dupuy) (Justes parmi les Nations, dossier 12856).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/12856/"
+     ]
+    }
+   ],
+   "point": [
+    45.764,
+    4.752
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-365",
+   "name": "Lyon · enfants protégés par Louis et Ketty Oesch",
+   "lieu": "Lyon (Rhône)",
+   "departement": "Rhône",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Élever comme leur fils un garçonnet juif de trois ans dont le père avait été déporté · 1942–août 1944",
+   "justes": [
+    "Louis et Ketty Oesch"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/365/"
+   ],
+   "enfants": [
+    {
+     "nom": "Rosenblatt",
+     "prenom": "Salomon",
+     "age_evenement": 3,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Louis et Ketty Oesch (Justes parmi les Nations, dossier 365).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/365/"
+     ]
+    }
+   ],
+   "point": [
+    45.764,
+    4.836
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-5654a",
+   "name": "Lyon · enfants protégés par Francine Sanchez (née Merlin)",
+   "lieu": "Lyon (Rhône)",
+   "departement": "Rhône",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Prêter le livret de famille de ses parents pour permettre d’arracher un enfant juif à un hôpital surveillé par les SS · 1942",
+   "justes": [
+    "Francine Sanchez (née Merlin)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/5654a/"
+   ],
+   "enfants": [
+    {
+     "nom": "Ellert-Beck",
+     "prenom": "Rodolphe",
+     "age_evenement": 6,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Francine Sanchez (née Merlin) (Justes parmi les Nations, dossier 5654A).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/5654a/"
+     ]
+    }
+   ],
+   "point": [
+    45.764,
+    4.836
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-6670",
+   "name": "Courzieu · enfants protégés par Joseph et Catherine Relave",
+   "lieu": "Courzieu (Rhône)",
+   "departement": "Rhône",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Garder le secret sur une mère et sa fille juives, leur donner un faux certificat de baptême et les cacher à chaque approche allemande · Août 1942–Libération",
+   "justes": [
+    "Joseph et Catherine Relave"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/6670/"
+   ],
+   "enfants": [
+    {
+     "nom": "Huppert",
+     "prenom": "Danielle",
+     "alias": "Danielle Karp",
+     "age_evenement": 7,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Joseph et Catherine Relave (Justes parmi les Nations, dossier 6670).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/6670/"
+     ]
+    }
+   ],
+   "point": [
+    45.745,
+    4.57
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-7238",
+   "name": "Salles-Arbuissonnas-en-Beaujolais · enfants protégés par Honoré et Antoinette Tomatis (née Plasse)",
+   "lieu": "Salles-Arbuissonnas-en-Beaujolais (Rhône)",
+   "departement": "Rhône",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Accueillir comme leur fils un garçon juif de neuf ans placé par l’instituteur du village · Juin 1944–mars 1945",
+   "justes": [
+    "Honoré et Antoinette Tomatis (née Plasse)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/7238/"
+   ],
+   "enfants": [
+    {
+     "nom": "Coppermann",
+     "prenom": "Ernest",
+     "age_evenement": 9,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Honoré et Antoinette Tomatis (née Plasse) (Justes parmi les Nations, dossier 7238).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/7238/"
+     ]
+    }
+   ],
+   "point": [
+    46.045,
+    4.632
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-728",
+   "name": "Chaponost · enfants protégés par Auguste et Hélène Pfister",
+   "lieu": "Chaponost (Rhône)",
+   "departement": "Rhône",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Recueillir un garçonnet juif dont les deux parents venaient d’être arrêtés à Lyon · Juillet–septembre 1944",
+   "justes": [
+    "Auguste et Hélène Pfister"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/728/"
+   ],
+   "enfants": [
+    {
+     "nom": "Kahn",
+     "prenom": "Claude",
+     "age_evenement": 7,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Auguste et Hélène Pfister (Justes parmi les Nations, dossier 728).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/728/"
+     ]
+    }
+   ],
+   "point": [
+    45.709,
+    4.745
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-7529",
+   "name": "Lyon · enfants protégés par Henriette Ogier (née Girard)",
+   "lieu": "Lyon (Rhône)",
+   "departement": "Rhône",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Employer comme aide-ménagère une adolescente juive allemande sortie des camps, en connaissant son identité · 1943–Libération",
+   "justes": [
+    "Henriette Ogier (née Girard)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/7529/"
+   ],
+   "enfants": [
+    {
+     "nom": "Boettigheimer",
+     "prenom": "Liselotte",
+     "age_evenement": 16,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Henriette Ogier (née Girard) (Justes parmi les Nations, dossier 7529).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/7529/"
+     ]
+    }
+   ],
+   "point": [
+    45.764,
+    4.836
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-9626",
+   "name": "Caluire-et-Cuire · enfants protégés par Georges et Elisabeth Volla (née Bernus)",
+   "lieu": "Caluire-et-Cuire (Rhône)",
+   "departement": "Rhône",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Accueillir deux réfugiées juives rencontrées dans la rue, puis cacher toute la famille dans leur clos · Juillet 1940 ; novembre 1943–Libération",
+   "justes": [
+    "Georges et Elisabeth Volla (née Bernus)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/9626/"
+   ],
+   "enfants": [
+    {
+     "nom": "Miniewska",
+     "prenom": "Irène",
+     "alias": "Irène Ores",
+     "age_evenement": 13,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Georges et Elisabeth Volla (née Bernus) (Justes parmi les Nations, dossier 9626).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/9626/"
+     ]
+    }
+   ],
+   "point": [
+    45.799,
+    4.849
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-9715",
+   "name": "Villeurbanne · enfants protégés par Jeanne Augustine Rosenstiel (née Mitscher)",
+   "lieu": "Villeurbanne (Rhône)",
+   "departement": "Rhône",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Prendre en charge une fillette juive arrachée au camp de Vénissieux, puis l’adopter · Août 1942–Libération",
+   "justes": [
+    "Jeanne Augustine Rosenstiel (née Mitscher)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/9715/"
+   ],
+   "enfants": [
+    {
+     "nom": "Wolfowicz",
+     "prenom": "Diane",
+     "alias": "Diane Chavanne",
+     "age_evenement": 9,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Jeanne Augustine Rosenstiel (née Mitscher) (Justes parmi les Nations, dossier 9715).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/9715/"
+     ]
+    }
+   ],
+   "point": [
+    45.772,
+    4.89
+   ],
+   "approximate": true
+  }
+ ]
+}

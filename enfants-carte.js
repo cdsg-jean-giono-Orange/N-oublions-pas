@@ -705,12 +705,13 @@
   records = [lyon, chambon, ...fallback];
   try {
     const optionalJSON = path => fetch(path).then(result => result.ok ? result.json() : {}).catch(() => ({}));
-    const [response, biographies, avignon, memorial, paris20] = await Promise.all([
+    const [response, biographies, avignon, memorial, paris20, sauves] = await Promise.all([
       fetch('docs/enfants-corpus-pilote.json'),
       optionalJSON('docs/enfants-biographies.json'),
       optionalJSON('docs/enfants-avignon.json'),
       optionalJSON('docs/enfants-memorial.json'),
-      optionalJSON('docs/enfants-paris-20.json')
+      optionalJSON('docs/enfants-paris-20.json'),
+      optionalJSON('docs/enfants-sauves.json')
     ]);
     if (!response.ok) throw Error();
     const data = await response.json();
@@ -718,7 +719,7 @@
       ...item, categories: ['lieu_accueil', 'ecole', 'institution_scolaire'].includes(item.type) ? ['refuge'] : ['ecole'],
       ...metadata[item.id], ...item, name: item.name || metadata[item.id]?.name || item.lieu || 'Lieu à identifier'
     })), ...(avignon.records || []));
-    records.push(...(memorial.records || []), ...(paris20.records || []));
+    records.push(...(memorial.records || []), ...(paris20.records || []), ...(sauves.records || []));
     for (const record of records) {
       for (const child of record.enfants || []) {
         const biography = biographies[record.id]?.[nameOf(child)];

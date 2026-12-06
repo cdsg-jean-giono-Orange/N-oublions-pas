@@ -217,3 +217,13 @@ La plaque des 42 élèves est déjà intégrée au corpus principal. Les biograp
 ## Paris 20ᵉ — suite du livret Jean-Baptiste-Clément
 
 Deux fiches existantes enrichies : Joseph Fikman (convoi 23, avec Ruchla, Jeanne et Serge ; rattachement Julien-Lacroix) et Mayer Grynberg (convoi 7 ; Belleville et Levert). La maternelle des Maronites est citée dans le parcours de Joseph, sans nouveau repère. Le Joseph Fikman né en 1926, convoi 13, reste une fiche distincte. La date et les circonstances du décès de Mayer ne sont pas établies par le livret. Bilan du lot : 58 fiches enrichies, 18 repères scolaires. [Commit des données](https://github.com/cdsg-jean-giono-Orange/N-oublions-pas/commit/a73dacd297ab57b750d19fc5ad4eec92ca19a71c). Affichage public à vérifier.
+
+## Fin de lot — poste B, enfants sauvés (première série), 6 décembre 2026, soir
+
+- **Source** : récits des 2 211 dossiers de Justes parmi les Nations déjà relevés dans `docs/recherches/lot_*.json` (Comité français pour Yad Vashem), personnes aidées et récit de chaque dossier.
+- **Règle de prudence** : un enfant n’est retenu que si son prénom figure parmi les personnes aidées du dossier (on écarte les enfants des Justes eux-mêmes) **et** si le récit lui donne un âge de moins de 18 ans ou une année de naissance de 1924 ou après. Cinq dossiers à âges groupés ou nom absent ont été relus à la main (Asenhejm, Berengolc, Bulwa, Fruchter, Wegner). Homonymes déportés du Mémorial de Serge Klarsfeld vérifiés : aucun cas identique (mêmes nom, prénom et année).
+- **Intégré** : nouveau fichier `docs/enfants-sauves.json` (version 1), chargé par la page Enfants et par Mémo : **98 enfants sauvés** dans 92 dossiers (lieux catégorie « refuge », repère de la commune quand il est connu), un même enfant présent dans plusieurs dossiers n’a qu’une fiche (Anna Ringart, Annie Hochman, Jean Scolnic, Yvette Goldberg, Jacques Goldnadel), les autres dossiers en `lieux_associes`. Nom de naissance en nom principal, nom d’épouse en `alias`. Armand Morgensztern, déjà présent (accueil Roubaudi), non dupliqué.
+- **Section « Ils ont été sauvés »** : passe à environ 163 enfants cachés ou protégés et 5 revenus de déportation.
+- **Suite** : les 1 058 dossiers qui évoquent des enfants sans âge précis restent à exploiter (consulter la fiche de dossier pour l’âge) ; *Mémorial des 3 943 rescapés* pour les retours ; maisons de l’OSE.
+- **Contrôles** : `verifier-trains.py` 0 erreur ; `diagnostic-memo.py` sans ligne VIDE ; Mémo retrouve Yvette Goldberg, Andrée Poch, Cécile Bulwa (par son nom d’épouse Orfinger).
+- **Reproductible** : `python3 docs/recherches/enfants-sauves/construire.py [relevé Klarsfeld TSV]`.
