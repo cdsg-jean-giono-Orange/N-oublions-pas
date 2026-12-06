@@ -254,3 +254,9 @@ Page `vaucluse-plaques.html` reliée à la page Enfants et ouverte dans un nouve
 ### 2026-12-07 · poste B · enfants sauvés, série 3 et onglet
 - 32 dossiers de plus lus (Comité français pour Yad Vashem) ; 165 enfants sauvés retenus (151 → 165 après la série), tous placés sur la carte à l'échelle de la commune.
 - « Ils ont été sauvés » devient un onglet de enfants.html (#sauves) ; la vue par défaut redevient la page des enfants traqués et déportés, avec l'encart vert comme accès.
+
+## PACA — Marseille, premier rattachement scolaire, 7 décembre 2026
+
+`docs/enfants-paca.json` : fiche existante de Denise Marter (Marseille, convoi 74) enrichie et reliée aux lycées Thiers et Montgrand ainsi qu’au groupe scolaire inauguré en son hommage en 2024. Un enfant enrichi, trois lieux, aucune nouvelle fiche nominative. Les lieux restent sans coordonnées vérifiées. Sources : [Mémoire Vive de la Résistance](https://mvr.asso.fr/toros-mater/) et [Ville de Marseille](https://www.marseille.fr/education/actualites/inauguration-ecole-denise-toros-marter). Fichier chargé par la page Enfants et Mémo sur main. Contrôle du rattachement à la fiche du socle et de la syntaxe JS effectué ; affichage public à vérifier.
+
+À Marseille, la Verdière est une piste pour les lieux de rafle et d’hébergement ; il faut établir séparément les lieux de scolarité et recouper les divergences d’effectifs. Après Marseille, [l’inventaire scolaire de Nice](https://www.nice.fr/memoire-et-commemorations/shoah-et-devoir-de-transmission/les-plaques-commemoratives/) fournit les plaques Fuon Cauda, Calmette, Masséna, Saint-Philippe, Parc impérial et Saint-Pierre-d’Arène. Dépouiller les noms et rattacher les fiches existantes avant d’élargir aux autres communes des Alpes-Maritimes.
