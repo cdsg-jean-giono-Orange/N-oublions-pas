@@ -1,0 +1,322 @@
+(async () => {
+  const panel = document.getElementById('enfant-list');
+  const results = document.getElementById('lieux');
+  const search = document.getElementById('enfant-q');
+  const mode = document.getElementById('enfant-mode');
+  const total = document.getElementById('enfant-count');
+  const status = document.getElementById('plaques-status');
+  const mapContainer = document.getElementById('carte-enfants');
+  const france = [46.6, 2.4];
+  const paris = [48.8566, 2.3522];
+  const parisSource = 'https://opendata.paris.fr/explore/dataset/plaques_commemoratives_1939-1945/';
+  const colors = { plaque: '#2563eb', rafle: '#b91c1c', ecole: '#d97706', refuge: '#16803d' };
+  const labels = { plaque: 'Plaque commémorative', rafle: 'Arrestation ou rafle', ecole: 'Établissement', refuge: 'Refuge ou lieu de sauvetage' };
+  const metadata = {
+    izieu: { name: 'Maison d’Izieu', categories: ['rafle', 'ecole', 'refuge'], point: [45.65, 5.63], approximate: true },
+    'perigueux-saint-jean': { name: 'École Saint-Jean · Périgueux', categories: ['ecole', 'refuge'], point: [45.184, 0.721], approximate: true },
+    'clamart-segaux': { name: 'Institution Ségaux · Clamart', categories: ['ecole', 'refuge'], point: [48.801, 2.266], approximate: true },
+    roubaudi: { name: 'Accueil par Pierre Roubaudi', categories: ['ecole', 'refuge'] },
+    clerbois: { name: 'Accueil par Marcel et Lucienne Clerbois', categories: ['refuge'] },
+    'dieulefit-beauvallon': { name: 'École de Beauvallon · Dieulefit', categories: ['ecole', 'refuge'], point: [44.523, 5.066], approximate: true }
+  };
+  const markers = new Map();
+  let selected = null;
+  let scope = 'france';
+  let records = [];
+  let visible = [];
+  let map = null;
+  let layer = null;
+  if (typeof L !== 'undefined') {
+    map = L.map(mapContainer).setView(france, 6);
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+      maxZoom: 19
+    }).addTo(map);
+    layer = L.layerGroup().addTo(map);
+  } else {
+    mapContainer.textContent = 'Carte interactive indisponible. Les fiches et les liens de localisation restent accessibles.';
+  }
+
+  function externalLink(label, url) {
+    const link = el('a', label);
+    link.href = url;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    return link;
+  }
+
+  function appendSources(target, sources) {
+    if (!sources?.length) return;
+    const p = el('p', 'Sources : ');
+    sources.forEach((url, i) => {
+      if (i) p.append(' · ');
+      const host = new URL(url).hostname.replace(/^www\./, '');
+      p.append(externalLink(host, url));
+    });
+    target.append(p);
+  }
+
+  function nameOf(person) {
+    return [person.prenom, person.nom].filter(Boolean).join(' ');
+  }
+
+  function showLocation(record) {
+    if (!map || !record.point) return;
+    map.setView(record.point, record.approximate ? 12 : 16);
+    markers.get(record.id)?.openPopup();
+  }
+
+  function appendLocation(target, record) {
+    if (record.point && map) {
+      const button = el('button', 'Afficher sur la carte');
+      button.type = 'button';
+      button.onclick = () => showLocation(record);
+      target.append(button, ' ');
+    }
+    const query = record.approximate && record.address ? record.address : record.point?.join(',') || record.address;
+    if (query) {
+      const url = new URL('https://www.google.com/maps/search/');
+      url.searchParams.set('api', '1');
+      url.searchParams.set('query', query);
+      target.append(externalLink('Ouvrir dans Google Maps ↗', url));
+    }
+    if (!record.point && !record.address) target.append(el('p', 'Localisation à vérifier.'));
+    else if (record.approximate) target.append(el('p', 'Repère à l’échelle de la commune.'));
+  }
+
+  function appendJustes(target, record) {
+    if (!record.justes?.length) return;
+    const dossier = record.sources?.find(url => url.includes('yadvashem-france.org/dossier/'));
+    const p = el('p', 'Justes liés à ce lieu ou à ce dossier : ');
+    record.justes.forEach((nom, i) => {
+      if (i) p.append(' · ');
+      p.append(dossier ? externalLink(nom + ' ↗', dossier) : nom);
+    });
+    target.append(p);
+  }
+
+  function childId(record, child) {
+    return 'enfant-' + record.id + '-' + norm(nameOf(child)).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  }
+
+  function childCard(record, child) {
+    const card = el('details', '');
+    card.id = childId(record, child);
+    card.append(el('summary', nameOf(child)), el('p', child.statut || 'Parcours individuel à compléter.'));
+    if (child.convoi) card.append(el('p', 'Convoi n° ' + child.convoi));
+    card.append(el('p', record.name));
+    if (record.faits) card.append(el('p', 'Contexte du lieu : ' + record.faits));
+    appendJustes(card, record);
+    appendLocation(card, record);
+    appendSources(card, record.sources);
+    return card;
+  }
+
+  function placeCard(record) {
+    const card = el('article', '');
+    card.className = 'card';
+    card.id = 'lieu-' + record.id;
+    card.append(el('small', record.categories.map(category => labels[category]).join(' · ')));
+    card.append(el('h3', record.name));
+    if (record.address && record.address !== record.name) card.append(el('p', record.address));
+    if (record.date) card.append(el('p', new Date(record.date + 'T12:00:00').toLocaleDateString('fr-FR', { dateStyle: 'long' })));
+    if (record.faits) card.append(el('p', record.faits));
+    if (record.categories.includes('plaque')) {
+      card.append(el('p', 'Adresse de la plaque. Le lieu de l’arrestation et les noms restent à établir lorsqu’ils ne sont pas documentés.'));
+    }
+    appendJustes(card, record);
+    if (record.enfants?.length) {
+      const p = el('p', 'Fiches nominatives : ');
+      record.enfants.forEach((child, i) => {
+        if (i) p.append(' · ');
+        const link = el('a', nameOf(child));
+        link.href = '#' + childId(record, child);
+        p.append(link);
+      });
+      card.append(p);
+    }
+    appendLocation(card, record);
+    appendSources(card, record.sources);
+    return card;
+  }
+
+  function matches(record, child) {
+    const words = norm(search.value).trim().split(/\s+/).filter(Boolean);
+    const haystack = norm([record.name, record.address, record.faits, ...(record.justes || []),
+      ...record.categories.map(category => labels[category]), child ? nameOf(child) : ''].join(' '));
+    return words.every(word => haystack.includes(word));
+  }
+
+  function renderPanel() {
+    panel.replaceChildren();
+    const shortlist = selected ? visible.filter(record => record.id === selected) : visible;
+    if (mode.value === 'enfants') {
+      const children = shortlist.flatMap(record => (record.enfants || []).map(child => ({ record, child })))
+        .filter(({ record, child }) => matches(record, child))
+        .sort((a, b) => [a.child.nom, a.child.prenom].join(' ').localeCompare([b.child.nom, b.child.prenom].join(' '), 'fr'));
+      total.textContent = children.length + ' fiche(s) nominative(s)';
+      children.forEach(({ record, child }) => panel.append(childCard(record, child)));
+    } else {
+      const places = shortlist.filter(record => (mode.value === 'lieux' || record.categories.includes(mode.value)) && matches(record));
+      total.textContent = places.length + ' lieu(x)';
+      for (const record of places) {
+        const card = el('details', '');
+        card.append(el('summary', record.name));
+        const link = el('a', 'Ouvrir la fiche du lieu');
+        link.href = '#lieu-' + record.id;
+        card.append(el('p', record.faits || ''), link);
+        appendJustes(card, record);
+        appendLocation(card, record);
+        appendSources(card, record.sources);
+        card.open = selected === record.id;
+        panel.append(card);
+      }
+    }
+    if (!panel.childElementCount) panel.append(el('p', 'Aucun résultat dans cette sélection.'));
+  }
+
+  function draw() {
+    const active = new Set([...document.querySelectorAll('.mapfilters input:checked')].map(input => input.value));
+    visible = records.filter(record => (scope !== 'paris' || record.paris) &&
+      record.categories.some(category => active.has(category)) &&
+      (mode.value === 'enfants' || mode.value === 'lieux' || record.categories.includes(mode.value)));
+    if (!visible.some(record => record.id === selected)) selected = null;
+    layer?.clearLayers();
+    markers.clear();
+    results.replaceChildren();
+    for (const record of visible) {
+      results.append(placeCard(record));
+      if (!layer || !record.point) continue;
+      const color = colors[record.categories.find(category => active.has(category))];
+      const marker = L.circleMarker(record.point, { radius: 9, color, fillOpacity: .8, weight: 3 }).addTo(layer);
+      const pop = el('div', '');
+      const link = el('a', 'Ouvrir la fiche du lieu');
+      link.href = '#lieu-' + record.id;
+      pop.append(el('strong', record.name), el('p', record.categories.map(category => labels[category]).join(' · ')), link);
+      marker.bindPopup(pop);
+      marker.on('click', () => {
+        selected = record.id;
+        search.value = '';
+        if (mode.value === 'enfants' && !record.enfants?.length) mode.value = 'lieux';
+        renderPanel();
+      });
+      markers.set(record.id, marker);
+    }
+    renderPanel();
+  }
+
+  function openChildHash() {
+    const id = location.hash.slice(1);
+    if (!id.startsWith('enfant-')) return;
+    const record = records.find(item => item.enfants?.some(child => childId(item, child) === id));
+    if (!record) return;
+    scope = 'france';
+    mode.value = 'enfants';
+    selected = null;
+    search.value = '';
+    for (const input of document.querySelectorAll('.mapfilters input')) {
+      if (record.categories.includes(input.value)) input.checked = true;
+    }
+    draw();
+    const card = document.getElementById(id);
+    if (card) {
+      card.open = true;
+      card.scrollIntoView({ block: 'nearest' });
+    }
+  }
+
+  function reset(nextScope, nextMode, center, zoom) {
+    scope = nextScope;
+    mode.value = nextMode;
+    selected = null;
+    search.value = '';
+    document.querySelectorAll('.mapfilters input').forEach(input => { input.checked = true; });
+    draw();
+    map?.setView(center, zoom);
+  }
+
+  search.addEventListener('input', () => { selected = null; renderPanel(); });
+  mode.addEventListener('change', () => { selected = null; draw(); });
+  document.querySelectorAll('.mapfilters input').forEach(input => input.addEventListener('change', draw));
+  document.getElementById('zoom-paris').onclick = () => reset('paris', 'plaque', paris, 12);
+  document.getElementById('zoom-france').onclick = () => reset('france', 'lieux', france, 6);
+  document.getElementById('enfant-reset').onclick = () => reset('france', 'enfants', france, 6);
+  window.addEventListener('hashchange', openChildHash);
+
+  function plaque(address, point, id, facts) {
+    return { id: 'paris-plaque-' + id, name: address, address, point, paris: true,
+      categories: ['plaque'], faits: facts, sources: [parisSource] };
+  }
+
+  const inscription = 'Plaque à la mémoire des élèves juifs déportés.';
+  const fallback = [
+    plaque('Lycée Lamartine, 121 rue du Faubourg Poissonnière, Paris 9e', [48.878369, 2.349089], 'lamartine', inscription),
+    plaque('15 rue Neuve Saint-Pierre, Paris 4e', [48.853794, 2.363125], 'saint-pierre', inscription),
+    plaque('82 rue de Ménilmontant, Paris 20e', [48.868896, 2.390797], 'menilmontant', inscription),
+    plaque('9–11 rue de Lesseps, Paris 20e', [48.859058, 2.399708], 'lesseps', inscription)
+  ];
+  const lyon = {
+    id: 'lyon-paul-painleve', name: 'Plaque de l’école Paul-Painlevé · Lyon',
+    address: '164 rue Pierre-Corneille, 69003 Lyon', categories: ['plaque'],
+    faits: 'Plaque à la mémoire des enfants de l’école déportés en 1943 et 1944.',
+    sources: ['https://www.deportesdelyon.fr/commemorations']
+  };
+  const chambon = {
+    id: 'chambon-darcissac', name: 'Établissement de Roger Darcissac · Le Chambon-sur-Lignon',
+    address: 'Le Chambon-sur-Lignon, Haute-Loire', approximate: true, categories: ['ecole', 'refuge'],
+    faits: 'Roger Darcissac scolarise et protège Serge Sobelman au Chambon-sur-Lignon.',
+    enfants: [{ prenom: 'Serge', nom: 'Sobelman', statut: 'Protégé et scolarisé.' }],
+    justes: ['Roger Darcissac'], sources: ['https://yadvashem-france.org/dossier/nom/3905/']
+  };
+  records = [lyon, chambon, ...fallback];
+  try {
+    const response = await fetch('docs/enfants-corpus-pilote.json');
+    if (!response.ok) throw Error();
+    const data = await response.json();
+    records.unshift(...data.records.map(item => ({
+      ...item, categories: ['lieu_accueil', 'ecole', 'institution_scolaire'].includes(item.type) ? ['refuge'] : ['ecole'],
+      ...metadata[item.id], name: metadata[item.id]?.name || item.lieu || 'Lieu à identifier'
+    })));
+  } catch {
+    results.before(el('p', 'Les fiches du corpus pilote sont temporairement indisponibles.'));
+  }
+  draw();
+  openChildHash();
+  status.textContent = fallback.length + ' plaques de Paris disponibles · chargement du catalogue…';
+
+  try {
+    const items = [];
+    let offset = 0;
+    for (let page = 0; page < 20; page++) {
+      const url = new URL('https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/plaques_commemoratives_1939-1945/records');
+      url.searchParams.set('limit', '100');
+      url.searchParams.set('offset', String(offset));
+      const response = await fetch(url);
+      if (!response.ok) throw Error();
+      const data = await response.json();
+      const batch = data.results || [];
+      items.push(...batch);
+      offset += batch.length;
+      if (!batch.length || offset >= data.total_count) break;
+    }
+    const found = new Map();
+    for (const row of items) {
+      if (!/\b(?:eleves|ecolier\w*|lyceen\w*|enfants?)\b.*\bdeport/.test(norm(row.commemore))) continue;
+      const address = row.adresse_complete;
+      const g = row.geo_point_2d || row.geom || row.geo_point;
+      const pair = g?.geometry?.coordinates || g?.coordinates;
+      const lat = Number(g?.lat ?? pair?.[1]);
+      const lon = Number(g?.lon ?? pair?.[0]);
+      if (typeof address !== 'string' || !address.trim() || !(lat > 48.8 && lat < 49 && lon > 2.2 && lon < 2.5)) continue;
+      const key = lat.toFixed(5) + '-' + lon.toFixed(5);
+      if (!found.has(key)) found.set(key, plaque(address, [lat, lon], key, row.commemore));
+    }
+    if (!found.size) throw Error();
+    records = records.filter(record => !record.paris).concat([...found.values()]);
+    status.textContent = found.size + ' plaques parisiennes repérées dans Paris Data';
+    draw();
+    openChildHash();
+  } catch {
+    status.textContent = fallback.length + ' plaques parisiennes de référence · inventaire partiel';
+  }
+})();
