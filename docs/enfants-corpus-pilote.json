@@ -1115,15 +1115,6 @@
           ]
         },
         {
-          "nom": "Cattan",
-          "prenom": "Edgard",
-          "age": 16,
-          "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
-          "sources": [
-            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
-          ]
-        },
-        {
           "nom": "Sztajnberg",
           "prenom": "Koel",
           "age": 13,
@@ -7590,11 +7581,20 @@
           "naissance": "19 mai 1926",
           "convoi": 44,
           "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
-          "recoupement": "Nom complet, numéro de convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
+          "recoupement": "Le nom complet et l’âge de 16 ans concordent entre la plaque Jean-Baptiste-Clément et le relevé du 11ᵉ. La liste du convoi confirme sa naissance à Salonique le 19 mai 1926 et son passage par Drancy.",
           "sources": [
             "https://amejd11e.wordpress.com/enfants/",
-            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C44.shtml"
-          ]
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C44.shtml",
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1",
+            "https://www.esefarad.com/archivos/liste_enfants_sepharadies.pdf#page=4"
+          ],
+          "age": 16,
+          "lieu_naissance": "Salonique",
+          "lieux_associes": [
+            "paris-jean-baptiste-clement"
+          ],
+          "parcours": "Rassemblé à Drancy puis déporté le 9 novembre 1942 par le convoi 44.",
+          "devenir": "Mort en déportation, selon le mémorial des anciens élèves de Jean-Baptiste-Clément."
         },
         {
           "nom": "Cohen",
