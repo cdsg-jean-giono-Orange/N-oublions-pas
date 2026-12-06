@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "statut": "Corpus en cours d’enrichissement, avec sources et statuts par fiche.",
   "droits": "Liens et résumés factuels uniquement. Aucune photographie reproduite. Vérifier les autorisations avant import massif.",
   "records": [
@@ -1282,8 +1282,13 @@
           "age": 9,
           "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
           "sources": [
-            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
-          ]
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1",
+            "https://www.legifrance.gouv.fr/jorf/id/JORFARTI000001853071",
+            "https://convoisduloiret.org/deporte/wodka-sara-01-01-1896/"
+          ],
+          "convoi": 24,
+          "naissance": "24 novembre 1932, Paris 12e",
+          "recoupement": "Le livret de l’établissement identifie l’élève ; le Journal officiel documente son identité et son décès à Auschwitz ; le dossier de sa mère précise le numéro du convoi."
         },
         {
           "nom": "Handfus",
@@ -1300,8 +1305,13 @@
           "age": 7,
           "statut": "Élève ou ancien élève déporté et assassiné, inscrit sur la plaque de l’établissement.",
           "sources": [
-            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1"
-          ]
+            "https://cdn.paris.fr/paris/2020/10/01/659bf1a785797ebfde99852a4c9c793d.pdf#page=1",
+            "https://www.legifrance.gouv.fr/jorf/id/JORFARTI000001853071",
+            "https://convoisduloiret.org/deporte/wodka-sara-01-01-1896/"
+          ],
+          "convoi": 24,
+          "naissance": "1er décembre 1934, Paris 12e",
+          "recoupement": "Le livret de l’établissement identifie l’élève ; le Journal officiel documente son identité et son décès à Auschwitz ; le dossier de sa mère précise le numéro du convoi."
         },
         {
           "nom": "Lyskiewiez",
@@ -1413,6 +1423,220 @@
       "sources": [
         "https://www.memorialdelashoah.org/liberation-du-camp-de-drancy.html",
         "https://convoi77.org/deporte_bio/necha-goldsztejn/"
+      ]
+    },
+    {
+      "id": "paris-18-poissonniers-43",
+      "name": "École du 43 rue des Poissonniers · Paris 18e",
+      "place_type": "Ecole",
+      "address": "43 rue des Poissonniers, 75018 Paris",
+      "lieu": "Paris 18e",
+      "departement": "75",
+      "paris": true,
+      "categories": [
+        "ecole"
+      ],
+      "faits": "Lien scolaire relevé par l’AMEJD du 18e arrondissement.",
+      "sources": [
+        "https://amejd18e.wordpress.com/wp-content/uploads/2025/12/liste-totale-des-enfants-deportes-1-1.pdf"
+      ],
+      "enfants": [
+        {
+          "prenom": "Odette",
+          "nom": "Abbou",
+          "statut": "Déportée.",
+          "convoi": 57,
+          "sources": [
+            "https://amejd18e.wordpress.com/wp-content/uploads/2025/12/liste-totale-des-enfants-deportes-1-1.pdf",
+            "https://www.ushmm.org/media/images/vlpnamelist/AA0467/AA0467.pdf#page=68"
+          ],
+          "naissance": "27 février 1928, Alger",
+          "recoupement": "Nom, date de naissance et dernière adresse concordent dans le relevé scolaire et la liste du convoi."
+        }
+      ]
+    },
+    {
+      "id": "paris-18-clignancourt-61",
+      "name": "École du 61 rue de Clignancourt · Paris 18e",
+      "place_type": "Ecole",
+      "address": "61 rue de Clignancourt, 75018 Paris",
+      "lieu": "Paris 18e",
+      "departement": "75",
+      "paris": true,
+      "categories": [
+        "ecole"
+      ],
+      "faits": "Lien scolaire relevé par l’AMEJD du 18e arrondissement.",
+      "sources": [
+        "https://amejd18e.wordpress.com/wp-content/uploads/2025/12/liste-totale-des-enfants-deportes-1-1.pdf"
+      ],
+      "enfants": [
+        {
+          "prenom": "Colette",
+          "nom": "Ajdenbojm",
+          "statut": "Déportée.",
+          "convoi": 22,
+          "sources": [
+            "https://amejd18e.wordpress.com/wp-content/uploads/2025/12/liste-totale-des-enfants-deportes-1-1.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C22.shtml",
+            "https://stevemorse.org/france/see.php?Con=&ConvoyconvoiKind=exact&offset=901"
+          ],
+          "alias": "Colette Ajbenbojn",
+          "naissance": "13 novembre 1934, Paris",
+          "recoupement": "La date de naissance et la dernière adresse concordent. La graphie Ajbenbojn figure dans une édition de la liste du convoi."
+        }
+      ]
+    },
+    {
+      "id": "paris-18-clignancourt-63",
+      "name": "École du 63 rue de Clignancourt · Paris 18e",
+      "place_type": "Ecole",
+      "address": "63 rue de Clignancourt, 75018 Paris",
+      "lieu": "Paris 18e",
+      "departement": "75",
+      "paris": true,
+      "categories": [
+        "ecole"
+      ],
+      "faits": "Lien scolaire relevé par l’AMEJD du 18e arrondissement.",
+      "sources": [
+        "https://amejd18e.wordpress.com/wp-content/uploads/2025/12/liste-totale-des-enfants-deportes-1-1.pdf"
+      ],
+      "enfants": [
+        {
+          "prenom": "Maurice",
+          "nom": "Apelbaum",
+          "statut": "Déporté.",
+          "convoi": 24,
+          "sources": [
+            "https://amejd18e.wordpress.com/wp-content/uploads/2025/12/liste-totale-des-enfants-deportes-1-1.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C24.shtml"
+          ],
+          "naissance": "1er juillet 1930, Paris",
+          "recoupement": "Nom, date de naissance et dernière adresse concordent."
+        },
+        {
+          "prenom": "Max",
+          "nom": "Apelbaum",
+          "statut": "Déporté.",
+          "convoi": 24,
+          "sources": [
+            "https://amejd18e.wordpress.com/wp-content/uploads/2025/12/liste-totale-des-enfants-deportes-1-1.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C24.shtml"
+          ],
+          "naissance": "15 février 1932, Paris",
+          "recoupement": "Nom, date de naissance et dernière adresse concordent."
+        },
+        {
+          "prenom": "Élie",
+          "nom": "Béhar",
+          "statut": "Déporté à l’âge de 15 ans.",
+          "convoi": 77,
+          "sources": [
+            "https://amejd18e.wordpress.com/wp-content/uploads/2025/12/liste-totale-des-enfants-deportes-1-1.pdf",
+            "https://en.convoi77.org/list-of-the-deportees-of-convoy-77/"
+          ],
+          "recoupement": "Le dernier domicile et le convoi concordent. Le relevé AMEJD indique le 19 juin 1929, la liste du convoi le 17 juin 1929. Un homonyme adulte figure aussi sur la liste de ce convoi."
+        }
+      ]
+    },
+    {
+      "id": "paris-18-damremont-67",
+      "name": "École du 67 rue Damrémont · Paris 18e",
+      "place_type": "Ecole",
+      "address": "67 rue Damrémont, 75018 Paris",
+      "lieu": "Paris 18e",
+      "departement": "75",
+      "paris": true,
+      "categories": [
+        "ecole"
+      ],
+      "faits": "Lien scolaire relevé par l’AMEJD du 18e arrondissement.",
+      "sources": [
+        "https://amejd18e.wordpress.com/wp-content/uploads/2025/12/liste-totale-des-enfants-deportes-1-1.pdf"
+      ],
+      "enfants": [
+        {
+          "prenom": "Élie",
+          "nom": "Aronovitch",
+          "statut": "Déporté.",
+          "convoi": 22,
+          "sources": [
+            "https://amejd18e.wordpress.com/wp-content/uploads/2025/12/liste-totale-des-enfants-deportes-1-1.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C22.shtml",
+            "https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000028986904"
+          ],
+          "alias": "Élie Lucien Aronovitch ; Élie Aranovitch",
+          "naissance": "11 janvier 1930, Paris 18e",
+          "recoupement": "La date de naissance et la dernière adresse concordent malgré une variante du nom."
+        },
+        {
+          "prenom": "Jean",
+          "nom": "Aronovitch",
+          "statut": "Déporté.",
+          "convoi": 22,
+          "sources": [
+            "https://amejd18e.wordpress.com/wp-content/uploads/2025/12/liste-totale-des-enfants-deportes-1-1.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C22.shtml",
+            "https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000028986904"
+          ],
+          "alias": "Jean Aranovitch",
+          "recoupement": "Le relevé scolaire et la liste du convoi indiquent le 19 avril 1933. Le Journal officiel indique le 19 juillet 1933. La dernière adresse, le prénom et le convoi concordent."
+        }
+      ]
+    },
+    {
+      "id": "paris-hospitalieres-migneret",
+      "name": "École des Hospitalières-Saint-Gervais · Paris 4e",
+      "address": "10 rue des Hospitalières-Saint-Gervais, 75004 Paris",
+      "lieu": "Paris 4e",
+      "departement": "75",
+      "paris": true,
+      "categories": [
+        "ecole"
+      ],
+      "faits": "Joseph Migneret, directeur de l’école, a aidé des jeunes Juifs en les cachant ou en leur procurant des papiers. L’adresse indiquée est celle de l’école.",
+      "justes": [
+        "Joseph Migneret"
+      ],
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/4628/",
+        "https://www.paris.fr/lieux/ecole-polyvalente-des-hospitalieres-saint-gervais-776",
+        "https://paris.justes-parmi-les-nations.fr/"
+      ],
+      "enfants": [
+        {
+          "prenom": "Sarah",
+          "nom": "Traube",
+          "statut": "Élève de Joseph Migneret, cachée chez lui durant près de deux ans.",
+          "sources": [
+            "https://yadvashem-france.org/dossier/nom/4628/"
+          ]
+        },
+        {
+          "prenom": "Adolphe",
+          "nom": "Korman",
+          "statut": "Reçoit des faux papiers de Joseph Migneret pour lui, sa mère et sa sœur, qui franchissent la ligne de démarcation.",
+          "sources": [
+            "https://yadvashem-france.org/dossier/nom/4628/"
+          ]
+        },
+        {
+          "prenom": "René",
+          "nom": "Szpindel",
+          "statut": "Reçoit des faux papiers de Joseph Migneret en 1942.",
+          "sources": [
+            "https://yadvashem-france.org/dossier/nom/4628/"
+          ]
+        },
+        {
+          "prenom": "Joseph",
+          "nom": "Schulman",
+          "statut": "Blessé en tentant de s’évader d’un train de déportation. Joseph Migneret lui rend visite à l’hôpital et tente de le faire libérer.",
+          "sources": [
+            "https://yadvashem-france.org/dossier/nom/4628/"
+          ]
+        }
       ]
     }
   ]
