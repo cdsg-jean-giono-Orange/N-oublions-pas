@@ -44,6 +44,42 @@
       "sources": [
         "https://www.marseille.fr/education/actualites/inauguration-ecole-denise-toros-marter"
       ]
+    },
+    {
+      "id": "villelaure-plaque-ecole-communale",
+      "name": "Plaque du mur de l’école communale · Villelaure",
+      "address": "Place du monument aux morts, face à la mairie, 84530 Villelaure",
+      "lieu": "Villelaure",
+      "departement": "84",
+      "point": [
+        43.7051229,
+        5.4306141
+      ],
+      "categories": [
+        "plaque",
+        "ecole"
+      ],
+      "faits": "La plaque commémore les réfugiés juifs de Villelaure et leurs enfants. Un dossier pédagogique reproduit une photo de classe de 1942 où sont identifiées Golda Ajgengold, Bertha et Rachel Becher. Les sources consultées situent les arrestations dans la commune.",
+      "sources": [
+        "https://www.monuments-aux-morts.fr/monuments?detail=148263",
+        "https://www.pedagogie.ac-aix-marseille.fr/upload/docs/application/pdf/2016-03/mention_nationale_cnrd_2015_-_2nd7_lycee_val_de_durance_535462.pdf#page=31"
+      ],
+      "enfants": []
+    },
+    {
+      "id": "camaret-plaque-ravelin",
+      "name": "Plaque des familles réfugiées · Camaret-sur-Aygues",
+      "address": "Bâtiment communal derrière le Ravelin, Camaret-sur-Aygues",
+      "lieu": "Camaret-sur-Aygues",
+      "departement": "84",
+      "categories": [
+        "plaque"
+      ],
+      "faits": "La Ville commémore les familles Berenblut, Jeruchemson et Sacks, réfugiées dans ce bâtiment communal.",
+      "sources": [
+        "https://www.camaret.org/fr/actualites/article/devoilement-dune-plaque-commemorative"
+      ],
+      "enfants": []
     }
   ],
   "biographies": {
@@ -63,6 +99,83 @@
           "https://mvr.asso.fr/toros-mater/",
           "https://www.marseille.fr/education/actualites/inauguration-ecole-denise-toros-marter",
           "https://www.marseille.fr/sites/default/files/contenu/education/ecoles/livret-inauguration-groupe-scolaire-denise-toros-marter.pdf#page=5"
+        ]
+      }
+    },
+    "memorial-villelaure": {
+      "Abraham Ajgengold": {
+        "lieux_associes": [
+          "villelaure-plaque-ecole-communale"
+        ],
+        "sources": [
+          "https://www.monuments-aux-morts.fr/monuments?detail=148263"
+        ]
+      },
+      "Golda Ajgengold": {
+        "lieux_associes": [
+          "villelaure-plaque-ecole-communale"
+        ],
+        "sources": [
+          "https://www.monuments-aux-morts.fr/monuments?detail=148263",
+          "https://www.pedagogie.ac-aix-marseille.fr/upload/docs/application/pdf/2016-03/mention_nationale_cnrd_2015_-_2nd7_lycee_val_de_durance_535462.pdf#page=31"
+        ],
+        "scolarite": "École du village de Villelaure. Identifiée sur une photographie de classe de 1942 reproduite dans un dossier pédagogique."
+      },
+      "Bertha Becher": {
+        "lieux_associes": [
+          "villelaure-plaque-ecole-communale"
+        ],
+        "sources": [
+          "https://www.monuments-aux-morts.fr/monuments?detail=148263",
+          "https://www.pedagogie.ac-aix-marseille.fr/upload/docs/application/pdf/2016-03/mention_nationale_cnrd_2015_-_2nd7_lycee_val_de_durance_535462.pdf#page=31"
+        ],
+        "scolarite": "École du village de Villelaure. Identifiée sur une photographie de classe de 1942 reproduite dans un dossier pédagogique."
+      },
+      "Joachim Becher": {
+        "lieux_associes": [
+          "villelaure-plaque-ecole-communale"
+        ],
+        "sources": [
+          "https://www.monuments-aux-morts.fr/monuments?detail=148263"
+        ],
+        "recoupement": "La plaque donne Jacques Becher, 7 ans ; le relevé de l’AMEJD et le socle donnent Joachim Becher."
+      },
+      "Rachel Becher": {
+        "lieux_associes": [
+          "villelaure-plaque-ecole-communale"
+        ],
+        "sources": [
+          "https://www.monuments-aux-morts.fr/monuments?detail=148263",
+          "https://www.pedagogie.ac-aix-marseille.fr/upload/docs/application/pdf/2016-03/mention_nationale_cnrd_2015_-_2nd7_lycee_val_de_durance_535462.pdf#page=31"
+        ],
+        "scolarite": "École du village de Villelaure. Identifiée sur une photographie de classe de 1942 reproduite dans un dossier pédagogique."
+      },
+      "Isaac Strumer": {
+        "lieux_associes": [
+          "villelaure-plaque-ecole-communale"
+        ],
+        "sources": [
+          "https://www.monuments-aux-morts.fr/monuments?detail=148263"
+        ]
+      }
+    },
+    "memorial-camaret-s-aigues": {
+      "Albert Jeruchemson": {
+        "lieux_associes": [
+          "camaret-plaque-ravelin"
+        ],
+        "sources": [
+          "https://www.camaret.org/fr/actualites/article/devoilement-dune-plaque-commemorative",
+          "https://www.levendel.com/AMEJDV.htm"
+        ]
+      },
+      "Hélène Jeruchemson": {
+        "lieux_associes": [
+          "camaret-plaque-ravelin"
+        ],
+        "sources": [
+          "https://www.camaret.org/fr/actualites/article/devoilement-dune-plaque-commemorative",
+          "https://www.levendel.com/AMEJDV.htm"
         ]
       }
     }
