@@ -40,3 +40,11 @@ Le relevé AMEJD comporte 760 entrées numérotées. Comparaison avec 54 listes 
 Résultat : 329 correspondances certaines selon ces critères, dont 4 fiches déjà présentes. Ajout de 325 fiches, dont 53 rattachées à la stèle du square Léon-Serpollet. Les adresses scolaires correspondent à 41 lieux après normalisation. Deux homonymes Gaston Grynszpan ont été conservés séparément, leurs dates de naissance et leurs convois étant différents. Les lignes incomplètes, divergences et noms sans correspondance ont été écartés de cette passe.
 
 Lorsqu’une adresse scolaire correspond exactement et sans ambiguïté à une plaque de Paris Data, la carte réutilise ses coordonnées et cite le catalogue. Le lien Google Maps reste disponible à partir de l’adresse pour les autres écoles.
+
+## Rapprochement systématique du 11ᵉ — 6 décembre 2026
+
+Le [relevé de l’AMEJD du 11ᵉ](https://amejd11e.wordpress.com/enfants/) associe des noms à des établissements ou à la stèle de la Folie-Titon et indique souvent l’âge à la déportation. La comparaison retient une correspondance unique dans la liste du convoi quand le nom complet et le numéro concordent et que l’âge indiqué concorde avec l’âge calculé à la date du départ. Les adresses de domicile n’ont pas été importées.
+
+Sur 455 correspondances ainsi retenues et rattachées à un lieu, 450 sont de nouvelles fiches et cinq étaient déjà connues dans le 18ᵉ. Ces cinq fiches renvoient désormais aussi au lieu scolaire ou commémoratif du 11ᵉ. Parmi les nouvelles entrées, 74 sont liées à la stèle du jardin de la Folie-Titon, au 28 rue de Chanzy. Les adresses scolaires désignent des lieux d’étude ou de commémoration selon le relevé, pas des adresses d’arrestation.
+
+Le site compte 942 fiches nominatives au total, dont 828 liées à des lieux parisiens. Ce périmètre est plus large que les seuls élèves inscrits sur les plaques scolaires ; il inclut les stèles des tout-petits et des parcours de sauvetage.
