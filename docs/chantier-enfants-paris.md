@@ -240,6 +240,15 @@ Le livret Jean-Baptiste-Clément et la liste du convoi 13 concordent sur l’ide
 
 Nom complet et âge (16 ans) concordants entre la plaque Jean-Baptiste-Clément et le relevé du 11ᵉ. La liste du convoi 44 confirme sa naissance à Salonique le 19 mai 1926 et son passage à Drancy. Une seule fiche reste dans le corpus principal, à l’école Keller, avec la plaque Jean-Baptiste-Clément en lieu associé. La divergence de rue du dernier domicile entre les sources n’a pas été tranchée. Zéro création, une entrée redondante consolidée. Contrôle du JSON après intégration effectué. [Commit](https://github.com/cdsg-jean-giono-Orange/N-oublions-pas/commit/c83237d1d0ed3eedfbbcf3922fab444e0311f01f). Affichage public à vérifier.
 
+<<<<<<< Updated upstream
 ## Vaucluse — carte du projet de plaques scolaires
 
 Page `vaucluse-plaques.html` reliée à la page Enfants et ouverte dans un nouvel onglet. Cinq communes au lancement : Orange, Gargas, Sorgues, Apt et Cadenet. Repères communaux, statuts et sources ; trois liens vers les fiches du socle pour Apt. Aucune école désignée pour une plaque à ce stade. Priorités d’archives : registres scolaires d’Apt, liste annexée à la note préfectorale n° 1074 pour Orange, identification nominative à Cadenet. [Inventaire](recherches/vaucluse/rafles-et-plaques.md).
+=======
+## Enfants sauvés — deuxième série : lecture des fiches de dossiers, 6 décembre 2026, soir (poste B)
+
+- **Méthode** : 251 dossiers de Justes évoquent des enfants (« fils », « fille », « sœurs »…) sans âge dans nos récits de travail. Leur fiche sur le site du Comité français pour Yad Vashem donne souvent l’âge ou l’année de naissance. Un enfant n’est retenu que s’il figure dans la **liste officielle « Personnes sauvées »** du dossier et si le texte donne son âge ou son année ; la phrase-preuve est notée.
+- **Relevé** : `docs/recherches/enfants-sauves/releve-dossiers.json` — 28 dossiers lus, **20 enfants** retenus (Grossman, Mizrahi, Bystryn, Potok, Israël, Fischer, Szpajzer, Fajerman, Haimovici, Ber, Cohen-Solal), 6 cas mis de côté avec leur motif (`a_verifier` : enfant non nommé, absent de la liste officielle, âges non attribuables). Le script de construction lit ce relevé.
+- **Total** : `docs/enfants-sauves.json` passe à **118 enfants sauvés** dans 104 dossiers.
+- **Pour continuer** : reprendre les dossiers non lus de la liste (fils, fille, sœurs… sans âge dans le récit), ajouter chaque enfant au relevé avec sa phrase-preuve, relancer `python3 docs/recherches/enfants-sauves/construire.py`, augmenter `enfants-carte.js?v=N` (les données suivent cette version). Le site du Comité peut être lu fiche par fiche ; ne pas aspirer l’index en masse.
+>>>>>>> Stashed changes

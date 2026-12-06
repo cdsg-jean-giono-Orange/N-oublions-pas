@@ -221,6 +221,117 @@
    "approximate": true
   },
   {
+   "id": "sauves-dossier-12123",
+   "name": "Pamiers · enfants protégés par Conception Faya",
+   "lieu": "Pamiers (Ariège)",
+   "departement": "Ariège",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Partager un petit logement avec deux familles · 1942–Libération",
+   "justes": [
+    "Conception Faya"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/12123/"
+   ],
+   "enfants": [
+    {
+     "nom": "Mizrahi",
+     "prenom": "Gisèle",
+     "alias": "Gisèle Molle",
+     "naissance": "1934",
+     "statut": "Enfant caché et sauvé, protégé par Conception Faya (Justes parmi les Nations, dossier 12123).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/12123/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Conception Faya",
+       "dossier": "12123"
+      }
+     ]
+    },
+    {
+     "nom": "Mizrahi",
+     "prenom": "Jacques",
+     "naissance": "1936",
+     "statut": "Enfant caché et sauvé, protégé par Conception Faya (Justes parmi les Nations, dossier 12123).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/12123/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Conception Faya",
+       "dossier": "12123"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/283287f35a0035154d94c288f6e95678.jpg",
+     "legende": "Conception Faya",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/12123/"
+    }
+   ],
+   "dossier": "12123",
+   "point": [
+    43.128,
+    1.617
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-11324c",
+   "name": "Palaminy · enfants protégés par Gabriel et Maria Féraud",
+   "lieu": "Palaminy (Haute-Garonne)",
+   "departement": "Haute-Garonne",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Accueillir une fillette au terme d’une chaîne de sauvetage · 1944–Libération",
+   "justes": [
+    "Gabriel et Maria Féraud"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/11324c/"
+   ],
+   "enfants": [
+    {
+     "nom": "Bystryn",
+     "prenom": "Jean-Claude",
+     "age_evenement": 4,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Gabriel et Maria Féraud (Justes parmi les Nations, dossier 11324C).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/11324c/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Gabriel et Maria Féraud",
+       "dossier": "11324C"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/a540629f4671929e659f36f99e087fb8.jpg",
+     "legende": "Photographie publiée dans le dossier",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11324c/"
+    }
+   ],
+   "dossier": "11324C",
+   "point": [
+    43.195,
+    1.059
+   ],
+   "approximate": true
+  },
+  {
    "id": "sauves-dossier-12025",
    "name": "Estadens · enfants protégés par Roger et Marie-Louise Massoc",
    "lieu": "Estadens (Haute-Garonne)",
@@ -270,6 +381,214 @@
    "point": [
     43.033,
     0.84
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-13008",
+   "name": "Orphelinat de Lévignac · enfants protégés par Gabrielle Sourgens (sœur Louise)",
+   "lieu": "Orphelinat de Lévignac (Haute-Garonne)",
+   "departement": "Haute-Garonne",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Cacher des enfants juifs dans un orphelinat · Mars 1943–Libération",
+   "justes": [
+    "Gabrielle Sourgens (sœur Louise)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/13008/"
+   ],
+   "enfants": [
+    {
+     "nom": "Potok",
+     "prenom": "Serge",
+     "alias": "Cylek Potok",
+     "naissance": "1935",
+     "statut": "Enfant caché et sauvé, protégé par Gabrielle Sourgens (sœur Louise) (Justes parmi les Nations, dossier 13008).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/13008/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Gabrielle Sourgens (sœur Louise)",
+       "dossier": "13008"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/d42b125e3cca7f95d6ea8de83befa222.jpg",
+     "legende": "Photographie publiée dans le dossier",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/13008/"
+    }
+   ],
+   "dossier": "13008"
+  },
+  {
+   "id": "sauves-dossier-13685",
+   "name": "Bagnères-de-Luchon · enfants protégés par Joséphine Rios-Cohen",
+   "lieu": "Bagnères-de-Luchon (Haute-Garonne)",
+   "departement": "Haute-Garonne",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Aider une famille à se cacher puis à passer en Espagne · 1941–1943",
+   "justes": [
+    "Joséphine Rios-Cohen"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/13685/"
+   ],
+   "enfants": [
+    {
+     "nom": "Grossman",
+     "prenom": "Jacqueline",
+     "alias": "Jacqueline Massing",
+     "naissance": "1931",
+     "statut": "Enfant caché et sauvé, protégé par Joséphine Rios-Cohen (Justes parmi les Nations, dossier 13685).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/13685/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Joséphine Rios-Cohen",
+       "dossier": "13685"
+      }
+     ]
+    },
+    {
+     "nom": "Grossman",
+     "prenom": "Évelyne",
+     "naissance": "1937",
+     "statut": "Enfant caché et sauvé, protégé par Joséphine Rios-Cohen (Justes parmi les Nations, dossier 13685).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/13685/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Joséphine Rios-Cohen",
+       "dossier": "13685"
+      }
+     ]
+    },
+    {
+     "nom": "Grossman",
+     "prenom": "Paulette",
+     "naissance": "1938",
+     "statut": "Enfant caché et sauvé, protégé par Joséphine Rios-Cohen (Justes parmi les Nations, dossier 13685).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/13685/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Joséphine Rios-Cohen",
+       "dossier": "13685"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/2ff0468b3fb6a92b313343ff9d03ddcc.jpg",
+     "legende": "Rios-Cohen Joséphine",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/13685/"
+    }
+   ],
+   "dossier": "13685",
+   "point": [
+    42.749,
+    0.626
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-10593",
+   "name": "Mâcon · enfants protégés par Albert Blanvillain ; Renée Blanvillain",
+   "lieu": "Mâcon et Sancé (Saône-et-Loire)",
+   "departement": "Saône-et-Loire",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Procurer de faux papiers, héberger et cacher une famille expulsée de Moselle · 1940–septembre 1944",
+   "justes": [
+    "Albert Blanvillain ; Renée Blanvillain"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/10593/"
+   ],
+   "enfants": [
+    {
+     "nom": "Israël",
+     "prenom": "Gilbert",
+     "age_evenement": 12,
+     "age_repere": "en 1940",
+     "statut": "Enfant caché et sauvé, protégé par Albert Blanvillain ; Renée Blanvillain (Justes parmi les Nations, dossier 10593).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/10593/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Albert Blanvillain ; Renée Blanvillain",
+       "dossier": "10593"
+      }
+     ]
+    },
+    {
+     "nom": "Israël",
+     "prenom": "Roland",
+     "alias": "Rolland Israël",
+     "age_evenement": 11,
+     "age_repere": "en 1940",
+     "statut": "Enfant caché et sauvé, protégé par Albert Blanvillain ; Renée Blanvillain (Justes parmi les Nations, dossier 10593).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/10593/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Albert Blanvillain ; Renée Blanvillain",
+       "dossier": "10593"
+      }
+     ]
+    },
+    {
+     "nom": "Israël",
+     "prenom": "Monique",
+     "age_evenement": 5,
+     "age_repere": "en 1940",
+     "statut": "Enfant caché et sauvé, protégé par Albert Blanvillain ; Renée Blanvillain (Justes parmi les Nations, dossier 10593).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/10593/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Albert Blanvillain ; Renée Blanvillain",
+       "dossier": "10593"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2024/11/Renee-Blanvillain.jpg",
+     "legende": "Renée Blanvillain",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/10593/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2024/11/Albert-Blanvillain.jpg",
+     "legende": "Albert Blanvillain",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/10593/"
+    }
+   ],
+   "dossier": "10593",
+   "point": [
+    46.327,
+    4.808
    ],
    "approximate": true
   },
@@ -380,6 +699,180 @@
    "approximate": true
   },
   {
+   "id": "sauves-dossier-9498",
+   "name": "Paris ; Vaussegrois · enfants protégés par Gustave Tompa",
+   "lieu": "Paris ; Vaussegrois, Brassy (Nièvre)",
+   "departement": "Nièvre",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Placer des enfants à la campagne et cacher leurs parents · 1943–1944",
+   "justes": [
+    "Gustave Tompa"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/9498/"
+   ],
+   "enfants": [
+    {
+     "nom": "Fischer",
+     "prenom": "Liliane",
+     "alias": "Liliane Farkas",
+     "age_evenement": 6,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Gustave Tompa (Justes parmi les Nations, dossier 9498).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/9498/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Gustave Tompa",
+       "dossier": "9498"
+      }
+     ]
+    },
+    {
+     "nom": "Fischer",
+     "prenom": "Georges",
+     "age_evenement": 12,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Gustave Tompa (Justes parmi les Nations, dossier 9498).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/9498/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Gustave Tompa",
+       "dossier": "9498"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/e65a8025fd439397c992fa3928aac2a6.jpg",
+     "legende": "Gustave Tompa",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/9498/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/230d7494e21a77b6a58b2fffab7d6847.jpg",
+     "legende": "1944, le fils de Gustave Tompa et Liliane Fischer-Farkas, petite fille sauvée",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/9498/"
+    }
+   ],
+   "dossier": "9498"
+  },
+  {
+   "id": "sauves-dossier-10185",
+   "name": "Champlost · enfants protégés par Désiré Nizier ; Marie Nizier",
+   "lieu": "Champlost (Yonne)",
+   "departement": "Yonne",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Loger une mère et sa fille au-dessus de leur maison · 1942–Libération",
+   "justes": [
+    "Désiré Nizier ; Marie Nizier"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/10185/"
+   ],
+   "enfants": [
+    {
+     "nom": "Szpajzer",
+     "prenom": "Muguette",
+     "age_evenement": 11,
+     "age_repere": "en 1939",
+     "statut": "Enfant caché et sauvé, protégé par Désiré Nizier ; Marie Nizier (Justes parmi les Nations, dossier 10185).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/10185/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Désiré Nizier ; Marie Nizier",
+       "dossier": "10185"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2024/12/Marie-et-Desire-Nizier-scaled.jpg",
+     "legende": "Marie et Désiré Nizier",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/10185/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/274d00f3ed7363a91a4cdee632ec641e.jpg",
+     "legende": "Muguette Szpajzer en 1943",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/10185/"
+    }
+   ],
+   "dossier": "10185",
+   "point": [
+    48.046,
+    3.648
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-10190",
+   "name": "Champlost · enfants protégés par Basile Roy ; Léonide Roy",
+   "lieu": "Champlost (Yonne)",
+   "departement": "Yonne",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Employer et cacher un adolescent à la ferme · 1942–Libération",
+   "justes": [
+    "Basile Roy ; Léonide Roy"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/10190/"
+   ],
+   "enfants": [
+    {
+     "nom": "Szpajzer",
+     "prenom": "Joseph",
+     "age_evenement": 16,
+     "age_repere": "en 1942",
+     "statut": "Enfant caché et sauvé, protégé par Basile Roy ; Léonide Roy (Justes parmi les Nations, dossier 10190).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/10190/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Basile Roy ; Léonide Roy",
+       "dossier": "10190"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/dc0f0dd8faa13ac4b1b0db3935f13621.jpg",
+     "legende": "De gauche à droite Marcel, Basile, Léonide et Maurice Roy",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/10190/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/4f9967d8daca0858a56d4925def25d98.jpg",
+     "legende": "Joseph Szpajzer, la personne sauvée, en 1940",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/10190/"
+    }
+   ],
+   "dossier": "10190",
+   "point": [
+    48.046,
+    3.648
+   ],
+   "approximate": true
+  },
+  {
    "id": "sauves-dossier-11136",
    "name": "Sens · enfants protégés par Raymond Mare (avec Jeanne Mare)",
    "lieu": "Sens (Yonne)",
@@ -423,6 +916,192 @@
    "point": [
     48.195,
     3.304
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-13050",
+   "name": "Stigny · enfants protégés par Jean-Charles Rigazio ; Marie-Thérèse Rigazio",
+   "lieu": "Stigny (Yonne)",
+   "departement": "Yonne",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Loger une mère et ses filles dans le grenier de la ferme · Juillet 1942–Libération",
+   "justes": [
+    "Jean-Charles Rigazio ; Marie-Thérèse Rigazio"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/13050/"
+   ],
+   "enfants": [
+    {
+     "nom": "Fajerman",
+     "prenom": "Fernande",
+     "alias": "Fernande Rozencwajg",
+     "naissance": "1933",
+     "statut": "Enfant caché et sauvé, protégé par Jean-Charles Rigazio ; Marie-Thérèse Rigazio (Justes parmi les Nations, dossier 13050).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/13050/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Jean-Charles Rigazio ; Marie-Thérèse Rigazio",
+       "dossier": "13050"
+      }
+     ]
+    },
+    {
+     "nom": "Fajerman",
+     "prenom": "Suzanne",
+     "alias": "Suzanne Marcos",
+     "naissance": "1939",
+     "statut": "Enfant caché et sauvé, protégé par Jean-Charles Rigazio ; Marie-Thérèse Rigazio (Justes parmi les Nations, dossier 13050).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/13050/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Jean-Charles Rigazio ; Marie-Thérèse Rigazio",
+       "dossier": "13050"
+      }
+     ]
+    },
+    {
+     "nom": "Fajerman",
+     "prenom": "Évelyne",
+     "alias": "Évelyne Krawczik",
+     "naissance": "1940",
+     "statut": "Enfant caché et sauvé, protégé par Jean-Charles Rigazio ; Marie-Thérèse Rigazio (Justes parmi les Nations, dossier 13050).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/13050/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Jean-Charles Rigazio ; Marie-Thérèse Rigazio",
+       "dossier": "13050"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/b4a630dea9d087a6d739feec217b3e37.jpg",
+     "legende": "Photographie publiée dans le dossier",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/13050/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2021/12/Marie-Thérèse-Rigazio.jpg",
+     "legende": "Marie-Thérèse Rigazio",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/13050/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/615edc92f07266430c90d9eb7d837923.jpg",
+     "legende": "En 1937, Jean-Charles Rigazio, son épouse et leur fille Rolande",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/13050/"
+    }
+   ],
+   "dossier": "13050",
+   "point": [
+    47.78,
+    4.238
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-9787a",
+   "name": "Villon · enfants protégés par Roger Roussy ; Simone Roussy née Parent",
+   "lieu": "Villon (Yonne)",
+   "departement": "Yonne",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Élever un enfant dont la famille a été déportée · 1939–1950",
+   "justes": [
+    "Roger Roussy ; Simone Roussy née Parent"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/9787a/"
+   ],
+   "enfants": [
+    {
+     "nom": "Haimovici",
+     "prenom": "Roger",
+     "alias": "Roger Hamon",
+     "age_evenement": 6,
+     "age_repere": "en 1939",
+     "statut": "Enfant caché et sauvé, protégé par Roger Roussy ; Simone Roussy née Parent (Justes parmi les Nations, dossier 9787A).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/9787a/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Roger Roussy ; Simone Roussy née Parent",
+       "dossier": "9787A"
+      }
+     ]
+    }
+   ],
+   "dossier": "9787A",
+   "point": [
+    47.898,
+    4.188
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-12449",
+   "name": "Beaumont-en-Argonne · enfants protégés par Albert et Clémence Ducloux",
+   "lieu": "Beaumont-en-Argonne (Ardennes)",
+   "departement": "Ardennes",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Sauver une mère et ses trois filles de la rafle de la WOL · Janvier 1944",
+   "justes": [
+    "Albert et Clémence Ducloux"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/12449/"
+   ],
+   "enfants": [
+    {
+     "nom": "Ber",
+     "prenom": "Ginette",
+     "naissance": "1943",
+     "statut": "Enfant caché et sauvé, protégé par Albert et Clémence Ducloux (Justes parmi les Nations, dossier 12449).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/12449/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Albert et Clémence Ducloux",
+       "dossier": "12449"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2024/05/EN19411-1536x1081.jpg",
+     "legende": "En 1941, Albert Ducloux (deuxième à gauche), Clémence sa femme (troisième à gauche) et leurs enfants Jean et Bernadette",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/12449/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/632a0ef08e380151260533c2c7e25598.jpg",
+     "legende": "1943 dans les Ardennes la famille des sauvées",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/12449/"
+    }
+   ],
+   "dossier": "12449",
+   "point": [
+    49.531,
+    5.028
    ],
    "approximate": true
   },
@@ -1122,6 +1801,54 @@
     }
    ],
    "dossier": "1807B"
+  },
+  {
+   "id": "sauves-dossier-5579",
+   "name": "Pierrefort · enfants protégés par Marie-Alice Vidal (Sœur Marie-Alice)",
+   "lieu": "Pierrefort (Cantal)",
+   "departement": "Cantal",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Accueillir dans sa maison de retraite une jeune mère juive enceinte et l’aider à accoucher clandestinement · Début 1944–Libération",
+   "justes": [
+    "Marie-Alice Vidal (Sœur Marie-Alice)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/5579/"
+   ],
+   "enfants": [
+    {
+     "nom": "Cohen-Solal",
+     "prenom": "Jacqueline",
+     "age_evenement": 1,
+     "age_repere": "au moment du sauvetage (moins de deux ans)",
+     "statut": "Enfant caché et sauvé, protégé par Marie-Alice Vidal (Sœur Marie-Alice) (Justes parmi les Nations, dossier 5579).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/5579/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Marie-Alice Vidal (Sœur Marie-Alice)",
+       "dossier": "5579"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2024/06/Soeur-Marie-Alice-Vidal-en-soin-infirmiers.jpg",
+     "legende": "Sœur Marie-Alice Vidal donnant des soins",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/5579/"
+    }
+   ],
+   "dossier": "5579",
+   "point": [
+    44.928,
+    2.836
+   ],
+   "approximate": true
   },
   {
    "id": "sauves-dossier-7083",

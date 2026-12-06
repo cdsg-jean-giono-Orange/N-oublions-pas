@@ -62,6 +62,14 @@ MANUELS = {
 }
 
 
+# Relevé fait sur les fiches de dossiers du Comité (âge ou année tirés du texte complet, enfant présent dans la liste officielle).
+RELEVE = json.load(open(os.path.join(ICI, 'releve-dossiers.json'), encoding='utf-8')) if os.path.exists(os.path.join(ICI, 'releve-dossiers.json')) else {'enfants': []}
+REPERES = {}
+for _e in RELEVE['enfants']:
+    MANUELS.setdefault(_e['dossier'], []).append((_e['prenom'], _e['nom'], _e.get('age'), _e.get('annee'), _e.get('alias') or ''))
+    REPERES[(_e['dossier'], _e['prenom'])] = _e.get('repere')
+
+
 def phrase_de(recit, pos):
     debut = max(recit.rfind('. ', 0, pos), recit.rfind('; ', 0, pos)) + 2
     fin = min([i for i in (recit.find('. ', pos), recit.find('; ', pos)) if i != -1] or [len(recit)])
@@ -151,7 +159,8 @@ def main():
             if an:
                 e['naissance'] = str(an)
             if age is not None:
-                e['age_evenement'], e['age_repere'] = age, 'au moment du sauvetage'
+                e['age_evenement'] = age
+                e['age_repere'] = REPERES.get((str(x.get('numero')), prenom)) or 'au moment du sauvetage'
             e['statut'] = 'Enfant caché et sauvé, protégé par ' + (x.get('justes') or 'des Justes parmi les Nations') + \
                           f" (Justes parmi les Nations, dossier {x.get('numero')})."
             e['sources'] = [x.get('source')]

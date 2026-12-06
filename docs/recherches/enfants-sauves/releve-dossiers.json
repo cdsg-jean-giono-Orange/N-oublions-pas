@@ -1,0 +1,217 @@
+{
+ "methode": "Lecture des fiches de dossiers du Comité français pour Yad Vashem : seuls les enfants inscrits dans la liste officielle « Personnes sauvées » et dont le texte du dossier donne l’âge ou l’année de naissance (moins de 18 ans en 1942) sont relevés ; la phrase-preuve est notée.",
+ "lus": [
+  "13685",
+  "11324C",
+  "12123",
+  "13008",
+  "9929",
+  "10028",
+  "10593",
+  "5086",
+  "9498",
+  "10185",
+  "10190",
+  "11213B",
+  "13050",
+  "9787A",
+  "4731",
+  "4826",
+  "5193",
+  "8182",
+  "12449",
+  "14251",
+  "14251D",
+  "6381B",
+  "11563B",
+  "1532",
+  "2698G",
+  "2714",
+  "3979",
+  "5579"
+ ],
+ "enfants": [
+  {
+   "dossier": "13685",
+   "prenom": "Jacqueline",
+   "nom": "Grossman",
+   "alias": "Jacqueline Massing",
+   "annee": 1931,
+   "preuve": "leurs trois filles Jacqueline née en 1931, Éveline née en 1937 et Paulette née en 1938"
+  },
+  {
+   "dossier": "13685",
+   "prenom": "Évelyne",
+   "nom": "Grossman",
+   "annee": 1937,
+   "preuve": "Éveline née en 1937"
+  },
+  {
+   "dossier": "13685",
+   "prenom": "Paulette",
+   "nom": "Grossman",
+   "annee": 1938,
+   "preuve": "Paulette née en 1938"
+  },
+  {
+   "dossier": "11324C",
+   "prenom": "Jean-Claude",
+   "nom": "Bystryn",
+   "age": 4,
+   "preuve": "ses deux enfants, Denise âgée de 9 ans et Jean-Claude âgé de 4 ans"
+  },
+  {
+   "dossier": "12123",
+   "prenom": "Gisèle",
+   "nom": "Mizrahi",
+   "alias": "Gisèle Molle",
+   "annee": 1934,
+   "preuve": "Ils ont deux enfants, Gisèle, née en 1934 et Jacques en 1936"
+  },
+  {
+   "dossier": "12123",
+   "prenom": "Jacques",
+   "nom": "Mizrahi",
+   "annee": 1936,
+   "preuve": "Gisèle, née en 1934 et Jacques en 1936"
+  },
+  {
+   "dossier": "13008",
+   "prenom": "Serge",
+   "nom": "Potok",
+   "alias": "Cylek Potok",
+   "annee": 1935,
+   "preuve": "Cylek est né en mai 1935 à Rybnyk"
+  },
+  {
+   "dossier": "10593",
+   "prenom": "Gilbert",
+   "nom": "Israël",
+   "age": 12,
+   "repere": "en 1940",
+   "preuve": "les enfants Gilbert, Rolland et Monique ont respectivement 12 ans, 11 ans et 5 ans (10 mai 1940)"
+  },
+  {
+   "dossier": "10593",
+   "prenom": "Roland",
+   "nom": "Israël",
+   "alias": "Rolland Israël",
+   "age": 11,
+   "repere": "en 1940",
+   "preuve": "idem"
+  },
+  {
+   "dossier": "10593",
+   "prenom": "Monique",
+   "nom": "Israël",
+   "age": 5,
+   "repere": "en 1940",
+   "preuve": "idem"
+  },
+  {
+   "dossier": "9498",
+   "prenom": "Liliane",
+   "nom": "Fischer",
+   "alias": "Liliane Farkas",
+   "age": 6,
+   "preuve": "il mit à l’abri Liliane Fischer, 6 ans, et son frère, Georges, 12 ans"
+  },
+  {
+   "dossier": "9498",
+   "prenom": "Georges",
+   "nom": "Fischer",
+   "age": 12,
+   "preuve": "idem"
+  },
+  {
+   "dossier": "10185",
+   "prenom": "Muguette",
+   "nom": "Szpajzer",
+   "age": 11,
+   "repere": "en 1939",
+   "preuve": "Muguette 11 ans et Joseph 16 ans sont évacués de Paris vers Champlost"
+  },
+  {
+   "dossier": "10190",
+   "prenom": "Joseph",
+   "nom": "Szpajzer",
+   "age": 16,
+   "repere": "en 1942",
+   "preuve": "un jeune garçon juif pourchassé, Joseph Szpajzer, 16 ans (1942)"
+  },
+  {
+   "dossier": "13050",
+   "prenom": "Fernande",
+   "nom": "Fajerman",
+   "alias": "Fernande Rozencwajg",
+   "annee": 1933,
+   "preuve": "Trois filles naissent : Fernande en 1933, Suzanne en 1939 et Evelyne en 1940"
+  },
+  {
+   "dossier": "13050",
+   "prenom": "Suzanne",
+   "nom": "Fajerman",
+   "alias": "Suzanne Marcos",
+   "annee": 1939,
+   "preuve": "idem"
+  },
+  {
+   "dossier": "13050",
+   "prenom": "Évelyne",
+   "nom": "Fajerman",
+   "alias": "Évelyne Krawczik",
+   "annee": 1940,
+   "preuve": "idem"
+  },
+  {
+   "dossier": "9787A",
+   "prenom": "Roger",
+   "nom": "Haimovici",
+   "alias": "Roger Hamon",
+   "age": 6,
+   "repere": "en 1939",
+   "preuve": "un enfant juif de Paris, Roger Hamon (Haimovici), 6 ans"
+  },
+  {
+   "dossier": "12449",
+   "prenom": "Ginette",
+   "nom": "Ber",
+   "annee": 1943,
+   "preuve": "Ginette (née en 1943 à Sedan)"
+  },
+  {
+   "dossier": "5579",
+   "prenom": "Jacqueline",
+   "nom": "Cohen-Solal",
+   "age": 1,
+   "repere": "au moment du sauvetage (moins de deux ans)",
+   "preuve": "qui n’avait pas encore deux ans"
+  }
+ ],
+ "a_verifier": [
+  {
+   "dossier": "9929",
+   "note": "« Suzanne, 3 ans » sans nom de famille ni liste officielle"
+  },
+  {
+   "dossier": "5086",
+   "note": "fillette Meyer de deux ans non nommée (Liliane ou Jeanne ?)"
+  },
+  {
+   "dossier": "11213B",
+   "note": "Francine Lévy (née Horonczyk), née le 10 mars 1939 : pas de liste officielle sur la page"
+  },
+  {
+   "dossier": "8182",
+   "note": "sœurs Lévy de 13 et 9 ans : attribution des âges à Nicole et à sa sœur à établir"
+  },
+  {
+   "dossier": "14251",
+   "note": "Léa Sasson, 8 ans, cachée mais absente de la liste officielle ; les dossiers 14251 et 14251D attribuent la phrase différemment"
+  },
+  {
+   "dossier": "3979",
+   "note": "Sylvie, 11 ans, absente de la liste officielle (Majer Landau)"
+  }
+ ]
+}
