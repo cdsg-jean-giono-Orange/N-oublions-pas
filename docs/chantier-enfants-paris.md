@@ -239,3 +239,7 @@ Le livret Jean-Baptiste-Clément et la liste du convoi 13 concordent sur l’ide
 ## Paris 11ᵉ / 20ᵉ — consolidation d’Edgard Cattan
 
 Nom complet et âge (16 ans) concordants entre la plaque Jean-Baptiste-Clément et le relevé du 11ᵉ. La liste du convoi 44 confirme sa naissance à Salonique le 19 mai 1926 et son passage à Drancy. Une seule fiche reste dans le corpus principal, à l’école Keller, avec la plaque Jean-Baptiste-Clément en lieu associé. La divergence de rue du dernier domicile entre les sources n’a pas été tranchée. Zéro création, une entrée redondante consolidée. Contrôle du JSON après intégration effectué. [Commit](https://github.com/cdsg-jean-giono-Orange/N-oublions-pas/commit/c83237d1d0ed3eedfbbcf3922fab444e0311f01f). Affichage public à vérifier.
+
+## Vaucluse — carte du projet de plaques scolaires
+
+Page `vaucluse-plaques.html` reliée à la page Enfants et ouverte dans un nouvel onglet. Cinq communes au lancement : Orange, Gargas, Sorgues, Apt et Cadenet. Repères communaux, statuts et sources ; trois liens vers les fiches du socle pour Apt. Aucune école désignée pour une plaque à ce stade. Priorités d’archives : registres scolaires d’Apt, liste annexée à la note préfectorale n° 1074 pour Orange, identification nominative à Cadenet. [Inventaire](recherches/vaucluse/rafles-et-plaques.md).
