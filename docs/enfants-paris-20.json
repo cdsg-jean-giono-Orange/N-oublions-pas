@@ -53,6 +53,78 @@
         "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6"
       ],
       "enfants": []
+    },
+    {
+      "id": "paris-20-ecole-couronnes",
+      "name": "École du 94 rue des Couronnes · Paris 20ᵉ",
+      "address": "94 rue des Couronnes, 75020 Paris",
+      "lieu": "Paris 20ᵉ",
+      "departement": "75",
+      "paris": true,
+      "categories": [
+        "ecole",
+        "plaque"
+      ],
+      "faits": "École indiquée dans le relevé du Comité Tlemcen. L’adresse de l’établissement provient de l’inventaire municipal des plaques.",
+      "sources": [
+        "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+        "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6"
+      ],
+      "enfants": []
+    },
+    {
+      "id": "paris-20-ecole-julien-lacroix",
+      "name": "École de la rue Julien-Lacroix · Paris 20ᵉ",
+      "address": "16 rue Julien-Lacroix, 75020 Paris",
+      "lieu": "Paris 20ᵉ",
+      "departement": "75",
+      "paris": true,
+      "categories": [
+        "ecole",
+        "plaque"
+      ],
+      "faits": "École indiquée dans le relevé du Comité Tlemcen. L’adresse de l’établissement provient de l’inventaire municipal des plaques.",
+      "sources": [
+        "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+        "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6"
+      ],
+      "enfants": []
+    },
+    {
+      "id": "paris-20-ecole-ramponneau",
+      "name": "École de la rue Ramponeau · Paris 20ᵉ",
+      "address": "51 rue Ramponeau, 75020 Paris",
+      "lieu": "Paris 20ᵉ",
+      "departement": "75",
+      "paris": true,
+      "categories": [
+        "ecole",
+        "plaque"
+      ],
+      "faits": "École indiquée dans le relevé du Comité Tlemcen. L’adresse de l’établissement provient de l’inventaire municipal des plaques.",
+      "sources": [
+        "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+        "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6"
+      ],
+      "enfants": []
+    },
+    {
+      "id": "paris-20-ecole-mare",
+      "name": "École de la rue de la Mare · Paris 20ᵉ",
+      "address": "42 rue de la Mare, 75020 Paris",
+      "lieu": "Paris 20ᵉ",
+      "departement": "75",
+      "paris": true,
+      "categories": [
+        "ecole",
+        "plaque"
+      ],
+      "faits": "École indiquée dans le relevé du Comité Tlemcen. L’adresse de l’établissement provient de l’inventaire municipal des plaques.",
+      "sources": [
+        "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+        "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6"
+      ],
+      "enfants": []
     }
   ],
   "biographies": {
@@ -133,6 +205,125 @@
           "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
           "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6"
         ]
+      },
+      "Maurice Buki": {
+        "lieux_associes": [
+          "paris-20-ecole-couronnes"
+        ],
+        "scolarite": "Établissement indiqué par le Comité Tlemcen : 94 rue des Couronnes.",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C23.shtml"
+        ]
+      },
+      "Salomon Chliwner": {
+        "lieux_associes": [
+          "paris-20-ecole-julien-lacroix"
+        ],
+        "scolarite": "Établissement indiqué par le Comité Tlemcen : 16 rue Julien-Lacroix.",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C34.shtml"
+        ]
+      },
+      "David Dabrowski": {
+        "lieux_associes": [
+          "paris-20-ecole-julien-lacroix"
+        ],
+        "scolarite": "Établissement indiqué par le Comité Tlemcen : 16 rue Julien-Lacroix.",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C21.shtml"
+        ]
+      },
+      "Sarah Cukiert": {
+        "lieux_associes": [
+          "paris-20-ecole-mare"
+        ],
+        "scolarite": "Établissement indiqué par le Comité Tlemcen : 42 rue de la Mare.",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C21.shtml"
+        ]
+      },
+      "Hélène Cypler": {
+        "lieux_associes": [
+          "paris-20-ecole-dolet"
+        ],
+        "scolarite": "Établissement indiqué par le Comité Tlemcen : 31 rue Étienne-Dolet.",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C22.shtml"
+        ]
+      },
+      "Rose Cypler": {
+        "lieux_associes": [
+          "paris-20-ecole-dolet"
+        ],
+        "scolarite": "Établissement indiqué par le Comité Tlemcen : 31 rue Étienne-Dolet.",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C22.shtml"
+        ]
+      }
+    },
+    "paris-16ruevicqdazir75010paris": {
+      "Denise Cynaber": {
+        "lieux_associes": [
+          "paris-20-ecole-couronnes"
+        ],
+        "scolarite": "Établissement indiqué par le Comité Tlemcen : 94 rue des Couronnes.",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C20.shtml"
+        ]
+      }
+    },
+    "paris-21ruedesambreetmeuse75010paris": {
+      "Georges Cynaber": {
+        "lieux_associes": [
+          "paris-20-ecole-julien-lacroix",
+          "paris-20-ecole-ramponneau"
+        ],
+        "scolarite": "Établissements indiqués par le Comité Tlemcen : 16 rue Julien-Lacroix et 51 rue Ramponeau.",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C20.shtml"
+        ]
+      },
+      "Lucien Cynaber": {
+        "lieux_associes": [
+          "paris-20-ecole-julien-lacroix",
+          "paris-20-ecole-ramponneau"
+        ],
+        "scolarite": "Établissements indiqués par le Comité Tlemcen : 16 rue Julien-Lacroix et 51 rue Ramponeau.",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C20.shtml"
+        ]
+      }
+    },
+    "memorial-etais": {
+      "Israël Chliwner": {
+        "lieux_associes": [
+          "paris-20-ecole-julien-lacroix"
+        ],
+        "scolarite": "Établissement indiqué par le Comité Tlemcen : 16 rue Julien-Lacroix.",
+        "sources": [
+          "https://edu.convoi77.org/wp-content/uploads/2021/08/LISTE-ENFANTS-XX-3-713x1024.jpg",
+          "https://cdn.paris.fr/paris/2020/02/12/3bf6e830f88302879adde668a7d1b33a.pdf#page=6",
+          "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C21.shtml"
+        ],
+        "recoupement": "Le relevé scolaire du Comité Tlemcen le situe à Paris 20ᵉ. La liste du convoi donne Étais (Côte-d’Or) comme dernier lieu connu. Ces deux éléments documentent des étapes différentes."
       }
     }
   }
