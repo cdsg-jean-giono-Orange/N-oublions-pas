@@ -42,6 +42,7 @@
   let layer = null;
   if (typeof L !== 'undefined') {
     map = L.map(mapContainer).setView(france, 6);
+    map.attributionControl.setPrefix('<a href="https://leafletjs.com">Leaflet</a>');   // sans le drapeau ajouté par défaut
     // Même fond que la page Trains : OpenStreetMap France, noms de lieux en français.
     L.tileLayer('https://{s}.tile.openstreetmap.fr/osmfr/{z}/{x}/{y}.png', {
       attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · rendu <a href="https://www.openstreetmap.fr/fonds-de-carte/">OSM France</a>',

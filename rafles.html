@@ -329,7 +329,8 @@ const punaise = (type,n) => L.divIcon({className:'punaise',iconSize:[24,34],icon
 function construireCarte(){
   const vue = [[46.6,2.5],window.innerWidth<650 ? 5 : 6];
   const carte = L.map('carte',{center:vue[0],zoom:vue[1],minZoom:4,maxZoom:15,scrollWheelZoom:false,maxBounds:[[38,-12],[54,16]]});
-  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© contributeurs <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(carte);
+  carte.attributionControl.setPrefix('<a href="https://leafletjs.com">Leaflet</a>');
+  L.tileLayer('https://{s}.tile.openstreetmap.fr/osmfr/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© contributeurs <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · rendu <a href="https://www.openstreetmap.fr/fonds-de-carte/">OSM France</a>'}).addTo(carte);
   const bulle = (c,t) => c.bindTooltip(t,{sticky:true,className:'bulle-zone'});
   const styleIt = {color:'#3f6a28',weight:1.5,dashArray:'4 4',fillColor:'#6f9a4c',fillOpacity:.28};
   const zones = [
