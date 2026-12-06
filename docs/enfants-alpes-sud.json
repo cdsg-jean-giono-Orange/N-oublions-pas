@@ -1,0 +1,312 @@
+{
+ "statut": "Alpes-de-Haute-Provence et Hautes-Alpes : lieux et rattachements des enfants déportés dont la dernière adresse connue est dans ces départements. Lieux à l’échelle de la commune ; aucune adresse de domicile.",
+ "records": [
+  {
+   "id": "alpes-gap-lycee-dominique-villars",
+   "name": "Lycée Dominique-Villars · Gap",
+   "lieu": "Gap (Hautes-Alpes)",
+   "departement": "Hautes-Alpes",
+   "categories": [
+    "ecole",
+    "plaque"
+   ],
+   "point": [
+    44.5594,
+    6.0786
+   ],
+   "approximate": true,
+   "faits": "Une plaque inaugurée le 29 avril 2025 à l’entrée du lycée rend hommage à deux anciens élèves déportés à Auschwitz en 1944, Jean Vorms et Daniel Perlès.",
+   "sources": [
+    "https://www.radioscoop.com/infos/gap-une-plaque-en-hommage-a-deux-anciens-eleves_327591"
+   ]
+  },
+  {
+   "id": "alpes-gap-arrestation-vorms",
+   "name": "Gap · arrestation de la famille Vorms",
+   "lieu": "Gap (Hautes-Alpes)",
+   "departement": "Hautes-Alpes",
+   "categories": [
+    "rafle"
+   ],
+   "date": "1944-02-13",
+   "point": [
+    44.5594,
+    6.0786
+   ],
+   "approximate": true,
+   "faits": "Le 13 février 1944, la famille Vorms, réfugiée de Rennes à Gap, est arrêtée : les parents et leurs trois fils, dont Jean et François, encore écoliers. Conduits au siège de la Sipo-SD de Gap puis à Drancy, ils sont déportés par le convoi 70 du 27 mars 1944.",
+   "sources": [
+    "http://www.ajpn.org/commune-Gap-en-1939-1945-5061.html",
+    "https://memoiresdejustes.jimdofree.com/memoires-de-justes-parmi-les-nations-2014/temoignages-de-descendants-de-justes-parmi-les-nations/"
+   ]
+  },
+  {
+   "id": "alpes-sisteron-lycee",
+   "name": "Lycée de Sisteron",
+   "lieu": "Sisteron (Alpes-de-Haute-Provence)",
+   "departement": "Alpes-de-Haute-Provence",
+   "categories": [
+    "ecole"
+   ],
+   "point": [
+    44.1955,
+    5.9437
+   ],
+   "approximate": true,
+   "faits": "Arkady et Lucien Simkovic y étaient élèves lorsqu’ils ont été arrêtés, le 5 novembre 1943.",
+   "sources": [
+    "https://books.openedition.org/pup/6877"
+   ]
+  },
+  {
+   "id": "alpes-sisteron-rafle-1943",
+   "name": "Sisteron · rafle de la Gestapo du 5 novembre 1943",
+   "lieu": "Sisteron (Alpes-de-Haute-Provence)",
+   "departement": "Alpes-de-Haute-Provence",
+   "categories": [
+    "rafle"
+   ],
+   "date": "1943-11-05",
+   "point": [
+    44.1955,
+    5.9437
+   ],
+   "approximate": true,
+   "faits": "La Gestapo, dirigée par Aloïs Brunner, arrête à Sisteron le personnel du bureau de l’UGIF, leurs familles et d’autres personnes, dont une famille lituanienne réfugiée dans une maison voisine : Sarah Simkovic, ses fils Arkady et Lucien, sa belle-sœur Bluma Valdas et la fille de celle-ci, Liliane.",
+   "sources": [
+    "https://books.openedition.org/pup/6877",
+    "https://cairn.info/revue-le-monde-juif-1988-3-page-108.htm"
+   ]
+  },
+  {
+   "id": "alpes-digne-la-sympathie",
+   "name": "Maison de santé La Sympathie · Digne",
+   "lieu": "Digne-les-Bains (Alpes-de-Haute-Provence)",
+   "departement": "Alpes-de-Haute-Provence",
+   "categories": [
+    "rafle",
+    "plaque"
+   ],
+   "date": "1944-05",
+   "point": [
+    44.0925,
+    6.2356
+   ],
+   "approximate": true,
+   "faits": "Au printemps 1944, une expédition menée pour la Gestapo par Charles Palmiéri arrête des juifs réfugiés à Digne, notamment à la maison de santé La Sympathie, qui porte aujourd’hui une plaque commémorative. Marcelle Barrière et son fils figurent parmi les personnes arrêtées alors, transférées par Marseille et déportées par le convoi 74.",
+   "sources": [
+    "https://books.openedition.org/pup/6877"
+   ]
+  },
+  {
+   "id": "alpes-manosque-rafle-avril-1944",
+   "name": "Manosque · rafle des 28 et 29 avril 1944",
+   "lieu": "Manosque (Alpes-de-Haute-Provence)",
+   "departement": "Alpes-de-Haute-Provence",
+   "categories": [
+    "rafle"
+   ],
+   "date": "1944-04-28",
+   "point": [
+    43.8336,
+    5.7836
+   ],
+   "approximate": true,
+   "faits": "Une vingtaine d’hommes de la police allemande venus de Marseille arrêtent des juifs à Manosque et dans les environs. La famille Hatem, Elie, Rita et leur fille Lydia, figure parmi les personnes arrêtées à Manosque.",
+   "sources": [
+    "https://books.openedition.org/pup/6877"
+   ]
+  },
+  {
+   "id": "alpes-barcelonnette-residence-assignee",
+   "name": "Barcelonnette · juifs assignés à résidence (1943)",
+   "lieu": "Barcelonnette (Alpes-de-Haute-Provence)",
+   "departement": "Alpes-de-Haute-Provence",
+   "categories": [
+    "refuge"
+   ],
+   "date": "1943",
+   "point": [
+    44.3867,
+    6.6531
+   ],
+   "approximate": true,
+   "faits": "En 1943, sous l’occupation italienne, environ 150 juifs étrangers venus de la Côte d’Azur sont placés en résidence forcée à Barcelonnette. Le 6 septembre 1943, ils sont transférés à Belvédère, dans l’arrière-pays niçois ; après l’arrivée des Allemands, 44 des 174 assignés de Barcelonnette sont déportés.",
+   "sources": [
+    "https://books.openedition.org/pup/6877"
+   ]
+  }
+ ],
+ "biographies": {
+  "memorial-gap": {
+   "Jean Vorms": {
+    "lieux_associes": [
+     "alpes-gap-lycee-dominique-villars",
+     "alpes-gap-arrestation-vorms"
+    ],
+    "scolarite": "Élève à Gap ; une plaque lui rend hommage au lycée Dominique-Villars.",
+    "parcours": "Né à Paris en 1929, réfugié à Gap avec sa famille venue de Rennes. Arrêté le 13 février 1944 avec ses parents et ses frères, déporté à 15 ans par le convoi 70. Sa cousine Michèle Vorms, cachée à Gap, a survécu.",
+    "fiches_liees": [
+     {
+      "relation": "Cousine",
+      "nom": "Michèle Vorms",
+      "lieu": "sauves-dossier-11775"
+     }
+    ],
+    "sources": [
+     "https://www.radioscoop.com/infos/gap-une-plaque-en-hommage-a-deux-anciens-eleves_327591",
+     "http://www.ajpn.org/commune-Gap-en-1939-1945-5061.html",
+     "https://memoiresdejustes.jimdofree.com/memoires-de-justes-parmi-les-nations-2014/temoignages-de-descendants-de-justes-parmi-les-nations/"
+    ]
+   },
+   "François Vorms": {
+    "lieux_associes": [
+     "alpes-gap-arrestation-vorms"
+    ],
+    "scolarite": "Écolier à Gap, comme son frère Jean.",
+    "parcours": "Né à Dinard en 1934. Arrêté à Gap le 13 février 1944 avec ses parents et ses frères, déporté à 9 ans par le convoi 70. Sa cousine Michèle Vorms, cachée à Gap, a survécu.",
+    "fiches_liees": [
+     {
+      "relation": "Cousine",
+      "nom": "Michèle Vorms",
+      "lieu": "sauves-dossier-11775"
+     }
+    ],
+    "sources": [
+     "http://www.ajpn.org/commune-Gap-en-1939-1945-5061.html",
+     "https://memoiresdejustes.jimdofree.com/memoires-de-justes-parmi-les-nations-2014/temoignages-de-descendants-de-justes-parmi-les-nations/"
+    ]
+   }
+  },
+  "memorial-sisteron": {
+   "Arkady Simkovic": {
+    "lieux_associes": [
+     "alpes-sisteron-lycee",
+     "alpes-sisteron-rafle-1943"
+    ],
+    "scolarite": "Élève au lycée de Sisteron.",
+    "parcours": "Famille lituanienne réfugiée à Sisteron. Arrêté avec sa mère et son frère lors de la rafle de la Gestapo du 5 novembre 1943, déporté par le convoi 62.",
+    "sources": [
+     "https://books.openedition.org/pup/6877",
+     "https://cairn.info/revue-le-monde-juif-1988-3-page-108.htm"
+    ]
+   },
+   "Lucien Simkovic": {
+    "lieux_associes": [
+     "alpes-sisteron-lycee",
+     "alpes-sisteron-rafle-1943"
+    ],
+    "scolarite": "Élève au lycée de Sisteron.",
+    "parcours": "Arrêté avec sa mère et son frère Arkady lors de la rafle de la Gestapo du 5 novembre 1943, déporté par le convoi 62.",
+    "sources": [
+     "https://books.openedition.org/pup/6877",
+     "https://cairn.info/revue-le-monde-juif-1988-3-page-108.htm"
+    ]
+   },
+   "Liliane Wald": {
+    "lieux_associes": [
+     "alpes-sisteron-rafle-1943"
+    ],
+    "alias": "Liliane Sophie Valdas",
+    "parcours": "Arrêtée à 13 ans avec sa mère Bluma Valdas, sœur de Sarah Simkovic, lors de la rafle du 5 novembre 1943 à Sisteron ; déportée par le convoi 62.",
+    "sources": [
+     "https://books.openedition.org/pup/6877",
+     "https://cairn.info/revue-le-monde-juif-1988-3-page-108.htm"
+    ]
+   }
+  },
+  "memorial-digne": {
+   "Pierre Barriere": {
+    "lieux_associes": [
+     "alpes-digne-la-sympathie"
+    ],
+    "parcours": "Arrêté à Digne au printemps 1944 avec sa mère Marcelle, lors des arrestations menées pour la Gestapo ; déporté par le convoi 74.",
+    "sources": [
+     "https://books.openedition.org/pup/6877"
+    ]
+   }
+  },
+  "memorial-manosque": {
+   "Lydia Hatem": {
+    "lieux_associes": [
+     "alpes-manosque-rafle-avril-1944"
+    ],
+    "parcours": "Famille venue de Turquie. Arrêtée à Manosque avec ses parents Elie et Rita lors de la rafle des 28 et 29 avril 1944 ; déportée par le convoi 76.",
+    "sources": [
+     "https://books.openedition.org/pup/6877"
+    ]
+   }
+  },
+  "memorial-briancon": {
+   "Eliane Levine": {
+    "parcours": "Née à Toulouse le 20 juillet 1942. Dernière adresse connue à Briançon ; déportée à moins de deux ans par le convoi 74.",
+    "sources": [
+     "https://www.servicehistorique.sga.defense.gouv.fr/ark/403104"
+    ]
+   }
+  },
+  "memorial-barcelonnette": {
+   "Henri Grunfeld": {
+    "lieux_associes": [
+     "alpes-barcelonnette-residence-assignee"
+    ],
+    "parcours": "Assigné(e) à résidence à Barcelonnette en 1943 sous l’occupation italienne, puis transféré(e) vers l’arrière-pays niçois. Rassemblé(e) à Nice après l’arrivée des Allemands et déporté(e).",
+    "sources": [
+     "https://books.openedition.org/pup/6877",
+     "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html&graphics/C64.shtml"
+    ]
+   },
+   "Tobi Grunfeld": {
+    "lieux_associes": [
+     "alpes-barcelonnette-residence-assignee"
+    ],
+    "parcours": "Assigné(e) à résidence à Barcelonnette en 1943 sous l’occupation italienne, puis transféré(e) vers l’arrière-pays niçois. Rassemblé(e) à Nice après l’arrivée des Allemands et déporté(e).",
+    "sources": [
+     "https://books.openedition.org/pup/6877",
+     "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html&graphics/C64.shtml"
+    ]
+   },
+   "Samuel Judkowsky": {
+    "lieux_associes": [
+     "alpes-barcelonnette-residence-assignee"
+    ],
+    "parcours": "Assigné(e) à résidence à Barcelonnette en 1943 sous l’occupation italienne, puis transféré(e) vers l’arrière-pays niçois. Rassemblé(e) à Nice après l’arrivée des Allemands et déporté(e).",
+    "sources": [
+     "https://books.openedition.org/pup/6877",
+     "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html&graphics/C64.shtml"
+    ]
+   },
+   "Karin Kornweitz": {
+    "lieux_associes": [
+     "alpes-barcelonnette-residence-assignee"
+    ],
+    "parcours": "Née à Vienne en 1936, réfugiée de Belgique. Assignée à résidence à Barcelonnette avec sa mère Frieda en 1943 ; rassemblée à Nice, déportée par le convoi 64 et assassinée à Auschwitz avec sa mère en décembre 1943.",
+    "sources": [
+     "https://avotaynuonline.com/2009/07/unwanted-jewish-aliens-in-france-a-guide-to-french-and-other-holocaust-records-by-manuela-wyler/",
+     "https://books.openedition.org/pup/6877",
+     "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html&graphics/C64.shtml"
+    ]
+   },
+   "Ronald Littman": {
+    "lieux_associes": [
+     "alpes-barcelonnette-residence-assignee"
+    ],
+    "parcours": "Assigné(e) à résidence à Barcelonnette en 1943 sous l’occupation italienne, puis transféré(e) vers l’arrière-pays niçois. Rassemblé(e) à Nice après l’arrivée des Allemands et déporté(e).",
+    "sources": [
+     "https://books.openedition.org/pup/6877",
+     "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html&graphics/C64.shtml"
+    ]
+   },
+   "Lilli Wohl": {
+    "lieux_associes": [
+     "alpes-barcelonnette-residence-assignee"
+    ],
+    "parcours": "Assigné(e) à résidence à Barcelonnette en 1943 sous l’occupation italienne, puis transféré(e) vers l’arrière-pays niçois. Rassemblé(e) à Nice après l’arrivée des Allemands et déporté(e).",
+    "sources": [
+     "https://books.openedition.org/pup/6877",
+     "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html&graphics/C64.shtml"
+    ]
+   }
+  }
+ }
+}

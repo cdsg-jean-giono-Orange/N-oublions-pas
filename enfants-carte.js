@@ -900,14 +900,15 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
   records = [lyon, chambon, ...fallback];
   try {
     const optionalJSON = path => fetch(avecVersion(path)).then(result => result.ok ? result.json() : {}).catch(() => ({}));
-    const [response, biographies, avignon, memorial, paris20, paca, sauves] = await Promise.all([
+    const [response, biographies, avignon, memorial, paris20, paca, sauves, alpes] = await Promise.all([
       fetch(avecVersion('docs/enfants-corpus-pilote.json')),
       optionalJSON('docs/enfants-biographies.json'),
       optionalJSON('docs/enfants-avignon.json'),
       optionalJSON('docs/enfants-memorial.json'),
       optionalJSON('docs/enfants-paris-20.json'),
       optionalJSON('docs/enfants-paca.json'),
-      optionalJSON('docs/enfants-sauves.json')
+      optionalJSON('docs/enfants-sauves.json'),
+      optionalJSON('docs/enfants-alpes-sud.json')
     ]);
     if (!response.ok) throw Error();
     const data = await response.json();
@@ -915,11 +916,12 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
       ...item, categories: ['lieu_accueil', 'ecole', 'institution_scolaire'].includes(item.type) ? ['refuge'] : ['ecole'],
       ...metadata[item.id], ...item, name: item.name || metadata[item.id]?.name || item.lieu || 'Lieu à identifier'
     })), ...(avignon.records || []));
-    records.push(...(memorial.records || []), ...(paris20.records || []), ...(paca.records || []), ...(sauves.records || []));
+    records.push(...(memorial.records || []), ...(paris20.records || []), ...(paca.records || []), ...(sauves.records || []), ...(alpes.records || []));
     for (const record of records) {
       for (const child of record.enfants || []) {
         const biography = biographies[record.id]?.[nameOf(child)];
-        const school = paca.biographies?.[record.id]?.[nameOf(child)] ?? paris20.biographies?.[record.id]?.[nameOf(child)];
+        const school = paca.biographies?.[record.id]?.[nameOf(child)] ?? paris20.biographies?.[record.id]?.[nameOf(child)]
+          ?? alpes.biographies?.[record.id]?.[nameOf(child)];
         if (!biography && !school) continue;
         const sources = [...new Set([...(school?.sources || []), ...(biography?.sources || []), ...(child.sources || [])])];
         const lieux_associes = [...new Set([...(child.lieux_associes || []), ...(biography?.lieux_associes || []), ...(school?.lieux_associes || [])])];

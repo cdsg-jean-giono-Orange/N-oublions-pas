@@ -289,3 +289,13 @@ Page `vaucluse-plaques.html` reliée à la page Enfants et ouverte dans un nouve
 Ouvrir un journal distinct quand un premier cas suffisamment précis est réuni. Pour chaque proposition : nom et âge des enfants, école ou autre adresse, faits établis et sourcés, nature et date de la vérification des plaques, texte envisagé, commune et partenaires, état de la demande. Donner la priorité aux **arrestations dans une école sans plaque confirmée**. Pour un hommage scolaire à un enfant arrêté ailleurs, écrire le lieu d’arrestation réel. Soumettre les dossiers à Thierry avant toute démarche externe.
 
 À chaque reprise : relire ce journal et les derniers commits, réserver le lot, travailler dans le dossier du département, puis consigner les sources, résultats, cas ouverts, vérifications et liens vers les modifications.
+### 2026-12-07 · poste B · Alpes-de-Haute-Provence (04) et Hautes-Alpes (05)
+- **Enfants sauvés** : 15 dossiers de Justes du 04 et du 05 absents des lots, lus sur le site du Comité ; 9 enfants retenus (Joab, Eisenberg, Zabronski, Michèle Vorms, Diner, Revah, Frenkel, Lévy-Bram, Waysfelner). Ces dossiers sont décrits dans `releve-dossiers.json` (`dossiers_supplementaires`).
+- **Enfants déportés** (14 fiches du Mémorial, dernière adresse dans le 04 ou le 05) : nouveau lot `docs/enfants-alpes-sud.json` (chargé par la page et par Mémo), 7 lieux et rattachements :
+  - Gap : lycée Dominique-Villars (plaque du 29 avril 2025 pour Jean Vorms et Daniel Perlès) ; arrestation de la famille Vorms le 13 février 1944 ; lien avec leur cousine Michèle Vorms, sauvée ;
+  - Sisteron : lycée de Sisteron (Arkady et Lucien Simkovic, élèves) ; rafle de la Gestapo du 5 novembre 1943 (Simkovic, Liliane Wald/Valdas) ;
+  - Digne : maison de santé La Sympathie (arrestations du printemps 1944, plaque) — Pierre Barrière ;
+  - Manosque : rafle des 28-29 avril 1944 — Lydia Hatem ;
+  - Barcelonnette : résidence forcée de 1943 (six enfants du convoi 64 et du convoi 62).
+- **Carte** : les communes du Mémorial sans coordonnées reçoivent le centre de la commune lorsqu'il figure, sans homonyme, dans justes-carte.json : 247 communes placées au lieu de 32 (6 788 enfants sur la carte). Reste : environ 700 communes sans point, dont les enfants sans adresse.
+- **Sources** : J. Ribot-Sarfati, « Camps d'internement et déportations des juifs dans les Basses-Alpes », *Provence-Auschwitz*, PUP (OpenEdition) ; *Le Monde juif* 1988 (Cairn) ; AJPN (Gap) ; Radio Scoop (plaque du lycée Dominique-Villars) ; Mémoires de Justes ; Comité français pour Yad Vashem ; Mémorial Klarsfeld.

@@ -215,6 +215,9 @@ def main():
         xs = d if isinstance(d, list) else next((v for v in d.values() if isinstance(v, list) and v and isinstance(v[0], dict)
                                                   and 'recit' in v[0]), [])
         dossiers += xs
+    # dossiers lus directement sur le site du Comité, absents des lots de travail
+    connus = {str(x.get('numero')).upper() for x in dossiers}
+    dossiers += [x for x in RELEVE.get('dossiers_supplementaires', []) if str(x['numero']).upper() not in connus]
 
     records, controle, vus = [], [], {}
     for x in dossiers:

@@ -90,6 +90,23 @@ def iso_existant(texte):
 
 
 # Repères approximatifs (centre de la commune ou de l’arrondissement) pour la carte.
+# Repli : centre de commune pris dans justes-carte.json, seulement si le nom de commune y est unique
+# (un nom porté par plusieurs communes, comme Saint-Denis, reste sans point plutôt que mal placé).
+def _points_justes():
+    chemin = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..', 'justes-carte.json')
+    try:
+        coords = json.load(open(chemin, encoding='utf-8'))
+    except (OSError, ValueError):
+        return {}
+    par_nom = {}
+    for cle, pt in coords.items():
+        par_nom.setdefault(norm(cle.split('|')[0]), []).append(pt)
+    res = {k: v[0] for k, v in par_nom.items() if len(v) == 1}
+    # communes des Alpes-de-Haute-Provence et des Hautes-Alpes absentes de l’index des Justes ou nommées autrement
+    res.update({'DIGNE': [44.0925, 6.2356], 'SISTERON': [44.1955, 5.9437], 'BARCELONNETTE': [44.3867, 6.6531]})
+    return res
+
+
 POINTS = {
     'Paris 1er': [48.8625, 2.3364], 'Paris 2e': [48.8683, 2.3428], 'Paris 3e': [48.8630, 2.3600], 'Paris 4e': [48.8543, 2.3576],
     'Paris 5e': [48.8445, 2.3507], 'Paris 6e': [48.8491, 2.3328], 'Paris 7e': [48.8562, 2.3121], 'Paris 8e': [48.8727, 2.3125],
@@ -100,6 +117,7 @@ POINTS = {
     'BORDEAUX': [44.8378, -0.5792], 'NANCY': [48.6921, 6.1844], 'MONTREUIL': [48.8638, 2.4485], 'SAINT OUEN': [48.9123, 2.3343],
     'BAGNOLET': [48.8692, 2.4183], 'TOURS': [47.3941, 0.6848], 'SAINT MARTIN VESUBIE': [44.0689, 7.2564], 'AVIGNON': [43.9493, 4.8055],
 }
+POINTS_JUSTES = _points_justes()
 
 PARTICULIERS = {
     '80': 'Déporté vers Bergen-Belsen (départs des 3 mai, 23 et 25 juillet 1944, regroupés par Serge Klarsfeld sous le numéro 80).',
@@ -193,7 +211,7 @@ def main(tsv):
         if com and com.startswith('Paris'):
             rec['paris'] = True
             rec['departement'] = '75'
-        point = POINTS.get(com) or POINTS.get(norm(com or ''))
+        point = POINTS.get(com) or POINTS.get(norm(com or '')) or POINTS_JUSTES.get(norm(re.sub(r'^(St|Ste)[ -]', lambda m: 'Saint-' if m.group(1) == 'St' else 'Sainte-', com or '')))
         if point:
             rec['point'], rec['approximate'] = point, True
         l['enfants'].sort(key=lambda c: (norm(c['nom']), norm(c['prenom'])))

@@ -69,7 +69,22 @@
   "9489",
   "10589A",
   "4038",
-  "4038A"
+  "4038A",
+  "10592",
+  "11057",
+  "11057A",
+  "6961",
+  "6961A",
+  "11592",
+  "11592A",
+  "11775",
+  "12752",
+  "14575",
+  "14596",
+  "2782",
+  "4389",
+  "8388",
+  "9471"
  ],
  "enfants": [
   {
@@ -583,6 +598,75 @@
    "age": 11,
    "repere": "en 1941",
    "preuve": "Evelyne, 15 ans, et Huguette, 11 ans"
+  },
+  {
+   "dossier": "10592",
+   "prenom": "Jean",
+   "nom": "Joab",
+   "preuve": "le couple Joab et son fils Jean"
+  },
+  {
+   "dossier": "10592",
+   "prenom": "Roger",
+   "nom": "Eisenberg",
+   "preuve": "le couple Eisenberg et son fils Roger, cousin germain de Jean"
+  },
+  {
+   "dossier": "11057A",
+   "prenom": "Liliane",
+   "nom": "Zabronski",
+   "age": 4,
+   "repere": "en 1943",
+   "alias": "Liliane Blum",
+   "preuve": "sa fille Liliane, âgé de 4 ans"
+  },
+  {
+   "dossier": "11775",
+   "prenom": "Michèle",
+   "nom": "Vorms",
+   "annee": 1938,
+   "preuve": "Michèle VORMS est née à Paris le 23 août 1938."
+  },
+  {
+   "dossier": "12752",
+   "prenom": "Simon",
+   "nom": "Diner",
+   "age": 7,
+   "repere": "au moment du sauvetage",
+   "preuve": "tout en prenant en charge le petit Simon âgé de 7 ans"
+  },
+  {
+   "dossier": "14575",
+   "prenom": "Jacques",
+   "nom": "Revah",
+   "annee": 1939,
+   "preuve": "leur fils, Jacques, né en 1939 à Avignon"
+  },
+  {
+   "dossier": "2782",
+   "prenom": "Marcel",
+   "nom": "Frenkel",
+   "age": 7,
+   "repere": "au moment du sauvetage",
+   "preuve": "Il avait alors sept ans."
+  },
+  {
+   "dossier": "8388",
+   "prenom": "Michèle",
+   "nom": "Lévy-Bram",
+   "age": 2,
+   "repere": "en 1943",
+   "alias": "Michèle Bernadac",
+   "preuve": "leur fillette Michèle alors âgée de 2 ans"
+  },
+  {
+   "dossier": "9471",
+   "prenom": "Léah",
+   "nom": "Waysfelner",
+   "age": 12,
+   "repere": "en 1942",
+   "alias": "Léah Starkman",
+   "preuve": "Léah, 12 ans, ainsi que plusieurs dizaines d’enfants juifs"
   }
  ],
  "a_verifier": [
@@ -645,6 +729,108 @@
   {
    "dossier": "12250",
    "note": "Marcel Wieder (né en mars 1933), placé à l’école Saint-Jean de Périgueux : déjà retenu dans le dossier 10402, non dupliqué."
+  },
+  {
+   "dossier": "6961",
+   "note": "Manosque : deux enfants Zarcate cachés chez David Chauvin, prénoms et âges non donnés."
+  },
+  {
+   "dossier": "11592",
+   "note": "Montéglin : Léon Cohen, fils d’Isaac, caché avec ses parents chez le maire (non reconnu Juste dans ce dossier)."
+  },
+  {
+   "dossier": "11775",
+   "note": "Gap : Michèle Vorms (née 1938), cachée à Gap ; voir le lien éventuel avec François et Jean Vorms, déportés de Gap (convoi 70)."
+  }
+ ],
+ "dossiers_supplementaires": [
+  {
+   "numero": "10592",
+   "departement": "Alpes-de-Haute-Provence",
+   "justes": "Albert et Léa Béraud ; Georgette Héron (née Béraud)",
+   "personnes_aidees": "le couple Joab et son fils Jean ; le couple Eisenberg et son fils Roger",
+   "lieu": "Le Fugeret (Alpes-de-Haute-Provence)",
+   "periode": "Septembre 1943–Libération",
+   "geste": "Cacher des familles juives venues de l’arrière-pays niçois dans les bâtiments d’estive d’un hameau",
+   "recit": "",
+   "source": "https://yadvashem-france.org/dossier/nom/10592/"
+  },
+  {
+   "numero": "11057A",
+   "departement": "Alpes-de-Haute-Provence",
+   "justes": "Joseph et Julie Isoard",
+   "personnes_aidees": "Josette Zabronski et sa fille Liliane",
+   "lieu": "Auzet (Alpes-de-Haute-Provence)",
+   "periode": "1943",
+   "geste": "Héberger une mère et sa petite fille pendant que le père est caché chez des parents",
+   "recit": "",
+   "source": "https://yadvashem-france.org/dossier/nom/11057A/"
+  },
+  {
+   "numero": "11775",
+   "departement": "Hautes-Alpes",
+   "justes": "Auguste et Clély Brochier",
+   "personnes_aidees": "Michèle Vorms et ses parents",
+   "lieu": "Gap (Hautes-Alpes)",
+   "periode": "Janvier 1943–août 1944",
+   "geste": "Prendre en charge une fillette dont les parents restent cachés, à la ferme de Charance",
+   "recit": "",
+   "source": "https://yadvashem-france.org/dossier/nom/11775/"
+  },
+  {
+   "numero": "12752",
+   "departement": "Hautes-Alpes",
+   "justes": "Henriette Renelle",
+   "personnes_aidees": "Soibléa Diner et son fils Simon",
+   "lieu": "Laragne-Montéglin (Hautes-Alpes)",
+   "periode": "Janvier 1943–Libération",
+   "geste": "Aller chercher une mère et son fils à Castres et les cacher chez elle",
+   "recit": "",
+   "source": "https://yadvashem-france.org/dossier/nom/12752/"
+  },
+  {
+   "numero": "14575",
+   "departement": "Hautes-Alpes",
+   "justes": "Henri et Marie Leauthier",
+   "personnes_aidees": "Jacques Revah",
+   "lieu": "Gap (Hautes-Alpes)",
+   "periode": "1943–Libération",
+   "geste": "Cacher dans leur ferme un petit garçon après l’arrestation de sa mère",
+   "recit": "",
+   "source": "https://yadvashem-france.org/dossier/nom/14575/"
+  },
+  {
+   "numero": "2782",
+   "departement": "Hautes-Alpes",
+   "justes": "Raymond et Paulette Hughes",
+   "personnes_aidees": "Marcel Frenkel",
+   "lieu": "Rosans (Hautes-Alpes)",
+   "periode": "Environ un an et demi, jusqu’à la Libération",
+   "geste": "Élever comme leur fils un garçon de sept ans dont la mère et les frère et sœur étaient internés",
+   "recit": "",
+   "source": "https://yadvashem-france.org/dossier/nom/2782/"
+  },
+  {
+   "numero": "8388",
+   "departement": "Hautes-Alpes",
+   "justes": "Adrien Daurelle",
+   "personnes_aidees": "Gilbert Lévy-Bram, son épouse et leur fillette Michèle",
+   "lieu": "Briançon (Hautes-Alpes)",
+   "periode": "1943–septembre 1944",
+   "geste": "Fournir une fausse attestation d’emploi, obtenir la libération du père et héberger la fillette",
+   "recit": "",
+   "source": "https://yadvashem-france.org/dossier/nom/8388/"
+  },
+  {
+   "numero": "9471",
+   "departement": "Hautes-Alpes",
+   "justes": "Louis, Edmée, Edmond, Hélène et Lisa Vercueil",
+   "personnes_aidees": "Léah Waysfelner",
+   "lieu": "Trescléoux (Hautes-Alpes)",
+   "periode": "Été 1942–1945",
+   "geste": "Recueillir à la ferme de La Blache une fillette confiée par une organisation juive clandestine",
+   "recit": "",
+   "source": "https://yadvashem-france.org/dossier/nom/9471/"
   }
  ]
 }

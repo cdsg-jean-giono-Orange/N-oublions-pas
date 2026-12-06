@@ -31350,6 +31350,349 @@
     6.846
    ],
    "approximate": true
+  },
+  {
+   "id": "sauves-dossier-10592",
+   "name": "Le Fugeret · enfants protégés par Albert et Léa Béraud ; Georgette Héron (née Béraud)",
+   "lieu": "Le Fugeret (Alpes-de-Haute-Provence)",
+   "departement": "Alpes-de-Haute-Provence",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Cacher des familles juives venues de l’arrière-pays niçois dans les bâtiments d’estive d’un hameau · Septembre 1943–Libération",
+   "justes": [
+    "Albert et Léa Béraud ; Georgette Héron (née Béraud)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/10592/"
+   ],
+   "enfants": [
+    {
+     "nom": "Joab",
+     "prenom": "Jean",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Albert et Léa Béraud ; Georgette Héron (née Béraud) (Justes parmi les Nations, dossier 10592).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/10592/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Albert et Léa Béraud ; Georgette Héron (née Béraud)",
+       "dossier": "10592"
+      }
+     ]
+    },
+    {
+     "nom": "Eisenberg",
+     "prenom": "Roger",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Albert et Léa Béraud ; Georgette Héron (née Béraud) (Justes parmi les Nations, dossier 10592).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/10592/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Albert et Léa Béraud ; Georgette Héron (née Béraud)",
+       "dossier": "10592"
+      }
+     ]
+    }
+   ],
+   "dossier": "10592",
+   "commune": "Le Fugeret",
+   "point": [
+    44.018,
+    6.663
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-11057a",
+   "name": "Auzet · enfants protégés par Joseph et Julie Isoard",
+   "lieu": "Auzet (Alpes-de-Haute-Provence)",
+   "departement": "Alpes-de-Haute-Provence",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Héberger une mère et sa petite fille pendant que le père est caché chez des parents · 1943",
+   "justes": [
+    "Joseph et Julie Isoard"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/11057A/"
+   ],
+   "enfants": [
+    {
+     "nom": "Zabronski",
+     "prenom": "Liliane",
+     "alias": "Liliane Blum",
+     "age_evenement": 4,
+     "age_repere": "en 1943",
+     "statut": "Enfant caché et sauvé, protégé par Joseph et Julie Isoard (Justes parmi les Nations, dossier 11057A).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/11057A/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Joseph et Julie Isoard",
+       "dossier": "11057A"
+      }
+     ]
+    }
+   ],
+   "dossier": "11057A",
+   "commune": "Auzet",
+   "point": [
+    44.304,
+    6.317
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-11775",
+   "name": "Gap · enfants protégés par Auguste et Clély Brochier",
+   "lieu": "Gap (Hautes-Alpes)",
+   "departement": "Hautes-Alpes",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Prendre en charge une fillette dont les parents restent cachés, à la ferme de Charance · Janvier 1943–août 1944",
+   "justes": [
+    "Auguste et Clély Brochier"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/11775/"
+   ],
+   "enfants": [
+    {
+     "nom": "Vorms",
+     "prenom": "Michèle",
+     "naissance": "1938",
+     "statut": "Enfant caché et sauvé, protégé par Auguste et Clély Brochier (Justes parmi les Nations, dossier 11775).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/11775/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Auguste et Clély Brochier",
+       "dossier": "11775"
+      }
+     ]
+    }
+   ],
+   "dossier": "11775",
+   "commune": "Gap",
+   "point": [
+    44.58,
+    6.062
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-12752",
+   "name": "Laragne-Montéglin · enfants protégés par Henriette Renelle",
+   "lieu": "Laragne-Montéglin (Hautes-Alpes)",
+   "departement": "Hautes-Alpes",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Aller chercher une mère et son fils à Castres et les cacher chez elle · Janvier 1943–Libération",
+   "justes": [
+    "Henriette Renelle"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/12752/"
+   ],
+   "enfants": [
+    {
+     "nom": "Diner",
+     "prenom": "Simon",
+     "age_evenement": 7,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Henriette Renelle (Justes parmi les Nations, dossier 12752).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/12752/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Henriette Renelle",
+       "dossier": "12752"
+      }
+     ]
+    }
+   ],
+   "dossier": "12752",
+   "commune": "Laragne-Montéglin",
+   "point": [
+    44.337,
+    5.82
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-14575",
+   "name": "Gap · enfants protégés par Henri et Marie Leauthier",
+   "lieu": "Gap (Hautes-Alpes)",
+   "departement": "Hautes-Alpes",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Cacher dans leur ferme un petit garçon après l’arrestation de sa mère · 1943–Libération",
+   "justes": [
+    "Henri et Marie Leauthier"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/14575/"
+   ],
+   "enfants": [
+    {
+     "nom": "Revah",
+     "prenom": "Jacques",
+     "naissance": "1939",
+     "statut": "Enfant caché et sauvé, protégé par Henri et Marie Leauthier (Justes parmi les Nations, dossier 14575).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/14575/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Henri et Marie Leauthier",
+       "dossier": "14575"
+      }
+     ]
+    }
+   ],
+   "dossier": "14575",
+   "commune": "Gap",
+   "point": [
+    44.58,
+    6.062
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-2782",
+   "name": "Rosans · enfants protégés par Raymond et Paulette Hughes",
+   "lieu": "Rosans (Hautes-Alpes)",
+   "departement": "Hautes-Alpes",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Élever comme leur fils un garçon de sept ans dont la mère et les frère et sœur étaient internés · Environ un an et demi, jusqu’à la Libération",
+   "justes": [
+    "Raymond et Paulette Hughes"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/2782/"
+   ],
+   "enfants": [
+    {
+     "nom": "Frenkel",
+     "prenom": "Marcel",
+     "age_evenement": 7,
+     "age_repere": "au moment du sauvetage",
+     "statut": "Enfant caché et sauvé, protégé par Raymond et Paulette Hughes (Justes parmi les Nations, dossier 2782).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/2782/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Raymond et Paulette Hughes",
+       "dossier": "2782"
+      }
+     ]
+    }
+   ],
+   "dossier": "2782",
+   "commune": "Rosans",
+   "point": [
+    44.401,
+    5.458
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-8388",
+   "name": "Briançon · enfants protégés par Adrien Daurelle",
+   "lieu": "Briançon (Hautes-Alpes)",
+   "departement": "Hautes-Alpes",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Fournir une fausse attestation d’emploi, obtenir la libération du père et héberger la fillette · 1943–septembre 1944",
+   "justes": [
+    "Adrien Daurelle"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/8388/"
+   ],
+   "enfants": [
+    {
+     "nom": "Lévy-Bram",
+     "prenom": "Michèle",
+     "alias": "Michèle Bernadac",
+     "age_evenement": 2,
+     "age_repere": "en 1943",
+     "statut": "Enfant caché et sauvé, protégé par Adrien Daurelle (Justes parmi les Nations, dossier 8388).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/8388/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Adrien Daurelle",
+       "dossier": "8388"
+      }
+     ]
+    }
+   ],
+   "dossier": "8388",
+   "commune": "Briançon",
+   "point": [
+    44.9,
+    6.654
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-9471",
+   "name": "Trescléoux · enfants protégés par Louis, Edmée, Edmond, Hélène et Lisa Vercueil",
+   "lieu": "Trescléoux (Hautes-Alpes)",
+   "departement": "Hautes-Alpes",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Recueillir à la ferme de La Blache une fillette confiée par une organisation juive clandestine · Été 1942–1945",
+   "justes": [
+    "Louis, Edmée, Edmond, Hélène et Lisa Vercueil"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/9471/"
+   ],
+   "enfants": [
+    {
+     "nom": "Waysfelner",
+     "prenom": "Léah",
+     "alias": "Léah Starkman",
+     "age_evenement": 12,
+     "age_repere": "en 1942",
+     "statut": "Enfant caché et sauvé, protégé par Louis, Edmée, Edmond, Hélène et Lisa Vercueil (Justes parmi les Nations, dossier 9471).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/9471/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Louis, Edmée, Edmond, Hélène et Lisa Vercueil",
+       "dossier": "9471"
+      }
+     ]
+    }
+   ],
+   "dossier": "9471",
+   "commune": "Trescléoux",
+   "point": [
+    44.352,
+    5.725
+   ],
+   "approximate": true
   }
  ]
 }
