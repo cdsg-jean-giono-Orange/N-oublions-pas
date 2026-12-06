@@ -162,10 +162,25 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
   }
 
   // Section « Ils ont été sauvés » : enfants non arrêtés d’un lieu de sauvetage, et enfants revenus de déportation.
+  // Lieu (commune) d’un enfant sauvé ou revenu : commune du lieu de sauvetage, ou départ du convoi pour un retour.
+  function savedTown(record, child, returned) {
+    if (returned) {
+      const route = convoyRoutes.get(String(child.convoi ?? ''));
+      if (route?.depart) return route.depart;
+    }
+    const base = (record.lieu || record.name || '').split(' · ')[0];
+    return base.split(/\s*[(,]|\s+et\s+/)[0].trim();
+  }
+
+  function savedCamps(child) {
+    const route = convoyRoutes.get(String(child.convoi ?? ''));
+    return [...new Set([child.camp, ...(route?.destinations || [])].filter(Boolean))];
+  }
+
+  let savedAll = null;
   function renderSaved() {
     const hidden = document.getElementById('sauves-caches');
     const back = document.getElementById('sauves-revenus');
-    const summary = document.getElementById('sauves-bilan');
     if (!hidden || !back) return;
     const seen = new Set();
     const saved = [], returned = [];
@@ -179,21 +194,69 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
       }
     }
     const byName = (a, b) => [a.child.nom, a.child.prenom].join(' ').localeCompare([b.child.nom, b.child.prenom].join(' '), 'fr');
-    for (const [target, list] of [[hidden, saved.sort(byName)], [back, returned.sort(byName)]]) {
-      target.replaceChildren();
-      const p = el('p', '');
-      list.forEach(({ record, child }, i) => {
-        if (i) p.append(' · ');
-        p.append(newTabLink(nameOf(child), 'enfants.html#' + childId(record, child)));
-        p.append(' ', el('small', '(' + (record.name || record.lieu || '') + ')'));
-      });
-      target.append(list.length ? p : el('p', 'Aucune fiche pour l’instant.'));
-    }
+    saved.sort(byName); returned.sort(byName);
+    for (const entry of saved) Object.assign(entry, { ville: savedTown(entry.record, entry.child, false), camps: savedCamps(entry.child) });
+    for (const entry of returned) Object.assign(entry, { ville: savedTown(entry.record, entry.child, true), camps: savedCamps(entry.child) });
+    savedAll = { saved, returned };
+    const summary = document.getElementById('sauves-bilan');
     summary.textContent = saved.length + ' enfants cachés ou protégés et ' + returned.length + ' enfants revenus de déportation sont documentés dans nos fiches à ce jour.';
     const chiffre = document.getElementById('bandeau-sauves-chiffre');
     if (chiffre) chiffre.textContent = (saved.length + returned.length) + ' enfants sauvés ou revenus de déportation documentés sur ce site, avec leur carte';
+    fillSavedSelect('sauves-ville', [...saved, ...returned].map(entry => entry.ville));
+    fillSavedSelect('sauves-camp', [...saved, ...returned].flatMap(entry => entry.camps));
+    applySavedFilters();
+  }
+
+  function fillSavedSelect(id, values) {
+    const select = document.getElementById(id);
+    if (!select) return;
+    const current = select.value;
+    const first = select.options[0];
+    select.replaceChildren(first);
+    for (const value of [...new Set(values.filter(Boolean))].sort((a, b) => a.localeCompare(b, 'fr'))) {
+      const option = el('option', value);
+      option.value = value;
+      select.append(option);
+    }
+    select.value = [...select.options].some(option => option.value === current) ? current : '';
+  }
+
+  function applySavedFilters() {
+    if (!savedAll) return;
+    const value = id => document.getElementById(id)?.value || '';
+    const nom = norm(value('sauves-nom')).trim(), prenom = norm(value('sauves-prenom')).trim();
+    const ville = value('sauves-ville'), camp = value('sauves-camp');
+    const keep = ({ child, ville: town, camps }) =>
+      (!nom || norm([child.nom, child.alias].join(' ')).includes(nom)) &&
+      (!prenom || norm([child.prenom, child.alias].join(' ')).includes(prenom)) &&
+      (!ville || town === ville) && (!camp || camps.includes(camp));
+    const saved = savedAll.saved.filter(keep), returned = savedAll.returned.filter(keep);
+    for (const [id, list] of [['sauves-caches', saved], ['sauves-revenus', returned]]) {
+      const target = document.getElementById(id);
+      target.replaceChildren();
+      const p = el('p', '');
+      list.forEach(({ record, child, ville: town }, i) => {
+        if (i) p.append(' · ');
+        p.append(newTabLink(nameOf(child), 'enfants.html#' + childId(record, child)));
+        p.append(' ', el('small', '(' + (record.name || town || '') + ')'));
+      });
+      target.append(list.length ? p : el('p', 'Aucune fiche pour ces critères.'));
+    }
+    const total = savedAll.saved.length + savedAll.returned.length, shown = saved.length + returned.length;
+    const compte = document.getElementById('sauves-compte');
+    if (compte) compte.textContent = shown === total ? '' : shown + ' enfant' + (shown > 1 ? 's' : '') + ' sur ' + total;
     drawSavedMap(saved, returned);
   }
+
+  for (const id of ['sauves-nom', 'sauves-prenom']) document.getElementById(id)?.addEventListener('input', applySavedFilters);
+  for (const id of ['sauves-ville', 'sauves-camp']) document.getElementById(id)?.addEventListener('change', applySavedFilters);
+  document.getElementById('sauves-reset')?.addEventListener('click', () => {
+    for (const id of ['sauves-nom', 'sauves-prenom', 'sauves-ville', 'sauves-camp']) {
+      const input = document.getElementById(id);
+      if (input) input.value = '';
+    }
+    applySavedFilters();
+  });
 
   // Carte des enfants sauvés : une pastille par enfant (verte : caché ou sauvé ; bleue : revenu de déportation).
   let savedMap = null, savedLayer = null;
@@ -782,6 +845,7 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
         const previousRoute = convoyRoutes.get(key);
         convoyRoutes.set(key, previousRoute === undefined || previousRoute?.id === train.id ? {
           id: train.id,
+          depart: train.depart || '',
           destinations: (train.destinations || []).map(id => campNames.get(id)).filter(Boolean)
         } : null);
       }
