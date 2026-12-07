@@ -1050,6 +1050,9 @@
       "sources": [
         "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-gayero",
         "https://www.deportesdelyon.fr/les-commemorations-2022"
+      ],
+      "lieux_associes": [
+        "lyon-ecole-gilbert-dru"
       ]
     },
     "Sylvain Gayero": {
@@ -1063,7 +1066,8 @@
         "https://www.deportesdelyon.fr/les-commmorations-2023"
       ],
       "lieux_associes": [
-        "lyon-ecole-antoine-charial"
+        "lyon-ecole-antoine-charial",
+        "lyon-ecole-gilbert-dru"
       ]
     },
     "David Gayero": {
@@ -1073,6 +1077,9 @@
       "sources": [
         "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-gayero",
         "https://www.deportesdelyon.fr/les-commemorations-2022"
+      ],
+      "lieux_associes": [
+        "lyon-ecole-gilbert-dru"
       ]
     },
     "Nelly Levy": {
