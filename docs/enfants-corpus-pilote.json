@@ -22785,7 +22785,7 @@
           "convoi": 75,
           "camp": "Auschwitz-Birkenau",
           "statut": "Enfant juive déportée par le convoi 75.",
-          "scolarite": "Maternelle rue de la Part-Dieu, puis école Mazenod à partir d’octobre 1935. Son nom figure aussi dans un registre de l’école Antoine-Charial.",
+          "scolarite": "Maternelle rue de la Part-Dieu, puis école Mazenod à partir d’octobre 1935. Son nom figure aussi dans un registre de l’école Antoine-Charial. Commémorée sur la plaque de l’école Antoine-Charial dévoilée en avril 2023.",
           "lieux_associes": [
             "lyon-ecole-antoine-charial"
           ],
@@ -22793,7 +22793,8 @@
           "devenir": "Morte à Auschwitz le 4 juin 1944 selon le Journal officiel.",
           "sources": [
             "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-gayaro",
-            "https://www.legifrance.gouv.fr/jorf/id/JORFARTI000028620486"
+            "https://www.legifrance.gouv.fr/jorf/id/JORFARTI000028620486",
+            "https://www.deportesdelyon.fr/les-commmorations-2023"
           ],
           "fiches_liees": [
             {
@@ -22815,11 +22816,13 @@
       "lieu": "Lyon 3ᵉ",
       "departement": "69",
       "categories": [
-        "ecole"
+        "ecole",
+        "plaque"
       ],
-      "faits": "Scolarité documentée par les recherches du CDDEJ de Lyon.",
+      "faits": "Scolarité documentée par les recherches du CDDEJ de Lyon. Une plaque nominative commémore six enfants des familles Gayaro et Gayero depuis avril 2023.",
       "sources": [
-        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-gayaro"
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-gayaro",
+        "https://www.deportesdelyon.fr/les-commmorations-2023"
       ],
       "enfants": []
     },
@@ -22855,6 +22858,107 @@
         "https://www.amicale-des-deportes-auschwitz-et-birkenau-rhone.asso.fr/wp-content/uploads/2025/11/Memoire-vive-09-2025.pdf#page=12"
       ],
       "enfants": []
+    },
+    {
+      "id": "lyon-ecole-aveyron",
+      "name": "École Aveyron · plaque Louise Buk",
+      "address": "2 bis rue Vaucanson, 69001 Lyon",
+      "lieu": "Lyon 1er",
+      "departement": "69",
+      "categories": [
+        "ecole",
+        "plaque"
+      ],
+      "faits": "Plaque nominative dévoilée le 25 avril 2023 en mémoire de Louise Buk.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-commmorations-2023",
+        "https://www.ac-lyon.fr/plaques-commemoratives-des-enfants-juifs-deportes-dans-7-ecoles-de-lyon-25-avril-au-28-avril-2023-127343"
+      ],
+      "enfants": []
+    },
+    {
+      "id": "lyon-blanche-hasson-refuge",
+      "name": "Lyon · Blanche Hasson",
+      "lieu": "Lyon",
+      "commune": "Lyon",
+      "departement": "69",
+      "categories": [
+        "refuge"
+      ],
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-hasson"
+      ],
+      "enfants": [
+        {
+          "prenom": "Blanche",
+          "nom": "Hasson",
+          "alias": "Ilana Hasson",
+          "naissance": "21 février 1933",
+          "lieu_naissance": "Lyon",
+          "statut": "Enfant juive prise en charge par l’OSE à Genève.",
+          "scolarite": "École de la rue de la Vierge, aujourd’hui école Gilbert-Dru. Une photographie de classe de 1939–1940 l’identifie aux côtés de Juliette. L’inscription de Blanche sur une plaque nominative reste à vérifier.",
+          "famille": "Sœur de Juliette et Adrien Hasson.",
+          "parcours": "L’Œuvre de secours aux enfants prend Blanche en charge à Genève. Elle témoigne plus tard sur le sort de sa famille auprès de Yad Vashem.",
+          "fiches_liees": [
+            {
+              "nom": "Juliette Hasson",
+              "lieu": "memorial-lyon",
+              "relation": "Sœur"
+            },
+            {
+              "nom": "Adrien Hasson",
+              "lieu": "memorial-lyon",
+              "relation": "Frère"
+            }
+          ],
+          "photos": [
+            {
+              "image": "https://images.squarespace-cdn.com/content/v1/5cadef7b51f4d4fb6d1b63fc/1637832641982-KN3ZO1YL75KEZA2BQC2F/Hasson%2BJuliette%2BEcole%2Brue%2Bde%2Bla%2BVierge%2B1939_1940%2Bbis.jpg",
+              "url": "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-hasson",
+              "legende": "Blanche et Juliette Hasson sur une photographie de classe, 1939–1940",
+              "source": "CDDEJ · Déporté·e·s de Lyon et sa région"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lyon-vaserman-9132",
+      "name": "Lyon · couvent des Petites Sœurs de la Sainte-Enfance",
+      "lieu": "Lyon",
+      "commune": "Lyon",
+      "departement": "69",
+      "categories": [
+        "refuge"
+      ],
+      "justes": [
+        "Marie-Louise Delechenault",
+        "Yvonne Laurent"
+      ],
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/9132/"
+      ],
+      "enfants": [
+        {
+          "prenom": "Léa",
+          "nom": "Vaserman",
+          "alias": "Léa Henzel",
+          "age_evenement": 8,
+          "age_repere": "à son placement au couvent en 1943",
+          "statut": "Enfant juive cachée et sauvée.",
+          "parcours": "Placée par l’OSE au couvent des Petites Sœurs de la Sainte-Enfance, Léa y passe cinq mois en 1943. Yvonne Laurent s’occupe d’elle. Avertie d’une perquisition, la supérieure Marie-Louise Delechenault évacue les personnes cachées. Léa trouve ensuite refuge dans une famille d’accueil en Auvergne.",
+          "justes_lies": [
+            {
+              "nom": "Marie-Louise Delechenault",
+              "dossier": "9132"
+            },
+            {
+              "nom": "Yvonne Laurent",
+              "dossier": "9132"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
