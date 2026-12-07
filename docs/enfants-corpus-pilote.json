@@ -23178,6 +23178,109 @@
           ]
         }
       ]
+    },
+    {
+      "id": "thoiras-freres-zerner",
+      "name": "Thoiras · refuge des frères Zerner",
+      "lieu": "Thoiras (Gard)",
+      "commune": "Thoiras",
+      "departement": "30",
+      "categories": [
+        "refuge"
+      ],
+      "faits": "Henri et Martin Zerner sont mis à l’abri dans deux familles du village à partir de décembre 1942.",
+      "sources": [
+        "https://www.archicubes.ens.fr/node/1486",
+        "https://yadvashem-france.org/dossier/nom/2698C/"
+      ],
+      "enfants": [
+        {
+          "prenom": "Martin",
+          "nom": "Zerner",
+          "naissance": "5 décembre 1932",
+          "lieu_naissance": "Vienne (Autriche)",
+          "statut": "Enfant juif caché et sauvé dans les Cévennes.",
+          "parcours": "En décembre 1942, les frères quittent Clarensac et sont conduits à Thoiras par un réseau protestant proche de la Cimade. Ils sont confiés à deux familles apparentées. Élie Brée, Edmond Peloux et Roland Pollex participent à leur protection.",
+          "scolarite": "École primaire de Thoiras, puis cours complémentaire de Saint-Jean-du-Gard.",
+          "retour": "Il retrouve ses parents après la Libération.",
+          "fiches_liees": [
+            {
+              "nom": "Henri Zerner",
+              "relation": "Frère"
+            }
+          ],
+          "justes_lies": [
+            {
+              "nom": "Élie Brée",
+              "dossier": "2698C"
+            },
+            {
+              "nom": "Edmond Peloux",
+              "dossier": "2698E"
+            },
+            {
+              "nom": "Roland Pollex",
+              "dossier": "2698D"
+            }
+          ],
+          "documents": [
+            {
+              "legende": "Photographie d’Élie Brée avec Robert Joseph et Jean de Mondenard",
+              "source": "AJPN · collection Brée · D.R.",
+              "url": "https://www.ajpn.org/juste-elie-Bree-407.html#:~:text=De%20gauche%20%C3%A0%20droite"
+            }
+          ],
+          "sources": [
+            "https://www.archicubes.ens.fr/node/1486",
+            "https://www.ajpn.org/personne-Henri-Zerner-12449.html",
+            "https://yadvashem-france.org/dossier/nom/2698C/",
+            "https://yadvashem-france.org/dossier/nom/2698D/",
+            "https://yadvashem-france.org/dossier/nom/2698E/"
+          ]
+        },
+        {
+          "prenom": "Henri",
+          "nom": "Zerner",
+          "naissance": "15 mai 1939",
+          "lieu_naissance": "Paris",
+          "statut": "Enfant juif caché et sauvé dans les Cévennes.",
+          "parcours": "En décembre 1942, les frères quittent Clarensac et sont conduits à Thoiras par un réseau protestant proche de la Cimade. Ils sont confiés à deux familles apparentées. Élie Brée, Edmond Peloux et Roland Pollex participent à leur protection.",
+          "fiches_liees": [
+            {
+              "nom": "Martin Zerner",
+              "relation": "Frère"
+            }
+          ],
+          "justes_lies": [
+            {
+              "nom": "Élie Brée",
+              "dossier": "2698C"
+            },
+            {
+              "nom": "Edmond Peloux",
+              "dossier": "2698E"
+            },
+            {
+              "nom": "Roland Pollex",
+              "dossier": "2698D"
+            }
+          ],
+          "documents": [
+            {
+              "legende": "Photographie d’Élie Brée avec Robert Joseph et Jean de Mondenard",
+              "source": "AJPN · collection Brée · D.R.",
+              "url": "https://www.ajpn.org/juste-elie-Bree-407.html#:~:text=De%20gauche%20%C3%A0%20droite"
+            }
+          ],
+          "sources": [
+            "https://www.archicubes.ens.fr/node/1486",
+            "https://www.ajpn.org/personne-Henri-Zerner-12449.html",
+            "https://yadvashem-france.org/dossier/nom/2698C/",
+            "https://yadvashem-france.org/dossier/nom/2698D/",
+            "https://yadvashem-france.org/dossier/nom/2698E/"
+          ]
+        }
+      ]
     }
   ]
 }
