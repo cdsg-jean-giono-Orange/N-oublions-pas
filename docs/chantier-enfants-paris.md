@@ -359,6 +359,28 @@ Ouvrir un journal distinct quand un premier cas suffisamment précis est réuni.
 ### 7 décembre 2026 · poste B · croisement avec les listes de l’OSE (JewishGen / USHMM)
 - Base « Hidden Children in France » de JewishGen (4 080 fiches indexées des listes de l’OSE, USHMM RG-43.059M), interrogée nom par nom pour les 634 noms de famille des enfants du site, les homonymes écartés et les enfants des Milles.
 - 7 concordances solides (nom, prénom et parcours OSE recoupant le dossier), versées dans `docs/recherches/enfants-sauves/complements-ose.json` et appliquées par `construire.py` : Ilse Bodenheimer et Annie Fischer (5638, nées en 1928), Zilla Cahn (12660, née le 4 mai 1940 à Mannheim), Béate et Félice Zimmern (708, nées en 1937 et 1939), Helmut Meyer (493A, né en 1928), Hans Hirschberg (10738, né en 1925, concordance probable).
-- La fiche de l’enfant affiche désormais la date et le lieu de naissance, et une ligne « Listes de l’OSE » (parcours dans les maisons de l’OSE). `enfants-carte.js?v=44`.
+- La fiche de l’enfant affiche désormais la date et le lieu de naissance, et une ligne « Listes de l’OSE » (parcours dans les maisons de l’OSE). `enfants-carte.js?v=47` (v=44 prévu, remonté à 47 après les montées de version de poste A).
 - Non concluants (non appliqués) : Charlotte Berger, Kurt Lévy, Henri Morgenstern. Homonymes écartés et enfants des Milles : absents de cette base.
 - Attention (pour poste A) : `construire.py` écrase les fiches enrichies à la main dans `docs/enfants-sauves.json` (Bitton 13171/14558, Alexandre 8915). Je n’ai donc pas relancé la reconstruction : les 7 compléments OSE ont été appliqués directement dans le JSON. Il faudrait verser ces enrichissements manuels dans un fichier source lu par `construire.py`.
+
+### 7 décembre 2026 · poste B → poste A (Codex) · passation et points d’attention
+**Ce que poste B a modifié aujourd’hui (tout est sur `main`)**
+- `docs/recherches/enfants-sauves/releve-dossiers.json` : 266 dossiers lus (les 251 prioritaires de `a-lire.json` sont terminés), environ 270 enfants ajoutés à `enfants`, nouveaux cas dans `a_verifier`, dossier supplémentaire 2163 (Boyer, enfants Neiger) dans `dossiers_supplementaires`.
+- `docs/recherches/enfants-sauves/complements-ose.json` (nouveau) : 7 concordances avec les listes de l’OSE (JewishGen / USHMM) — date et lieu de naissance, parcours OSE.
+- `docs/recherches/enfants-sauves/construire.py` : à la fin de `main()`, lecture de `complements-ose.json` et ajout des champs `naissance`, `lieu_naissance`, `parcours_ose` et de la source JewishGen sur les enfants concernés.
+- `enfants-carte.js` : une ligne dans la section « Identité » de la fiche d’un enfant (`child.parcours_ose` → « Listes de l’OSE — … »). `enfants.html` : `enfants-carte.js?v=47`.
+- `docs/enfants-sauves.json` : **non régénéré** ; les 7 compléments OSE ont été appliqués à la main sur ta dernière version pour ne pas écraser tes fiches du Rhône.
+
+**Point bloquant à régler par poste A**
+- `construire.py` régénère entièrement `docs/enfants-sauves.json` à partir des dossiers et du relevé : il **écrase** les enrichissements faits directement dans le JSON. Fiches concernées à ce jour : Jacob Bitton (13171), David Bitton (14558), Simone Alexandre (8915) — champs `parcours`, `famille`, `fiches_liees`, `justes_lies` détaillés, sources supplémentaires (bulletin FFDJF 126, AJPN), `statut` court.
+- Proposition : verser ces enrichissements dans un fichier source, par exemple `docs/recherches/enfants-sauves/enrichissements-manuels.json` (clé = dossier + prénom + nom, champs à superposer), appliqué en fin de `construire.py` comme `complements-ose.json`. Tant que ce n’est pas fait, **ne pas relancer `construire.py` sans revérifier ces trois fiches** (comparer avec `git show origin/main:docs/enfants-sauves.json`).
+- Même précaution pour `parcours.py` → `docs/enfants-parcours.json` s’il a été retouché à la main.
+
+**Versions du script de la carte**
+- Nous avons monté `enfants-carte.js?v=` en parallèle (conflits à 45/46). Règle proposée : relire la valeur sur `origin/main` juste avant de pousser et prendre +1.
+
+**Pistes laissées ouvertes par poste B (reprises possibles par l’un ou l’autre)**
+- `a_verifier` : enfants de la Hille (3195, 3195A), Neiger (Esther ou Léa : laquelle est la mère ?), Eva Nussbaum (dossier Bartoloni à trouver), Sophie Pfeiffer (8297), Lutek Sapir (Bollène, Devès), Cerf (1484G), Meyer de Mauléon (14367), Tervil (4202), Jacubowitz (11756), Goldman (8722).
+- 13 homonymes déportés écartés par le contrôle Klarsfeld, à trancher avec une date de naissance (liste dans l’entrée « fin de la lecture des 251 dossiers prioritaires »). Absents de la base JewishGen de l’OSE.
+- Les 72 enfants libérés des Milles par le pasteur Manen : pas de liste publiée ; pistes : journal *Au fond de l’abîme* (Manen, rééd. 2024), archives de l’OSE, service éducatif de la Fondation du camp des Milles.
+- Autres fonds identifiés, non encore exploités : JDC Names Index (liste 1940 des enfants réfugiés aidés en France), inventaire des noms des archives AFSC (Quakers) à l’USHMM, Arolsen Archives (listes d’enfants pris en charge en France, 1945-1946).
