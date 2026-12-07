@@ -2294,5 +2294,54 @@
         }
       ]
     }
+  },
+  "sauves-dossier-7245": {
+    "Clairette Vigder": {
+      "photos": [
+        {
+          "legende": "Clairette Vigder dans les années 1940",
+          "source": "AJPN · collection Yad Vashem · D.R.",
+          "url": "https://www.ajpn.org/personne-895.html#:~:text=Clairette%20Vidger%20dans%20les%20ann%C3%A9es%201940"
+        },
+        {
+          "legende": "Autre photographie de Clairette Vigder",
+          "source": "AJPN · archives familiales · D.R.",
+          "url": "https://www.ajpn.org/personne-895.html#:~:text=Arch.%20fam."
+        }
+      ],
+      "sources": [
+        "https://www.ajpn.org/personne-895.html"
+      ]
+    }
+  },
+  "sauves-dossier-568": {
+    "Jacqueline Dennery": {
+      "documents": [
+        {
+          "legende": "Fausse carte d’identité de Jacqueline Dennery, 1943",
+          "source": "AJPN · Jacqueline Behr · D.R.",
+          "url": "https://www.ajpn.org/personne-Jacqueline-2917.html#:~:text=Fausse%20carte%20d%27identit%C3%A9%20de%20Jacqueline"
+        }
+      ],
+      "sources": [
+        "https://www.ajpn.org/personne-Jacqueline-2917.html"
+      ]
+    }
+  },
+  "sauves-dossier-7083": {
+    "Françoise Lévy": {
+      "parcours": "Marie Pelin emmène Françoise, alors âgée de 10 ans, avec les deux autres enfants de la fratrie aux Chassaings, près de Vertolaye. Elle les héberge avec sa mère pendant plus d’un an.",
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/7083/",
+        "https://www.ajpn.org/personne-Pierre-Levy-11091.html"
+      ]
+    },
+    "Gérard Lévy": {
+      "parcours": "Marie Pelin emmène Gérard, alors âgé de 2 ans, avec les deux autres enfants de la fratrie aux Chassaings, près de Vertolaye. Elle les héberge avec sa mère pendant plus d’un an.",
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/7083/",
+        "https://www.ajpn.org/personne-Pierre-Levy-11091.html"
+      ]
+    }
   }
 }
