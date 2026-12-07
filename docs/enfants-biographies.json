@@ -1208,6 +1208,40 @@
         "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-gayaro",
         "https://www.deportesdelyon.fr/les-commmorations-2023"
       ]
+    },
+    "Simon Abergel": {
+      "age": 8,
+      "camp": "Auschwitz-Birkenau",
+      "parcours": "Arrêté à Sain-Bel avec son frère Joseph. Interné à l’hôpital de l’Antiquaille à Lyon à la fin de juillet 1944. Déporté au départ de Lyon-Perrache le 11 août 1944 par le convoi 78.",
+      "devenir": "Mort en déportation. Leur sœur Anna a survécu, selon le Mémorial des enfants.",
+      "fiches_liees": [
+        {
+          "nom": "Joseph Abergel",
+          "relation": "Frère · convoi 78"
+        }
+      ],
+      "sources": [
+        "https://www.ajpn.org/arrestation-1-69123.html",
+        "https://stevemorse.org/france/doc/1628_Enfants_Vol.2.pdf#page=1",
+        "https://www.chrd.lyon.fr/chrd/objet-phare-musee/le-dernier-convoi-du-11-aout-1944-de-montluc-auschwitz-un-chef-dinculpation"
+      ]
+    },
+    "Joseph Abergel": {
+      "age": 7,
+      "camp": "Auschwitz-Birkenau",
+      "parcours": "Arrêté à Sain-Bel avec son frère Simon. Interné à l’hôpital de l’Antiquaille à Lyon à la fin de juillet 1944. Déporté au départ de Lyon-Perrache le 11 août 1944 par le convoi 78.",
+      "devenir": "Mort en déportation. Leur sœur Anna a survécu, selon le Mémorial des enfants.",
+      "fiches_liees": [
+        {
+          "nom": "Simon Abergel",
+          "relation": "Frère · convoi 78"
+        }
+      ],
+      "sources": [
+        "https://www.ajpn.org/arrestation-1-69123.html",
+        "https://stevemorse.org/france/doc/1628_Enfants_Vol.2.pdf#page=1",
+        "https://www.chrd.lyon.fr/chrd/objet-phare-musee/le-dernier-convoi-du-11-aout-1944-de-montluc-auschwitz-un-chef-dinculpation"
+      ]
     }
   },
   "sauves-dossier-13171": {
