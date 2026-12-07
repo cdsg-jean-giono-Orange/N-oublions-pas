@@ -421,12 +421,13 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
     const box = el('section', '');
     box.style.cssText = 'margin:14px 0;padding:12px 14px;border:2px solid #16803d;border-radius:8px;background:#f3faf4';
     const nbJustes = justes.reduce((n, juste) => n + String(juste.nom).split(/\s*;\s*|\s+et\s+/).filter(Boolean).length, 0);
-    const titre = el('h3', nbJustes > 1 ? 'Sauvé grâce à des Justes parmi les Nations' : 'Sauvé grâce à un Juste parmi les Nations');
+    const aideDocumentee = justes.some(juste => juste.relation === 'aidé');
+    const titre = el('h3', aideDocumentee ? 'Aide documentée de Justes parmi les Nations' : nbJustes > 1 ? 'Sauvé grâce à des Justes parmi les Nations' : 'Sauvé grâce à un Juste parmi les Nations');
     titre.style.cssText = 'margin:0 0 6px;color:#14532d';
     box.append(titre);
     if (record.faits) box.append(el('p', record.faits));
     const lieu = record.commune || record.lieu;
-    if (lieu) box.append(el('p', 'Lieu du sauvetage : ' + lieu));
+    if (lieu && !aideDocumentee) box.append(el('p', 'Lieu du sauvetage : ' + lieu));
     const dossiers = [...new Set(justes.map(juste => juste.dossier))];
     for (const juste of justes) {
       const ligne = el('p', '');
@@ -488,7 +489,7 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
     if (returnedFrom(child)) box.append(el('p', child.retour));
     else if (child.statut && !child.justes_lies?.length) box.append(el('p', child.statut));
     for (const juste of child.justes_lies || []) {
-      const line = el('p', 'Sauvé par ');
+      const line = el('p', juste.relation === 'aidé' ? 'Aide apportée par ' : 'Sauvé par ');
       line.append(newTabLink(juste.nom, './?vue=justes&dossier=' + encodeURIComponent(juste.dossier) + '#justes'));
       line.append(' · ', newTabLink('dossier ' + juste.dossier, 'https://yadvashem-france.org/dossier/nom/' + encodeURIComponent(juste.dossier) + '/'));
       box.append(line);
