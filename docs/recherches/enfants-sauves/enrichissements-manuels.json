@@ -1,0 +1,133 @@
+[
+  {
+    "dossier": "13171",
+    "prenom": "Jacob",
+    "nom": "Bitton",
+    "fiche": {
+      "statut": "Enfant caché et sauvé.",
+      "parcours": "Au printemps 1944, Jacob, originaire de Saint-Fons, est accueilli à Grézieu-le-Marché dans la ferme des Gubian. Son frère David est caché à proximité, chez les Mure.",
+      "famille": "Leur mère Esther Bitton, née Amram, est arrêtée à Saint-Fons, puis déportée par le convoi 77 et assassinée à Auschwitz-Birkenau. Ses enfants datent l’arrestation du 2 juillet 1944. Les notices du Comité français donnent le 2 février (Gubian) et le 12 juillet (Mure).",
+      "fiches_liees": [
+        {
+          "nom": "David Bitton",
+          "relation": "Frère",
+          "lieu": "sauves-dossier-14558"
+        }
+      ],
+      "justes_lies": [
+        {
+          "nom": "Joannès Gubian",
+          "dossier": "13171"
+        },
+        {
+          "nom": "Marie Gubian",
+          "dossier": "13171"
+        }
+      ],
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/13171/",
+        "https://yadvashem-france.org/dossier/nom/14558/",
+        "https://www.klarsfeldfoundation.org/publications/Bulletin%20FFDJF%20126.pdf#page=7"
+      ]
+    },
+    "lieu": {
+      "name": "Grézieu-le-Marché · Jacob Bitton",
+      "faits": "Au printemps 1944, Jacob, originaire de Saint-Fons, est accueilli à Grézieu-le-Marché dans la ferme des Gubian. Son frère David est caché à proximité, chez les Mure.",
+      "justes": [
+        "Joannès Gubian",
+        "Marie Gubian"
+      ],
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/13171/",
+        "https://yadvashem-france.org/dossier/nom/14558/",
+        "https://www.klarsfeldfoundation.org/publications/Bulletin%20FFDJF%20126.pdf#page=7"
+      ]
+    }
+  },
+  {
+    "dossier": "14558",
+    "prenom": "David",
+    "nom": "Bitton",
+    "fiche": {
+      "statut": "Enfant caché et sauvé.",
+      "parcours": "Originaire de Saint-Fons, David est caché chez Jean-Claude et Marie Mure au printemps et à l’été 1944. Son frère Jacob est accueilli à proximité par les époux Gubian.",
+      "famille": "Leur mère Esther Bitton, née Amram, est arrêtée à Saint-Fons, puis déportée par le convoi 77 et assassinée à Auschwitz-Birkenau. Ses enfants datent l’arrestation du 2 juillet 1944. Les notices du Comité français donnent le 2 février (Gubian) et le 12 juillet (Mure).",
+      "fiches_liees": [
+        {
+          "nom": "Jacob Bitton",
+          "relation": "Frère",
+          "lieu": "sauves-dossier-13171"
+        }
+      ],
+      "justes_lies": [
+        {
+          "nom": "Jean-Claude Mure",
+          "dossier": "14558"
+        },
+        {
+          "nom": "Marie Élisée Mure (née Villard)",
+          "dossier": "14558"
+        }
+      ],
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/14558/",
+        "https://yadvashem-france.org/dossier/nom/13171/",
+        "https://www.klarsfeldfoundation.org/publications/Bulletin%20FFDJF%20126.pdf#page=7"
+      ]
+    },
+    "lieu": {
+      "name": "Grézieu-le-Marché · David Bitton",
+      "faits": "Originaire de Saint-Fons, David est caché chez Jean-Claude et Marie Mure au printemps et à l’été 1944. Son frère Jacob est accueilli à proximité par les époux Gubian.",
+      "justes": [
+        "Jean-Claude Mure",
+        "Marie Élisée Mure (née Villard)"
+      ],
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/14558/",
+        "https://yadvashem-france.org/dossier/nom/13171/",
+        "https://www.klarsfeldfoundation.org/publications/Bulletin%20FFDJF%20126.pdf#page=7"
+      ]
+    }
+  },
+  {
+    "dossier": "8915",
+    "prenom": "Simone",
+    "nom": "Alexandre",
+    "fiche": {
+      "statut": "Enfant caché et sauvé.",
+      "parcours": "Après un refuge à Lozanne, Simone est hébergée avec sa mère Andrée et son jeune frère au 18, rue Sainte-Hélène, à Lyon, par la famille Joussot. Denise était sa cheftaine chez les éclaireuses.",
+      "famille": "Les sources donnent deux prénoms pour le jeune frère : Gérard dans la liste du Comité français et Georges dans le récit de l’AJPN.",
+      "justes_lies": [
+        {
+          "nom": "Henri Joussot",
+          "dossier": "8915"
+        },
+        {
+          "nom": "Marie Joussot (née Porteret)",
+          "dossier": "8915"
+        },
+        {
+          "nom": "Denise Joussot",
+          "dossier": "8915"
+        }
+      ],
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/8915/",
+        "https://www.ajpn.org/juste-Denise-Joussot-1504.html"
+      ]
+    },
+    "lieu": {
+      "name": "Lyon · Simone Alexandre",
+      "faits": "Après un refuge à Lozanne, Simone est hébergée avec sa mère Andrée et son jeune frère au 18, rue Sainte-Hélène, à Lyon, par la famille Joussot. Denise était sa cheftaine chez les éclaireuses.",
+      "justes": [
+        "Henri Joussot",
+        "Marie Joussot (née Porteret)",
+        "Denise Joussot"
+      ],
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/8915/",
+        "https://www.ajpn.org/juste-Denise-Joussot-1504.html"
+      ]
+    }
+  }
+]
