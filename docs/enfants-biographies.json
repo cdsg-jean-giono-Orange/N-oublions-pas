@@ -2343,5 +2343,98 @@
         "https://www.ajpn.org/personne-Pierre-Levy-11091.html"
       ]
     }
+  },
+  "sauves-dossier-7930": {
+    "Etty Wrobel": {
+      "photos": [
+        {
+          "image": "https://yadvashem-france.org/wp-content/uploads/2021/12/Marie-Lacroix.jpg",
+          "legende": "Etty et Georges Wrobel avec Marie Lacroix, vers 1942.",
+          "source": "Comité français pour Yad Vashem",
+          "url": "https://yadvashem-france.org/dossier/nom/7930/"
+        }
+      ],
+      "parcours": "Réfugiée à Lyon après avoir quitté Paris, la famille Wrobel trouve un refuge pour Etty et Georges à Miribel. Marie Lacroix les accueille à la fin de 1942 et les fait passer pour ses petits-enfants.",
+      "fiches_liees": [
+        {
+          "nom": "Georges Wrobel",
+          "relation": "Frère"
+        }
+      ],
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/7930/"
+      ]
+    },
+    "Georges Wrobel": {
+      "photos": [
+        {
+          "image": "https://yadvashem-france.org/wp-content/uploads/2021/12/Marie-Lacroix.jpg",
+          "legende": "Etty et Georges Wrobel avec Marie Lacroix, vers 1942.",
+          "source": "Comité français pour Yad Vashem",
+          "url": "https://yadvashem-france.org/dossier/nom/7930/"
+        }
+      ],
+      "parcours": "Réfugiée à Lyon après avoir quitté Paris, la famille Wrobel trouve un refuge pour Etty et Georges à Miribel. Marie Lacroix les accueille à la fin de 1942 et les fait passer pour ses petits-enfants.",
+      "fiches_liees": [
+        {
+          "nom": "Etty Wrobel",
+          "relation": "Sœur"
+        }
+      ],
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/7930/"
+      ]
+    }
+  },
+  "sauves-dossier-12254": {
+    "Solange Kelner": {
+      "photos": [
+        {
+          "legende": "Solange et Lazare Kelner avec leur nourrice et sa fille",
+          "source": "AJPN · collection Yad Vashem · D.R.",
+          "url": "https://www.ajpn.org/personne-Lazare-Kelner-9822.html#:~:text=avec%20la%20nourrice%20et%20sa%20fille"
+        }
+      ],
+      "parcours": "Après avoir été accueillis avec leurs parents par Édouard et Thérèse Payen à Lyon, les deux enfants sont mis à l’abri à la campagne, près de Châteauroux. Leurs parents restent cachés par les Payen à Lyon.",
+      "fiches_liees": [
+        {
+          "nom": "Lazare Kelner",
+          "relation": "Frère"
+        }
+      ],
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/12254/",
+        "https://www.ajpn.org/personne-Lazare-Kelner-9822.html"
+      ]
+    },
+    "Lazare Kelner": {
+      "photos": [
+        {
+          "legende": "Solange et Lazare Kelner avec leur nourrice et sa fille",
+          "source": "AJPN · collection Yad Vashem · D.R.",
+          "url": "https://www.ajpn.org/personne-Lazare-Kelner-9822.html#:~:text=avec%20la%20nourrice%20et%20sa%20fille"
+        }
+      ],
+      "parcours": "Après avoir été accueillis avec leurs parents par Édouard et Thérèse Payen à Lyon, les deux enfants sont mis à l’abri à la campagne, près de Châteauroux. Leurs parents restent cachés par les Payen à Lyon.",
+      "fiches_liees": [
+        {
+          "nom": "Solange Kelner",
+          "relation": "Sœur"
+        }
+      ],
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/12254/",
+        "https://www.ajpn.org/personne-Lazare-Kelner-9822.html"
+      ]
+    }
+  },
+  "sauves-dossier-9715": {
+    "Diane Wolfowicz": {
+      "parcours": "Arrêtée avec sa mère le 25 août 1942, Diane est internée à Vénissieux, où elles sont séparées. Sortie du camp avec le groupe d’enfants sauvé, elle est accueillie à neuf ans par Jeanne et André Rosenstiel. Le couple la place ensuite dans un pensionnat à Caluire, où elle reste jusqu’à la Libération. Jeanne l’adopte après la mort d’André, en 1947.",
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/9715/",
+        "https://www.ajpn.org/personne-Diane-Wolfowicz-14316.html"
+      ]
+    }
   }
 }
