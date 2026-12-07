@@ -266,7 +266,10 @@
   "2613",
   "57",
   "11384",
-  "12144"
+  "12144",
+  "13171",
+  "14558",
+  "8915"
  ],
  "enfants": [
   {
@@ -2568,6 +2571,29 @@
    "prenom": "Gustav",
    "nom": "Nussbaum",
    "preuve": "M. Nussbaum, sa femme catholique et leur fils Gustav […] Gustav devient l’ami de leurs deux fils"
+  },
+  {
+   "dossier": "13171",
+   "prenom": "Jacob",
+   "nom": "Bitton",
+   "alias": "Jacqui Bitton",
+   "annee": 1933,
+   "preuve": "Le dossier 14558 donne l’année de naissance de Jacob (1933) et distingue les accueils chez les Mure et les Gubian."
+  },
+  {
+   "dossier": "14558",
+   "prenom": "David",
+   "nom": "Bitton",
+   "annee": 1935,
+   "preuve": "Le dossier 14558 donne l’année de naissance de David (1935) et distingue les accueils chez les Mure et les Gubian."
+  },
+  {
+   "dossier": "8915",
+   "prenom": "Simone",
+   "nom": "Alexandre",
+   "alias": "Simone Rosenstiel",
+   "age": 15,
+   "preuve": "L’AJPN indique que Simone Alexandre avait 15 ans à son arrivée à Lozanne en novembre 1942. Le dossier 8915 la nomme parmi les personnes sauvées."
   }
  ],
  "a_verifier": [
@@ -2851,6 +2877,28 @@
    "geste": "Soustraire une mère et ses trois enfants au convoi des Milles vers Drancy",
    "recit": "Gardien au camp des Milles, Auguste Boyer cache en août 1942 Mme Neiger et ses trois enfants, réfugiés de Belgique installés à Alès, au moment où l’on dresse les listes du transfert vers Drancy. Par trois fois, il descend par la cage d’un monte-charge désaffecté, un enfant sur le dos, puis cache la famille trente-six heures dans l’entrepôt du camp jusqu’au départ du convoi, avant de la conduire chez lui, où sa femme Marie-Jeanne s’en occupe.",
    "source": "https://yadvashem-france.org/dossier/nom/2163/"
+  },
+  {
+   "numero": "13171",
+   "departement": "Rhône",
+   "justes": "Joannès Gubian ; Marie Gubian",
+   "personnes_aidees": "Jacob Bitton",
+   "lieu": "Grézieu-le-Marché (Rhône)",
+   "periode": "1944",
+   "geste": "Cacher un garçon dans une ferme",
+   "recit": "Au printemps 1944, Jacob, originaire de Saint-Fons, est accueilli à Grézieu-le-Marché dans la ferme des Gubian. Son frère David est caché à proximité, chez les Mure.",
+   "source": "https://yadvashem-france.org/dossier/nom/13171/"
+  },
+  {
+   "numero": "8915",
+   "departement": "Rhône",
+   "justes": "Henri Joussot ; Marie Joussot (née Porteret) ; Denise Joussot",
+   "personnes_aidees": "Simone Alexandre",
+   "lieu": "Lyon (Rhône)",
+   "periode": "1944",
+   "geste": "Héberger une famille juive à Lyon",
+   "recit": "Après un refuge à Lozanne, Simone est hébergée avec sa mère Andrée et son jeune frère au 18, rue Sainte-Hélène, à Lyon, par la famille Joussot. Denise était sa cheftaine chez les éclaireuses.",
+   "source": "https://yadvashem-france.org/dossier/nom/8915/"
   }
  ]
 }
