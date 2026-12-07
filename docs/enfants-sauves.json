@@ -28194,6 +28194,60 @@
    "approximate": true
   },
   {
+   "id": "sauves-dossier-6274",
+   "name": "Ganges · enfants protégés par Georges et Lucie Pascal",
+   "lieu": "Ganges (Hérault)",
+   "departement": "Hérault",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Loger une famille dans une cabane de vigneron · 1940–août 1944",
+   "justes": [
+    "Georges et Lucie Pascal"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/6274/"
+   ],
+   "enfants": [
+    {
+     "nom": "Nussbaum",
+     "prenom": "Gustav",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Georges et Lucie Pascal (Justes parmi les Nations, dossier 6274).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/6274/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Georges et Lucie Pascal",
+       "dossier": "6274"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2024/06/Georges-et-Lucie-Pascal.png",
+     "legende": "Georges et Lucie Pascal",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/6274/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2022/03/Georges-Pascal.jpg",
+     "legende": "Georges Pascal",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/6274/"
+    }
+   ],
+   "dossier": "6274",
+   "commune": "Ganges",
+   "point": [
+    43.945,
+    3.704
+   ],
+   "approximate": true
+  },
+  {
    "id": "sauves-dossier-6959",
    "name": "Valente · enfants protégés par Gaston et Marie Lacave",
    "lieu": "Valente, Mirande (Gers)",
@@ -33450,6 +33504,61 @@
    "approximate": true
   },
   {
+   "id": "sauves-dossier-10517",
+   "name": "Ferme isolée · enfants protégés par Georges et Marie-Angèle Charmaison (née Rimbert)",
+   "lieu": "Ferme isolée, Bollène (Vaucluse)",
+   "departement": "Vaucluse",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Cacher un garçon présenté comme un petit Parisien sinistré · Septembre 1943–Libération",
+   "justes": [
+    "Georges et Marie-Angèle Charmaison (née Rimbert)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/10517/"
+   ],
+   "enfants": [
+    {
+     "nom": "Cukier",
+     "prenom": "Jacob",
+     "alias": "Jacques Cukier",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Georges et Marie-Angèle Charmaison (née Rimbert) (Justes parmi les Nations, dossier 10517).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/10517/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Georges et Marie-Angèle Charmaison (née Rimbert)",
+       "dossier": "10517"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/4ff7149ec24ee18dc5832916d1e451ce.jpg",
+     "legende": "Cérémonie",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/10517/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/216d044404548b56f2718738814f9fb9.jpg",
+     "legende": "Au premier plan Jacob Cukier derrière Georges et Marie Charmaison, leurs enfants derrière",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/10517/"
+    }
+   ],
+   "dossier": "10517",
+   "commune": "Bollène",
+   "point": [
+    44.288,
+    4.751
+   ],
+   "approximate": true
+  },
+  {
    "id": "sauves-dossier-10882",
    "name": "Marseille · enfants protégés par Lucien et Hélène Roux (née Durrieu)",
    "lieu": "Marseille et La Millière (Bouches-du-Rhône)",
@@ -37222,6 +37331,61 @@
    "point": [
     44.352,
     5.725
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-2163",
+   "name": "Camp des Milles · enfants protégés par Auguste et Marie-Jeanne Boyer (née Contant)",
+   "lieu": "Camp des Milles, Aix-en-Provence (Bouches-du-Rhône)",
+   "departement": "Bouches-du-Rhône",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Soustraire une mère et ses trois enfants au convoi des Milles vers Drancy · Août 1942",
+   "justes": [
+    "Auguste et Marie-Jeanne Boyer (née Contant)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/2163/"
+   ],
+   "enfants": [
+    {
+     "nom": "Neiger",
+     "prenom": "Menahem",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Auguste et Marie-Jeanne Boyer (née Contant) (Justes parmi les Nations, dossier 2163).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/2163/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Auguste et Marie-Jeanne Boyer (née Contant)",
+       "dossier": "2163"
+      }
+     ]
+    },
+    {
+     "nom": "Neiger",
+     "prenom": "Moses Aron",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Auguste et Marie-Jeanne Boyer (née Contant) (Justes parmi les Nations, dossier 2163).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/2163/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Auguste et Marie-Jeanne Boyer (née Contant)",
+       "dossier": "2163"
+      }
+     ]
+    }
+   ],
+   "dossier": "2163",
+   "commune": "Aix-en-Provence",
+   "point": [
+    43.536,
+    5.388
    ],
    "approximate": true
   }

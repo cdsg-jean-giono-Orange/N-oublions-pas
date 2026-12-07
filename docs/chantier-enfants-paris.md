@@ -349,3 +349,9 @@ Ouvrir un journal distinct quand un premier cas suffisamment précis est réuni.
 - Âges ou années documentés notamment : Simon Grobman (10 ans), Jeanne Guéroult (10 ans), Paulette Hamersfeld (12 ans), Ida Kerzenblatt (7 ans), Etty et Georges Wrobel (7 et 3 ans), Charlotte et Sophie Kokusch (nées en 1932), les jumelles Pulver (3 ans).
 - Non retenus par le contrôle automatique des homonymes déportés (liste Klarsfeld) ou en double, à revoir à la main : Henri Szpilberg (4599), Marie Eskenazi (9404), Henri et Maurice Klein (12131), Bernard Hochman (12443), Colette Benichou (4004), Jacques Liberman (4280), Marcel et Rosette Jakubowicz (12945A), Jean-Claude et Liliane Moscovici (6091A), Ernest Coppermann (7265), Richard Kamelgarn (57). Les Morgenstern de 2292 sont déjà comptés par 2290.
 - Hors périmètre : école Champagnat de Budapest (2008). Cas ajoutés à `a_verifier` : Hille, Cerf, Meyer de Mauléon, enfants des Milles, Tervil, Jacubowitz, etc.
+
+### 7 décembre 2026 · poste B · les 72 enfants des Milles (dossier Manen 3369)
+- Recherche croisée (Fondation du camp des Milles, AJPN, USHMM, travaux d’élèves de Bollène) : **aucune liste nominative publiée** des 72 enfants libérés par le pasteur Manen (l’USHMM parle de 70 enfants de 5 à 18 ans partis des Milles le 10 août 1942 avec l’OSE).
+- Recoupements nommés retenus : enfants Neiger, cachés par le gardien Auguste Boyer (dossier 2163 ajouté en dossier supplémentaire : Menahem et Moses Aron ; Esther ou Léa est la mère, à trancher).
+- Recoupements à documenter (`a_verifier`) : Eva Nussbaum (Bartoloni, numéro de dossier à trouver), Sophie Pfeiffer (8297), Lutek Sapir (Bollène, Devès).
+- Ajouts annexes trouvés en chemin : Jacob Cukier (10517, Bollène), Gustav Nussbaum (6274, Ganges). Total : 897 enfants sauvés dans 661 dossiers.

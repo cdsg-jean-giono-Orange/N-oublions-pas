@@ -2543,6 +2543,31 @@
    "prenom": "Stella",
    "nom": "Horowitz",
    "preuve": "près de quarante enfants, dont la moitié sont juifs"
+  },
+  {
+   "dossier": "2163",
+   "prenom": "Menahem",
+   "nom": "Neiger",
+   "preuve": "Auguste décida de cacher la maman et ses trois enfants"
+  },
+  {
+   "dossier": "2163",
+   "prenom": "Moses Aron",
+   "nom": "Neiger",
+   "preuve": "Auguste décida de cacher la maman et ses trois enfants"
+  },
+  {
+   "dossier": "10517",
+   "prenom": "Jacob",
+   "nom": "Cukier",
+   "alias": "Jacques Cukier",
+   "preuve": "Ils le présentent comme un petit Parisien orphelin des bombardements"
+  },
+  {
+   "dossier": "6274",
+   "prenom": "Gustav",
+   "nom": "Nussbaum",
+   "preuve": "M. Nussbaum, sa femme catholique et leur fils Gustav […] Gustav devient l’ami de leurs deux fils"
   }
  ],
  "a_verifier": [
@@ -2705,6 +2730,26 @@
   {
    "dossier": "2008",
    "note": "école Champagnat de Budapest : hors de France, hors périmètre"
+  },
+  {
+   "dossier": "2163",
+   "note": "Neiger : Esther et Léa figurent parmi les personnes sauvées, mais l’une des deux est la mère ; laquelle ?"
+  },
+  {
+   "dossier": "Bartoloni",
+   "note": "Eva Nussbaum, « petite fille » sortie des Milles en août 1942 par Edmond Bartoloni, cachée par Edmond et Nelly Bartoloni à Marseille ; père Kurt seul rentré en 1945 (source : Fondation du camp des Milles). Numéro de dossier du Comité à trouver."
+  },
+  {
+   "dossier": "8297",
+   "note": "Sophie Pfeiffer, évadée des Milles avec ses parents, cachée par l’abbé Singerlé à Venelles : âge non donné"
+  },
+  {
+   "dossier": "3369",
+   "note": "Les 72 enfants libérés par Manen : la Fondation du camp des Milles et l’USHMM (70 enfants de 5 à 18 ans partis le 10 août 1942 avec l’OSE) ne publient pas de liste nominative ; seuls recoupements nommés : Neiger (2163), Eva Nussbaum (Bartoloni), Sophie Pfeiffer (8297)"
+  },
+  {
+   "dossier": "Bollène",
+   "note": "Lutek Sapir, évadé des Milles (rafle du 26 août 1942), caché avec sa sœur Estera par Fernand et Émilie Devès à Bollène : « grands enfants », âge à établir (dossier Devès à trouver)"
   }
  ],
  "dossiers_supplementaires": [
@@ -2795,6 +2840,17 @@
    "geste": "Recueillir à la ferme de La Blache une fillette confiée par une organisation juive clandestine",
    "recit": "",
    "source": "https://yadvashem-france.org/dossier/nom/9471/"
+  },
+  {
+   "numero": "2163",
+   "departement": "Bouches-du-Rhône",
+   "justes": "Auguste et Marie-Jeanne Boyer (née Contant)",
+   "personnes_aidees": "Mme Neiger et ses trois enfants (Menahem, Moses Aron, Esther ou Léa Neiger)",
+   "lieu": "Camp des Milles, Aix-en-Provence (Bouches-du-Rhône)",
+   "periode": "Août 1942",
+   "geste": "Soustraire une mère et ses trois enfants au convoi des Milles vers Drancy",
+   "recit": "Gardien au camp des Milles, Auguste Boyer cache en août 1942 Mme Neiger et ses trois enfants, réfugiés de Belgique installés à Alès, au moment où l’on dresse les listes du transfert vers Drancy. Par trois fois, il descend par la cage d’un monte-charge désaffecté, un enfant sur le dos, puis cache la famille trente-six heures dans l’entrepôt du camp jusqu’au départ du convoi, avant de la conduire chez lui, où sa femme Marie-Jeanne s’en occupe.",
+   "source": "https://yadvashem-france.org/dossier/nom/2163/"
   }
  ]
 }
