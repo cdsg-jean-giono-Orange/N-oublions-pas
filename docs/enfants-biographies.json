@@ -2484,6 +2484,50 @@
           "source": "Nîmes mémoire, 19 décembre 1999",
           "url": "https://yadvashem-france.org/wp-content/uploads/2020/08/Nimes-memoire-du-19-decembre-1999.pdf"
         }
+      ],
+      "fiches_liees": [
+        {
+          "nom": "Hélène Weinberg",
+          "lieu": "memorial-aigues",
+          "relation": "Sœur aînée"
+        }
+      ]
+    }
+  },
+  "memorial-aigues": {
+    "Hélène Weinberg": {
+      "alias": "Hélène Hausser",
+      "age_evenement": 16,
+      "age_repere": "au départ du convoi",
+      "statut": "Déportée à Auschwitz à 16 ans, revenue de déportation.",
+      "parcours": "Restée à Aigues-Mortes, où elle était logée par son employeur boulanger, Hélène est arrêtée puis déportée à Auschwitz par le convoi 71 du 13 avril 1944. Sa fille indique le matricule 78795 dans son témoignage.",
+      "camp": "Auschwitz-Birkenau",
+      "retour": "Survivante de la déportation. Simone Veil évoque leur captivité et l’engagement d’Hélène auprès d’autres déportés et de leurs familles après son retour.",
+      "famille": "Sœur aînée de Berthe Weinberg, protégée dans le Gard par les familles Fournier et Rémézy.",
+      "fiches_liees": [
+        {
+          "nom": "Berthe Weinberg",
+          "lieu": "sauves-dossier-8419",
+          "relation": "Sœur"
+        }
+      ],
+      "sources": [
+        "https://www.fedepsy.org/wp-content/uploads/2014/06/Analuein21.pdf#page=25",
+        "https://www.fedepsy.org/wp-content/uploads/2014/06/Analuein21.pdf#page=32",
+        "https://www.servicehistorique.sga.defense.gouv.fr/sites/default/files/ir_pdf/ir-1339459.pdf#page=136",
+        "https://yadvashem-france.org/dossier/nom/8419/"
+      ],
+      "documents": [
+        {
+          "legende": "Dossier individuel Hélène Hausser / Weinberg, cote AC 21 P 624463",
+          "url": "https://www.servicehistorique.sga.defense.gouv.fr/sites/default/files/ir_pdf/ir-1339459.pdf#page=136",
+          "source": "Service historique de la Défense"
+        },
+        {
+          "legende": "Témoignage de sa fille sur la déportation d’Hélène",
+          "url": "https://www.fedepsy.org/wp-content/uploads/2014/06/Analuein21.pdf#page=25",
+          "source": "Revue Analuein"
+        }
       ]
     }
   }
