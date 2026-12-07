@@ -2734,3 +2734,7 @@ Deux portraits individuels ajoutés à partir des images déjà présentes dans 
 
 - **Marguerite Creston née Fadat (8917)** : portrait individuel du CFYV associé à sa fiche après vérification de l’image et recoupement avec le bulletin municipal du Vigan. L’annexe « Photos » montre aussi Marguerite avec deux maquisards de Mandagout ; cette image de groupe reste un document distinct. Le Gard compte désormais 21 fiches avec portrait individuel sur 51.
 - **Hélène Fournier (8419A)** : la photo de cérémonie est signalée par le CFYV. La légende ne précise pas sa position parmi les personnes présentes. La photographie reste en galerie en attendant une identification plus précise.
+
+### Gard — Clarensac, Thoiras et Saint-Jean-du-Gard (07/12/2026)
+
+Deux fiches créées dans le corpus principal : Martin et Henri Zerner, réfugiés à Thoiras à partir de décembre 1942. Liens individuels vers Élie Brée (2698C), Edmond Peloux (2698E) et Roland Pollex (2698D). Scolarité de Martin sourcée par la notice de l’association des anciens élèves de l’ENS. Photographie de groupe d’Élie Brée, nommé à droite, signalée depuis les fiches avec son crédit AJPN, collection Brée, D.R. Portraits des enfants et photos individuelles des trois Justes toujours à rechercher. Aucun fichier du corpus généré des enfants sauvés modifié.
