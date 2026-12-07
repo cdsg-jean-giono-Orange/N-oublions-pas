@@ -129,6 +129,32 @@ PARTICULIERS = {
 }
 
 
+def appliquer_enrichissements(records):
+    chemin = os.path.join(ICI, 'enrichissements-manuels.json')
+    with open(chemin, encoding='utf-8') as fichier:
+        enrichissements = json.load(fichier)
+
+    fiches = collections.defaultdict(list)
+    for lieu in records:
+        for enfant in lieu['enfants']:
+            cle = (lieu['id'], norm(enfant['nom']), norm(enfant['prenom']),
+                   enfant.get('naissance'), enfant.get('convoi'))
+            fiches[cle].append(enfant)
+
+    for ajout in enrichissements:
+        cle = (ajout['lieu'], norm(ajout['nom']), norm(ajout['prenom']),
+               ajout.get('naissance'), ajout.get('convoi'))
+        correspondances = fiches[cle]
+        if len(correspondances) != 1:
+            raise ValueError(f"Enrichissement de {ajout['prenom']} {ajout['nom']} : "
+                             f"{len(correspondances)} fiche(s) trouvée(s) pour {cle}.")
+        champs = ajout['ajouts'].copy()
+        enfant = correspondances[0]
+        if 'sources' in champs:
+            champs['sources'] = list(dict.fromkeys(enfant['sources'] + champs['sources']))
+        enfant.update(champs)
+
+
 def main(tsv):
     trains = json.load(open(os.path.join(REPO, 'trains-deportation.json'), encoding='utf-8'))
     convois = set()
@@ -223,6 +249,7 @@ def main(tsv):
 
     ids = collections.Counter(r['id'] for r in records)
     assert not [i for i, n in ids.items() if n > 1], 'identifiants de lieux en double'
+    appliquer_enrichissements(records)
     total = sum(len(r['enfants']) for r in records)
     doc = {'version': 1,
            'statut': 'Socle national : enfants du Mémorial de Serge Klarsfeld absents du corpus principal, groupés par commune de dernière adresse.',
