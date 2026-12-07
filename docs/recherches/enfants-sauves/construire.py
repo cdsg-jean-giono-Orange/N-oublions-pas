@@ -348,6 +348,22 @@ def main():
     for r in records:
         for e in r['enfants']:
             e.pop('_rid', None)
+    # Compléments tirés des listes de l'OSE (JewishGen / USHMM) : date et lieu de naissance, parcours
+    _cp = os.path.join(ICI, 'complements-ose.json')
+    if os.path.exists(_cp):
+        _c = json.load(open(_cp, encoding='utf-8'))
+        for k in _c['concordances']:
+            for r in records:
+                if r.get('dossier', '').upper() != k['dossier'].upper():
+                    continue
+                for e in r['enfants']:
+                    if norm(e['prenom']) == norm(k['prenom']) and norm(e['nom']) == norm(k['nom']):
+                        e['naissance'] = k['naissance']
+                        e.pop('age_non_documente', None)
+                        e['lieu_naissance'] = k['lieu_naissance']
+                        e['parcours_ose'] = k['parcours_ose'] + (' (concordance probable)' if k.get('probable') else '')
+                        if _c['url'] not in e['sources']:
+                            e['sources'].append(_c['url'])
     total = sum(len(r['enfants']) for r in records)
     doc = {'version': 1,
            'statut': 'Enfants juifs cachés et sauvés, relevés dans les récits des dossiers de Justes parmi les Nations (Comité français pour Yad Vashem). '

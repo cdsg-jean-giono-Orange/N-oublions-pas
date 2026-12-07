@@ -1,0 +1,20 @@
+{
+ "source": "JewishGen, base « Hidden Children in France » (index des listes de l’OSE, USHMM, collection 1998 A-0045, RG-43.059M), consultée le 7 décembre 2026",
+ "url": "https://www.jewishgen.org/databases/Holocaust/0171_Hidden_Children_in_France.html",
+ "methode": "Recherche nom par nom des enfants du site dans les 4 080 fiches de l’OSE ; ne sont retenues que les concordances nom + prénom dont le parcours (maison de l’OSE, camp, ville) recoupe le récit du dossier de Justes.",
+ "concordances": [
+  {"dossier": "5638", "prenom": "Ilse", "nom": "Bodenheimer", "naissance": "5 septembre 1928", "lieu_naissance": "Niederhochstadt (Palatinat)", "nationalite": "allemande", "parcours_ose": "Œuvre de la Guette (1939-1941), château du Couret (Haute-Vienne, déc. 1941-déc. 1942) ; en Palestine en 1946"},
+  {"dossier": "5638", "prenom": "Annie", "nom": "Fischer", "naissance": "22 mai 1928", "lieu_naissance": "Neuhofen", "nationalite": "allemande", "parcours_ose": "château du Couret (Haute-Vienne), déc. 1942"},
+  {"dossier": "12660", "prenom": "Zilla", "nom": "Cahn", "naissance": "4 mai 1940", "lieu_naissance": "Mannheim", "nationalite": "allemande", "parcours_ose": "sortie du camp de Rivesaltes (fév.-avr. 1942), pouponnière de l’OSE à Limoges (mai 1942)"},
+  {"dossier": "708", "prenom": "Béate", "nom": "Zimmern", "naissance": "30 décembre 1937", "lieu_naissance": "Walldürn", "nationalite": "allemande", "parcours_ose": "enfants sortis du camp de Gurs (1942)"},
+  {"dossier": "708", "prenom": "Félice", "nom": "Zimmern", "naissance": "1939", "lieu_naissance": "Walldürn", "nationalite": "allemande", "parcours_ose": "enfants sortis du camp de Gurs (1942) ; date notée 18 janvier ou 18 octobre 1939 selon les listes"},
+  {"dossier": "493A", "prenom": "Helmut", "nom": "Meyer", "naissance": "4 février 1928", "lieu_naissance": "Francfort-sur-l’Oder", "nationalite": "allemande", "parcours_ose": "Œuvre de la Guette ; école de Beauvallon, Dieulefit (une liste donne 1926)"},
+  {"dossier": "10738", "prenom": "Hans", "nom": "Hirschberg", "naissance": "10 novembre 1925", "lieu_naissance": "Berlin", "nationalite": "allemande", "parcours_ose": "Œuvre de la Guette, maison de l’OSE de Chaumont (1941)", "probable": true}
+ ],
+ "non_concluants": [
+  "Charlotte Berger (11678) : une Charlotte Berger, polonaise, au château du Masgelier, sans date de naissance",
+  "Kurt Lévy (10738) : un Kurt Levy de 12 ans placé dans une famille à Limoges, sans date",
+  "Henri Morgenstern (2290) : un Henri Morgenstern né en juillet 1939 à Bruxelles (pouponnière de Limoges, 1942), peut-être un autre enfant",
+  "Homonymes écartés (Moscovici, Klein Henri et Maurice, Hochman, Benichou, Jakubowicz, Eskenazi, Szpilberg, Liberman, Coppermann, Kamelgarn) et enfants des Milles (Neiger, Nussbaum, Pfeiffer) : absents de cette base"
+ ]
+}

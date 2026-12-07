@@ -5313,32 +5313,38 @@
     {
      "nom": "Bodenheimer",
      "prenom": "Ilse",
-     "age_non_documente": true,
      "statut": "Enfant caché et sauvé, protégé par Jeanne-Françoise Zufferey (Sœur Jeanne-Françoise) (Justes parmi les Nations, dossier 5638).",
      "sources": [
-      "https://yadvashem-france.org/dossier/nom/5638/"
+      "https://yadvashem-france.org/dossier/nom/5638/",
+      "https://www.jewishgen.org/databases/Holocaust/0171_Hidden_Children_in_France.html"
      ],
      "justes_lies": [
       {
        "nom": "Jeanne-Françoise Zufferey (Sœur Jeanne-Françoise)",
        "dossier": "5638"
       }
-     ]
+     ],
+     "naissance": "5 septembre 1928",
+     "lieu_naissance": "Niederhochstadt (Palatinat)",
+     "parcours_ose": "Œuvre de la Guette (1939-1941), château du Couret (Haute-Vienne, déc. 1941-déc. 1942) ; en Palestine en 1946"
     },
     {
      "nom": "Fischer",
      "prenom": "Annie",
-     "age_non_documente": true,
      "statut": "Enfant caché et sauvé, protégé par Jeanne-Françoise Zufferey (Sœur Jeanne-Françoise) (Justes parmi les Nations, dossier 5638).",
      "sources": [
-      "https://yadvashem-france.org/dossier/nom/5638/"
+      "https://yadvashem-france.org/dossier/nom/5638/",
+      "https://www.jewishgen.org/databases/Holocaust/0171_Hidden_Children_in_France.html"
      ],
      "justes_lies": [
       {
        "nom": "Jeanne-Françoise Zufferey (Sœur Jeanne-Françoise)",
        "dossier": "5638"
       }
-     ]
+     ],
+     "naissance": "22 mai 1928",
+     "lieu_naissance": "Neuhofen",
+     "parcours_ose": "château du Couret (Haute-Vienne), déc. 1942"
     },
     {
      "nom": "Juifs",
@@ -6765,17 +6771,20 @@
     {
      "nom": "Cahn",
      "prenom": "Zilla",
-     "naissance": "1940",
+     "naissance": "4 mai 1940",
      "statut": "Enfant caché et sauvé, protégé par Jacqueline Prandi (Justes parmi les Nations, dossier 12660).",
      "sources": [
-      "https://yadvashem-france.org/dossier/nom/12660/"
+      "https://yadvashem-france.org/dossier/nom/12660/",
+      "https://www.jewishgen.org/databases/Holocaust/0171_Hidden_Children_in_France.html"
      ],
      "justes_lies": [
       {
        "nom": "Jacqueline Prandi",
        "dossier": "12660"
       }
-     ]
+     ],
+     "lieu_naissance": "Mannheim",
+     "parcours_ose": "sortie du camp de Rivesaltes (fév.-avr. 1942), pouponnière de l’OSE à Limoges (mai 1942)"
     }
    ],
    "photos_justes": [
@@ -7040,29 +7049,36 @@
      "age_repere": "au moment du sauvetage",
      "statut": "Enfant caché et sauvé, protégé par Gaston Patoux ; Juliette Patoux (Justes parmi les Nations, dossier 708).",
      "sources": [
-      "https://yadvashem-france.org/dossier/nom/708/"
+      "https://yadvashem-france.org/dossier/nom/708/",
+      "https://www.jewishgen.org/databases/Holocaust/0171_Hidden_Children_in_France.html"
      ],
      "justes_lies": [
       {
        "nom": "Gaston Patoux ; Juliette Patoux",
        "dossier": "708"
       }
-     ]
+     ],
+     "naissance": "1939",
+     "lieu_naissance": "Walldürn",
+     "parcours_ose": "enfants sortis du camp de Gurs (1942) ; date notée 18 janvier ou 18 octobre 1939 selon les listes"
     },
     {
      "nom": "Zimmern",
      "prenom": "Béate",
-     "naissance": "1937 ou 1939",
+     "naissance": "30 décembre 1937",
      "statut": "Enfant caché et sauvé, protégé par Gaston Patoux ; Juliette Patoux (Justes parmi les Nations, dossier 708).",
      "sources": [
-      "https://yadvashem-france.org/dossier/nom/708/"
+      "https://yadvashem-france.org/dossier/nom/708/",
+      "https://www.jewishgen.org/databases/Holocaust/0171_Hidden_Children_in_France.html"
      ],
      "justes_lies": [
       {
        "nom": "Gaston Patoux ; Juliette Patoux",
        "dossier": "708"
       }
-     ]
+     ],
+     "lieu_naissance": "Walldürn",
+     "parcours_ose": "enfants sortis du camp de Gurs (1942)"
     }
    ],
    "photos_justes": [
@@ -11689,17 +11705,20 @@
     {
      "nom": "Meyer",
      "prenom": "Helmut",
-     "age_non_documente": true,
      "statut": "Enfant caché et sauvé, protégé par Catherine Krafft (Justes parmi les Nations, dossier 493A).",
      "sources": [
-      "https://yadvashem-france.org/dossier/nom/493a/"
+      "https://yadvashem-france.org/dossier/nom/493a/",
+      "https://www.jewishgen.org/databases/Holocaust/0171_Hidden_Children_in_France.html"
      ],
      "justes_lies": [
       {
        "nom": "Catherine Krafft",
        "dossier": "493A"
       }
-     ]
+     ],
+     "naissance": "4 février 1928",
+     "lieu_naissance": "Francfort-sur-l’Oder",
+     "parcours_ose": "Œuvre de la Guette ; école de Beauvallon, Dieulefit (une liste donne 1926)"
     }
    ],
    "photos_justes": [
@@ -24737,17 +24756,20 @@
     {
      "nom": "Hirschberg",
      "prenom": "Hans",
-     "age_non_documente": true,
      "statut": "Enfant caché et sauvé, protégé par Albert Jurquet ; Germaine Jurquet née Gaich (Justes parmi les Nations, dossier 10738).",
      "sources": [
-      "https://yadvashem-france.org/dossier/nom/10738/"
+      "https://yadvashem-france.org/dossier/nom/10738/",
+      "https://www.jewishgen.org/databases/Holocaust/0171_Hidden_Children_in_France.html"
      ],
      "justes_lies": [
       {
        "nom": "Albert Jurquet ; Germaine Jurquet née Gaich",
        "dossier": "10738"
       }
-     ]
+     ],
+     "naissance": "10 novembre 1925",
+     "lieu_naissance": "Berlin",
+     "parcours_ose": "Œuvre de la Guette, maison de l’OSE de Chaumont (1941) (concordance probable)"
     },
     {
      "nom": "Lévy",

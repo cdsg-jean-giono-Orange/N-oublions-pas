@@ -628,7 +628,8 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
       child.age_evenement != null ? 'Âge ' + child.age_repere + ' — ' + ageLabel(child.age_evenement) : '',
       child.age_evenement == null && departureAge !== null ? 'Âge au départ du convoi — ' + ageLabel(departureAge) : '',
       child.age != null ? 'Âge indiqué sur la plaque — ' + ageLabel(Number(child.age)) : '',
-      child.alias ? 'Autre nom ou graphie — ' + child.alias : ''
+      child.alias ? 'Autre nom ou graphie — ' + child.alias : '',
+      child.parcours_ose ? 'Listes de l’OSE — ' + child.parcours_ose : ''
     ]);
     appendSauveurs(card, record, child);
     {

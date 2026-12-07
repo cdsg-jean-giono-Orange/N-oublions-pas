@@ -355,3 +355,9 @@ Ouvrir un journal distinct quand un premier cas suffisamment précis est réuni.
 - Recoupements nommés retenus : enfants Neiger, cachés par le gardien Auguste Boyer (dossier 2163 ajouté en dossier supplémentaire : Menahem et Moses Aron ; Esther ou Léa est la mère, à trancher).
 - Recoupements à documenter (`a_verifier`) : Eva Nussbaum (Bartoloni, numéro de dossier à trouver), Sophie Pfeiffer (8297), Lutek Sapir (Bollène, Devès).
 - Ajouts annexes trouvés en chemin : Jacob Cukier (10517, Bollène), Gustav Nussbaum (6274, Ganges). Total : 897 enfants sauvés dans 661 dossiers.
+
+### 7 décembre 2026 · poste B · croisement avec les listes de l’OSE (JewishGen / USHMM)
+- Base « Hidden Children in France » de JewishGen (4 080 fiches indexées des listes de l’OSE, USHMM RG-43.059M), interrogée nom par nom pour les 634 noms de famille des enfants du site, les homonymes écartés et les enfants des Milles.
+- 7 concordances solides (nom, prénom et parcours OSE recoupant le dossier), versées dans `docs/recherches/enfants-sauves/complements-ose.json` et appliquées par `construire.py` : Ilse Bodenheimer et Annie Fischer (5638, nées en 1928), Zilla Cahn (12660, née le 4 mai 1940 à Mannheim), Béate et Félice Zimmern (708, nées en 1937 et 1939), Helmut Meyer (493A, né en 1928), Hans Hirschberg (10738, né en 1925, concordance probable).
+- La fiche de l’enfant affiche désormais la date et le lieu de naissance, et une ligne « Listes de l’OSE » (parcours dans les maisons de l’OSE). `enfants-carte.js?v=44`.
+- Non concluants (non appliqués) : Charlotte Berger, Kurt Lévy, Henri Morgenstern. Homonymes écartés et enfants des Milles : absents de cette base.
