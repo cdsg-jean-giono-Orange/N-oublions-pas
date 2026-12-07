@@ -1054,12 +1054,13 @@
     },
     "Sylvain Gayero": {
       "alias": "Sabetaï Gayero",
-      "scolarite": "Scolarité documentée à l’école Antoine-Charial. Commémoré sur la plaque de l’école Gilbert Dru, dévoilée en février 2022.",
+      "scolarite": "Scolarité documentée à l’école Antoine-Charial. Commémoré sur la plaque de l’école Gilbert Dru, dévoilée en février 2022. Il est aussi commémoré à Antoine-Charial, où un registre atteste sa scolarité.",
       "parcours": "Arrêté le 5 mai 1944 au domicile familial, 21 rue des Passants (aujourd’hui rue Louis-Dansard). Transfert à Drancy, puis déportation le 30 mai 1944 par le convoi 75.",
       "devenir": "Mort en déportation.",
       "sources": [
         "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-gayero",
-        "https://www.deportesdelyon.fr/les-commemorations-2022"
+        "https://www.deportesdelyon.fr/les-commemorations-2022",
+        "https://www.deportesdelyon.fr/les-commmorations-2023"
       ]
     },
     "David Gayero": {
@@ -1069,6 +1070,115 @@
       "sources": [
         "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-gayero",
         "https://www.deportesdelyon.fr/les-commemorations-2022"
+      ]
+    },
+    "Nelly Levy": {
+      "alias": "Nelly Lévy",
+      "scolarite": "École Mazenod, 74 rue Mazenod, Lyon 3e. Plaque commémorative dévoilée en avril 2023.",
+      "parcours": "Réfugiée à Lyon avec ses parents, elle habite rue Saint-Jérôme. Arrêtée avec eux le 4 novembre 1943, elle est transférée à Drancy puis déportée à Auschwitz le 7 décembre 1943 par le convoi 64.",
+      "devenir": "Morte en déportation.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-levy-ejpj5",
+        "https://www.deportesdelyon.fr/les-commmorations-2023"
+      ],
+      "photos": [
+        {
+          "image": "https://images.squarespace-cdn.com/content/v1/5cadef7b51f4d4fb6d1b63fc/1569024841122-R901VRUBLGX1P349V6AL/Levy%2BNelly.jpg",
+          "legende": "Portrait de Nelly Lévy",
+          "url": "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-levy-ejpj5",
+          "source": "CDDEJ · Déporté·e·s de Lyon et sa région"
+        }
+      ]
+    },
+    "Denise Krampner": {
+      "scolarite": "École Mazenod, 74 rue Mazenod, Lyon 3e. Plaque commémorative dévoilée en avril 2023.",
+      "parcours": "Arrêtée le 4 février 1944 avec sa mère et ses frère et sœur, devant le 111 rue Vendôme, à Lyon. Les deux sœurs passent par la maison du Refuge, rue de la Villette. Elles sont ensuite déportées à Auschwitz par le convoi 69.",
+      "famille": "Sœur de Paulette et de Lucien Krampner.",
+      "devenir": "Morte en déportation.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-krampner",
+        "https://www.deportesdelyon.fr/les-commmorations-2023"
+      ],
+      "photos": [
+        {
+          "image": "https://images.squarespace-cdn.com/content/v1/5cadef7b51f4d4fb6d1b63fc/1562662399863-GFKNT12H3SDEVZ6ZANWX/Krampner%2BDenise%2Bet%2BPaulette.jpg",
+          "legende": "Photographie des sœurs Denise et Paulette Krampner",
+          "url": "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-krampner",
+          "source": "CDDEJ · Déporté·e·s de Lyon et sa région"
+        }
+      ]
+    },
+    "Paulette Krampner": {
+      "scolarite": "École Mazenod, 74 rue Mazenod, Lyon 3e. Plaque commémorative dévoilée en avril 2023.",
+      "parcours": "Arrêtée le 4 février 1944 avec sa mère et ses frère et sœur, devant le 111 rue Vendôme, à Lyon. Les deux sœurs passent par la maison du Refuge, rue de la Villette. Elles sont ensuite déportées à Auschwitz par le convoi 69.",
+      "famille": "Sœur de Denise et de Lucien Krampner.",
+      "devenir": "Morte en déportation.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-krampner",
+        "https://www.deportesdelyon.fr/les-commmorations-2023"
+      ],
+      "photos": [
+        {
+          "image": "https://images.squarespace-cdn.com/content/v1/5cadef7b51f4d4fb6d1b63fc/1562662399863-GFKNT12H3SDEVZ6ZANWX/Krampner%2BDenise%2Bet%2BPaulette.jpg",
+          "legende": "Photographie des sœurs Denise et Paulette Krampner",
+          "url": "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-krampner",
+          "source": "CDDEJ · Déporté·e·s de Lyon et sa région"
+        }
+      ]
+    },
+    "Esther Carmona": {
+      "scolarite": "École Mazenod, 74 rue Mazenod, Lyon 3e. Plaque commémorative dévoilée en avril 2023.",
+      "parcours": "Scolarisée à Mazenod en 1938. Arrêtée le 24 juillet 1943, elle est déportée avec son frère Robert Naphtali Carmona par le convoi 59.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-carmona",
+        "https://www.deportesdelyon.fr/les-commmorations-2023"
+      ]
+    },
+    "Jacques Alharal": {
+      "alias": "Jackie Alharal",
+      "scolarite": "Scolarisé au lycée Ampère. Il figure sur la plaque de l’école Mazenod.",
+      "parcours": "Arrêté avec sa famille au 9 rue Mortier, à Lyon, le 24 juillet 1944. Déporté par le convoi 78 le 11 août 1944.",
+      "devenir": "Survivant. Libéré le 25 janvier 1945, rapatrié le 10 mai 1945.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-alharal",
+        "https://www.deportesdelyon.fr/les-commmorations-2023"
+      ],
+      "photos": [
+        {
+          "image": "https://images.squarespace-cdn.com/content/v1/5cadef7b51f4d4fb6d1b63fc/1569068652583-ECKYF3XNQBRN4WE9WPC0/Alharal%2BJackie.JPG",
+          "legende": "Portrait de Jacques, dit Jackie, Alharal",
+          "url": "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-alharal",
+          "source": "CDDEJ · Déporté·e·s de Lyon et sa région"
+        }
+      ]
+    },
+    "Suzanne Alharal": {
+      "scolarite": "École Mazenod, 74 rue Mazenod, Lyon 3e. Plaque commémorative dévoilée en avril 2023.",
+      "parcours": "Arrêtée avec sa famille au 9 rue Mortier, à Lyon, le 24 juillet 1944. Déportée par le convoi 78 le 11 août 1944.",
+      "devenir": "Morte en déportation.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-alharal",
+        "https://www.deportesdelyon.fr/les-commmorations-2023"
+      ]
+    },
+    "Benjamin Gayero": {
+      "alias": "Benjamin Henri Gayaro",
+      "parcours": "Arrêté avec sa mère et les autres enfants de la famille, probablement le 8 mai 1944 à Lyon. Il est transféré à Drancy. Déporté le 30 mai 1944 par le convoi 75.",
+      "devenir": "Mort en déportation.",
+      "famille": "Le CDDEJ et le Mémorial Montluc distinguent cette famille Gayaro de la famille Gayero. Plaque commémorative dévoilée en avril 2023 à l’école Antoine-Charial, Lyon 3e.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-gayaro",
+        "https://www.deportesdelyon.fr/les-commmorations-2023"
+      ]
+    },
+    "Jacqueline Gayero": {
+      "alias": "Jacqueline Gayaro",
+      "parcours": "Arrêtée avec sa mère et les autres enfants de la famille, probablement le 8 mai 1944 à Lyon. Âgée de deux ans, Jacqueline est placée provisoirement chez Mme Martin avant d’être reprise et transférée à Drancy. Déportée le 30 mai 1944 par le convoi 75.",
+      "devenir": "Morte en déportation.",
+      "famille": "Le CDDEJ et le Mémorial Montluc distinguent cette famille Gayaro de la famille Gayero. Plaque commémorative dévoilée en avril 2023 à l’école Antoine-Charial, Lyon 3e.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-gayaro",
+        "https://www.deportesdelyon.fr/les-commmorations-2023"
       ]
     }
   },
