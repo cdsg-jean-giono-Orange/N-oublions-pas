@@ -750,9 +750,11 @@
         {
           "nom": "Pintel",
           "prenom": "Samuel",
-          "statut": "Ancien pensionnaire de la colonie, parti avant la rafle du 6 avril 1944.",
+          "statut": "Ancien pensionnaire de la colonie, parti avant la rafle du 6 avril 1944 ; caché et sauvé. Selon le dossier des Justes Alexis et Jeanne Bosselut (dossier 7585), ses voisins de palier à Paris (10e), sa mère le leur confie à cinq ans, en novembre 1942, avant de partir chercher un refuge en zone sud, et ne le retrouve qu’en mai 1945. L’enchaînement entre ce refuge et son séjour à Izieu reste à préciser avec les sources de la Maison d’Izieu.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://yadvashem-france.org/dossier/nom/7585/",
+            "https://www.letemps.ch/societe/samuel-pintel-lenfant-dizieu-echappa-klaus-barbie"
           ]
         },
         {

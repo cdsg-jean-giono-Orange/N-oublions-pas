@@ -510,3 +510,4 @@ Cinq fiches existantes enrichies sur `main` : Etty et Georges Wrobel (7930), Sol
 - À vérifier : Goldenberg et Bernstein (11647), Eva et Colette Lévy (9403), Mireille et Anette Glass (6922).
 - Isère absente du fichier local des dossiers : à reprendre depuis le site du CFYV.
 - Piste Sandmann : aucun dossier de Juste au nom de Savarin dans le fichier local (Indre) ; à chercher au CFYV.
+- **Samuel Pintel** (Izieu, parti avant la rafle) : relié au dossier de Justes 7585 (Alexis et Jeanne Bosselut, Paris 10e). `construire.py` ne le duplique pas dans les enfants sauvés puisqu’il est déjà dans le corpus principal ; le statut de sa fiche d’Izieu le mentionne désormais. L’ordre entre le refuge chez les Bosselut et le séjour à Izieu reste à préciser.

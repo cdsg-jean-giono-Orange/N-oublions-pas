@@ -291,7 +291,8 @@
   "7975",
   "8518",
   "9401",
-  "9403"
+  "9403",
+  "7585"
  ],
  "enfants": [
   {
@@ -2924,6 +2925,14 @@
    "age": 8,
    "repere": "en 1941",
    "preuve": "ils recueillent Maurice Winnykamen, huit ans"
+  },
+  {
+   "dossier": "7585",
+   "prenom": "Samuel",
+   "nom": "Pintel",
+   "age": 5,
+   "repere": "en novembre 1942",
+   "preuve": "confie Samuel, cinq ans, à Jeanne pour quelques jours. Empêchée de revenir, elle ne le retrouve qu’en mai 1945"
   }
  ],
  "a_verifier": [
