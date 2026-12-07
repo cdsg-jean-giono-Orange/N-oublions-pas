@@ -390,3 +390,8 @@ Ouvrir un journal distinct quand un premier cas suffisamment précis est réuni.
 - Les fiches de Jacob Bitton (13171), David Bitton (14558) et Simone Alexandre (8915) sont alimentées par `enrichissements-manuels.json`. Test sur copie du dépôt : les trois fiches conservent leurs récits, liens familiaux, renvois vers les Justes et sources après reconstruction. Si une correspondance manque ou est ambiguë, le script s’arrête avant d’écrire le corpus.
 - Le corpus public n’a pas été régénéré. Le test sans le relevé TSV Klarsfeld non versionné produit un écart global avec le corpus publié et ne restitue que cinq des sept compléments OSE : Ilse Bodenheimer (5638) et Helmut Meyer (493A) manquent dans la sortie de test. Leurs fiches publiques restent présentes. Avant publication d’une reconstruction, vérifier ces deux cas et comparer les sorties avec le TSV de référence.
 - Sept fiches lyonnaises affichent désormais une photo ou un portrait légendé du CDDEJ dans la fiche. Pour Edmond Sandman, le lien vers la notice reste disponible pendant la vérification de l’attribution de l’image.
+
+### 7 décembre 2026 · répartition Lyon / corpus enfants sauvés
+
+- Poste A (Codex) prend Lyon, lot Mazenod et Antoine-Charial : portraits identifiés, scolarité, arrestations et plaques, rapprochement avec les fiches publiques existantes et intégration dans `docs/enfants-biographies.json`.
+- Poste B (Claude) : proposition de poursuivre le corpus des enfants sauvés et les sources OSE, Milles et homonymes signalées dans sa passation. Merci de noter ici le prochain sous-lot pris. Prévenir avant toute intervention sur les fiches lyonnaises de Mazenod et Charial. Le corpus enfants sauvés demande toujours le contrôle des deux entrées OSE avant reconstruction publique.
