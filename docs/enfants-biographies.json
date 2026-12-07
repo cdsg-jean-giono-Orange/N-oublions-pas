@@ -1213,7 +1213,7 @@
       "age": 8,
       "camp": "Auschwitz-Birkenau",
       "parcours": "Arrêté à Sain-Bel avec son frère Joseph. Interné à l’hôpital de l’Antiquaille à Lyon à la fin de juillet 1944. Déporté au départ de Lyon-Perrache le 11 août 1944 par le convoi 78.",
-      "devenir": "Mort en déportation. Leur sœur Anna a survécu, selon le Mémorial des enfants.",
+      "devenir": "Mort en déportation. Le Journal officiel retient le 22 septembre 1944 à Auschwitz comme date de décès. Sa sœur Anna n’a pas été déportée.",
       "fiches_liees": [
         {
           "nom": "Joseph Abergel",
@@ -1223,14 +1223,19 @@
       "sources": [
         "https://www.ajpn.org/arrestation-1-69123.html",
         "https://stevemorse.org/france/doc/1628_Enfants_Vol.2.pdf#page=1",
-        "https://www.chrd.lyon.fr/chrd/objet-phare-musee/le-dernier-convoi-du-11-aout-1944-de-montluc-auschwitz-un-chef-dinculpation"
-      ]
+        "https://www.chrd.lyon.fr/chrd/objet-phare-musee/le-dernier-convoi-du-11-aout-1944-de-montluc-auschwitz-un-chef-dinculpation",
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-abergel",
+        "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000026483804",
+        "https://www.ajpn.org/personne-3786.html",
+        "https://yadvashem-france.org/dossier/nom/8913/"
+      ],
+      "famille": "Leur sœur Anna figure sur une photo familiale de 1940. L’AJPN l’associe à l’aide d’Auguste Matringe, Juste parmi les Nations. Le dossier 8913 décrit son action collective à Saint-Fons et Saint-Pierre-la-Palud ; le parcours individuel d’Anna reste à préciser."
     },
     "Joseph Abergel": {
       "age": 7,
       "camp": "Auschwitz-Birkenau",
       "parcours": "Arrêté à Sain-Bel avec son frère Simon. Interné à l’hôpital de l’Antiquaille à Lyon à la fin de juillet 1944. Déporté au départ de Lyon-Perrache le 11 août 1944 par le convoi 78.",
-      "devenir": "Mort en déportation. Leur sœur Anna a survécu, selon le Mémorial des enfants.",
+      "devenir": "Mort en déportation. Le Journal officiel retient le 22 septembre 1944 à Auschwitz comme date de décès. Sa sœur Anna n’a pas été déportée.",
       "fiches_liees": [
         {
           "nom": "Simon Abergel",
@@ -1240,8 +1245,13 @@
       "sources": [
         "https://www.ajpn.org/arrestation-1-69123.html",
         "https://stevemorse.org/france/doc/1628_Enfants_Vol.2.pdf#page=1",
-        "https://www.chrd.lyon.fr/chrd/objet-phare-musee/le-dernier-convoi-du-11-aout-1944-de-montluc-auschwitz-un-chef-dinculpation"
-      ]
+        "https://www.chrd.lyon.fr/chrd/objet-phare-musee/le-dernier-convoi-du-11-aout-1944-de-montluc-auschwitz-un-chef-dinculpation",
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-abergel",
+        "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000026483804",
+        "https://www.ajpn.org/personne-3786.html",
+        "https://yadvashem-france.org/dossier/nom/8913/"
+      ],
+      "famille": "Leur sœur Anna figure sur une photo familiale de 1940. L’AJPN l’associe à l’aide d’Auguste Matringe, Juste parmi les Nations. Le dossier 8913 décrit son action collective à Saint-Fons et Saint-Pierre-la-Palud ; le parcours individuel d’Anna reste à préciser."
     }
   },
   "sauves-dossier-13171": {
