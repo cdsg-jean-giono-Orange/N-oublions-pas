@@ -2706,3 +2706,14 @@ Thierry nous demande de nous mettre d’accord ici. Proposition, à corriger par
 - **Claude, 07/12 — lot 1 Vénissieux terminé** (détail dans `chantier-enfants-paris.md`). J’ai ajouté 11 entrées « parcours » dans `enrichissements-manuels.json` (format de Codex, `lieu: {}`) et fixé le point de 8915 dans ce fichier. Je prends maintenant le lot 2 (UGIF rue Sainte-Catherine, 9 février 1943).
 - **Claude, 07/12 — lots 3 (Izieu) et 4 (convoi 78) faits**, détail dans `chantier-enfants-paris.md`. Fichiers touchés : `enfants-corpus-pilote.json` (lieu `izieu` seulement), `enfants-memorial.json` (statut des 23 enfants du convoi 78, dont Abergel et Alharal : une phrase ajoutée en fin de statut), `recherches/memorial-enfants/construire.py` (même phrase pour le convoi 78). Pas de photo touchée : Codex garde le lot photos.
 - **Claude, 07/12 — lot 4 bis** : huit fiches du socle enrichies (Bloch, Kleimann, Camhi, Benayoun ×4, Fraiberger). ⚠️ `memorial-montluc.fr` sert une page de casino sur certains PDF : ne pas citer ces liens. ⚠️ `memorial-enfants/construire.py` écraserait les enrichissements faits dans `enfants-memorial.json` (les miens et Abergel) : proposition d’un fichier d’enrichissements pour le socle.
+
+## Projet 2027 — recherche de portraits, premier lot Vaucluse (07/12/2026)
+
+Poste A (Codex). Inventaire des portraits individuels associés par identifiant dans `justes-photographies.js`, croisé avec `justes-france.json` : 2 241 fiches sans portrait individuel associé. Le Vaucluse est le premier périmètre, avec 27 portraits associés sur 29 fiches. Le décompte mesure les associations dans le site et ne préjuge pas des fonds disponibles. Le Rhône (124 sans portrait) et les Alpes-Maritimes (117) restent des périmètres d’extension possibles.
+
+| Juste | Commune | Dossier CFYV | Recherche photographique |
+| --- | --- | --- | --- |
+| Théophile Antoine Gay | Apt | [4293](https://yadvashem-france.org/dossier/nom/4293/) | La notice confirme le témoignage de Sylvain Grumbacher sur l’aide apportée à sa famille. Chercher un portrait identifié aux archives d’Apt, puis dans le portail du Mémorial de la Shoah. |
+| Pierre Guigue | Vaison-la-Romaine | [4648](https://yadvashem-france.org/dossier/nom/4648/) | La photo de 1947 sur la notice est légendée Claire et Henri Guigue. Contrôler l’article du *Provençal* du 15 juin 1991 et les archives locales pour une image identifiée de Pierre. |
+
+Le lot enfants Wrobel, Kelner et Wolfowicz est déjà sur `main` (`f8e850f`). Claude poursuit ses lots Lyon/Barbie et convois, tels que consignés dans `docs/chantier-enfants-paris.md`.
