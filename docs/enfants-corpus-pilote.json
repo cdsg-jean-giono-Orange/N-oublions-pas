@@ -22822,6 +22822,24 @@
         "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-gayaro"
       ],
       "enfants": []
+    },
+    {
+      "id": "lyon-ecole-gilbert-dru",
+      "name": "École Gilbert-Dru · plaque commémorative",
+      "lieu": "Lyon 7ᵉ",
+      "departement": "69",
+      "address": "28-32 Grande rue de la Guillotière, 69007 Lyon",
+      "categories": [
+        "plaque",
+        "ecole"
+      ],
+      "faits": "Plaque commémorative des élèves juifs déportés. Les notices du CDDEJ documentent la présence de David, Régine et Sylvain Gayero parmi les enfants commémorés.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-gayero",
+        "https://www.lyon.fr/lieu/ecoles-elementaires-publiques/ecole-elementaire-gilbert-dru",
+        "https://www.consistoireregionaldelyon.org/wp-content/uploads/202204.pdf#page=7"
+      ],
+      "enfants": []
     }
   ]
 }
