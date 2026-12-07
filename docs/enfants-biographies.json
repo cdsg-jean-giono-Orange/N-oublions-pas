@@ -1335,6 +1335,42 @@
           "source": "CDDEJ · Déporté·e·s de Lyon et sa région"
         }
       ]
+    },
+    "Françoise Roth": {
+      "scolarite": "Élève du lycée de jeunes filles de Lyon, aujourd’hui lycée Édouard-Herriot. Son nom figure sur la plaque commémorative de la cour. Une cérémonie lui a rendu hommage le 21 janvier 2015.",
+      "parcours": "Arrêtée avec sa famille en mai 1944 selon le témoignage de sa sœur Marcelle, internée à Montluc et déportée à Auschwitz par le convoi 76 du 30 juin 1944, à 16 ans.",
+      "devenir": "Morte en déportation à Bergen-Belsen.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-n-z/enfants-roth",
+        "https://lycee-eherriot.etab.ac-lyon.fr/spip/IMG/pdf/2015_avis_AG_Lycee.pdf#page=2",
+        "https://www.crif.org/sites/all/themes/crif/pdf/la-revue-annuelle.pdf#page=53"
+      ],
+      "photos": [
+        {
+          "url": "https://lycee-eherriot.etab.ac-lyon.fr/spip/IMG/pdf/2015_avis_AG_Lycee.pdf#page=2",
+          "legende": "Portrait de Françoise Roth identifié dans le bulletin des anciens élèves",
+          "source": "Association des anciens élèves du lycée Édouard-Herriot, p. 2"
+        }
+      ]
+    },
+    "Dario Sarfati": {
+      "alias": "Dario Gilbert Sarfati",
+      "parcours": "Arrêté avec ses parents le 13 juillet 1944 cours Lafayette à Lyon, à l’âge d’un an. Interné à l’hôpital de l’Antiquaille du 13 au 22 juillet. Déporté à Auschwitz avec ses parents par le convoi 77 du 31 juillet 1944.",
+      "famille": "Fils de Doreta et Natan Sarfati, tous deux déportés par le même convoi.",
+      "devenir": "Mort en déportation.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-n-z/enfants-sarfati",
+        "https://collections.chrd.lyon.fr/Detail/objects/13111"
+      ]
+    },
+    "Robert Wajeman": {
+      "alias": "Robert Wajcman",
+      "parcours": "Rassemblé à Lyon puis déporté seul à Auschwitz par le convoi 76 du 30 juin 1944, à 14 ans.",
+      "retour": "Revenu de déportation. Le 30 janvier 1946, il témoigne au sujet de son camarade de déportation Charles Méchally.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-n-z/enfants-wajcman",
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-mechally"
+      ]
     }
   },
   "sauves-dossier-13171": {
@@ -2528,6 +2564,16 @@
           "url": "https://www.fedepsy.org/wp-content/uploads/2014/06/Analuein21.pdf#page=25",
           "source": "Revue Analuein"
         }
+      ]
+    }
+  },
+  "memorial-macon": {
+    "Margot Koppel": {
+      "parcours": "Arrêtée avec ses parents à Mâcon le 26 août 1942 et internée à Vénissieux, elle revient à Mâcon. Le rôle de son grand-père dans sa sortie reste une hypothèse. Arrêtée de nouveau en mai 1944, elle figure dans la liste des enfants internés à l’Antiquaille. Déportée seule de Drancy à Auschwitz par le convoi 76 du 30 juin 1944, à 13 ans.",
+      "famille": "Ses parents, Bernhardt Koppel et Paula Oppenheim, sont déportés en 1942 par le convoi 27. Après la mort de son grand-père en 1943, Margot est prise en charge par la famille Weiler, apparentée aux Oppenheim.",
+      "devenir": "Morte en déportation.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-koppel"
       ]
     }
   }
