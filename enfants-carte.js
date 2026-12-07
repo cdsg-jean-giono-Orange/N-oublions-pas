@@ -378,7 +378,7 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
       box.append(img, el('small', photo.source || ''));
     }
     box.append(el('p', record.name || record.lieu || ''));
-    if (child.retour && !/^\s*aucun/i.test(child.retour)) box.append(el('p', child.retour));
+    if (returnedFrom(child)) box.append(el('p', child.retour));
     else if (child.statut && !child.justes_lies?.length) box.append(el('p', child.statut));
     for (const juste of child.justes_lies || []) {
       const line = el('p', 'Sauvé par ');
@@ -433,14 +433,41 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
   }
 
   // Devenir affiché dans la liste : déporté, revenu ou sauvé, pour que la colonne reflète les filtres.
+  // Sort d’un enfant déporté, d’après les chiffres et le vocabulaire des sources de référence :
+  // Serge Klarsfeld estime à environ 300 les survivants parmi les 11 400 enfants déportés de France,
+  // presque tous des adolescents des derniers convois de 1944 ; aucun ou presque aucun enfant de moins
+  // de 12 ans n’a survécu (hors Bergen-Belsen). Le Mémorial de la Shoah et Yad Vashem écrivent
+  // « déportés et assassinés ».
+  function returnedFrom(child) {
+    return Boolean(child.retour) && !/^\s*aucun|non rentr|pas revenu/i.test(child.retour);
+  }
+
+  function deportationOutcome(child) {
+    if (returnedFrom(child)) return 'revenu';
+    const text = [child.statut, child.devenir, child.parcours, child.retour].filter(Boolean).join(' ');
+    if (/assassin|gaz[ée]|mort[e]? (?:à|en) d[ée]portation|extermin|aucun retour/i.test(text)) return 'assassine';
+    const route = convoyRoutes.get(String(child.convoi));
+    const camp = String(child.camp || route?.destinations?.[0] || '');
+    if (/bergen/i.test(camp)) return 'inconnu';
+    const departure = convoyDates.get(String(child.convoi)) || '';
+    const age = child.age_evenement ?? convoyAge(child);
+    if (/sobibor/i.test(camp)) return 'assassine';
+    if (age != null && age < 12) return 'assassine';
+    if (age != null && age < 16 && departure.startsWith('1942')) return 'assassine';
+    return 'inconnu';
+  }
+
   function childFate(record, child) {
     const text = [child.statut, child.devenir, child.parcours].filter(Boolean).join(' ');
-    if (child.retour) return { label: 'revenu de déportation', color: colors.plaque };
+    if (returnedFrom(child)) return { label: 'revenu de déportation', color: colors.plaque };
     if (child.convoi != null) {
       const route = convoyRoutes.get(String(child.convoi));
       const camp = child.camp || route?.destinations?.[0];
-      const assassine = /assassin|gaz[ée]|mort[e]? (?:à|en) d[ée]portation|extermin/i.test(text);
-      return { label: (assassine ? 'déporté et assassiné' : 'déporté') + (camp ? ' à ' + camp : '') + ' · convoi ' + child.convoi, color: colors.rafle };
+      const lieu = camp ? ' à ' + camp : '';
+      const label = deportationOutcome(child) === 'assassine'
+        ? 'déporté et assassiné' + lieu + ' · convoi ' + child.convoi
+        : 'déporté' + lieu + ' · convoi ' + child.convoi + ' · retour non attesté';
+      return { label, color: colors.rafle };
     }
     if (/tu[ée] en France|mort dans un camp|mort le/i.test(text)) return { label: 'mort en France', color: colors.rafle };
     if (/d[ée]port|arr[êe]t[ée]|intern[ée]/i.test(text)) return { label: 'arrêté ou déporté', color: colors.rafle };
@@ -526,7 +553,9 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
       child.devenir,
       child.retour,
       child.apres_guerre,
-      convoy && !child.retour && !child.devenir ? 'Devenir individuel à documenter.' : ''
+      convoy && !returnedFrom(child) && !child.devenir ? (deportationOutcome(child) === 'assassine'
+        ? 'Déporté et assassiné. Aucun retour n’est connu : selon Serge Klarsfeld, aucun ou presque aucun enfant de moins de 12 ans n’a survécu, et seuls environ 300 des 11 400 enfants déportés de France sont revenus.'
+        : 'Aucun retour attesté dans les sources consultées. Selon Serge Klarsfeld, environ 300 des 11 400 enfants déportés de France ont survécu, surtout des adolescents des convois de 1944 ; à vérifier dans le Mémorial des 3943 rescapés juifs de France (2018).') : ''
     ]);
 
     const companions = convoy ? childrenAt(record).filter(({ child: other }) =>
