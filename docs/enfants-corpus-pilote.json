@@ -20,10 +20,15 @@
         {
           "nom": "Adelsheimer",
           "prenom": "Sami",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 71 du 13 avril 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+          ],
+          "naissance": "30 octobre 1938",
+          "lieu_naissance": "Mannheim",
+          "convoi": 71,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Adler",
@@ -68,18 +73,28 @@
         {
           "nom": "Ament",
           "prenom": "Hans",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 75 du 30 mai 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C75.shtml"
+          ],
+          "naissance": "15 février 1934",
+          "lieu_naissance": "Vienne (Autriche)",
+          "convoi": 75,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Aronowicz",
           "prenom": "Nina (Mina)",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 71 du 13 avril 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+          ],
+          "naissance": "28 novembre 1932",
+          "lieu_naissance": "Bruxelles (Belgique)",
+          "convoi": 71,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Avidor",
@@ -94,66 +109,106 @@
         {
           "nom": "Balsam",
           "prenom": "Jean-Paul",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 71 du 13 avril 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+          ],
+          "naissance": "6 juin 1933",
+          "lieu_naissance": "Paris 12e",
+          "convoi": 71,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Balsam",
           "prenom": "Max-Marcel",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 71 du 13 avril 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+          ],
+          "naissance": "15 mai 1931",
+          "lieu_naissance": "Paris 12e",
+          "convoi": 71,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Benassayag",
           "prenom": "Élie",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 71 du 13 avril 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+          ],
+          "naissance": "20 novembre 1933",
+          "lieu_naissance": "Oran (Algérie)",
+          "convoi": 71,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Benassayag",
           "prenom": "Esther",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 71 du 13 avril 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+          ],
+          "naissance": "29 avril 1931",
+          "lieu_naissance": "Oran (Algérie)",
+          "convoi": 71,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Benassayag",
           "prenom": "Jacob",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 71 du 13 avril 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+          ],
+          "naissance": "1er septembre 1935",
+          "lieu_naissance": "Oran (Algérie)",
+          "convoi": 71,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Benguigui",
           "prenom": "Jacques",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 71 du 13 avril 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+          ],
+          "naissance": "13 avril 1931",
+          "lieu_naissance": "Oran (Algérie)",
+          "convoi": 71,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Benguigui",
           "prenom": "Jean-Claude",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 71 du 13 avril 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+          ],
+          "naissance": "26 décembre 1938",
+          "lieu_naissance": "Oran (Algérie)",
+          "convoi": 71,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Benguigui",
           "prenom": "Richard",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 71 du 13 avril 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+          ],
+          "naissance": "31 mars 1937",
+          "lieu_naissance": "Oran (Algérie)",
+          "convoi": 71,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Benguigui",
@@ -166,10 +221,15 @@
         {
           "nom": "Bentitou",
           "prenom": "Barouk-Raoul",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 71 du 13 avril 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+          ],
+          "naissance": "27 mai 1931",
+          "lieu_naissance": "Palikao (Algérie)",
+          "convoi": 71,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Bergman",
@@ -214,18 +274,28 @@
         {
           "nom": "Bulka",
           "prenom": "Albert",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 71 du 13 avril 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+          ],
+          "naissance": "28 juin 1939",
+          "lieu_naissance": "Liège (Belgique)",
+          "convoi": 71,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Bulka",
           "prenom": "Majer (Marcel)",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 71 du 13 avril 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+          ],
+          "naissance": "29 septembre 1930",
+          "lieu_naissance": "Kalisz (Pologne)",
+          "convoi": 71,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Byk",
@@ -302,50 +372,80 @@
         {
           "nom": "Friedler",
           "prenom": "Lucienne",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 76 du 30 juin 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C76.shtml"
+          ],
+          "naissance": "18 février 1939",
+          "lieu_naissance": "Anvers (Belgique)",
+          "convoi": 76,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Gamiel",
           "prenom": "Egon (Edmond)",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 71 du 13 avril 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+          ],
+          "naissance": "18 mai 1934",
+          "lieu_naissance": "Argenschwang",
+          "convoi": 71,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Gerenstein",
           "prenom": "Liliane",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 71 du 13 avril 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+          ],
+          "naissance": "13 janvier 1933",
+          "lieu_naissance": "Nice",
+          "convoi": 71,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Gerenstein",
           "prenom": "Maurice",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 71 du 13 avril 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+          ],
+          "naissance": "3 janvier 1931",
+          "lieu_naissance": "Paris 9e",
+          "convoi": 71,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Goldberg",
           "prenom": "Chaïm (Henri)",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 71 du 13 avril 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+          ],
+          "naissance": "30 décembre 1930",
+          "lieu_naissance": "Paris 12e",
+          "convoi": 71,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Goldberg",
           "prenom": "Joseph",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 71 du 13 avril 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+          ],
+          "naissance": "1er mars 1932",
+          "lieu_naissance": "Paris 12e",
+          "convoi": 71,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Grinblatt",
@@ -358,29 +458,43 @@
         {
           "nom": "Halaunbrenner",
           "prenom": "Claudine",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 76 du 30 juin 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C76.shtml"
+          ],
+          "naissance": "2 avril 1939",
+          "lieu_naissance": "Paris 4e",
+          "convoi": 76,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Halaunbrenner",
           "prenom": "Mina",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 76 du 30 juin 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C76.shtml"
+          ],
+          "naissance": "25 juin 1935",
+          "lieu_naissance": "Paris 4e",
+          "convoi": 76,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Halpern",
           "prenom": "Georgy",
-          "statut": "Arrêté à Izieu le 6 avril 1944 ; déporté de Drancy à Auschwitz le 13 avril 1944.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 71 du 13 avril 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
             "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
-            "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-enfants/"
+            "https://www.memorializieu.eu/histoire/la-maison-refuge-de-la-colonie-en-1943-44/portraits-des-enfants/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
           ],
           "alias": "Georges Halpern",
-          "convoi": 71
+          "convoi": 71,
+          "naissance": "30 octobre 1935",
+          "lieu_naissance": "Vienne (Autriche)",
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Haug",
@@ -401,12 +515,16 @@
         {
           "nom": "Hirsch",
           "prenom": "Arnold (BARREAU Jean-Pierre)",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944 ; déporté en Estonie et fusillé à Reval (Tallinn).",
+          "statut": "Arrêté lors de la rafle d’Izieu le 6 avril 1944, conduit à Lyon puis à Drancy ; déporté par le convoi n° 73 du 15 mai 1944 vers les pays baltes avec Miron Zlatin, fusillé à Reval (Tallinn) ; mort en déportation.",
           "sources": [
             "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
-            "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+            "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C73.shtml"
           ],
-          "convoi": 73
+          "convoi": 73,
+          "naissance": "23 mars 1927",
+          "lieu_naissance": "Argenschwang",
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Hirtz",
@@ -435,10 +553,15 @@
         {
           "nom": "Kargeman",
           "prenom": "Isidore",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 71 du 13 avril 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+          ],
+          "naissance": "29 mars 1934",
+          "lieu_naissance": "Paris 12e",
+          "convoi": 71,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Kaufman",
@@ -451,18 +574,28 @@
         {
           "nom": "Krochmal",
           "prenom": "Liane",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 71 du 13 avril 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+          ],
+          "naissance": "25 juillet 1937",
+          "lieu_naissance": "Vienne (Autriche)",
+          "convoi": 71,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Krochmal",
           "prenom": "Renate",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 71 du 13 avril 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+          ],
+          "naissance": "3 septembre 1935",
+          "lieu_naissance": "Vienne (Autriche)",
+          "convoi": 71,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Lamiche",
@@ -483,10 +616,15 @@
         {
           "nom": "Leiner",
           "prenom": "Max",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 71 du 13 avril 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+          ],
+          "naissance": "26 février 1936",
+          "lieu_naissance": "Mannheim",
+          "convoi": 71,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Lekmaaker",
@@ -499,10 +637,15 @@
         {
           "nom": "Levan-Reifman",
           "prenom": "Claude",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 71 du 13 avril 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+          ],
+          "naissance": "11 juillet 1933",
+          "lieu_naissance": "Paris 14e",
+          "convoi": 71,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Loeb",
@@ -515,18 +658,28 @@
         {
           "nom": "Loebmann",
           "prenom": "Fritz",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 71 du 13 avril 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+          ],
+          "naissance": "12 mars 1929",
+          "lieu_naissance": "Mannheim",
+          "convoi": 71,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Luzgart",
           "prenom": "Alice-Jacqueline",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 75 du 30 mai 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C75.shtml"
+          ],
+          "naissance": "8 octobre 1933",
+          "lieu_naissance": "Paris 9e",
+          "convoi": 75,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Markielewiecz",
@@ -555,18 +708,28 @@
         {
           "nom": "Mermelstein",
           "prenom": "Marcel",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 74 du 20 mai 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C74.shtml"
+          ],
+          "naissance": "14 janvier 1937",
+          "lieu_naissance": "Anvers (Belgique)",
+          "convoi": 74,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Mermelstein",
           "prenom": "Paula",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 74 du 20 mai 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C74.shtml"
+          ],
+          "naissance": "10 janvier 1934",
+          "lieu_naissance": "Anvers (Belgique)",
+          "convoi": 74,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Niedermann",
@@ -627,20 +790,29 @@
         {
           "nom": "Reis",
           "prenom": "Theodor",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944 ; déporté en Estonie et fusillé à Reval (Tallinn).",
+          "statut": "Arrêté lors de la rafle d’Izieu le 6 avril 1944, conduit à Lyon puis à Drancy ; déporté par le convoi n° 73 du 15 mai 1944 vers les pays baltes avec Miron Zlatin, fusillé à Reval (Tallinn) ; mort en déportation.",
           "sources": [
             "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
-            "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/"
+            "https://www.memorializieu.eu/histoire/histoire-pourquoi-des-enfants-juifs-a-izieu/la-deportation-et-lextermination/",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C73.shtml"
           ],
-          "convoi": 73
+          "convoi": 73,
+          "naissance": "19 mars 1928",
+          "lieu_naissance": "Egelsbach",
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Sadowski",
           "prenom": "Gilles",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 71 du 13 avril 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+          ],
+          "naissance": "11 septembre 1935",
+          "lieu_naissance": "Paris",
+          "convoi": 71,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Souriant",
@@ -653,18 +825,28 @@
         {
           "nom": "Spiegel",
           "prenom": "Martha",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 71 du 13 avril 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+          ],
+          "naissance": "27 septembre 1933",
+          "lieu_naissance": "Vienne (Autriche)",
+          "convoi": 71,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Spiegel",
           "prenom": "Senta",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 71 du 13 avril 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+          ],
+          "naissance": "30 mars 1935",
+          "lieu_naissance": "Vienne (Autriche)",
+          "convoi": 71,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Spitz",
@@ -677,10 +859,15 @@
         {
           "nom": "Springer",
           "prenom": "Sigmund",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 71 du 13 avril 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+          ],
+          "naissance": "15 mars 1936",
+          "lieu_naissance": "Vienne (Autriche)",
+          "convoi": 71,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Stern",
@@ -717,10 +904,15 @@
         {
           "nom": "Szulklaper",
           "prenom": "Sarah (Suzanne)",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 71 du 13 avril 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+          ],
+          "naissance": "5 février 1933",
+          "lieu_naissance": "Paris",
+          "convoi": 71,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Teboul",
@@ -733,18 +925,28 @@
         {
           "nom": "Tetelbaum",
           "prenom": "Herman",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 71 du 13 avril 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+          ],
+          "naissance": "1er novembre 1933",
+          "lieu_naissance": "Anvers (Belgique)",
+          "convoi": 71,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Tetelbaum",
           "prenom": "Max",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 71 du 13 avril 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+          ],
+          "naissance": "14 août 1931",
+          "lieu_naissance": "Anvers (Belgique)",
+          "convoi": 71,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Traube",
@@ -805,18 +1007,28 @@
         {
           "nom": "Weltner",
           "prenom": "Charles",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 75 du 30 mai 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C75.shtml"
+          ],
+          "naissance": "7 août 1934",
+          "lieu_naissance": "Paris 12e",
+          "convoi": 75,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Wertheimer",
           "prenom": "Otto (WERMET Octave)",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 71 du 13 avril 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+          ],
+          "naissance": "5 février 1932",
+          "lieu_naissance": "Bade-Wurtemberg",
+          "convoi": 71,
+          "retour": "Aucun retour de déportation"
         },
         {
           "nom": "Wolf",
@@ -853,10 +1065,15 @@
         {
           "nom": "Zuckerberg",
           "prenom": "Émile",
-          "statut": "Arrêté lors de la rafle du 6 avril 1944, puis déporté.",
+          "statut": "Arrêté(e) lors de la rafle d’Izieu le 6 avril 1944, conduit(e) à Lyon (prison de Montluc), puis à Drancy ; déporté(e) par le convoi n° 71 du 13 avril 1944 vers Auschwitz-Birkenau, mort(e) en déportation.",
           "sources": [
-            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf"
-          ]
+            "https://www.memorializieu.eu/wp-content/uploads/enfants-accueillis-a-la-colonie-d-izieu-fr.pdf",
+            "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html%26graphics/C71.shtml"
+          ],
+          "naissance": "15 mai 1938",
+          "lieu_naissance": "Anvers (Belgique)",
+          "convoi": 71,
+          "retour": "Aucun retour de déportation"
         }
       ],
       "address": "70 route de Lambraz, 01300 Izieu"
@@ -8446,7 +8663,7 @@
           "prenom": "Albert",
           "naissance": "27 mars 1928",
           "convoi": 78,
-          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif. Déporté(e) directement de la gare de Lyon-Perrache vers Auschwitz le 11 août 1944, par le dernier convoi organisé par la Gestapo de Lyon (Klaus Barbie) ; les déportés de ce train venaient pour la plupart de la prison de Montluc.",
           "recoupement": "Nom complet, numéro de convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
           "sources": [
             "https://amejd11e.wordpress.com/enfants/",
@@ -9359,7 +9576,7 @@
           "prenom": "Anatole",
           "naissance": "10 mars 1927",
           "convoi": 78,
-          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif.",
+          "statut": "Enfant déporté, associé à cet établissement dans le relevé commémoratif. Déporté(e) directement de la gare de Lyon-Perrache vers Auschwitz le 11 août 1944, par le dernier convoi organisé par la Gestapo de Lyon (Klaus Barbie) ; les déportés de ce train venaient pour la plupart de la prison de Montluc.",
           "recoupement": "Nom complet, numéro de convoi et âge concordent entre le relevé de l’AMEJD et la liste du convoi.",
           "sources": [
             "https://amejd11e.wordpress.com/enfants/",

@@ -185,6 +185,9 @@ def main(tsv):
             e['convoi'] = int(conv)
         rass = casse(row['rassemblement']) if row['rassemblement'] else ''
         e['statut'] = PARTICULIERS.get(conv, 'Enfant juif déporté de France.') + (f" {'Lieu d’internement' if conv == '86' else 'Lieu de rassemblement'} : {rass}." if rass else '')
+        if conv == '78':
+            e['statut'] += (' Déporté(e) directement de la gare de Lyon-Perrache vers Auschwitz le 11 août 1944, par le dernier convoi'
+                            ' organisé par la Gestapo de Lyon (Klaus Barbie) ; les déportés de ce train venaient pour la plupart de la prison de Montluc.')
         if 'UGIF' in row['derniere_adresse']:
             e['statut'] += ' Dernière adresse connue : un centre d’enfants de l’UGIF.'
         e['sources'] = [SOURCE + f'C{int(conv):02d}.shtml' if int(conv) < 10 else SOURCE + f'C{conv}.shtml']
