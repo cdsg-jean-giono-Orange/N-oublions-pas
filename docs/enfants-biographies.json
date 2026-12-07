@@ -909,6 +909,107 @@
         "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-halimi-2",
         "https://www.leprogres.fr/societe/2022/02/09/devoir-de-memoire-sur-les-traces-de-quatre-enfants-deportes-scolarises-a-l-ecole-gerson"
       ]
+    },
+    "Laure Dreifus": {
+      "alias": "Nani Dreifus",
+      "scolarite": "École des Tables Claudiennes, Lyon 1er. Plaque nominative dévoilée en février 2022.",
+      "famille": "Cousine germaine de Peter Stern.",
+      "parcours": "Les familles Dreifus et Stern sont arrêtées et transférées ensemble à Drancy. Laure est déportée par le convoi 66 le 20 janvier 1944.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-dreifus",
+        "https://www.deportesdelyon.fr/les-commemorations-2022"
+      ]
+    },
+    "Peter Stern": {
+      "scolarite": "Son nom figure sur la plaque des Tables Claudiennes, dévoilée en février 2022 à Lyon.",
+      "famille": "Cousin germain de Laure Dreifus.",
+      "parcours": "Les familles Dreifus et Stern sont arrêtées et transférées ensemble à Drancy. Peter est déporté par le convoi 66 le 20 janvier 1944.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-n-z/enfants-stern",
+        "https://www.deportesdelyon.fr/les-commemorations-2022"
+      ]
+    },
+    "Claire Benadon": {
+      "scolarite": "Élève de l’école Jules Verne avec sa sœur Lucienne. Plaque nominative dévoilée en février 2022 à l’école Jules Verne, Lyon 3e.",
+      "parcours": "Arrêtée avec sa mère et deux de ses frère et sœur au 32, route de Genas, où la famille se cachait. Internée à Montluc, puis transférée à Drancy et déportée par le convoi 75 le 30 mai 1944.",
+      "devenir": "Survivante. Transférée à Terezín, comme sa sœur Liliane.",
+      "retour": "Survivante en 1945. Elle témoigne sur le sort de sa famille en 1953.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-benadon",
+        "https://www.deportesdelyon.fr/les-commemorations-2022"
+      ]
+    },
+    "J.-Claude Benadon": {
+      "alias": "Jean-Claude Benadon",
+      "parcours": "Âgé de cinq mois, il est arrêté avec sa famille au 32, route de Genas, puis interné à l’Antiquaille. Déporté de Drancy par le convoi 75 le 30 mai 1944.",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "famille": "Frère de Claire Benadon. Son nom est inscrit sur les plaques de l’Antiquaille et de l’école Jules Verne.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-benadon",
+        "https://www.deportesdelyon.fr/les-commemorations-2022"
+      ]
+    },
+    "Bernard Alcabez": {
+      "alias": "Bernard Salomon Alcabez",
+      "scolarite": "Élève à l’école Gilbert Dru à partir de février 1936. Commémoré sur la plaque de l’école Gilbert Dru, dévoilée en février 2022.",
+      "parcours": "Arrêté avec ses parents à Lyon le 7 août 1944 et déporté par le convoi 78 le 11 août. Après Auschwitz, il est transféré à Gross-Rosen puis à Mühldorf.",
+      "devenir": "Survivant.",
+      "retour": "Libéré le 30 avril 1945 et rapatrié le 13 juin 1945.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-alcabez",
+        "https://www.deportesdelyon.fr/les-commemorations-2022"
+      ]
+    },
+    "Juliette Hasson": {
+      "alias": "Julie Hasson, Julie Hasson-Ravouna",
+      "scolarite": "École de la rue de la Vierge, aujourd’hui école Gilbert Dru, Lyon 7e. Commémoré sur la plaque de l’école Gilbert Dru, dévoilée en février 2022.",
+      "parcours": "Arrêtée au domicile familial, 42 rue Montesquieu, le 6 mars 1944. Internée à Montluc, puis transférée à Drancy et déportée avec sa mère et son frère Adrien par le convoi 70 le 27 mars 1944.",
+      "devenir": "Survivante.",
+      "retour": "Survivante. Évacuée vers Terezín en avril 1945, elle retrouve sa sœur Lyka à Lyon après la guerre.",
+      "famille": "Leur sœur Blanche, qui a échappé à la déportation, a été prise en charge par l’OSE à Genève.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-hasson",
+        "https://www.deportesdelyon.fr/les-commemorations-2022"
+      ]
+    },
+    "Adrien Hasson": {
+      "scolarite": "École de la rue de la Vierge, aujourd’hui école Gilbert Dru, Lyon 7e. Commémoré sur la plaque de l’école Gilbert Dru, dévoilée en février 2022.",
+      "parcours": "Arrêté au domicile familial, 42 rue Montesquieu, le 6 mars 1944. Interné à Montluc, puis transféré à Drancy et déporté avec sa mère et sa sœur Juliette par le convoi 70 le 27 mars 1944.",
+      "devenir": "Survivant.",
+      "retour": "Survivant. Libéré le 25 janvier 1945 et rapatrié le 17 juillet 1945.",
+      "famille": "Leur sœur Blanche, qui a échappé à la déportation, a été prise en charge par l’OSE à Genève.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-hasson",
+        "https://www.deportesdelyon.fr/les-commemorations-2022"
+      ]
+    },
+    "Régine Gayero": {
+      "scolarite": "Élève commémorée sur la plaque Gilbert Dru.",
+      "parcours": "Arrêtée le 5 mai 1944 au domicile familial, 21 rue des Passants (aujourd’hui rue Louis-Dansard), au retour de l’école. Elle est brièvement confiée à la famille Laloum par l’UGIF. Transfert à Drancy, puis déportation le 30 mai 1944 par le convoi 75.",
+      "devenir": "Morte en déportation.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-gayero",
+        "https://www.deportesdelyon.fr/les-commemorations-2022"
+      ]
+    },
+    "Sylvain Gayero": {
+      "alias": "Sabetaï Gayero",
+      "scolarite": "Scolarité documentée à l’école Antoine-Charial. Commémoré sur la plaque de l’école Gilbert Dru, dévoilée en février 2022.",
+      "parcours": "Arrêté le 5 mai 1944 au domicile familial, 21 rue des Passants (aujourd’hui rue Louis-Dansard). Transfert à Drancy, puis déportation le 30 mai 1944 par le convoi 75.",
+      "devenir": "Mort en déportation.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-gayero",
+        "https://www.deportesdelyon.fr/les-commemorations-2022"
+      ]
+    },
+    "David Gayero": {
+      "scolarite": "Son nom figure sur la plaque Gilbert Dru.",
+      "parcours": "Arrêté le 5 mai 1944 place Bellecour, lors d’un contrôle d’identité. Transfert à Drancy, puis déportation le 30 mai 1944 par le convoi 75.",
+      "devenir": "Mort en déportation.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-gayero",
+        "https://www.deportesdelyon.fr/les-commemorations-2022"
+      ]
     }
   },
   "sauves-dossier-13171": {
@@ -1098,6 +1199,48 @@
       "scolarite": "Lycée Albert-Calmette à Nice. Son nom figure sur la plaque dévoilée le 23 novembre 2005.",
       "sources": [
         "https://amejdam.com/index_fichiers/Page495.htm"
+      ]
+    }
+  },
+  "memorial-die": {
+    "Laure Bernstein": {
+      "alias": "Laure Étoile Bernstein",
+      "scolarite": "Ancienne école de la rue Neyret à Lyon. École des Tables Claudiennes, Lyon 1er. Plaque nominative dévoilée en février 2022.",
+      "parcours": "Arrêtée avec sa sœur le 21 juin 1943 dans le train entre Vienne et Die, alors qu’elles rejoignaient leurs parents assignés à résidence à Die. Déportée le 18 juillet 1943 par le convoi 57.",
+      "devenir": "Morte en déportation.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-bernstein",
+        "https://www.deportesdelyon.fr/les-commemorations-2022"
+      ]
+    },
+    "Fanny Bernstein": {
+      "alias": "Fanny Mireille Bernstein",
+      "scolarite": "Ancienne école de la rue Neyret à Lyon. École des Tables Claudiennes, Lyon 1er. Plaque nominative dévoilée en février 2022.",
+      "parcours": "Arrêtée avec sa sœur le 21 juin 1943 dans le train entre Vienne et Die, alors qu’elles rejoignaient leurs parents assignés à résidence à Die. Déportée le 18 juillet 1943 par le convoi 57.",
+      "devenir": "Morte en déportation.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-bernstein",
+        "https://www.deportesdelyon.fr/les-commemorations-2022"
+      ]
+    }
+  },
+  "memorial-uriage": {
+    "Gabriel Segal": {
+      "scolarite": "École des Tables Claudiennes, Lyon 1er. Plaque nominative dévoilée en février 2022.",
+      "parcours": "Arrêté le 4 février 1944 à Uriage, puis déporté de Drancy par le convoi 68 le 10 février 1944.",
+      "devenir": "Mort en déportation.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-n-z/enfants-segal",
+        "https://www.deportesdelyon.fr/les-commemorations-2022"
+      ]
+    },
+    "Raymonde Segal": {
+      "scolarite": "École des Tables Claudiennes, Lyon 1er. Plaque nominative dévoilée en février 2022.",
+      "parcours": "Arrêtée le 4 février 1944 à Uriage, puis déportée de Drancy par le convoi 68 le 10 février 1944.",
+      "devenir": "Morte en déportation.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-n-z/enfants-segal",
+        "https://www.deportesdelyon.fr/les-commemorations-2022"
       ]
     }
   }
