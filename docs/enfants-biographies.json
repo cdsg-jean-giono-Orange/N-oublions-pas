@@ -1061,6 +1061,9 @@
         "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-gayero",
         "https://www.deportesdelyon.fr/les-commemorations-2022",
         "https://www.deportesdelyon.fr/les-commmorations-2023"
+      ],
+      "lieux_associes": [
+        "lyon-ecole-antoine-charial"
       ]
     },
     "David Gayero": {
@@ -1088,6 +1091,9 @@
           "url": "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-levy-ejpj5",
           "source": "CDDEJ · Déporté·e·s de Lyon et sa région"
         }
+      ],
+      "lieux_associes": [
+        "lyon-ecole-mazenod"
       ]
     },
     "Denise Krampner": {
@@ -1106,6 +1112,9 @@
           "url": "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-krampner",
           "source": "CDDEJ · Déporté·e·s de Lyon et sa région"
         }
+      ],
+      "lieux_associes": [
+        "lyon-ecole-mazenod"
       ]
     },
     "Paulette Krampner": {
@@ -1124,6 +1133,9 @@
           "url": "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-krampner",
           "source": "CDDEJ · Déporté·e·s de Lyon et sa région"
         }
+      ],
+      "lieux_associes": [
+        "lyon-ecole-mazenod"
       ]
     },
     "Esther Carmona": {
@@ -1132,6 +1144,9 @@
       "sources": [
         "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-carmona",
         "https://www.deportesdelyon.fr/les-commmorations-2023"
+      ],
+      "lieux_associes": [
+        "lyon-ecole-mazenod"
       ]
     },
     "Jacques Alharal": {
@@ -1150,6 +1165,9 @@
           "url": "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-alharal",
           "source": "CDDEJ · Déporté·e·s de Lyon et sa région"
         }
+      ],
+      "lieux_associes": [
+        "lyon-ecole-mazenod"
       ]
     },
     "Suzanne Alharal": {
@@ -1159,6 +1177,9 @@
       "sources": [
         "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-alharal",
         "https://www.deportesdelyon.fr/les-commmorations-2023"
+      ],
+      "lieux_associes": [
+        "lyon-ecole-mazenod"
       ]
     },
     "Benjamin Gayero": {
