@@ -84,7 +84,47 @@
   "2782",
   "4389",
   "8388",
-  "9471"
+  "9471",
+  "5061",
+  "3195A",
+  "3195D",
+  "1807C",
+  "3195",
+  "824",
+  "5193A",
+  "2339",
+  "3360",
+  "4420",
+  "4873",
+  "6878",
+  "7837",
+  "9997",
+  "10368A",
+  "11769",
+  "12823A",
+  "9456",
+  "11583",
+  "12532",
+  "3926A",
+  "4422",
+  "6272",
+  "3211",
+  "3832",
+  "3835",
+  "4009",
+  "4186",
+  "4502",
+  "4681",
+  "5941",
+  "1038",
+  "10720",
+  "6372",
+  "6372C",
+  "9097A",
+  "12543",
+  "4339",
+  "4681A",
+  "5124"
  ],
  "enfants": [
   {
@@ -667,6 +707,238 @@
    "repere": "en 1942",
    "alias": "Léah Starkman",
    "preuve": "Léah, 12 ans, ainsi que plusieurs dizaines d’enfants juifs"
+  },
+  {
+   "dossier": "11769",
+   "prenom": "Lucien",
+   "nom": "Bura",
+   "age": 2,
+   "repere": "au printemps 1942",
+   "preuve": "Alice Bura et son fils Lucien, deux ans"
+  },
+  {
+   "dossier": "7837",
+   "prenom": "Gilbert",
+   "nom": "Urwicz",
+   "age": 4,
+   "repere": "en 1942",
+   "preuve": "Gilbert Urwicz, quatre ans, conduit par un passeur"
+  },
+  {
+   "dossier": "1038",
+   "prenom": "Jean-Georges",
+   "nom": "Kahn",
+   "age": 9,
+   "repere": "en décembre 1943",
+   "preuve": "avec Jean-Georges Kahn, neuf ans, et d’autres enfants"
+  },
+  {
+   "dossier": "4681A",
+   "prenom": "Hilda",
+   "nom": "Kreizer",
+   "age": 16,
+   "repere": "en août 1942",
+   "preuve": "Hilda Kreizer, seize ans, dont la mère et la sœur périssent à Auschwitz"
+  },
+  {
+   "dossier": "5193A",
+   "prenom": "Louise",
+   "nom": "Melcer",
+   "alias": "Louise Petit",
+   "preuve": "ses enfants et ses neveux sont pris en charge"
+  },
+  {
+   "dossier": "5193A",
+   "prenom": "Charles",
+   "nom": "Melcer",
+   "preuve": "ses enfants et ses neveux sont pris en charge"
+  },
+  {
+   "dossier": "5193A",
+   "prenom": "Solange",
+   "nom": "Pelberg",
+   "preuve": "ses enfants et ses neveux sont pris en charge"
+  },
+  {
+   "dossier": "5193A",
+   "prenom": "Bernard",
+   "nom": "Pelberg",
+   "preuve": "ses enfants et ses neveux sont pris en charge"
+  },
+  {
+   "dossier": "4873",
+   "prenom": "Hélène",
+   "nom": "Fraenkel",
+   "preuve": "Hélène Fraenkel, placée à l’orphelinat de Bergerac"
+  },
+  {
+   "dossier": "9997",
+   "prenom": "Claude",
+   "nom": "Braunstein",
+   "preuve": "dix-huit enfants juifs trouvent refuge grâce à lui, parmi lesquels Claude Braunstein"
+  },
+  {
+   "dossier": "6878",
+   "prenom": "Betty",
+   "nom": "Wajsmark",
+   "preuve": "Kajla Wajsmark, ses enfants dont Betty"
+  },
+  {
+   "dossier": "3195D",
+   "prenom": "Walter",
+   "nom": "Kamlet",
+   "preuve": "son propre passeport, avec la photo du garçon"
+  },
+  {
+   "dossier": "11583",
+   "prenom": "Edgar",
+   "nom": "Krako",
+   "preuve": "cache et protège les trois enfants à Lamagistère"
+  },
+  {
+   "dossier": "11583",
+   "prenom": "Alice",
+   "nom": "Krako",
+   "preuve": "cache et protège les trois enfants à Lamagistère"
+  },
+  {
+   "dossier": "11583",
+   "prenom": "Renée",
+   "nom": "Krako",
+   "preuve": "cache et protège les trois enfants à Lamagistère"
+  },
+  {
+   "dossier": "10720",
+   "prenom": "André",
+   "nom": "Maliniak",
+   "alias": "André Malignac",
+   "preuve": "ses enfants André et Micheline"
+  },
+  {
+   "dossier": "10720",
+   "prenom": "Micheline",
+   "nom": "Maliniak",
+   "alias": "Micheline Malignac",
+   "preuve": "ses enfants André et Micheline"
+  },
+  {
+   "dossier": "10720",
+   "prenom": "Lucien",
+   "nom": "Maliniak",
+   "preuve": "ses neveux orphelins Lucien et Monique"
+  },
+  {
+   "dossier": "10720",
+   "prenom": "Monique",
+   "nom": "Maliniak",
+   "preuve": "ses neveux orphelins Lucien et Monique"
+  },
+  {
+   "dossier": "4422",
+   "prenom": "Jacques",
+   "nom": "Braunstein",
+   "preuve": "Jacques Braunstein, Henri Kohn et une vingtaine d’enfants juifs"
+  },
+  {
+   "dossier": "4422",
+   "prenom": "Henri",
+   "nom": "Kohn",
+   "preuve": "Jacques Braunstein, Henri Kohn et une vingtaine d’enfants juifs"
+  },
+  {
+   "dossier": "4009",
+   "prenom": "Michel",
+   "nom": "Coblentz",
+   "preuve": "Michel Coblentz, Serge Sobelman et d’autres enfants"
+  },
+  {
+   "dossier": "4009",
+   "prenom": "Serge",
+   "nom": "Sobelman",
+   "preuve": "Michel Coblentz, Serge Sobelman et d’autres enfants"
+  },
+  {
+   "dossier": "4186",
+   "prenom": "Rudy",
+   "nom": "Appel",
+   "preuve": "Rudy Appel, Lilly Braun, Joseph Atlas et de nombreux enfants"
+  },
+  {
+   "dossier": "4186",
+   "prenom": "Lilly",
+   "nom": "Braun",
+   "preuve": "Rudy Appel, Lilly Braun, Joseph Atlas et de nombreux enfants"
+  },
+  {
+   "dossier": "4186",
+   "prenom": "Joseph",
+   "nom": "Atlas",
+   "preuve": "Rudy Appel, Lilly Braun, Joseph Atlas et de nombreux enfants"
+  },
+  {
+   "dossier": "3835",
+   "prenom": "Raymonde",
+   "nom": "Herszlikowicz",
+   "alias": "Raymonde Fellous",
+   "preuve": "Raymonde Fellous (née Herszlikowicz) et d’autres enfants"
+  },
+  {
+   "dossier": "12543",
+   "prenom": "Michael",
+   "nom": "Freund",
+   "alias": "Michael Friend",
+   "preuve": "en fait sortir des enfants juifs […] dont les frères Freund"
+  },
+  {
+   "dossier": "12543",
+   "prenom": "Ronald",
+   "nom": "Freund",
+   "alias": "Ronald Friend",
+   "preuve": "en fait sortir des enfants juifs […] dont les frères Freund"
+  },
+  {
+   "dossier": "4339",
+   "prenom": "Annelise",
+   "nom": "Fruch",
+   "preuve": "Annelise Fruch, Ruth Jakubowski et de nombreux enfants internés"
+  },
+  {
+   "dossier": "4339",
+   "prenom": "Ruth",
+   "nom": "Jakubowski",
+   "preuve": "Annelise Fruch, Ruth Jakubowski et de nombreux enfants internés"
+  },
+  {
+   "dossier": "5124",
+   "prenom": "Marcel",
+   "nom": "Goldman",
+   "preuve": "Le petit Marcel Goldman, réfugié à Perpignan"
+  },
+  {
+   "dossier": "4681",
+   "prenom": "Johanna",
+   "nom": "Liebmann",
+   "preuve": "Johanna Liebmann, Nathalie Stern (née Plessner), Margot Vicki (née Schwarzschild) et des centaines d’enfants"
+  },
+  {
+   "dossier": "4681",
+   "prenom": "Nathalie",
+   "nom": "Plessner",
+   "alias": "Nathalie Stern",
+   "preuve": "Nathalie Stern (née Plessner)"
+  },
+  {
+   "dossier": "4681",
+   "prenom": "Margot",
+   "nom": "Schwarzschild",
+   "alias": "Margot Vicki",
+   "preuve": "Margot Vicki (née Schwarzschild)"
+  },
+  {
+   "dossier": "5941",
+   "prenom": "Pierre",
+   "nom": "Weill",
+   "preuve": "Pierre Weill et de nombreux enfants juifs"
   }
  ],
  "a_verifier": [
@@ -741,6 +1013,26 @@
   {
    "dossier": "11775",
    "note": "Gap : Michèle Vorms (née 1938), cachée à Gap ; voir le lien éventuel avec François et Jean Vorms, déportés de Gap (convoi 70)."
+  },
+  {
+   "dossier": "3195A",
+   "note": "enfants de la Hille (Jacques Roth, Peter Salz, Aliza Domka, Margot Kern, Régina Rosenblatt, Ruth Tamir) : âges non donnés, les plus de seize ans ont été arrêtés en 1942"
+  },
+  {
+   "dossier": "3195",
+   "note": "mêmes enfants de la Hille que 3195A : âges à établir"
+  },
+  {
+   "dossier": "1807C",
+   "note": "Albert et Berthe Seifer, Annie Beck, Hélène Oberman : « enfants et personnes âgées », impossible de trancher"
+  },
+  {
+   "dossier": "12823A",
+   "note": "Hélène et Michel Cohen, « enfants résistants » : probablement majeurs"
+  },
+  {
+   "dossier": "9097A",
+   "note": "Lise Bauer et son frère : âge non donné"
   }
  ],
  "dossiers_supplementaires": [

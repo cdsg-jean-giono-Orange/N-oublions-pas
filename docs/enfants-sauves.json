@@ -568,6 +568,54 @@
    "approximate": true
   },
   {
+   "id": "sauves-dossier-3195d",
+   "name": "Château de la Hille · enfants protégés par Sebastian Steiger",
+   "lieu": "Château de la Hille, Montégut-Plantaurel (Ariège)",
+   "departement": "Ariège",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Donner son propre passeport à un jeune juif · 1943–1944",
+   "justes": [
+    "Sebastian Steiger"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/3195d/"
+   ],
+   "enfants": [
+    {
+     "nom": "Kamlet",
+     "prenom": "Walter",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Sebastian Steiger (Justes parmi les Nations, dossier 3195D).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/3195d/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Sebastian Steiger",
+       "dossier": "3195D"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2025/01/Sebastien-Steiger.jpg",
+     "legende": "Sébastien Steiger",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/3195d/"
+    }
+   ],
+   "dossier": "3195D",
+   "commune": "Montégut-Plantaurel",
+   "point": [
+    43.076,
+    1.494
+   ],
+   "approximate": true
+  },
+  {
    "id": "sauves-dossier-9530f",
    "name": "Carla-Bayle · enfants protégés par Albert et Mathilde Laurent",
    "lieu": "Carla-Bayle (Ariège)",
@@ -3807,7 +3855,24 @@
    "sources": [
     "https://yadvashem-france.org/dossier/nom/5193a/"
    ],
-   "enfants": [],
+   "enfants": [
+    {
+     "nom": "Melcer",
+     "prenom": "Louise",
+     "alias": "Louise Petit",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Isidore, Anastase et Félicie Schmitt ; Simone Martin-Daunet (Justes parmi les Nations, dossier 5193A).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/5193a/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Isidore, Anastase et Félicie Schmitt ; Simone Martin-Daunet",
+       "dossier": "5193A"
+      }
+     ]
+    }
+   ],
    "dossier": "5193A",
    "commune": "Bar-sur-Aube",
    "point": [
@@ -10201,6 +10266,46 @@
    "approximate": true
   },
   {
+   "id": "sauves-dossier-4873",
+   "name": "Château de Cireygeol · enfants protégés par Paul et Marguerite Jacquin ; Armelle Jacquin",
+   "lieu": "Château de Cireygeol, près de Bergerac (Dordogne)",
+   "departement": "Dordogne",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Héberger des enfants juifs au château · 1942–1943",
+   "justes": [
+    "Paul et Marguerite Jacquin ; Armelle Jacquin"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/4873/"
+   ],
+   "enfants": [
+    {
+     "nom": "Fraenkel",
+     "prenom": "Hélène",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Paul et Marguerite Jacquin ; Armelle Jacquin (Justes parmi les Nations, dossier 4873).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/4873/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Paul et Marguerite Jacquin ; Armelle Jacquin",
+       "dossier": "4873"
+      }
+     ]
+    }
+   ],
+   "dossier": "4873",
+   "commune": "Bergerac",
+   "point": [
+    44.852,
+    0.488
+   ],
+   "approximate": true
+  },
+  {
    "id": "sauves-dossier-5616",
    "name": "Sarlat-la-Canéda · enfants protégés par Paul et Jeanne Berthoumeyrou",
    "lieu": "Sarlat-la-Canéda (Dordogne)",
@@ -10319,7 +10424,7 @@
    ],
    "enfants": [
     {
-     "nom": "Tajchner",
+     "nom": "Wajsmark",
      "prenom": "Betty",
      "age_non_documente": true,
      "statut": "Enfant caché et sauvé, protégé par Louis, Marie et Marie-Louise Basbayon (Justes parmi les Nations, dossier 6878).",
@@ -10347,6 +10452,67 @@
    "point": [
     45.34,
     0.877
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-7837",
+   "name": "Couvent Saint-Joseph · enfants protégés par Sœur Bernadette ; sœur Placide (Émilie Kamper)",
+   "lieu": "Couvent Saint-Joseph, Bergerac (Dordogne)",
+   "departement": "Dordogne",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Admettre de jeunes enfants juifs à l’internat · 1942–Libération",
+   "justes": [
+    "Sœur Bernadette ; sœur Placide (Émilie Kamper)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/7837/"
+   ],
+   "enfants": [
+    {
+     "nom": "Urwicz",
+     "prenom": "Gilbert",
+     "age_evenement": 4,
+     "age_repere": "en 1942",
+     "statut": "Enfant caché et sauvé, protégé par Sœur Bernadette ; sœur Placide (Émilie Kamper) (Justes parmi les Nations, dossier 7837).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/7837/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Sœur Bernadette ; sœur Placide (Émilie Kamper)",
+       "dossier": "7837"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/b6655554106b76775cb38ddfd2cbc9bc.jpg",
+     "legende": "Photographie publiée dans le dossier",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/7837/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/2c5fb326cd9ea72e020a7f8bc757db50.jpg",
+     "legende": "Août 1944, devant le couvent Saint-Joseph de Bergerac",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/7837/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/ceedb52bdb9b1bdfa4e4f90f9083b302.jpg",
+     "legende": "Mai 1945, près de Bergerac : au milieu, sœur Placide et le petit Gilbert",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/7837/"
+    }
+   ],
+   "dossier": "7837",
+   "commune": "Bergerac",
+   "point": [
+    44.852,
+    0.488
    ],
    "approximate": true
   },
@@ -11708,6 +11874,54 @@
    "approximate": true
   },
   {
+   "id": "sauves-dossier-9997",
+   "name": "Romans-sur-Isère · enfants protégés par Joseph et Henriette Venance (née Tignet)",
+   "lieu": "Romans-sur-Isère (Drôme)",
+   "departement": "Drôme",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Mettre à l’abri dix-huit enfants juifs au sein d’un réseau clandestin · 1943–Libération",
+   "justes": [
+    "Joseph et Henriette Venance (née Tignet)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/9997/"
+   ],
+   "enfants": [
+    {
+     "nom": "Braunstein",
+     "prenom": "Claude",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Joseph et Henriette Venance (née Tignet) (Justes parmi les Nations, dossier 9997).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/9997/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Joseph et Henriette Venance (née Tignet)",
+       "dossier": "9997"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/2269c2ef90274ec41e3f140e3a1eb455.jpg",
+     "legende": "Joseph et Henriette Venance",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/9997/"
+    }
+   ],
+   "dossier": "9997",
+   "commune": "Romans-sur-Isère",
+   "point": [
+    45.061,
+    5.048
+   ],
+   "approximate": true
+  },
+  {
    "id": "sauves-dossier-10515b",
    "name": "Bordeaux · enfants protégés par Maurice Hautefaye",
    "lieu": "Bordeaux (Gironde)",
@@ -11800,6 +12014,55 @@
    "point": [
     44.712,
     0.01
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-11769",
+   "name": "Faleyras · enfants protégés par Léopold et Marthe Dumas",
+   "lieu": "Faleyras (Gironde)",
+   "departement": "Gironde",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Partager une petite ferme avec une mère et son enfant · Printemps 1942–Libération",
+   "justes": [
+    "Léopold et Marthe Dumas"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/11769/"
+   ],
+   "enfants": [
+    {
+     "nom": "Bura",
+     "prenom": "Lucien",
+     "age_evenement": 2,
+     "age_repere": "au printemps 1942",
+     "statut": "Enfant caché et sauvé, protégé par Léopold et Marthe Dumas (Justes parmi les Nations, dossier 11769).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/11769/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Léopold et Marthe Dumas",
+       "dossier": "11769"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/4916862283b8837fe0237ac956b44759.jpg",
+     "legende": "Léopold Dumas",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11769/"
+    }
+   ],
+   "dossier": "11769",
+   "commune": "Faleyras",
+   "point": [
+    44.765,
+    -0.227
    ],
    "approximate": true
   },
@@ -12290,6 +12553,90 @@
    "approximate": true
   },
   {
+   "id": "sauves-dossier-11583",
+   "name": "Caudecoste · enfants protégés par Denise Baratz",
+   "lieu": "Caudecoste (Lot-et-Garonne) et Lamagistère (Tarn-et-Garonne)",
+   "departement": "Lot-et-Garonne",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Cacher trois enfants après l’arrestation de leur père · 1943–Libération",
+   "justes": [
+    "Denise Baratz"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/11583/"
+   ],
+   "enfants": [
+    {
+     "nom": "Krako",
+     "prenom": "Edgar",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Denise Baratz (Justes parmi les Nations, dossier 11583).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/11583/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Denise Baratz",
+       "dossier": "11583"
+      }
+     ]
+    },
+    {
+     "nom": "Krako",
+     "prenom": "Alice",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Denise Baratz (Justes parmi les Nations, dossier 11583).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/11583/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Denise Baratz",
+       "dossier": "11583"
+      }
+     ]
+    },
+    {
+     "nom": "Krako",
+     "prenom": "Renée",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Denise Baratz (Justes parmi les Nations, dossier 11583).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/11583/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Denise Baratz",
+       "dossier": "11583"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2024/05/Denise-Baratz.png",
+     "legende": "Denise Baratz",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11583/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2024/05/Remise-de-la-Legion-dHonneur.jpg",
+     "legende": "Remise de la Légion d'Honneur",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11583/"
+    }
+   ],
+   "dossier": "11583",
+   "commune": "Caudecoste",
+   "point": [
+    44.123,
+    0.745
+   ],
+   "approximate": true
+  },
+  {
    "id": "sauves-dossier-12198",
    "name": "Villeneuve-sur-Lot · enfants protégés par Zélie et Henriette Lassort",
    "lieu": "Villeneuve-sur-Lot (Lot-et-Garonne)",
@@ -12330,6 +12677,75 @@
     }
    ],
    "dossier": "12198",
+   "commune": "Villeneuve-sur-Lot",
+   "point": [
+    44.418,
+    0.748
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-4422",
+   "name": "Lycée Georges-Leygues · enfants protégés par Gaston Bourgeois",
+   "lieu": "Lycée Georges-Leygues, Villeneuve-sur-Lot (Lot-et-Garonne)",
+   "departement": "Lot-et-Garonne",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Protéger des internes juifs malgré un collaborateur dans son lycée · 1942–Libération",
+   "justes": [
+    "Gaston Bourgeois"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/4422/"
+   ],
+   "enfants": [
+    {
+     "nom": "Braunstein",
+     "prenom": "Jacques",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Gaston Bourgeois (Justes parmi les Nations, dossier 4422).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/4422/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Gaston Bourgeois",
+       "dossier": "4422"
+      }
+     ]
+    },
+    {
+     "nom": "Kohn",
+     "prenom": "Henri",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Gaston Bourgeois (Justes parmi les Nations, dossier 4422).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/4422/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Gaston Bourgeois",
+       "dossier": "4422"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/07/03fb890379869db65e36e741be1cbe8a.jpg",
+     "legende": "Gaston BOURGEOIS",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/4422/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2024/03/BOURGEOIS-Gaston-remise-medaille-de-la-resistance-vers-fin-1946-scaled.jpg",
+     "legende": "Remise de la médaille de la résistance en 1946",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/4422/"
+    }
+   ],
+   "dossier": "4422",
    "commune": "Villeneuve-sur-Lot",
    "point": [
     44.418,
@@ -12507,6 +12923,47 @@
    "approximate": true
   },
   {
+   "id": "sauves-dossier-3835",
+   "name": "Les Tavas · enfants protégés par Léonie Deléage et Eva Philit (née Deléage)",
+   "lieu": "Les Tavas, Le Chambon-sur-Lignon (Haute-Loire)",
+   "departement": "Haute-Loire",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Servir de maison relais pour les enfants placés par l’OSE · 1942–Libération",
+   "justes": [
+    "Léonie Deléage et Eva Philit (née Deléage)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/3835/"
+   ],
+   "enfants": [
+    {
+     "nom": "Herszlikowicz",
+     "prenom": "Raymonde",
+     "alias": "Raymonde Fellous",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Léonie Deléage et Eva Philit (née Deléage) (Justes parmi les Nations, dossier 3835).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/3835/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Léonie Deléage et Eva Philit (née Deléage)",
+       "dossier": "3835"
+      }
+     ]
+    }
+   ],
+   "dossier": "3835",
+   "commune": "Le Chambon-sur-Lignon",
+   "point": [
+    45.054,
+    4.325
+   ],
+   "approximate": true
+  },
+  {
    "id": "sauves-dossier-4005",
    "name": "Rioutord · enfants protégés par Samuel et Léonie Pélissier (née Argaud)",
    "lieu": "Rioutord, Le Mazet-Saint-Voy (Haute-Loire)",
@@ -12552,6 +13009,139 @@
    "point": [
     45.053,
     4.246
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-4009",
+   "name": "Le Chambon-sur-Lignon · enfants protégés par Eva Jouve (née Chastagner)",
+   "lieu": "Le Chambon-sur-Lignon (Haute-Loire)",
+   "departement": "Haute-Loire",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Cacher des enfants juifs parmi les pensionnaires des Airelles · 1942–Libération",
+   "justes": [
+    "Eva Jouve (née Chastagner)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/4009/"
+   ],
+   "enfants": [
+    {
+     "nom": "Coblentz",
+     "prenom": "Michel",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Eva Jouve (née Chastagner) (Justes parmi les Nations, dossier 4009).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/4009/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Eva Jouve (née Chastagner)",
+       "dossier": "4009"
+      }
+     ]
+    },
+    {
+     "nom": "Sobelman",
+     "prenom": "Serge",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Eva Jouve (née Chastagner) (Justes parmi les Nations, dossier 4009).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/4009/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Eva Jouve (née Chastagner)",
+       "dossier": "4009"
+      }
+     ]
+    }
+   ],
+   "dossier": "4009",
+   "commune": "Le Chambon-sur-Lignon",
+   "point": [
+    45.054,
+    4.325
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-4186",
+   "name": "Le Chambon-sur-Lignon · enfants protégés par Juliette Usach",
+   "lieu": "Le Chambon-sur-Lignon (Haute-Loire)",
+   "departement": "Haute-Loire",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Diriger une maison d’enfants où étaient cachés des enfants juifs sortis des camps · 1941–1944",
+   "justes": [
+    "Juliette Usach"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/4186/"
+   ],
+   "enfants": [
+    {
+     "nom": "Appel",
+     "prenom": "Rudy",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Juliette Usach (Justes parmi les Nations, dossier 4186).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/4186/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Juliette Usach",
+       "dossier": "4186"
+      }
+     ]
+    },
+    {
+     "nom": "Braun",
+     "prenom": "Lilly",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Juliette Usach (Justes parmi les Nations, dossier 4186).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/4186/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Juliette Usach",
+       "dossier": "4186"
+      }
+     ]
+    },
+    {
+     "nom": "Atlas",
+     "prenom": "Joseph",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Juliette Usach (Justes parmi les Nations, dossier 4186).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/4186/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Juliette Usach",
+       "dossier": "4186"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/07/e68e9acb37647e150c6c0dbb658d60a2.jpg",
+     "legende": "Juliette Usach (à gauche) et deux réfugiés juifs (Le Chambon-sur-Lignon, 1944)",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/4186/"
+    }
+   ],
+   "dossier": "4186",
+   "commune": "Le Chambon-sur-Lignon",
+   "point": [
+    45.054,
+    4.325
    ],
    "approximate": true
   },
@@ -12629,6 +13219,92 @@
     }
    ],
    "dossier": "4193A",
+   "commune": "Le Chambon-sur-Lignon",
+   "point": [
+    45.054,
+    4.325
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-4681",
+   "name": "Le Chambon-sur-Lignon · enfants protégés par Auguste Bohny",
+   "lieu": "Le Chambon-sur-Lignon (Haute-Loire)",
+   "departement": "Haute-Loire",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Diriger un foyer du Secours suisse qui accueillit au moins huit cents enfants · 1941–1944",
+   "justes": [
+    "Auguste Bohny"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/4681/"
+   ],
+   "enfants": [
+    {
+     "nom": "Liebmann",
+     "prenom": "Johanna",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Auguste Bohny (Justes parmi les Nations, dossier 4681).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/4681/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Auguste Bohny",
+       "dossier": "4681"
+      }
+     ]
+    },
+    {
+     "nom": "Plessner",
+     "prenom": "Nathalie",
+     "alias": "Nathalie Stern",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Auguste Bohny (Justes parmi les Nations, dossier 4681).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/4681/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Auguste Bohny",
+       "dossier": "4681"
+      }
+     ]
+    },
+    {
+     "nom": "Schwarzschild",
+     "prenom": "Margot",
+     "alias": "Margot Vicki",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Auguste Bohny (Justes parmi les Nations, dossier 4681).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/4681/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Auguste Bohny",
+       "dossier": "4681"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2021/12/Auguste-BOHNY.jpg",
+     "legende": "Auguste Bohny",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/4681/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/07/6606a1bb98b9a8dd49cc8ca06dd5aa8a.jpg",
+     "legende": "Friedel Bohny et les enfants",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/4681/"
+    }
+   ],
+   "dossier": "4681",
    "commune": "Le Chambon-sur-Lignon",
    "point": [
     45.054,
@@ -12761,6 +13437,55 @@
    "approximate": true
   },
   {
+   "id": "sauves-dossier-1038",
+   "name": "Limoges · enfants protégés par Pauline Gaudefroy",
+   "lieu": "Limoges, Haute-Vienne, Corrèze et Creuse",
+   "departement": "Haute-Vienne",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Convoyer des enfants juifs de la Côte d’Azur vers le centre de la France · 1943–juin 1944",
+   "justes": [
+    "Pauline Gaudefroy"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/1038/"
+   ],
+   "enfants": [
+    {
+     "nom": "Kahn",
+     "prenom": "Jean-Georges",
+     "age_evenement": 9,
+     "age_repere": "en décembre 1943",
+     "statut": "Enfant caché et sauvé, protégé par Pauline Gaudefroy (Justes parmi les Nations, dossier 1038).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/1038/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Pauline Gaudefroy",
+       "dossier": "1038"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/07/677d5044ad1256bc107645aa69ba71c7.jpg",
+     "legende": "Pauline Gaudefroy",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/1038/"
+    }
+   ],
+   "dossier": "1038",
+   "commune": "Limoges",
+   "point": [
+    45.857,
+    1.226
+   ],
+   "approximate": true
+  },
+  {
    "id": "sauves-dossier-10403",
    "name": "Saint-Junien · enfants protégés par Lucien et Gabrielle Béguin (née Prouvost)",
    "lieu": "Saint-Junien (Haute-Vienne)",
@@ -12855,6 +13580,113 @@
    "point": [
     45.823,
     1.585
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-10720",
+   "name": "Saint-Jouvent · enfants protégés par Pierre et Mélanie Perrier (née Chaume), Simonne Perrier (née Château)",
+   "lieu": "Saint-Jouvent (Haute-Vienne)",
+   "departement": "Haute-Vienne",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Loger et ravitailler une famille juive sous un faux nom · Juillet 1943–début 1944",
+   "justes": [
+    "Pierre et Mélanie Perrier (née Chaume), Simonne Perrier (née Château)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/10720/"
+   ],
+   "enfants": [
+    {
+     "nom": "Maliniak",
+     "prenom": "André",
+     "alias": "André Malignac",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Pierre et Mélanie Perrier (née Chaume), Simonne Perrier (née Château) (Justes parmi les Nations, dossier 10720).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/10720/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Pierre et Mélanie Perrier (née Chaume), Simonne Perrier (née Château)",
+       "dossier": "10720"
+      }
+     ]
+    },
+    {
+     "nom": "Maliniak",
+     "prenom": "Micheline",
+     "alias": "Micheline Malignac",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Pierre et Mélanie Perrier (née Chaume), Simonne Perrier (née Château) (Justes parmi les Nations, dossier 10720).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/10720/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Pierre et Mélanie Perrier (née Chaume), Simonne Perrier (née Château)",
+       "dossier": "10720"
+      }
+     ]
+    },
+    {
+     "nom": "Maliniak",
+     "prenom": "Lucien",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Pierre et Mélanie Perrier (née Chaume), Simonne Perrier (née Château) (Justes parmi les Nations, dossier 10720).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/10720/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Pierre et Mélanie Perrier (née Chaume), Simonne Perrier (née Château)",
+       "dossier": "10720"
+      }
+     ]
+    },
+    {
+     "nom": "Maliniak",
+     "prenom": "Monique",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Pierre et Mélanie Perrier (née Chaume), Simonne Perrier (née Château) (Justes parmi les Nations, dossier 10720).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/10720/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Pierre et Mélanie Perrier (née Chaume), Simonne Perrier (née Château)",
+       "dossier": "10720"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2024/04/Melanie-et-Pierre-PERRIER.jpg",
+     "legende": "Mélanie et Pierre Perrier",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/10720/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2024/04/Simone-PERRIER-et-son-mari.jpg",
+     "legende": "Simone Perrier et son mari",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/10720/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2026/02/Neuvillas.jpg",
+     "legende": "Neuvillas",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/10720/"
+    }
+   ],
+   "dossier": "10720",
+   "commune": "Saint-Jouvent",
+   "point": [
+    45.956,
+    1.209
    ],
    "approximate": true
   },
@@ -13408,6 +14240,134 @@
    "approximate": true
   },
   {
+   "id": "sauves-dossier-12543",
+   "name": "Perpignan · enfants protégés par Mary Elmes",
+   "lieu": "Perpignan et camp de Rivesaltes (Pyrénées-Orientales)",
+   "departement": "Pyrénées-Orientales",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Faire sortir des enfants du camp de Rivesaltes · 1941–1944",
+   "justes": [
+    "Mary Elmes"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/12543/"
+   ],
+   "enfants": [
+    {
+     "nom": "Freund",
+     "prenom": "Michael",
+     "alias": "Michael Friend",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Mary Elmes (Justes parmi les Nations, dossier 12543).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/12543/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Mary Elmes",
+       "dossier": "12543"
+      }
+     ]
+    },
+    {
+     "nom": "Freund",
+     "prenom": "Ronald",
+     "alias": "Ronald Friend",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Mary Elmes (Justes parmi les Nations, dossier 12543).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/12543/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Mary Elmes",
+       "dossier": "12543"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/c5115cb0a56d4d3898f013b4b38fceee.jpg",
+     "legende": "Mary Elisabeth ELMES",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/12543/"
+    }
+   ],
+   "dossier": "12543",
+   "commune": "Perpignan",
+   "point": [
+    42.699,
+    2.905
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-4339",
+   "name": "Préfecture de Perpignan · enfants protégés par Paul Corazzi",
+   "lieu": "Préfecture de Perpignan et camp de Rivesaltes (Pyrénées-Orientales)",
+   "departement": "Pyrénées-Orientales",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Révéler en secret les déportations d’enfants · Juillet–novembre 1942",
+   "justes": [
+    "Paul Corazzi"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/4339/"
+   ],
+   "enfants": [
+    {
+     "nom": "Fruch",
+     "prenom": "Annelise",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Paul Corazzi (Justes parmi les Nations, dossier 4339).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/4339/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Paul Corazzi",
+       "dossier": "4339"
+      }
+     ]
+    },
+    {
+     "nom": "Jakubowski",
+     "prenom": "Ruth",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Paul Corazzi (Justes parmi les Nations, dossier 4339).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/4339/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Paul Corazzi",
+       "dossier": "4339"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/07/bab160dd6df0159595b42c8c20e2029e.jpg",
+     "legende": "Paul Corazzi lors de la cérémonie",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/4339/"
+    }
+   ],
+   "dossier": "4339",
+   "commune": "Perpignan",
+   "point": [
+    42.699,
+    2.905
+   ],
+   "approximate": true
+  },
+  {
    "id": "sauves-dossier-4681a",
    "name": "Camp de Rivesaltes · enfants protégés par Friedel Bohny-Reiter",
    "lieu": "Camp de Rivesaltes (Pyrénées-Orientales)",
@@ -13427,7 +14387,7 @@
      "nom": "Kreizer",
      "prenom": "Hilda",
      "age_evenement": 16,
-     "age_repere": "au moment du sauvetage",
+     "age_repere": "en août 1942",
      "statut": "Enfant caché et sauvé, protégé par Friedel Bohny-Reiter (Justes parmi les Nations, dossier 4681A).",
      "sources": [
       "https://yadvashem-france.org/dossier/nom/4681a/"
@@ -13459,6 +14419,54 @@
    "point": [
     42.776,
     2.877
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-5124",
+   "name": "Perpignan · enfants protégés par Auguste et Marie-Thérèse Baudot",
+   "lieu": "Perpignan (Pyrénées-Orientales)",
+   "departement": "Pyrénées-Orientales",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Prêter leurs propres papiers à une famille · Janvier 1943–mars 1944",
+   "justes": [
+    "Auguste et Marie-Thérèse Baudot"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/5124/"
+   ],
+   "enfants": [
+    {
+     "nom": "Goldman",
+     "prenom": "Marcel",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Auguste et Marie-Thérèse Baudot (Justes parmi les Nations, dossier 5124).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/5124/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Auguste et Marie-Thérèse Baudot",
+       "dossier": "5124"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/6aa6c2bb6b4bd691fee314634a08e65e.jpg",
+     "legende": "Auguste Pierre et Marie Thérèse BAUDOT",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/5124/"
+    }
+   ],
+   "dossier": "5124",
+   "commune": "Perpignan",
+   "point": [
+    42.699,
+    2.905
    ],
    "approximate": true
   },

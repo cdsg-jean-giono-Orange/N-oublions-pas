@@ -330,3 +330,9 @@ Ouvrir un journal distinct quand un premier cas suffisamment précis est réuni.
 ### 7 décembre 2026 · poste B · ergonomie : fermer une fiche
 - Carte des enfants traqués : un second clic sur une pastille, la croix de la bulle, le bouton « ✕ Fermer » (nouveau, en haut de la fiche du lieu dans la colonne) ou la touche Échap referment la fiche du lieu et rendent tous les résultats.
 - Fiche d’un enfant (fenêtre) : se ferme aussi par un clic sur le fond grisé. `enfants-carte.js?v=43`.
+
+### 7 décembre 2026 · poste B · lecture des dossiers prioritaires (lot 40)
+- 40 dossiers prioritaires de plus lus (5061 → 5124), relevé porté à 124 dossiers lus : 36 enfants ajoutés dans `releve-dossiers.json` (4 avec âge, 32 nommés comme enfants dans le récit, âge à documenter).
+- Après reconstruction : 731 enfants sauvés dans 595 dossiers (contre 701), 26 enfants avec trajet fléché.
+- Mis de côté dans `a_verifier` : enfants de la Hille (3195, 3195A : âges à établir, les plus de 16 ans arrêtés en 1942), 1807C (enfants et personnes âgées mêlés), 12823A, 9097A.
+- Reste : 142 dossiers prioritaires à lire.
