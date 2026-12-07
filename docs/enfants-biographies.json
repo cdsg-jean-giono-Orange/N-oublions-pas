@@ -1206,7 +1206,11 @@
       "famille": "Le CDDEJ et le Mémorial Montluc distinguent cette famille Gayaro de la famille Gayero. Plaque commémorative dévoilée en avril 2023 à l’école Antoine-Charial, Lyon 3e.",
       "sources": [
         "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-gayaro",
-        "https://www.deportesdelyon.fr/les-commmorations-2023"
+        "https://www.deportesdelyon.fr/les-commmorations-2023",
+        "https://www.amicale-des-deportes-auschwitz-et-birkenau-rhone.asso.fr/wp-content/uploads/2025/11/Memoire-vive-09-2025.pdf#page=12"
+      ],
+      "lieux_associes": [
+        "lyon-antiquaille-plaque"
       ]
     },
     "Simon Abergel": {
@@ -1227,9 +1231,13 @@
         "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-abergel",
         "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000026483804",
         "https://www.ajpn.org/personne-3786.html",
-        "https://yadvashem-france.org/dossier/nom/8913/"
+        "https://yadvashem-france.org/dossier/nom/8913/",
+        "https://www.amicale-des-deportes-auschwitz-et-birkenau-rhone.asso.fr/wp-content/uploads/2025/11/Memoire-vive-09-2025.pdf#page=12"
       ],
-      "famille": "Leur sœur Anna figure sur une photo familiale de 1940. L’AJPN l’associe à l’aide d’Auguste Matringe, Juste parmi les Nations. Le dossier 8913 décrit son action collective à Saint-Fons et Saint-Pierre-la-Palud ; le parcours individuel d’Anna reste à préciser."
+      "famille": "Leur sœur Anna figure sur une photo familiale de 1940. L’AJPN l’associe à l’aide d’Auguste Matringe, Juste parmi les Nations. Le dossier 8913 décrit son action collective à Saint-Fons et Saint-Pierre-la-Palud ; le parcours individuel d’Anna reste à préciser.",
+      "lieux_associes": [
+        "lyon-antiquaille-plaque"
+      ]
     },
     "Joseph Abergel": {
       "age": 7,
@@ -1249,9 +1257,13 @@
         "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-abergel",
         "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000026483804",
         "https://www.ajpn.org/personne-3786.html",
-        "https://yadvashem-france.org/dossier/nom/8913/"
+        "https://yadvashem-france.org/dossier/nom/8913/",
+        "https://www.amicale-des-deportes-auschwitz-et-birkenau-rhone.asso.fr/wp-content/uploads/2025/11/Memoire-vive-09-2025.pdf#page=12"
       ],
-      "famille": "Leur sœur Anna figure sur une photo familiale de 1940. L’AJPN l’associe à l’aide d’Auguste Matringe, Juste parmi les Nations. Le dossier 8913 décrit son action collective à Saint-Fons et Saint-Pierre-la-Palud ; le parcours individuel d’Anna reste à préciser."
+      "famille": "Leur sœur Anna figure sur une photo familiale de 1940. L’AJPN l’associe à l’aide d’Auguste Matringe, Juste parmi les Nations. Le dossier 8913 décrit son action collective à Saint-Fons et Saint-Pierre-la-Palud ; le parcours individuel d’Anna reste à préciser.",
+      "lieux_associes": [
+        "lyon-antiquaille-plaque"
+      ]
     }
   },
   "sauves-dossier-13171": {
@@ -1491,6 +1503,44 @@
           "source": "CDDEJ · Déporté·e·s de Lyon et sa région",
           "image": "https://images.squarespace-cdn.com/content/v1/5cadef7b51f4d4fb6d1b63fc/1566245492937-X0DNPJXS2YU9DWQ79ED8/Segal%2BRaymonde%2BYVS.JPG"
         }
+      ]
+    }
+  },
+  "memorial-saint-fons": {
+    "Haim Touitou": {
+      "lieux_associes": [
+        "lyon-antiquaille-plaque"
+      ],
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-n-z/enfants-touitou",
+        "https://www.amicale-des-deportes-auschwitz-et-birkenau-rhone.asso.fr/wp-content/uploads/2025/11/Memoire-vive-09-2025.pdf#page=12"
+      ]
+    },
+    "Joseph Touitou": {
+      "lieux_associes": [
+        "lyon-antiquaille-plaque"
+      ],
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-n-z/enfants-touitou",
+        "https://www.amicale-des-deportes-auschwitz-et-birkenau-rhone.asso.fr/wp-content/uploads/2025/11/Memoire-vive-09-2025.pdf#page=12"
+      ]
+    },
+    "Josette Touitou": {
+      "lieux_associes": [
+        "lyon-antiquaille-plaque"
+      ],
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-n-z/enfants-touitou",
+        "https://www.amicale-des-deportes-auschwitz-et-birkenau-rhone.asso.fr/wp-content/uploads/2025/11/Memoire-vive-09-2025.pdf#page=12"
+      ]
+    },
+    "Louis Touitou": {
+      "lieux_associes": [
+        "lyon-antiquaille-plaque"
+      ],
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-n-z/enfants-touitou",
+        "https://www.amicale-des-deportes-auschwitz-et-birkenau-rhone.asso.fr/wp-content/uploads/2025/11/Memoire-vive-09-2025.pdf#page=12"
       ]
     }
   }
