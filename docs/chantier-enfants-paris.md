@@ -336,3 +336,9 @@ Ouvrir un journal distinct quand un premier cas suffisamment précis est réuni.
 - Après reconstruction : 731 enfants sauvés dans 595 dossiers (contre 701), 26 enfants avec trajet fléché.
 - Mis de côté dans `a_verifier` : enfants de la Hille (3195, 3195A : âges à établir, les plus de 16 ans arrêtés en 1942), 1807C (enfants et personnes âgées mêlés), 12823A, 9097A.
 - Reste : 142 dossiers prioritaires à lire.
+
+### 7 décembre 2026 · poste B · lecture des dossiers prioritaires (lot 35)
+- 35 dossiers de plus (791 → 11349) : 159 dossiers lus ; 64 enfants nommés ajoutés au relevé (avec âge ou année : Jean-Jacques Tsaposnik né en 1942, Sarah Kuperwasser 5 ans, Rosette Zylbersztajn 7 ans).
+- 5 écartés automatiquement par le contrôle des homonymes déportés (Albert, Claude, Joseph Cohen ; Gérard et Jean-Louis Dreyfus) : prudence maintenue.
+- Marcel Marceau (dossier 906) non retenu : né en 1923, majeur en 1942.
+- Après reconstruction : 775 enfants sauvés dans 612 dossiers, 28 avec trajet fléché. Reste : 107 dossiers prioritaires.

@@ -14520,6 +14520,81 @@
    "approximate": true
   },
   {
+   "id": "sauves-dossier-11549",
+   "name": "Paris · enfants protégés par Marius et Philippine Dès ; Marie Pech ; Étienne et Henriette Dès",
+   "lieu": "Paris (20e) et Arzens (Aude)",
+   "departement": "Aude",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Cacher des voisins à Paris puis les envoyer dans l’Aude · 1942–Libération",
+   "justes": [
+    "Marius et Philippine Dès ; Marie Pech ; Étienne et Henriette Dès"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/11549/"
+   ],
+   "enfants": [
+    {
+     "nom": "Zlotnik",
+     "prenom": "Gaston",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Marius et Philippine Dès ; Marie Pech ; Étienne et Henriette Dès (Justes parmi les Nations, dossier 11549).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/11549/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Marius et Philippine Dès ; Marie Pech ; Étienne et Henriette Dès",
+       "dossier": "11549"
+      }
+     ]
+    },
+    {
+     "nom": "Zlotnik",
+     "prenom": "Liliane",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Marius et Philippine Dès ; Marie Pech ; Étienne et Henriette Dès (Justes parmi les Nations, dossier 11549).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/11549/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Marius et Philippine Dès ; Marie Pech ; Étienne et Henriette Dès",
+       "dossier": "11549"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2024/03/Philippine-Des.jpg",
+     "legende": "Philippine Dès",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11549/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2024/03/Etienne-Des.jpg",
+     "legende": "Etienne Dès",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11549/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2024/03/PECH-Henriette-Calixtine-epouse-DES.jpeg",
+     "legende": "Henriette Dès",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11549/"
+    }
+   ],
+   "dossier": "11549",
+   "commune": "Paris",
+   "point": [
+    48.859,
+    2.347
+   ],
+   "approximate": true
+  },
+  {
    "id": "sauves-dossier-12273",
    "name": "Alzonne · enfants protégés par Louis et Hélène Guilhem",
    "lieu": "Alzonne (Aude)",
@@ -14689,8 +14764,8 @@
    ],
    "enfants": [
     {
-     "nom": "Jean-Louis",
-     "prenom": "Gérard",
+     "nom": "Dreyfus",
+     "prenom": "François",
      "age_non_documente": true,
      "statut": "Enfant caché et sauvé, protégé par Juliette Bazille (Justes parmi les Nations, dossier 6506).",
      "sources": [
@@ -14862,6 +14937,120 @@
    "point": [
     50.631,
     3.047
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-4557",
+   "name": "Valenciennes · enfants protégés par Madeleine Dietz",
+   "lieu": "Valenciennes (Nord), Dordogne et Cognac",
+   "departement": "Nord",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Traverser la France pour cacher les enfants d’une amie · Mars 1944–Libération",
+   "justes": [
+    "Madeleine Dietz"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/4557/"
+   ],
+   "enfants": [
+    {
+     "nom": "Dreyfus-Sée",
+     "prenom": "Norbert",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Madeleine Dietz (Justes parmi les Nations, dossier 4557).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/4557/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Madeleine Dietz",
+       "dossier": "4557"
+      }
+     ]
+    },
+    {
+     "nom": "Dreyfus-Sée",
+     "prenom": "Françoise",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Madeleine Dietz (Justes parmi les Nations, dossier 4557).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/4557/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Madeleine Dietz",
+       "dossier": "4557"
+      }
+     ]
+    },
+    {
+     "nom": "Dreyfus-Sée",
+     "prenom": "Jacqueline",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Madeleine Dietz (Justes parmi les Nations, dossier 4557).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/4557/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Madeleine Dietz",
+       "dossier": "4557"
+      }
+     ]
+    },
+    {
+     "nom": "Dreyfus-Sée",
+     "prenom": "Marie-Claire",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Madeleine Dietz (Justes parmi les Nations, dossier 4557).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/4557/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Madeleine Dietz",
+       "dossier": "4557"
+      }
+     ]
+    },
+    {
+     "nom": "Dreyfus-Sée",
+     "prenom": "Monique",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Madeleine Dietz (Justes parmi les Nations, dossier 4557).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/4557/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Madeleine Dietz",
+       "dossier": "4557"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2024/01/Capture-decran-2024-01-17-123725.png",
+     "legende": "Madeleine Dietz",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/4557/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/07/496016d4c9f4773620dc045e0e7e18d4.jpg",
+     "legende": "La plaque de l'arbre en l'honneur de Madeleine Dietz",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/4557/"
+    }
+   ],
+   "dossier": "4557",
+   "commune": "Valenciennes",
+   "point": [
+    50.362,
+    3.514
    ],
    "approximate": true
   },
@@ -15324,6 +15513,84 @@
    "approximate": true
   },
   {
+   "id": "sauves-dossier-11430",
+   "name": "Essômes-sur-Marne · enfants protégés par Abbé Paul Wehrle",
+   "lieu": "Essômes-sur-Marne (Aisne)",
+   "departement": "Aisne",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Retirer des enfants maltraités et les replacer · 1944",
+   "justes": [
+    "Abbé Paul Wehrle"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/11430/"
+   ],
+   "enfants": [
+    {
+     "nom": "Jakubowicz",
+     "prenom": "Monique",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Abbé Paul Wehrle (Justes parmi les Nations, dossier 11430).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/11430/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Abbé Paul Wehrle",
+       "dossier": "11430"
+      }
+     ]
+    },
+    {
+     "nom": "Jakubowicz",
+     "prenom": "Paulette",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Abbé Paul Wehrle (Justes parmi les Nations, dossier 11430).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/11430/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Abbé Paul Wehrle",
+       "dossier": "11430"
+      }
+     ]
+    },
+    {
+     "nom": "Jakubowicz",
+     "prenom": "Jeannine",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Abbé Paul Wehrle (Justes parmi les Nations, dossier 11430).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/11430/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Abbé Paul Wehrle",
+       "dossier": "11430"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/101961ab0c2c10848b55b8e76f67a9eb.jpg",
+     "legende": "WEHRLE Paul",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11430/"
+    }
+   ],
+   "dossier": "11430",
+   "commune": "Essômes-sur-Marne",
+   "point": [
+    49.033,
+    3.343
+   ],
+   "approximate": true
+  },
+  {
    "id": "sauves-dossier-11620",
    "name": "Crouy · enfants protégés par Gabriel, Germaine et Jean Cuvillier",
    "lieu": "Crouy (Aisne)",
@@ -15777,21 +16044,13 @@
      "age_non_documente": true,
      "statut": "Enfant caché et sauvé, protégé par Thérèse Matter (Justes parmi les Nations, dossier 4685B).",
      "sources": [
-      "https://yadvashem-france.org/dossier/nom/4685b/",
-      "https://yadvashem-france.org/dossier/nom/4685c/"
+      "https://yadvashem-france.org/dossier/nom/4685b/"
      ],
      "justes_lies": [
       {
        "nom": "Thérèse Matter",
        "dossier": "4685B"
-      },
-      {
-       "nom": "France Neubert",
-       "dossier": "4685C"
       }
-     ],
-     "lieux_associes": [
-      "sauves-dossier-4685c"
      ]
     }
    ],
@@ -15826,7 +16085,24 @@
    "sources": [
     "https://yadvashem-france.org/dossier/nom/4685c/"
    ],
-   "enfants": [],
+   "enfants": [
+    {
+     "nom": "Baran",
+     "prenom": "Michel",
+     "alias": "Michel Baran-Marszak",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par France Neubert (Justes parmi les Nations, dossier 4685C).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/4685c/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "France Neubert",
+       "dossier": "4685C"
+      }
+     ]
+    }
+   ],
    "dossier": "4685C",
    "commune": "Lille",
    "point": [
@@ -16163,6 +16439,66 @@
    "point": [
     48.707,
     2.548
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-11055",
+   "name": "Bourg-la-Reine · enfants protégés par Aline, Anna, Augusta, Émilie et Marthe Charra ; Emma Lecomte (née Charra)",
+   "lieu": "Bourg-la-Reine (Hauts-de-Seine)",
+   "departement": "Hauts-de-Seine",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Briser les scellés pour rapporter l’atelier d’un ami · Automne 1942–1944",
+   "justes": [
+    "Aline, Anna, Augusta, Émilie et Marthe Charra ; Emma Lecomte (née Charra)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/11055/"
+   ],
+   "enfants": [
+    {
+     "nom": "Finkielsztajn",
+     "prenom": "Malka",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Aline, Anna, Augusta, Émilie et Marthe Charra ; Emma Lecomte (née Charra) (Justes parmi les Nations, dossier 11055).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/11055/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Aline, Anna, Augusta, Émilie et Marthe Charra ; Emma Lecomte (née Charra)",
+       "dossier": "11055"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/8f6f6bd6036a46a89b2c335bf7c20420.jpg",
+     "legende": "Photographie publiée dans le dossier",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11055/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/d538aee11adcd41ea8a77d7493ac06e8.jpg",
+     "legende": "Photographie publiée dans le dossier",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11055/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/0c7c4c47ab78def93c8f9d058214cb70.jpg",
+     "legende": "Photographie publiée dans le dossier",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11055/"
+    }
+   ],
+   "dossier": "11055",
+   "commune": "Bourg-la-Reine",
+   "point": [
+    48.78,
+    2.317
    ],
    "approximate": true
   },
@@ -16661,6 +16997,62 @@
    "approximate": true
   },
   {
+   "id": "sauves-dossier-12601a",
+   "name": "Montreuil · enfants protégés par Léontine (Jeanne) Blézat",
+   "lieu": "Montreuil (Seine-Saint-Denis)",
+   "departement": "Seine-Saint-Denis",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Protéger une veuve et son fils lycéen · 1942–Libération",
+   "justes": [
+    "Léontine (Jeanne) Blézat"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/12601a/"
+   ],
+   "enfants": [
+    {
+     "nom": "Hausfater",
+     "prenom": "Jacques",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Léontine (Jeanne) Blézat (Justes parmi les Nations, dossier 12601A).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/12601a/",
+      "https://yadvashem-france.org/dossier/nom/12601/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Léontine (Jeanne) Blézat",
+       "dossier": "12601A"
+      },
+      {
+       "nom": "Alain de Coatgoureden",
+       "dossier": "12601"
+      }
+     ],
+     "lieux_associes": [
+      "sauves-dossier-12601"
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/5dd926e96fec2032c4b0492db80e50e3.jpg",
+     "legende": "Léontine Blézat",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/12601a/"
+    }
+   ],
+   "dossier": "12601A",
+   "commune": "Montreuil",
+   "point": [
+    48.864,
+    2.449
+   ],
+   "approximate": true
+  },
+  {
    "id": "sauves-dossier-12990",
    "name": "Créteil · enfants protégés par Jeanne Chollet (née Vaillard)",
    "lieu": "Créteil (Val-de-Marne)",
@@ -16777,6 +17169,70 @@
    "approximate": true
   },
   {
+   "id": "sauves-dossier-13588",
+   "name": "Villeneuve-Saint-Georges · enfants protégés par André, Jeanne et Roland Marchoix",
+   "lieu": "Villeneuve-Saint-Georges (Val-de-Marne)",
+   "departement": "Val-de-Marne",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Traverser Paris pour aller chercher un bébé · 1942–Libération",
+   "justes": [
+    "André, Jeanne et Roland Marchoix"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/13588/"
+   ],
+   "enfants": [
+    {
+     "nom": "Tsaposnik",
+     "prenom": "Jean-Jacques",
+     "alias": "Jean-Jacques Clair",
+     "naissance": "1942",
+     "statut": "Enfant caché et sauvé, protégé par André, Jeanne et Roland Marchoix (Justes parmi les Nations, dossier 13588).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/13588/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "André, Jeanne et Roland Marchoix",
+       "dossier": "13588"
+      }
+     ]
+    },
+    {
+     "nom": "Tsaposnik",
+     "prenom": "Pierre",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par André, Jeanne et Roland Marchoix (Justes parmi les Nations, dossier 13588).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/13588/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "André, Jeanne et Roland Marchoix",
+       "dossier": "13588"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/1f517fba3cb8f7924e0cc077c11d613f.jpg",
+     "legende": "Photographie publiée dans le dossier",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/13588/"
+    }
+   ],
+   "dossier": "13588",
+   "commune": "Villeneuve-Saint-Georges",
+   "point": [
+    48.739,
+    2.449
+   ],
+   "approximate": true
+  },
+  {
    "id": "sauves-dossier-14548",
    "name": "Aubervilliers · enfants protégés par Céline Racca (née Carrier)",
    "lieu": "Aubervilliers (Seine-Saint-Denis)",
@@ -16828,6 +17284,54 @@
    "point": [
     48.913,
     2.389
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-14647",
+   "name": "Le Vert-Galant · enfants protégés par Paul et Anne Lepage",
+   "lieu": "Le Vert-Galant, Villepinte (Seine-Saint-Denis)",
+   "departement": "Seine-Saint-Denis",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Tenir la promesse faite à un légionnaire mort pour la France · 1940–Libération",
+   "justes": [
+    "Paul et Anne Lepage"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/14647/"
+   ],
+   "enfants": [
+    {
+     "nom": "Litchman",
+     "prenom": "René",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Paul et Anne Lepage (Justes parmi les Nations, dossier 14647).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/14647/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Paul et Anne Lepage",
+       "dossier": "14647"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2026/07/Capture-decran-2026-07-28-a-11.39.27.png",
+     "legende": "Photographie publiée dans le dossier",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/14647/"
+    }
+   ],
+   "dossier": "14647",
+   "commune": "Villepinte",
+   "point": [
+    48.956,
+    2.532
    ],
    "approximate": true
   },
@@ -17043,6 +17547,77 @@
    "approximate": true
   },
   {
+   "id": "sauves-dossier-4518",
+   "name": "Pensionnat « La Petite Famille » · enfants protégés par Eve Jacquier",
+   "lieu": "Pensionnat « La Petite Famille », Sèvres (Hauts-de-Seine)",
+   "departement": "Hauts-de-Seine",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Nourrir des élèves juifs sur les rations des autres · 1941–1944",
+   "justes": [
+    "Eve Jacquier"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/4518/"
+   ],
+   "enfants": [
+    {
+     "nom": "Farhi",
+     "prenom": "Claude",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Eve Jacquier (Justes parmi les Nations, dossier 4518).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/4518/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Eve Jacquier",
+       "dossier": "4518"
+      }
+     ],
+     "lieux_associes": []
+    },
+    {
+     "nom": "Ségal",
+     "prenom": "Monique",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Eve Jacquier (Justes parmi les Nations, dossier 4518).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/4518/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Eve Jacquier",
+       "dossier": "4518"
+      }
+     ]
+    },
+    {
+     "nom": "Farhi",
+     "prenom": "Estelle",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Eve Jacquier (Justes parmi les Nations, dossier 4518).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/4518/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Eve Jacquier",
+       "dossier": "4518"
+      }
+     ]
+    }
+   ],
+   "dossier": "4518",
+   "commune": "Sèvres",
+   "point": [
+    48.822,
+    2.206
+   ],
+   "approximate": true
+  },
+  {
    "id": "sauves-dossier-5023a",
    "name": "Montrouge · enfants protégés par Robert et Suzanne Ménétrier",
    "lieu": "Montrouge (Hauts-de-Seine)",
@@ -17059,8 +17634,38 @@
    ],
    "enfants": [
     {
-     "nom": "Albert",
+     "nom": "Garih",
+     "prenom": "Jacqueline",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Robert et Suzanne Ménétrier (Justes parmi les Nations, dossier 5023A).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/5023a/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Robert et Suzanne Ménétrier",
+       "dossier": "5023A"
+      }
+     ]
+    },
+    {
+     "nom": "Garih",
      "prenom": "Gilbert",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Robert et Suzanne Ménétrier (Justes parmi les Nations, dossier 5023A).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/5023a/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Robert et Suzanne Ménétrier",
+       "dossier": "5023A"
+      }
+     ]
+    },
+    {
+     "nom": "Garih",
+     "prenom": "Albert",
      "age_non_documente": true,
      "statut": "Enfant caché et sauvé, protégé par Robert et Suzanne Ménétrier (Justes parmi les Nations, dossier 5023A).",
      "sources": [
@@ -17079,6 +17684,214 @@
    "point": [
     48.816,
     2.316
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-6519",
+   "name": "Hôpital de Créteil · enfants protégés par Marthe Abramowitch (née Laborde)",
+   "lieu": "Hôpital de Créteil (Val-de-Marne) et Normandie",
+   "departement": "Val-de-Marne",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Escorter plus de deux cents enfants vers des familles normandes · 1942–1944",
+   "justes": [
+    "Marthe Abramowitch (née Laborde)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/6519/"
+   ],
+   "enfants": [
+    {
+     "nom": "Nissenblatt",
+     "prenom": "Philippe",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Marthe Abramowitch (née Laborde) (Justes parmi les Nations, dossier 6519).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/6519/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Marthe Abramowitch (née Laborde)",
+       "dossier": "6519"
+      }
+     ]
+    }
+   ],
+   "dossier": "6519",
+   "commune": "Créteil",
+   "point": [
+    48.785,
+    2.452
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-6559",
+   "name": "La Varenne-Saint-Hilaire · enfants protégés par Renée Vérité (née Bachelier)",
+   "lieu": "La Varenne-Saint-Hilaire (Val-de-Marne) et Bienfay (Somme)",
+   "departement": "Val-de-Marne",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Emmener dix orphelins chez elle à la campagne · 1943–Libération",
+   "justes": [
+    "Renée Vérité (née Bachelier)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/6559/"
+   ],
+   "enfants": [
+    {
+     "nom": "Cukierman",
+     "prenom": "Salomon",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Renée Vérité (née Bachelier) (Justes parmi les Nations, dossier 6559).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/6559/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Renée Vérité (née Bachelier)",
+       "dossier": "6559"
+      }
+     ]
+    },
+    {
+     "nom": "Beder",
+     "prenom": "Ruth",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Renée Vérité (née Bachelier) (Justes parmi les Nations, dossier 6559).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/6559/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Renée Vérité (née Bachelier)",
+       "dossier": "6559"
+      }
+     ]
+    },
+    {
+     "nom": "Beder",
+     "prenom": "Félicia",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Renée Vérité (née Bachelier) (Justes parmi les Nations, dossier 6559).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/6559/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Renée Vérité (née Bachelier)",
+       "dossier": "6559"
+      }
+     ]
+    },
+    {
+     "nom": "Hagmann",
+     "prenom": "Léon",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Renée Vérité (née Bachelier) (Justes parmi les Nations, dossier 6559).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/6559/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Renée Vérité (née Bachelier)",
+       "dossier": "6559"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/61249968f50818fb7361531e7f21dd25.jpg",
+     "legende": "Photographie publiée dans le dossier",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/6559/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2021/12/DSCN5301-1536x1152.jpg",
+     "legende": "Photographie publiée dans le dossier",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/6559/"
+    }
+   ],
+   "dossier": "6559",
+   "commune": "La Varenne-Saint-Hilaire",
+   "point": [
+    48.8,
+    2.492
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-7091a",
+   "name": "Orphelinat des Filles de la Charité · enfants protégés par Mère Marie-Joséphine Labbé de la Génardière",
+   "lieu": "Orphelinat des Filles de la Charité, Meudon (Hauts-de-Seine)",
+   "departement": "Hauts-de-Seine",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Cacher des fillettes juives dans son orphelinat · 1942–août 1944",
+   "justes": [
+    "Mère Marie-Joséphine Labbé de la Génardière"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/7091a/"
+   ],
+   "enfants": [
+    {
+     "nom": "Deutscher",
+     "prenom": "Henriette",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Mère Marie-Joséphine Labbé de la Génardière (Justes parmi les Nations, dossier 7091A).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/7091a/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Mère Marie-Joséphine Labbé de la Génardière",
+       "dossier": "7091A"
+      }
+     ]
+    },
+    {
+     "nom": "Deutscher",
+     "prenom": "Ida",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Mère Marie-Joséphine Labbé de la Génardière (Justes parmi les Nations, dossier 7091A).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/7091a/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Mère Marie-Joséphine Labbé de la Génardière",
+       "dossier": "7091A"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/fa7130695e2acf466dbfb14acabb4012.jpg",
+     "legende": "Marie à 23 ans",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/7091a/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/79e019709d579f253f56b4123f1f8be8.jpg",
+     "legende": "Marie à 18 ans à Chalon-sur-Saône",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/7091a/"
+    }
+   ],
+   "dossier": "7091A",
+   "commune": "Meudon",
+   "point": [
+    48.803,
+    2.229
    ],
    "approximate": true
   },
@@ -17246,6 +18059,46 @@
    "approximate": true
   },
   {
+   "id": "sauves-dossier-8722",
+   "name": "Montfermeil · enfants protégés par Albert et Maria Defontaine",
+   "lieu": "Montfermeil (Seine-Saint-Denis)",
+   "departement": "Seine-Saint-Denis",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Recevoir deux familles la veille du Vél’ d’Hiv · Juillet 1942–1944",
+   "justes": [
+    "Albert et Maria Defontaine"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/8722/"
+   ],
+   "enfants": [
+    {
+     "nom": "Dluznievsky",
+     "prenom": "Michèle",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Albert et Maria Defontaine (Justes parmi les Nations, dossier 8722).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/8722/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Albert et Maria Defontaine",
+       "dossier": "8722"
+      }
+     ]
+    }
+   ],
+   "dossier": "8722",
+   "commune": "Montfermeil",
+   "point": [
+    48.898,
+    2.568
+   ],
+   "approximate": true
+  },
+  {
    "id": "sauves-dossier-906",
    "name": "Maison d’enfants de Sèvres · enfants protégés par Yvonne Hagnauer",
    "lieu": "Maison d’enfants de Sèvres (Hauts-de-Seine)",
@@ -17364,6 +18217,21 @@
    "enfants": [
     {
      "nom": "Behmoeras",
+     "prenom": "Alfredo",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Madeleine Quinquet (née Touraine) (Justes parmi les Nations, dossier 9619).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/9619/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Madeleine Quinquet (née Touraine)",
+       "dossier": "9619"
+      }
+     ]
+    },
+    {
+     "nom": "Behmoeras",
      "prenom": "Georges",
      "age_non_documente": true,
      "statut": "Enfant caché et sauvé, protégé par Madeleine Quinquet (née Touraine) (Justes parmi les Nations, dossier 9619).",
@@ -17379,7 +18247,67 @@
     },
     {
      "nom": "Pallaci",
+     "prenom": "Henri",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Madeleine Quinquet (née Touraine) (Justes parmi les Nations, dossier 9619).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/9619/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Madeleine Quinquet (née Touraine)",
+       "dossier": "9619"
+      }
+     ]
+    },
+    {
+     "nom": "Pallaci",
+     "prenom": "Jacques",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Madeleine Quinquet (née Touraine) (Justes parmi les Nations, dossier 9619).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/9619/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Madeleine Quinquet (née Touraine)",
+       "dossier": "9619"
+      }
+     ]
+    },
+    {
+     "nom": "Pallaci",
      "prenom": "Samuel",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Madeleine Quinquet (née Touraine) (Justes parmi les Nations, dossier 9619).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/9619/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Madeleine Quinquet (née Touraine)",
+       "dossier": "9619"
+      }
+     ]
+    },
+    {
+     "nom": "Cohen",
+     "prenom": "Gabriel",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Madeleine Quinquet (née Touraine) (Justes parmi les Nations, dossier 9619).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/9619/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Madeleine Quinquet (née Touraine)",
+       "dossier": "9619"
+      }
+     ]
+    },
+    {
+     "nom": "Cohen",
+     "prenom": "Simon",
      "age_non_documente": true,
      "statut": "Enfant caché et sauvé, protégé par Madeleine Quinquet (née Touraine) (Justes parmi les Nations, dossier 9619).",
      "sources": [
@@ -17631,6 +18559,36 @@
        "dossier": "10343"
       }
      ]
+    },
+    {
+     "nom": "Zelman",
+     "prenom": "Huguette",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Suzanne Vaillant-Saunier (née Salvayat) (Justes parmi les Nations, dossier 10343).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/10343/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Suzanne Vaillant-Saunier (née Salvayat)",
+       "dossier": "10343"
+      }
+     ]
+    },
+    {
+     "nom": "Zelman",
+     "prenom": "Hugues",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Suzanne Vaillant-Saunier (née Salvayat) (Justes parmi les Nations, dossier 10343).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/10343/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Suzanne Vaillant-Saunier (née Salvayat)",
+       "dossier": "10343"
+      }
+     ]
     }
    ],
    "photos_justes": [
@@ -17694,6 +18652,90 @@
    "point": [
     48.482,
     3.121
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-10496",
+   "name": "Suresnes · enfants protégés par Armand et Céline Zahler",
+   "lieu": "Suresnes (Hauts-de-Seine) et Mareil-Marly (Yvelines)",
+   "departement": "Yvelines",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Cacher leur médecin et sa famille au-dessus de leur magasin · Fin 1942–Libération",
+   "justes": [
+    "Armand et Céline Zahler"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/10496/"
+   ],
+   "enfants": [
+    {
+     "nom": "Clauvel",
+     "prenom": "Rémy",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Armand et Céline Zahler (Justes parmi les Nations, dossier 10496).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/10496/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Armand et Céline Zahler",
+       "dossier": "10496"
+      }
+     ]
+    },
+    {
+     "nom": "Clauvel",
+     "prenom": "Marie-France",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Armand et Céline Zahler (Justes parmi les Nations, dossier 10496).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/10496/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Armand et Céline Zahler",
+       "dossier": "10496"
+      }
+     ]
+    },
+    {
+     "nom": "Clauvel",
+     "prenom": "Monique",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Armand et Céline Zahler (Justes parmi les Nations, dossier 10496).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/10496/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Armand et Céline Zahler",
+       "dossier": "10496"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2021/09/1942-Armand-Céline-ZAHLER-scaled.jpg",
+     "legende": "Armand et Céline Zahler en 1942",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/10496/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/a9551eec47155d16e09662734ef47991.jpg",
+     "legende": "Jacques-Henri Zahler, fils des Justes, reçoit la médaille des mains de Dina Sorek",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/10496/"
+    }
+   ],
+   "dossier": "10496",
+   "commune": "Mareil-Marly",
+   "point": [
+    48.88,
+    2.078
    ],
    "approximate": true
   },
@@ -19444,6 +20486,86 @@
    "approximate": true
   },
   {
+   "id": "sauves-dossier-9920",
+   "name": "Saint-Cyr-l’École · enfants protégés par Edmond et Adeline Langlois (née Delarue)",
+   "lieu": "Saint-Cyr-l’École (Yvelines)",
+   "departement": "Yvelines",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Garder une douzaine d’enfants même quand la pension ne venait plus · 1940–1947",
+   "justes": [
+    "Edmond et Adeline Langlois (née Delarue)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/9920/"
+   ],
+   "enfants": [
+    {
+     "nom": "Kuperwasser",
+     "prenom": "Sarah",
+     "alias": "Sarah Bouvier",
+     "age_evenement": 5,
+     "age_repere": "après la déportation de sa mère",
+     "statut": "Enfant caché et sauvé, protégé par Edmond et Adeline Langlois (née Delarue) (Justes parmi les Nations, dossier 9920).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/9920/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Edmond et Adeline Langlois (née Delarue)",
+       "dossier": "9920"
+      }
+     ]
+    },
+    {
+     "nom": "Najberg",
+     "prenom": "Raymond",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Edmond et Adeline Langlois (née Delarue) (Justes parmi les Nations, dossier 9920).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/9920/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Edmond et Adeline Langlois (née Delarue)",
+       "dossier": "9920"
+      }
+     ]
+    },
+    {
+     "nom": "Nemirowski",
+     "prenom": "Georges",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Edmond et Adeline Langlois (née Delarue) (Justes parmi les Nations, dossier 9920).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/9920/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Edmond et Adeline Langlois (née Delarue)",
+       "dossier": "9920"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/66c1a5958bfd5f1c97214706541bbab8.jpg",
+     "legende": "Adeline et Edmond Langlois",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/9920/"
+    }
+   ],
+   "dossier": "9920",
+   "commune": "Saint-Cyr-l’École",
+   "point": [
+    48.806,
+    2.066
+   ],
+   "approximate": true
+  },
+  {
    "id": "sauves-dossier-10091a",
    "name": "Paris · enfants protégés par Maurice et Jeannine Dauvilliers (née Neveux)",
    "lieu": "Paris (4e)",
@@ -19541,6 +20663,56 @@
    "approximate": true
   },
   {
+   "id": "sauves-dossier-10329",
+   "name": "Dispensaire de la rue Amelot · enfants protégés par Marie-Josèphe Courbet (née Philippe)",
+   "lieu": "Dispensaire de la rue Amelot, Paris (11e)",
+   "departement": "Paris",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Convoyer et visiter des enfants cachés pour la rue Amelot · 1942–1944",
+   "justes": [
+    "Marie-Josèphe Courbet (née Philippe)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/10329/"
+   ],
+   "enfants": [
+    {
+     "nom": "Zylbersztajn",
+     "prenom": "Rosette",
+     "alias": "Rosette Alezard",
+     "age_evenement": 7,
+     "age_repere": "au moment de sa mise à l’abri",
+     "statut": "Enfant caché et sauvé, protégé par Marie-Josèphe Courbet (née Philippe) (Justes parmi les Nations, dossier 10329).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/10329/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Marie-Josèphe Courbet (née Philippe)",
+       "dossier": "10329"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/9c2ed0282837991622ee93b00b437248.jpg",
+     "legende": "Septembre 1943, deux petites filles Widerman et Mme Courbet",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/10329/"
+    }
+   ],
+   "dossier": "10329",
+   "commune": "Paris",
+   "point": [
+    48.859,
+    2.38
+   ],
+   "approximate": true
+  },
+  {
    "id": "sauves-dossier-10449",
    "name": "Paris · enfants protégés par Ida Barret (née Petit)",
    "lieu": "Paris (4e)",
@@ -19587,6 +20759,46 @@
     }
    ],
    "dossier": "10449",
+   "commune": "Paris",
+   "point": [
+    48.859,
+    2.347
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-10487",
+   "name": "Paris · enfants protégés par Germaine Quéré (née Fageol)",
+   "lieu": "Paris (12e) et ligne de démarcation",
+   "departement": "Paris",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Prêter ses papiers à son amie d’enfance pour passer la ligne · 1942",
+   "justes": [
+    "Germaine Quéré (née Fageol)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/10487/"
+   ],
+   "enfants": [
+    {
+     "nom": "Yacobowitz",
+     "prenom": "Robert",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Germaine Quéré (née Fageol) (Justes parmi les Nations, dossier 10487).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/10487/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Germaine Quéré (née Fageol)",
+       "dossier": "10487"
+      }
+     ]
+    }
+   ],
+   "dossier": "10487",
    "commune": "Paris",
    "point": [
     48.859,
@@ -19799,6 +21011,60 @@
    "point": [
     48.849,
     2.333
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-11349",
+   "name": "Orphelinat protestant du Bon Secours · enfants protégés par Auguste et Marie Jaeger (née Erdinger)",
+   "lieu": "Orphelinat protestant du Bon Secours, Paris (20e)",
+   "departement": "Paris",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Héberger des enfants le temps de leur fabriquer de faux papiers · Novembre 1942–1944",
+   "justes": [
+    "Auguste et Marie Jaeger (née Erdinger)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/11349/"
+   ],
+   "enfants": [
+    {
+     "nom": "Frank",
+     "prenom": "Robert",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Auguste et Marie Jaeger (née Erdinger) (Justes parmi les Nations, dossier 11349).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/11349/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Auguste et Marie Jaeger (née Erdinger)",
+       "dossier": "11349"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/f5eb166732ed734b731740b59b23857c.jpg",
+     "legende": "Photographie publiée dans le dossier",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11349/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/9c839b83c9b41c66c8e9a008681f3f59.jpg",
+     "legende": "Photographie publiée dans le dossier",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11349/"
+    }
+   ],
+   "dossier": "11349",
+   "commune": "Paris",
+   "point": [
+    48.863,
+    2.401
    ],
    "approximate": true
   },
@@ -20430,23 +21696,7 @@
    "sources": [
     "https://yadvashem-france.org/dossier/nom/12601/"
    ],
-   "enfants": [
-    {
-     "nom": "Hausfater",
-     "prenom": "Jacques",
-     "age_non_documente": true,
-     "statut": "Enfant caché et sauvé, protégé par Alain de Coatgoureden (Justes parmi les Nations, dossier 12601).",
-     "sources": [
-      "https://yadvashem-france.org/dossier/nom/12601/"
-     ],
-     "justes_lies": [
-      {
-       "nom": "Alain de Coatgoureden",
-       "dossier": "12601"
-      }
-     ]
-    }
-   ],
+   "enfants": [],
    "photos_justes": [
     {
      "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/ae85a038f3d8741cc071b6e305786200.jpg",

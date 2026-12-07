@@ -124,7 +124,42 @@
   "12543",
   "4339",
   "4681A",
-  "5124"
+  "5124",
+  "791",
+  "11549",
+  "11864",
+  "11864A",
+  "3444",
+  "6506",
+  "651",
+  "4557",
+  "11430",
+  "11430A",
+  "4685C",
+  "1027A",
+  "11055",
+  "12601A",
+  "13588",
+  "14647",
+  "4518",
+  "5023A",
+  "535",
+  "6519",
+  "6559",
+  "6876",
+  "7091A",
+  "7387",
+  "8722",
+  "906",
+  "9619",
+  "10343",
+  "10343A",
+  "10496",
+  "5538C",
+  "9920",
+  "10329",
+  "10487",
+  "11349"
  ],
  "enfants": [
   {
@@ -939,6 +974,399 @@
    "prenom": "Pierre",
    "nom": "Weill",
    "preuve": "Pierre Weill et de nombreux enfants juifs"
+  },
+  {
+   "dossier": "13588",
+   "prenom": "Jean-Jacques",
+   "nom": "Tsaposnik",
+   "annee": 1942,
+   "alias": "Jean-Jacques Clair",
+   "preuve": "le petit Jean-Jacques, né en mars 1942"
+  },
+  {
+   "dossier": "13588",
+   "prenom": "Pierre",
+   "nom": "Tsaposnik",
+   "preuve": "Ses enfants passaient leurs vacances chez […] qui gardent Pierre en permanence"
+  },
+  {
+   "dossier": "9920",
+   "prenom": "Sarah",
+   "nom": "Kuperwasser",
+   "age": 5,
+   "repere": "après la déportation de sa mère",
+   "alias": "Sarah Bouvier",
+   "preuve": "Sarah Kuperwasser, cinq ans, leur est confiée après la déportation de sa mère"
+  },
+  {
+   "dossier": "9920",
+   "prenom": "Raymond",
+   "nom": "Najberg",
+   "preuve": "une douzaine d’enfants juifs. Raymond Najberg vit chez eux de 1930 à 1947"
+  },
+  {
+   "dossier": "9920",
+   "prenom": "Georges",
+   "nom": "Nemirowski",
+   "preuve": "Raymond Najberg, Sarah Bouvier (Kuperwasser), Georges Nemirowski et une douzaine d’enfants"
+  },
+  {
+   "dossier": "10329",
+   "prenom": "Rosette",
+   "nom": "Zylbersztajn",
+   "age": 7,
+   "repere": "au moment de sa mise à l’abri",
+   "alias": "Rosette Alezard",
+   "preuve": "Rosette Zylbersztajn, sept ans, dont le père engagé volontaire est prisonnier"
+  },
+  {
+   "dossier": "10343",
+   "prenom": "Élie",
+   "nom": "Astruc",
+   "preuve": "une vingtaine d’enfants juifs de deux à dix-sept ans"
+  },
+  {
+   "dossier": "10343",
+   "prenom": "Moïse",
+   "nom": "Delser",
+   "preuve": "une vingtaine d’enfants juifs de deux à dix-sept ans"
+  },
+  {
+   "dossier": "10343",
+   "prenom": "Maurice",
+   "nom": "Fajwlowicz",
+   "preuve": "une vingtaine d’enfants juifs de deux à dix-sept ans"
+  },
+  {
+   "dossier": "10343",
+   "prenom": "Salomon",
+   "nom": "Frydman",
+   "preuve": "une vingtaine d’enfants juifs de deux à dix-sept ans"
+  },
+  {
+   "dossier": "10343",
+   "prenom": "Huguette",
+   "nom": "Zelman",
+   "preuve": "une vingtaine d’enfants juifs de deux à dix-sept ans"
+  },
+  {
+   "dossier": "10343",
+   "prenom": "Hugues",
+   "nom": "Zelman",
+   "preuve": "une vingtaine d’enfants juifs de deux à dix-sept ans"
+  },
+  {
+   "dossier": "11349",
+   "prenom": "Robert",
+   "nom": "Frank",
+   "preuve": "Robert Frank et d’autres enfants"
+  },
+  {
+   "dossier": "11549",
+   "prenom": "Gaston",
+   "nom": "Zlotnik",
+   "preuve": "Rachel Zlotnik (Birenbaum) et ses enfants Gaston et Liliane"
+  },
+  {
+   "dossier": "11549",
+   "prenom": "Liliane",
+   "nom": "Zlotnik",
+   "preuve": "Rachel Zlotnik (Birenbaum) et ses enfants Gaston et Liliane"
+  },
+  {
+   "dossier": "651",
+   "prenom": "Edgar",
+   "nom": "Leser",
+   "preuve": "accueille aussitôt vingt enfants et ceux de Leser"
+  },
+  {
+   "dossier": "651",
+   "prenom": "Charles-Henri",
+   "nom": "Leser",
+   "preuve": "accueille aussitôt vingt enfants et ceux de Leser"
+  },
+  {
+   "dossier": "651",
+   "prenom": "Maurice",
+   "nom": "Blank",
+   "preuve": "Une cinquantaine d’enfants, dont […] Maurice Blank et Max Groskopf"
+  },
+  {
+   "dossier": "651",
+   "prenom": "Max",
+   "nom": "Groskopf",
+   "preuve": "Une cinquantaine d’enfants, dont […] Maurice Blank et Max Groskopf"
+  },
+  {
+   "dossier": "4557",
+   "prenom": "Norbert",
+   "nom": "Dreyfus-Sée",
+   "preuve": "lui trouve des cachettes pour ses cinq enfants"
+  },
+  {
+   "dossier": "4557",
+   "prenom": "Françoise",
+   "nom": "Dreyfus-Sée",
+   "preuve": "lui trouve des cachettes pour ses cinq enfants"
+  },
+  {
+   "dossier": "4557",
+   "prenom": "Jacqueline",
+   "nom": "Dreyfus-Sée",
+   "preuve": "lui trouve des cachettes pour ses cinq enfants"
+  },
+  {
+   "dossier": "4557",
+   "prenom": "Marie-Claire",
+   "nom": "Dreyfus-Sée",
+   "preuve": "lui trouve des cachettes pour ses cinq enfants"
+  },
+  {
+   "dossier": "4557",
+   "prenom": "Monique",
+   "nom": "Dreyfus-Sée",
+   "preuve": "lui trouve des cachettes pour ses cinq enfants"
+  },
+  {
+   "dossier": "11430",
+   "prenom": "Monique",
+   "nom": "Jakubowicz",
+   "preuve": "quatre des dix enfants Jakubowicz sont envoyés à Essômes-sur-Marne"
+  },
+  {
+   "dossier": "11430",
+   "prenom": "Paulette",
+   "nom": "Jakubowicz",
+   "preuve": "quatre des dix enfants Jakubowicz sont envoyés à Essômes-sur-Marne"
+  },
+  {
+   "dossier": "11430",
+   "prenom": "Jeannine",
+   "nom": "Jakubowicz",
+   "preuve": "quatre des dix enfants Jakubowicz sont envoyés à Essômes-sur-Marne"
+  },
+  {
+   "dossier": "4685C",
+   "prenom": "Michel",
+   "nom": "Baran",
+   "alias": "Michel Baran-Marszak",
+   "preuve": "au sauvetage du bébé Michel Baran"
+  },
+  {
+   "dossier": "11055",
+   "prenom": "Malka",
+   "nom": "Finkielsztajn",
+   "preuve": "Isaac et Hélène Finkielsztajn et leur fille Malka"
+  },
+  {
+   "dossier": "12601A",
+   "prenom": "Jacques",
+   "nom": "Hausfater",
+   "preuve": "son fils Jacques, louveteau des Éclaireurs de France"
+  },
+  {
+   "dossier": "14647",
+   "prenom": "René",
+   "nom": "Litchman",
+   "preuve": "veiller sur son fils. Nourrice de René, « Maman Nana » le garde à plein temps"
+  },
+  {
+   "dossier": "4518",
+   "prenom": "Claude",
+   "nom": "Ségal",
+   "preuve": "Claude et Monique Ségal, Claude et Estelle Farhi et une douzaine d’enfants"
+  },
+  {
+   "dossier": "4518",
+   "prenom": "Monique",
+   "nom": "Ségal",
+   "preuve": "Claude et Monique Ségal, Claude et Estelle Farhi et une douzaine d’enfants"
+  },
+  {
+   "dossier": "4518",
+   "prenom": "Claude",
+   "nom": "Farhi",
+   "preuve": "Claude et Monique Ségal, Claude et Estelle Farhi et une douzaine d’enfants"
+  },
+  {
+   "dossier": "4518",
+   "prenom": "Estelle",
+   "nom": "Farhi",
+   "preuve": "Claude et Monique Ségal, Claude et Estelle Farhi et une douzaine d’enfants"
+  },
+  {
+   "dossier": "5023A",
+   "prenom": "Jacqueline",
+   "nom": "Garih",
+   "preuve": "Mme Garih et ses enfants Jacqueline, Gilbert et Albert"
+  },
+  {
+   "dossier": "5023A",
+   "prenom": "Gilbert",
+   "nom": "Garih",
+   "preuve": "Mme Garih et ses enfants Jacqueline, Gilbert et Albert"
+  },
+  {
+   "dossier": "5023A",
+   "prenom": "Albert",
+   "nom": "Garih",
+   "preuve": "Mme Garih et ses enfants Jacqueline, Gilbert et Albert"
+  },
+  {
+   "dossier": "6519",
+   "prenom": "Philippe",
+   "nom": "Nissenblatt",
+   "preuve": "Philippe Nissenblatt et 207 enfants juifs"
+  },
+  {
+   "dossier": "6559",
+   "prenom": "Salomon",
+   "nom": "Cukierman",
+   "preuve": "elle emmène dix petits pensionnaires chez elle à Bienfay"
+  },
+  {
+   "dossier": "6559",
+   "prenom": "Ruth",
+   "nom": "Beder",
+   "preuve": "elle emmène dix petits pensionnaires chez elle à Bienfay"
+  },
+  {
+   "dossier": "6559",
+   "prenom": "Félicia",
+   "nom": "Beder",
+   "preuve": "elle emmène dix petits pensionnaires chez elle à Bienfay"
+  },
+  {
+   "dossier": "6559",
+   "prenom": "Léon",
+   "nom": "Hagmann",
+   "preuve": "elle emmène dix petits pensionnaires chez elle à Bienfay"
+  },
+  {
+   "dossier": "7091A",
+   "prenom": "Henriette",
+   "nom": "Deutscher",
+   "preuve": "les sœurs Deutscher […] avec d’autres enfants juives"
+  },
+  {
+   "dossier": "7091A",
+   "prenom": "Ida",
+   "nom": "Deutscher",
+   "preuve": "les sœurs Deutscher […] avec d’autres enfants juives"
+  },
+  {
+   "dossier": "7387",
+   "prenom": "Jacques",
+   "nom": "Hebensreit",
+   "preuve": "Jacques partage l’appartement avec elle et ses deux enfants"
+  },
+  {
+   "dossier": "8722",
+   "prenom": "Michèle",
+   "nom": "Dluznievsky",
+   "preuve": "La première nuit, les sept enfants dorment en travers du lit"
+  },
+  {
+   "dossier": "9619",
+   "prenom": "Alfredo",
+   "nom": "Behmoeras",
+   "preuve": "Elle y abrite dix-sept enfants juifs"
+  },
+  {
+   "dossier": "9619",
+   "prenom": "Georges",
+   "nom": "Behmoeras",
+   "preuve": "Elle y abrite dix-sept enfants juifs"
+  },
+  {
+   "dossier": "9619",
+   "prenom": "Henri",
+   "nom": "Pallaci",
+   "preuve": "Elle y abrite dix-sept enfants juifs"
+  },
+  {
+   "dossier": "9619",
+   "prenom": "Jacques",
+   "nom": "Pallaci",
+   "preuve": "Elle y abrite dix-sept enfants juifs"
+  },
+  {
+   "dossier": "9619",
+   "prenom": "Samuel",
+   "nom": "Pallaci",
+   "preuve": "Elle y abrite dix-sept enfants juifs"
+  },
+  {
+   "dossier": "9619",
+   "prenom": "Albert",
+   "nom": "Cohen",
+   "preuve": "Elle y abrite dix-sept enfants juifs"
+  },
+  {
+   "dossier": "9619",
+   "prenom": "Claude",
+   "nom": "Cohen",
+   "preuve": "Elle y abrite dix-sept enfants juifs"
+  },
+  {
+   "dossier": "9619",
+   "prenom": "Gabriel",
+   "nom": "Cohen",
+   "preuve": "Elle y abrite dix-sept enfants juifs"
+  },
+  {
+   "dossier": "9619",
+   "prenom": "Joseph",
+   "nom": "Cohen",
+   "preuve": "Elle y abrite dix-sept enfants juifs"
+  },
+  {
+   "dossier": "9619",
+   "prenom": "Simon",
+   "nom": "Cohen",
+   "preuve": "Elle y abrite dix-sept enfants juifs"
+  },
+  {
+   "dossier": "10496",
+   "prenom": "Rémy",
+   "nom": "Clauvel",
+   "preuve": "Jeanne Clauvel (Weyl) et leurs enfants Rémy, Marie-France et Monique"
+  },
+  {
+   "dossier": "10496",
+   "prenom": "Marie-France",
+   "nom": "Clauvel",
+   "preuve": "Jeanne Clauvel (Weyl) et leurs enfants Rémy, Marie-France et Monique"
+  },
+  {
+   "dossier": "10496",
+   "prenom": "Monique",
+   "nom": "Clauvel",
+   "preuve": "Jeanne Clauvel (Weyl) et leurs enfants Rémy, Marie-France et Monique"
+  },
+  {
+   "dossier": "10487",
+   "prenom": "Robert",
+   "nom": "Yacobowitz",
+   "preuve": "Germaine l’aide à franchir la ligne avec son fils Robert"
+  },
+  {
+   "dossier": "6506",
+   "prenom": "François",
+   "nom": "Dreyfus",
+   "preuve": "Madeleine Dreyfus, veuve réfugiée de Paris avec ses trois fils"
+  },
+  {
+   "dossier": "6506",
+   "prenom": "Gérard",
+   "nom": "Dreyfus",
+   "preuve": "Madeleine Dreyfus, veuve réfugiée de Paris avec ses trois fils"
+  },
+  {
+   "dossier": "6506",
+   "prenom": "Jean-Louis",
+   "nom": "Dreyfus",
+   "preuve": "Madeleine Dreyfus, veuve réfugiée de Paris avec ses trois fils"
   }
  ],
  "a_verifier": [
@@ -1033,6 +1461,18 @@
   {
    "dossier": "9097A",
    "note": "Lise Bauer et son frère : âge non donné"
+  },
+  {
+   "dossier": "8722",
+   "note": "Goldman (Szulim, Wolf, Ginette, Thérèse) : parents et enfants mêlés, « sept enfants » sans détail"
+  },
+  {
+   "dossier": "906",
+   "note": "Marcel Marceau (né en 1923) écarté : majeur ; sœurs Tuschnajder sans prénom"
+  },
+  {
+   "dossier": "11349",
+   "note": "« un garçon de huit ans » : peut-être Robert Frank, non affirmé"
   }
  ],
  "dossiers_supplementaires": [
