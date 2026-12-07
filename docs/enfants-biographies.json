@@ -823,6 +823,13 @@
       "sources": [
         "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-halimi-2",
         "https://www.leprogres.fr/societe/2022/02/09/devoir-de-memoire-sur-les-traces-de-quatre-enfants-deportes-scolarises-a-l-ecole-gerson"
+      ],
+      "photos": [
+        {
+          "url": "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-halimi-2#:~:text=Claude%20Halimi%2C%20Ecole%20Gerson%2C%20classe%20de%205%C3%A8me",
+          "legende": "Photo de classe de Claude Halimi à l’école Gerson, 1943–1944",
+          "source": "CDDEJ · Déporté·e·s de Lyon et sa région"
+        }
       ]
     },
     "Jacques Halimi": {
@@ -851,6 +858,13 @@
       "sources": [
         "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-halimi-2",
         "https://www.leprogres.fr/societe/2022/02/09/devoir-de-memoire-sur-les-traces-de-quatre-enfants-deportes-scolarises-a-l-ecole-gerson"
+      ],
+      "photos": [
+        {
+          "url": "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-halimi-2#:~:text=Claude%2C%20Jacques%20et%20Josiane%20Halimi%20et%20leurs%20parents",
+          "legende": "Photographie de Jacques Halimi avec ses frère et sœur et leurs parents",
+          "source": "CDDEJ · Déporté·e·s de Lyon et sa région"
+        }
       ]
     },
     "Josianne Halimi": {
@@ -879,6 +893,13 @@
       "sources": [
         "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-halimi-2",
         "https://www.leprogres.fr/societe/2022/02/09/devoir-de-memoire-sur-les-traces-de-quatre-enfants-deportes-scolarises-a-l-ecole-gerson"
+      ],
+      "photos": [
+        {
+          "url": "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-halimi-2#:~:text=Josiane%20Halimi%2C%20Ecole%20Gerson%2C%20classe%20de%20maternelle",
+          "legende": "Photo de classe de Josiane Halimi à l’école Gerson, 1943–1944",
+          "source": "CDDEJ · Déporté·e·s de Lyon et sa région"
+        }
       ]
     },
     "Edmond Sandemain": {
@@ -908,6 +929,13 @@
         "https://www.deportesdelyon.fr/les-archives-par-famille-n-z/enfants-sandemain",
         "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-halimi-2",
         "https://www.leprogres.fr/societe/2022/02/09/devoir-de-memoire-sur-les-traces-de-quatre-enfants-deportes-scolarises-a-l-ecole-gerson"
+      ],
+      "photos": [
+        {
+          "url": "https://www.deportesdelyon.fr/les-archives-par-famille-n-z/enfants-sandemain#:~:text=Fiche%20Drancy",
+          "legende": "Photographie d’Edmond Sandman dans la galerie, après la fiche de Drancy",
+          "source": "CDDEJ · Déporté·e·s de Lyon et sa région"
+        }
       ]
     },
     "Laure Dreifus": {
@@ -918,6 +946,13 @@
       "sources": [
         "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-dreifus",
         "https://www.deportesdelyon.fr/les-commemorations-2022"
+      ],
+      "photos": [
+        {
+          "url": "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-dreifus#:~:text=Laure%20Dreifus%20et%20son%20p%C3%A8re%20Robert",
+          "legende": "Photographie de Laure Dreifus et de son père Robert",
+          "source": "CDDEJ · Déporté·e·s de Lyon et sa région"
+        }
       ]
     },
     "Peter Stern": {
@@ -927,6 +962,13 @@
       "sources": [
         "https://www.deportesdelyon.fr/les-archives-par-famille-n-z/enfants-stern",
         "https://www.deportesdelyon.fr/les-commemorations-2022"
+      ],
+      "photos": [
+        {
+          "url": "https://www.deportesdelyon.fr/les-archives-par-famille-n-z/enfants-stern#:~:text=Peter%20Stern%2C%20b%C3%A9b%C3%A9",
+          "legende": "Photographie de Peter Stern bébé",
+          "source": "CDDEJ · Déporté·e·s de Lyon et sa région"
+        }
       ]
     },
     "Claire Benadon": {
@@ -970,6 +1012,18 @@
       "sources": [
         "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-hasson",
         "https://www.deportesdelyon.fr/les-commemorations-2022"
+      ],
+      "photos": [
+        {
+          "url": "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-hasson#:~:text=Juliette%20Hasson%20Photo%20de%20classe%20Ecole%20rue%20de%20la%20Vierge",
+          "legende": "Juliette Hasson sur une photo de classe",
+          "source": "CDDEJ · Déporté·e·s de Lyon et sa région"
+        },
+        {
+          "url": "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-hasson#:~:text=Juliette%20et%20Blanche%20Hasson%20(Photo%20de%20classe%20Ecole%20rue%20de%20la%20Vierge)",
+          "legende": "Photo de classe de Juliette et Blanche Hasson, 1939–1940",
+          "source": "CDDEJ · Déporté·e·s de Lyon et sa région"
+        }
       ]
     },
     "Adrien Hasson": {
@@ -1215,7 +1269,7 @@
     },
     "Fanny Bernstein": {
       "alias": "Fanny Mireille Bernstein",
-      "scolarite": "Ancienne école de la rue Neyret à Lyon. École des Tables Claudiennes, Lyon 1er. Plaque nominative dévoilée en février 2022.",
+      "scolarite": "Écoles Étienne-Dolet et Anatole-France à Saint-Fons, d’après le CDDEJ. Son nom figure sur la plaque des Tables Claudiennes à Lyon, dévoilée en février 2022.",
       "parcours": "Arrêtée avec sa sœur le 21 juin 1943 dans le train entre Vienne et Die, alors qu’elles rejoignaient leurs parents assignés à résidence à Die. Déportée le 18 juillet 1943 par le convoi 57.",
       "devenir": "Morte en déportation.",
       "sources": [
@@ -1241,6 +1295,13 @@
       "sources": [
         "https://www.deportesdelyon.fr/les-archives-par-famille-n-z/enfants-segal",
         "https://www.deportesdelyon.fr/les-commemorations-2022"
+      ],
+      "photos": [
+        {
+          "url": "https://www.deportesdelyon.fr/les-archives-par-famille-n-z/enfants-segal#:~:text=Raymonde%20Segal",
+          "legende": "Photographie de Raymonde Segal dans sa notice",
+          "source": "CDDEJ · Déporté·e·s de Lyon et sa région"
+        }
       ]
     }
   }
