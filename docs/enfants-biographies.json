@@ -1264,6 +1264,32 @@
       "lieux_associes": [
         "lyon-antiquaille-plaque"
       ]
+    },
+    "Louise Buk": {
+      "age_evenement": 15,
+      "age_repere": "lors de son arrestation",
+      "convoi": 78,
+      "camp": "Auschwitz",
+      "scolarite": "École Aveyron à Lyon, attestée par le registre de 1941. Plaque nominative dévoilée le 25 avril 2023. Louise est également commémorée à l’école Keller à Paris.",
+      "lieux_associes": [
+        "lyon-ecole-aveyron"
+      ],
+      "parcours": "Arrêtée à Lyon le 28 juillet 1944 alors qu’elle rend visite à sa mère, d’après son neveu Bernard Mol. Internée à la prison Montluc, elle est déportée au départ de Lyon par le convoi 78 le 11 août 1944.",
+      "devenir": "Morte en déportation. Les sources consultées ne permettent pas de fixer la date et le lieu exacts de son décès.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-buk",
+        "https://www.ac-lyon.fr/plaques-commemoratives-des-enfants-juifs-deportes-dans-7-ecoles-de-lyon-25-avril-au-28-avril-2023-127343",
+        "https://www.ajpn.org/arrestation-1-69123.html",
+        "https://amejd11e.wordpress.com/parcours/louise-buk/"
+      ],
+      "photos": [
+        {
+          "image": "https://images.squarespace-cdn.com/content/v1/5cadef7b51f4d4fb6d1b63fc/1668423554839-MXPV04YQ5QBIATTSONHK/Buk%2BMemorial.jpg",
+          "url": "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-buk",
+          "legende": "Portrait de Louise Buk",
+          "source": "CDDEJ · Déporté·e·s de Lyon et sa région"
+        }
+      ]
     }
   },
   "sauves-dossier-13171": {
