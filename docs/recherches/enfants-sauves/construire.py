@@ -186,6 +186,35 @@ def deportes():
     return out
 
 
+def appliquer_enrichissements_manuels(records):
+    chemin = os.path.join(ICI, 'enrichissements-manuels.json')
+    with open(chemin, encoding='utf-8') as fichier:
+        enrichissements = json.load(fichier)
+
+    for ajout in enrichissements:
+        dossier, prenom, nom = ajout['dossier'], ajout['prenom'], ajout['nom']
+        correspondances = [
+            (record, enfant)
+            for record in records if record['dossier'].upper() == dossier.upper()
+            for enfant in record['enfants']
+            if norm(enfant['prenom']) == norm(prenom) and norm(enfant['nom']) == norm(nom)
+        ]
+        if len(correspondances) != 1:
+            raise ValueError(f'Enrichissement manuel : {prenom} {nom}, dossier {dossier}, '
+                             f'{len(correspondances)} fiche(s) trouvée(s).')
+        record, enfant = correspondances[0]
+        for cible, champs in ((record, ajout['lieu']), (enfant, ajout['fiche'])):
+            for champ, valeur in champs.items():
+                if champ == 'sources':
+                    cible[champ] = list(dict.fromkeys([*cible.get(champ, []), *valeur]))
+                elif champ == 'justes_lies':
+                    autres = [lien for lien in cible.get(champ, [])
+                              if lien['dossier'].upper() != dossier.upper()]
+                    cible[champ] = [*valeur, *autres]
+                else:
+                    cible[champ] = valeur
+
+
 def main():
     coords = json.load(open(os.path.join(REPO, 'justes-carte.json'), encoding='utf-8'))
     par_commune = {}
@@ -364,6 +393,7 @@ def main():
                         e['parcours_ose'] = k['parcours_ose'] + (' (concordance probable)' if k.get('probable') else '')
                         if _c['url'] not in e['sources']:
                             e['sources'].append(_c['url'])
+    appliquer_enrichissements_manuels(records)
     total = sum(len(r['enfants']) for r in records)
     doc = {'version': 1,
            'statut': 'Enfants juifs cachés et sauvés, relevés dans les récits des dossiers de Justes parmi les Nations (Comité français pour Yad Vashem). '
