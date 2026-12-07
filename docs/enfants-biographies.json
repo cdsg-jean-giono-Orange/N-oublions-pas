@@ -827,8 +827,9 @@
       "photos": [
         {
           "url": "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-halimi-2#:~:text=Claude%20Halimi%2C%20Ecole%20Gerson%2C%20classe%20de%205%C3%A8me",
-          "legende": "Photo de classe de Claude Halimi à l’école Gerson, 1943–1944",
-          "source": "CDDEJ · Déporté·e·s de Lyon et sa région"
+          "legende": "Claude Halimi",
+          "source": "CDDEJ · Déporté·e·s de Lyon et sa région",
+          "image": "https://images.squarespace-cdn.com/content/v1/5cadef7b51f4d4fb6d1b63fc/1593539769196-SVTA1KE38I2XMF1Y033W/Halimi%2BClaude.jpg"
         }
       ]
     },
@@ -862,8 +863,9 @@
       "photos": [
         {
           "url": "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-halimi-2#:~:text=Claude%2C%20Jacques%20et%20Josiane%20Halimi%20et%20leurs%20parents",
-          "legende": "Photographie de Jacques Halimi avec ses frère et sœur et leurs parents",
-          "source": "CDDEJ · Déporté·e·s de Lyon et sa région"
+          "legende": "Jacques Halimi avec ses frère et sœur et leurs parents",
+          "source": "CDDEJ · Déporté·e·s de Lyon et sa région",
+          "image": "https://images.squarespace-cdn.com/content/v1/5cadef7b51f4d4fb6d1b63fc/1569674645468-ONRRF81RQX0I633JYHO4/Halimi%2BClaude%2BJacques%2BJosiane.jpg"
         }
       ]
     },
@@ -897,8 +899,9 @@
       "photos": [
         {
           "url": "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-halimi-2#:~:text=Josiane%20Halimi%2C%20Ecole%20Gerson%2C%20classe%20de%20maternelle",
-          "legende": "Photo de classe de Josiane Halimi à l’école Gerson, 1943–1944",
-          "source": "CDDEJ · Déporté·e·s de Lyon et sa région"
+          "legende": "Josiane Halimi",
+          "source": "CDDEJ · Déporté·e·s de Lyon et sa région",
+          "image": "https://images.squarespace-cdn.com/content/v1/5cadef7b51f4d4fb6d1b63fc/1593539599762-IUOI6IOA1KAVZRZK22AM/Halimi%2BJosiane.jpg"
         }
       ]
     },
@@ -950,8 +953,9 @@
       "photos": [
         {
           "url": "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-dreifus#:~:text=Laure%20Dreifus%20et%20son%20p%C3%A8re%20Robert",
-          "legende": "Photographie de Laure Dreifus et de son père Robert",
-          "source": "CDDEJ · Déporté·e·s de Lyon et sa région"
+          "legende": "Laure Dreifus avec son père Robert",
+          "source": "CDDEJ · Déporté·e·s de Lyon et sa région",
+          "image": "https://images.squarespace-cdn.com/content/v1/5cadef7b51f4d4fb6d1b63fc/1598806439853-U1UK34Y26ZQBHL76V9K9/Dreifus_7142.jpg"
         }
       ]
     },
@@ -966,8 +970,9 @@
       "photos": [
         {
           "url": "https://www.deportesdelyon.fr/les-archives-par-famille-n-z/enfants-stern#:~:text=Peter%20Stern%2C%20b%C3%A9b%C3%A9",
-          "legende": "Photographie de Peter Stern bébé",
-          "source": "CDDEJ · Déporté·e·s de Lyon et sa région"
+          "legende": "Peter Stern bébé",
+          "source": "CDDEJ · Déporté·e·s de Lyon et sa région",
+          "image": "https://images.squarespace-cdn.com/content/v1/5cadef7b51f4d4fb6d1b63fc/1637325055425-UGY2JV3IBBHKQQSW4POL/Stern%2BPeter%2Bphoto%2BGirault.jpg"
         }
       ]
     },
@@ -1016,8 +1021,9 @@
       "photos": [
         {
           "url": "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-hasson#:~:text=Juliette%20Hasson%20Photo%20de%20classe%20Ecole%20rue%20de%20la%20Vierge",
-          "legende": "Juliette Hasson sur une photo de classe",
-          "source": "CDDEJ · Déporté·e·s de Lyon et sa région"
+          "legende": "Juliette Hasson sur une photographie de classe",
+          "source": "CDDEJ · Déporté·e·s de Lyon et sa région",
+          "image": "https://images.squarespace-cdn.com/content/v1/5cadef7b51f4d4fb6d1b63fc/1562599731526-F20G1E82K9TK3NC7GPXC/Hasson%2BJuliette3.JPG"
         },
         {
           "url": "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-hasson#:~:text=Juliette%20et%20Blanche%20Hasson%20(Photo%20de%20classe%20Ecole%20rue%20de%20la%20Vierge)",
@@ -1299,8 +1305,9 @@
       "photos": [
         {
           "url": "https://www.deportesdelyon.fr/les-archives-par-famille-n-z/enfants-segal#:~:text=Raymonde%20Segal",
-          "legende": "Photographie de Raymonde Segal dans sa notice",
-          "source": "CDDEJ · Déporté·e·s de Lyon et sa région"
+          "legende": "Raymonde Segal",
+          "source": "CDDEJ · Déporté·e·s de Lyon et sa région",
+          "image": "https://images.squarespace-cdn.com/content/v1/5cadef7b51f4d4fb6d1b63fc/1566245492937-X0DNPJXS2YU9DWQ79ED8/Segal%2BRaymonde%2BYVS.JPG"
         }
       ]
     }
