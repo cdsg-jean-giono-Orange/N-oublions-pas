@@ -2729,3 +2729,8 @@ Aucune photographie attribuée aux fiches sur la base de ces seules sources. Dem
 ### Gard (30) — portraits individuels, premier lot (07/12/2026)
 
 Deux portraits individuels ajoutés à partir des images déjà présentes dans les galeries et identifiées par les notices du CFYV : [Pierre-Charles Toureille, dossier 813](https://yadvashem-france.org/dossier/nom/813/) et [Henri Malécot, dossier 12635](https://yadvashem-france.org/dossier/nom/12635/), tous deux associés à Nîmes dans l’index. Pour [Marcel et Marguerite Calvet, dossier 14609A](https://yadvashem-france.org/dossier/nom/14609A/), légende rétablie sur la photo collective de 1972 avec les enfants de Natan Jeruzalska, conservée en galerie. Après contrôle de l’index, le Gard passe de 18 à 20 fiches avec portrait sur 51. Le dossier 8917 (Marguerite Creston) reste à vérifier dans ses annexes.
+
+### Gard — Marguerite Creston et Hélène Fournier (07/12/2026)
+
+- **Marguerite Creston née Fadat (8917)** : portrait individuel du CFYV associé à sa fiche après vérification de l’image et recoupement avec le bulletin municipal du Vigan. L’annexe « Photos » montre aussi Marguerite avec deux maquisards de Mandagout ; cette image de groupe reste un document distinct. Le Gard compte désormais 21 fiches avec portrait individuel sur 51.
+- **Hélène Fournier (8419A)** : la photo de cérémonie est signalée par le CFYV. La légende ne précise pas sa position parmi les personnes présentes. La photographie reste en galerie en attendant une identification plus précise.
