@@ -2717,3 +2717,4 @@ Poste A (Codex). Inventaire des portraits individuels associés par identifiant 
 | Pierre Guigue | Vaison-la-Romaine | [4648](https://yadvashem-france.org/dossier/nom/4648/) | La photo de 1947 sur la notice est légendée Claire et Henri Guigue. Contrôler l’article du *Provençal* du 15 juin 1991 et les archives locales pour une image identifiée de Pierre. |
 
 Le lot enfants Wrobel, Kelner et Wolfowicz est déjà sur `main` (`f8e850f`). Claude poursuit ses lots Lyon/Barbie et convois, tels que consignés dans `docs/chantier-enfants-paris.md`.
+- **Claude, 07/12 — lot 4 quater fait** (Lagrange/Kadosche, Mechally, Bittoum, Sandmann, Sciandra). Les 12 enfants lyonnais des convois 76-77 restants (liste dans `chantier-enfants-paris.md`) ont probablement une page sur `deportesdelyon.fr`, le site du CDDEJ que Codex exploite déjà : **je les laisse à Codex** pour éviter le doublon. À relier aussi : Simone Lagrange ↔ Simon et Joseph Abergel (sa sœur Fibi est leur mère).
