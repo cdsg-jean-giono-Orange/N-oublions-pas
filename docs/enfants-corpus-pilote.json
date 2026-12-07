@@ -22761,6 +22761,67 @@
           ]
         }
       ]
+    },
+    {
+      "id": "lyon-ecole-mazenod",
+      "name": "École Mazenod",
+      "address": "74 rue Mazenod, 69003 Lyon",
+      "lieu": "Lyon 3ᵉ",
+      "departement": "69",
+      "categories": [
+        "ecole"
+      ],
+      "faits": "Scolarité documentée par les recherches du CDDEJ de Lyon.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-gayaro"
+      ],
+      "enfants": [
+        {
+          "prenom": "Rachel Yvonne",
+          "nom": "Gayaro",
+          "naissance": "23 septembre 1929",
+          "lieu_naissance": "Lyon 2ᵉ",
+          "age": 14,
+          "convoi": 75,
+          "camp": "Auschwitz-Birkenau",
+          "statut": "Enfant juive déportée par le convoi 75.",
+          "scolarite": "Maternelle rue de la Part-Dieu, puis école Mazenod à partir d’octobre 1935. Son nom figure aussi dans un registre de l’école Antoine-Charial.",
+          "lieux_associes": [
+            "lyon-ecole-antoine-charial"
+          ],
+          "parcours": "Transférée à Drancy avec sa famille en mai 1944. Déportée le 30 mai avec sa mère Marie, son frère Benjamin et sa sœur Jacqueline. La date de l’arrestation et le passage par Montluc restent à confirmer.",
+          "devenir": "Morte à Auschwitz le 4 juin 1944 selon le Journal officiel.",
+          "sources": [
+            "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-gayaro",
+            "https://www.legifrance.gouv.fr/jorf/id/JORFARTI000028620486"
+          ],
+          "fiches_liees": [
+            {
+              "nom": "Benjamin Gayero",
+              "relation": "Frère · convoi 75"
+            },
+            {
+              "nom": "Jacqueline Gayero",
+              "relation": "Sœur · convoi 75"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lyon-ecole-antoine-charial",
+      "name": "École Antoine-Charial",
+      "address": "31 rue Antoine-Charial, 69003 Lyon",
+      "lieu": "Lyon 3ᵉ",
+      "departement": "69",
+      "categories": [
+        "ecole"
+      ],
+      "faits": "Scolarité documentée par les recherches du CDDEJ de Lyon.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-gayaro"
+      ],
+      "enfants": []
     }
   ]
 }
