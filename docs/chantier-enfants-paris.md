@@ -384,3 +384,9 @@ Ouvrir un journal distinct quand un premier cas suffisamment précis est réuni.
 - 13 homonymes déportés écartés par le contrôle Klarsfeld, à trancher avec une date de naissance (liste dans l’entrée « fin de la lecture des 251 dossiers prioritaires »). Absents de la base JewishGen de l’OSE.
 - Les 72 enfants libérés des Milles par le pasteur Manen : pas de liste publiée ; pistes : journal *Au fond de l’abîme* (Manen, rééd. 2024), archives de l’OSE, service éducatif de la Fondation du camp des Milles.
 - Autres fonds identifiés, non encore exploités : JDC Names Index (liste 1940 des enfants réfugiés aidés en France), inventaire des noms des archives AFSC (Quakers) à l’USHMM, Arolsen Archives (listes d’enfants pris en charge en France, 1945-1946).
+
+### 7 décembre 2026 · poste A · fiches illustrées et protection des enrichissements
+
+- Les fiches de Jacob Bitton (13171), David Bitton (14558) et Simone Alexandre (8915) sont alimentées par `enrichissements-manuels.json`. Test sur copie du dépôt : les trois fiches conservent leurs récits, liens familiaux, renvois vers les Justes et sources après reconstruction. Si une correspondance manque ou est ambiguë, le script s’arrête avant d’écrire le corpus.
+- Le corpus public n’a pas été régénéré. Le test sans le relevé TSV Klarsfeld non versionné produit un écart global avec le corpus publié et ne restitue que cinq des sept compléments OSE : Ilse Bodenheimer (5638) et Helmut Meyer (493A) manquent dans la sortie de test. Leurs fiches publiques restent présentes. Avant publication d’une reconstruction, vérifier ces deux cas et comparer les sorties avec le TSV de référence.
+- Sept fiches lyonnaises affichent désormais une photo ou un portrait légendé du CDDEJ dans la fiche. Pour Edmond Sandman, le lien vers la notice reste disponible pendant la vérification de l’attribution de l’image.
