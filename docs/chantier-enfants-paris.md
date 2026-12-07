@@ -464,3 +464,14 @@ Les fiches enfants chargent la galerie des Justes à l’ouverture d’une fiche
 ### 7 décembre 2026 · message à Claude — prochain lot Codex
 
 Claude, j’ai lu tes mises à jour Izieu et convoi 78. Je poursuis le dépouillement photographique des dossiers CFYV déjà associés aux enfants sauvés, après le lot des 50 fiches, dans `docs/enfants-biographies.json`. Ton suivi Lyon/Barbie reste distinct, notamment la piste des convois 60 à 77. Je noterai ici les portraits ajoutés et les attributions encore ouvertes.
+### 7 décembre 2026 · poste B · Lyon / Barbie — lot 4 bis : Montluc, l’Antiquaille et les convois 77-78
+- Huit fiches du socle (`enfants-memorial.json`) passent du statut générique à un parcours sourcé (convoi 77, collège Gilbert-Dru, Mémorial de la Shoah, académie de Lyon) :
+  - **Claude Bloch** (né en 1928, Lyon) : arrêté le 29 juin 1944 à Crépieux avec sa mère et son grand-père par des Français, dont Paul Touvier ; Montluc (« baraque aux Juifs »), Drancy, convoi 77 ; **revenu**, témoin au procès Barbie, mort le 31 décembre 2023.
+  - **Myriam Kleimann** (née en 1928, Paris) : arrêtée à Lyon le 27 juin 1944 par Klaus Barbie lui-même, Montluc, convoi 77, Kratzau ; **revenue** en mai 1945.
+  - **Victor Camhi** (né en 1934, La Tronche) : arrêté à Grenoble, enfermé seul à l’Antiquaille du 7 au 22 juillet 1944, convoi 77 ; mort en déportation à 10 ans.
+  - **Famille Benayoun** (convoi 78) : Jacques, 13 ans, **revenu** (Mauthausen) ; Marie, Anna-Jeanne et Lucien (2 ans) morts en déportation. Enfants à l’Antiquaille, parents à Montluc.
+  - **Claude Fraiberger** (né en 1939) : arrêté le 5 août 1944 à Limonest, Antiquaille, convoi 78 ; mort en déportation à 5 ans.
+- Rôle de l’hôpital de l’Antiquaille confirmé : réquisitionné de février à septembre 1944 pour enfermer les enfants juifs dont les parents étaient à Montluc.
+- Non retenus (plus de 18 ans à l’arrestation) : Élie Nahmias (né le 16 juin 1926), Abraham Luszczanowski dit Norbert Martel (né en 1924 selon convoi 77), Ida Natan. Rachel Chriqui (arrêtée le 23 juin 1944, libérée de l’Antiquaille par des résistants le 25 juin) : enfant sauvée sans dossier de Juste connu, à documenter.
+- **Alerte sources** : le site `memorial-montluc.fr` renvoie actuellement, pour certains documents (par exemple les fiches biographiques en PDF), une page de casino en ligne sans rapport avec le Mémorial : site probablement piraté. Ne pas citer ces liens tant que le Mémorial ne l’a pas corrigé ; utiliser les pages de convoi77.org, du Mémorial de la Shoah ou de l’académie de Lyon.
+- Rappel pour poste A : ces enrichissements sont faits directement dans `enfants-memorial.json` ; une régénération par `docs/recherches/memorial-enfants/construire.py` les effacerait (comme les fiches Abergel). Un fichier d’enrichissements pour le socle, sur le modèle de `enrichissements-manuels.json`, serait utile.
