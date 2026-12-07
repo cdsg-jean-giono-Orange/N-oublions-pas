@@ -15244,7 +15244,7 @@ Object.assign(photosDossiersJustes, {
  "14609A": [
   {
    "image": "https://yadvashem-france.org/wp-content/uploads/2026/08/Capture-decran-2026-08-06-a-17.20.42.png",
-   "legende": "Photographie publiée dans le dossier"
+   "legende": "Marcel et Marguerite Calvet avec les enfants de Natan Jeruzalska, en 1972"
   },
   {
    "image": "https://yadvashem-france.org/wp-content/uploads/2026/08/Capture-decran-2026-08-06-a-16.55.02.png",
@@ -33745,4 +33745,19 @@ Object.assign(photosDossiersJustes, {
    "legende": "Antoinette Picco en 1963"
   }
  ]
+});
+
+Object.assign(portraitsJustes, {
+  "toureille-pierre-charles": {
+    "image": "https://yadvashem-france.org/wp-content/uploads/2020/07/adc895eeab140504c841952bff7e700a.jpg",
+    "legende": "Pierre-Charles Toureille",
+    "credit": "Comité français pour Yad Vashem",
+    "url": "https://yadvashem-france.org/dossier/nom/813/"
+  },
+  "malecot-henri": {
+    "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/ba88d8d6f3bd053ba63cd889f979ca71.jpg",
+    "legende": "Henri Malécot",
+    "credit": "Comité français pour Yad Vashem",
+    "url": "https://yadvashem-france.org/dossier/nom/12635/"
+  }
 });
