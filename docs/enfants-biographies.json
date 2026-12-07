@@ -795,5 +795,166 @@
         }
       ]
     }
+  },
+  "memorial-lyon": {
+    "Claude Halimi": {
+      "alias": "Claude Haéti Halimi",
+      "age_evenement": 11,
+      "age_repere": "lors de l’arrestation",
+      "scolarite": "École Jean Gerson, 1 rue Lainerie, Lyon 5e. Son nom figure sur la plaque dévoilée en février 2022.",
+      "famille": "Enfant d’Adolphe et de Fortunée Halimi. Edmond Sandman était hébergé par la famille lors de l’arrestation.",
+      "fiches_liees": [
+        {
+          "nom": "Jacques Halimi",
+          "relation": "Frère"
+        },
+        {
+          "nom": "Josianne Halimi",
+          "relation": "Sœur"
+        },
+        {
+          "nom": "Edmond Sandemain",
+          "relation": "Arrêté au même domicile"
+        }
+      ],
+      "parcours": "Arrêté au domicile familial, 5, place de la Baleine, à Lyon. Séquestré à l’hôpital de l’Antiquaille, puis transféré à Drancy et déporté par le convoi 77 le 31 juillet 1944.",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-halimi-2",
+        "https://www.leprogres.fr/societe/2022/02/09/devoir-de-memoire-sur-les-traces-de-quatre-enfants-deportes-scolarises-a-l-ecole-gerson"
+      ]
+    },
+    "Jacques Halimi": {
+      "alias": "Jacques Isaac Halimi",
+      "age_evenement": 8,
+      "age_repere": "lors de l’arrestation",
+      "scolarite": "École Jean Gerson, 1 rue Lainerie, Lyon 5e. Son nom figure sur la plaque dévoilée en février 2022.",
+      "famille": "Enfant d’Adolphe et de Fortunée Halimi. Edmond Sandman était hébergé par la famille lors de l’arrestation.",
+      "fiches_liees": [
+        {
+          "nom": "Claude Halimi",
+          "relation": "Frère"
+        },
+        {
+          "nom": "Josianne Halimi",
+          "relation": "Sœur"
+        },
+        {
+          "nom": "Edmond Sandemain",
+          "relation": "Arrêté au même domicile"
+        }
+      ],
+      "parcours": "Arrêté au domicile familial, 5, place de la Baleine, à Lyon. Séquestré à l’hôpital de l’Antiquaille, puis transféré à Drancy et déporté par le convoi 77 le 31 juillet 1944.",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-halimi-2",
+        "https://www.leprogres.fr/societe/2022/02/09/devoir-de-memoire-sur-les-traces-de-quatre-enfants-deportes-scolarises-a-l-ecole-gerson"
+      ]
+    },
+    "Josianne Halimi": {
+      "alias": "Josiane Semba Halimi",
+      "age_evenement": 6,
+      "age_repere": "lors de l’arrestation",
+      "scolarite": "École Jean Gerson, 1 rue Lainerie, Lyon 5e. Son nom figure sur la plaque dévoilée en février 2022.",
+      "famille": "Enfant d’Adolphe et de Fortunée Halimi. Edmond Sandman était hébergé par la famille lors de l’arrestation.",
+      "fiches_liees": [
+        {
+          "nom": "Claude Halimi",
+          "relation": "Frère"
+        },
+        {
+          "nom": "Jacques Halimi",
+          "relation": "Frère"
+        },
+        {
+          "nom": "Edmond Sandemain",
+          "relation": "Arrêté au même domicile"
+        }
+      ],
+      "parcours": "Arrêtée au domicile familial, 5, place de la Baleine, à Lyon. Séquestrée à l’hôpital de l’Antiquaille, puis transférée à Drancy et déportée par le convoi 77 le 31 juillet 1944.",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassinée à Auschwitz-Birkenau.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-halimi-2",
+        "https://www.leprogres.fr/societe/2022/02/09/devoir-de-memoire-sur-les-traces-de-quatre-enfants-deportes-scolarises-a-l-ecole-gerson"
+      ]
+    },
+    "Edmond Sandemain": {
+      "alias": "Edmond Sandman, Edmund Sandmann, Eddy Sandman",
+      "age_evenement": 6,
+      "age_repere": "lors de l’arrestation",
+      "scolarite": "École Jean Gerson, 1 rue Lainerie, Lyon 5e. Son nom figure sur la plaque dévoilée en février 2022.",
+      "famille": "Fils de Moses Sandmann et de Henna, déportés par le convoi 31. Hébergé à Lyon par la famille Halimi.",
+      "fiches_liees": [
+        {
+          "nom": "Claude Halimi",
+          "relation": "Arrêté au même domicile"
+        },
+        {
+          "nom": "Jacques Halimi",
+          "relation": "Arrêté au même domicile"
+        },
+        {
+          "nom": "Josianne Halimi",
+          "relation": "Arrêté au même domicile"
+        }
+      ],
+      "parcours": "Pris en charge entre autres à Canet-Plage, puis par l’OSE à Chabannes. Il est arrêté alors qu’il était hébergé par les Halimi au 5, place de la Baleine, à Lyon. Séquestré à l’hôpital de l’Antiquaille, puis transféré à Drancy et déporté par le convoi 77 le 31 juillet 1944.",
+      "camp": "Auschwitz-Birkenau",
+      "devenir": "Assassiné à Auschwitz-Birkenau.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-n-z/enfants-sandemain",
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-halimi-2",
+        "https://www.leprogres.fr/societe/2022/02/09/devoir-de-memoire-sur-les-traces-de-quatre-enfants-deportes-scolarises-a-l-ecole-gerson"
+      ]
+    }
+  },
+  "sauves-dossier-13171": {
+    "Jacob Bitton": {
+      "parcours": "Au printemps 1944, Jacob, originaire de Saint-Fons, est accueilli à Grézieu-le-Marché dans la ferme des Gubian. Son frère David est caché à proximité, chez les Mure.",
+      "famille": "Leur mère Esther Bitton, née Amram, est arrêtée à Saint-Fons, puis déportée par le convoi 77 et assassinée à Auschwitz-Birkenau. Ses enfants datent l’arrestation du 2 juillet 1944. Les notices du Comité français donnent le 2 février (Gubian) et le 12 juillet (Mure).",
+      "fiches_liees": [
+        {
+          "nom": "David Bitton",
+          "relation": "Frère",
+          "lieu": "sauves-dossier-14558"
+        }
+      ],
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/13171/",
+        "https://yadvashem-france.org/dossier/nom/14558/",
+        "https://www.klarsfeldfoundation.org/publications/Bulletin%20FFDJF%20126.pdf#page=7"
+      ]
+    }
+  },
+  "sauves-dossier-14558": {
+    "David Bitton": {
+      "parcours": "Originaire de Saint-Fons, David est caché chez Jean-Claude et Marie Mure au printemps et à l’été 1944. Son frère Jacob est accueilli à proximité par les époux Gubian.",
+      "famille": "Leur mère Esther Bitton, née Amram, est arrêtée à Saint-Fons, puis déportée par le convoi 77 et assassinée à Auschwitz-Birkenau. Ses enfants datent l’arrestation du 2 juillet 1944. Les notices du Comité français donnent le 2 février (Gubian) et le 12 juillet (Mure).",
+      "fiches_liees": [
+        {
+          "nom": "Jacob Bitton",
+          "relation": "Frère",
+          "lieu": "sauves-dossier-13171"
+        }
+      ],
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/14558/",
+        "https://yadvashem-france.org/dossier/nom/13171/",
+        "https://www.klarsfeldfoundation.org/publications/Bulletin%20FFDJF%20126.pdf#page=7"
+      ]
+    }
+  },
+  "sauves-dossier-8915": {
+    "Simone Alexandre": {
+      "parcours": "Après un refuge à Lozanne, Simone est hébergée avec sa mère Andrée et son jeune frère au 18, rue Sainte-Hélène, à Lyon, par la famille Joussot. Denise était sa cheftaine chez les éclaireuses.",
+      "famille": "Les sources donnent deux prénoms pour le jeune frère : Gérard dans la liste du Comité français et Georges dans le récit de l’AJPN.",
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/8915/",
+        "https://www.ajpn.org/juste-Denise-Joussot-1504.html"
+      ]
+    }
   }
 }
