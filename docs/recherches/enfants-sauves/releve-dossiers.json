@@ -159,7 +159,114 @@
   "9920",
   "10329",
   "10487",
-  "11349"
+  "11349",
+  "1670",
+  "2290",
+  "3185",
+  "3926",
+  "3980",
+  "4392",
+  "4393",
+  "4599",
+  "4658",
+  "4965",
+  "62",
+  "7245",
+  "7385",
+  "881",
+  "9354",
+  "9404",
+  "11135",
+  "11703",
+  "12131",
+  "14227A",
+  "4194",
+  "10738",
+  "13825",
+  "5315B",
+  "12347",
+  "11756",
+  "12237",
+  "7930",
+  "14227B",
+  "12443",
+  "4540",
+  "11934",
+  "12034",
+  "4611",
+  "5319",
+  "8039",
+  "8040",
+  "11421C",
+  "11872",
+  "12511",
+  "2292",
+  "10239",
+  "2698D",
+  "2698E",
+  "2698F",
+  "5066",
+  "527",
+  "882",
+  "10221",
+  "11678",
+  "13936",
+  "1769A",
+  "1769B",
+  "1769F",
+  "1769G",
+  "4004",
+  "4519",
+  "4612",
+  "10622",
+  "11587",
+  "12006",
+  "12130",
+  "12785",
+  "13422",
+  "14090",
+  "14110",
+  "4280",
+  "5117",
+  "9349",
+  "9928",
+  "12945A",
+  "4202",
+  "6091A",
+  "12124A",
+  "5063",
+  "12450",
+  "1484A",
+  "1484B",
+  "1484E",
+  "1484F",
+  "1484G",
+  "8814",
+  "12333",
+  "14293",
+  "5751",
+  "10301",
+  "11338",
+  "3210",
+  "3338",
+  "3369",
+  "5209A",
+  "6754",
+  "8036",
+  "14367",
+  "6493",
+  "9200",
+  "1391",
+  "367",
+  "7219",
+  "7219B",
+  "7265",
+  "1239",
+  "2008",
+  "2613",
+  "57",
+  "11384",
+  "12144"
  ],
  "enfants": [
   {
@@ -1367,6 +1474,1075 @@
    "prenom": "Jean-Louis",
    "nom": "Dreyfus",
    "preuve": "Madeleine Dreyfus, veuve réfugiée de Paris avec ses trois fils"
+  },
+  {
+   "dossier": "1670",
+   "prenom": "Robert",
+   "nom": "Alter",
+   "preuve": "Robert et Léa Alter, Maurice et Simon Chodosas, Gilbert, Paul et Andrée Djian et de nombreux enfants"
+  },
+  {
+   "dossier": "1670",
+   "prenom": "Léa",
+   "nom": "Alter",
+   "preuve": "Robert et Léa Alter, Maurice et Simon Chodosas, Gilbert, Paul et Andrée Djian et de nombreux enfants"
+  },
+  {
+   "dossier": "1670",
+   "prenom": "Maurice",
+   "nom": "Chodosas",
+   "preuve": "Robert et Léa Alter, Maurice et Simon Chodosas, Gilbert, Paul et Andrée Djian et de nombreux enfants"
+  },
+  {
+   "dossier": "1670",
+   "prenom": "Simon",
+   "nom": "Chodosas",
+   "preuve": "Robert et Léa Alter, Maurice et Simon Chodosas, Gilbert, Paul et Andrée Djian et de nombreux enfants"
+  },
+  {
+   "dossier": "1670",
+   "prenom": "Gilbert",
+   "nom": "Djian",
+   "preuve": "Robert et Léa Alter, Maurice et Simon Chodosas, Gilbert, Paul et Andrée Djian et de nombreux enfants"
+  },
+  {
+   "dossier": "1670",
+   "prenom": "Paul",
+   "nom": "Djian",
+   "preuve": "Robert et Léa Alter, Maurice et Simon Chodosas, Gilbert, Paul et Andrée Djian et de nombreux enfants"
+  },
+  {
+   "dossier": "1670",
+   "prenom": "Andrée",
+   "nom": "Djian",
+   "preuve": "Robert et Léa Alter, Maurice et Simon Chodosas, Gilbert, Paul et Andrée Djian et de nombreux enfants"
+  },
+  {
+   "dossier": "2290",
+   "prenom": "Henri",
+   "nom": "Morgenstern",
+   "preuve": "confie des enfants juifs à des familles […] ; près de deux cents enfants lui doivent la vie"
+  },
+  {
+   "dossier": "2290",
+   "prenom": "Jacques",
+   "nom": "Morgenstern",
+   "preuve": "confie des enfants juifs à des familles […] ; près de deux cents enfants lui doivent la vie"
+  },
+  {
+   "dossier": "2290",
+   "prenom": "Lionel",
+   "nom": "Morgenstern",
+   "preuve": "confie des enfants juifs à des familles […] ; près de deux cents enfants lui doivent la vie"
+  },
+  {
+   "dossier": "2290",
+   "prenom": "Dorothéa",
+   "nom": "Morgenstern",
+   "preuve": "confie des enfants juifs à des familles […] ; près de deux cents enfants lui doivent la vie"
+  },
+  {
+   "dossier": "2290",
+   "prenom": "Samuel",
+   "nom": "Ramstein",
+   "preuve": "confie des enfants juifs à des familles […] ; près de deux cents enfants lui doivent la vie"
+  },
+  {
+   "dossier": "2290",
+   "prenom": "Jacqueline",
+   "nom": "Ramstein",
+   "preuve": "confie des enfants juifs à des familles […] ; près de deux cents enfants lui doivent la vie"
+  },
+  {
+   "dossier": "2290",
+   "prenom": "André",
+   "nom": "Knapp",
+   "preuve": "confie des enfants juifs à des familles […] ; près de deux cents enfants lui doivent la vie"
+  },
+  {
+   "dossier": "2290",
+   "prenom": "Roger",
+   "nom": "Tepermann",
+   "preuve": "confie des enfants juifs à des familles […] ; près de deux cents enfants lui doivent la vie"
+  },
+  {
+   "dossier": "3185",
+   "prenom": "Huguette",
+   "nom": "Tsatskin",
+   "preuve": "Huguette et Michelle Tsatskin et de nombreux enfants"
+  },
+  {
+   "dossier": "3185",
+   "prenom": "Michelle",
+   "nom": "Tsatskin",
+   "preuve": "Huguette et Michelle Tsatskin et de nombreux enfants"
+  },
+  {
+   "dossier": "3926",
+   "prenom": "Carmella",
+   "nom": "Fisler",
+   "alias": "Carmella Zarecki",
+   "preuve": "gardent près d’un an leurs filles de sept et dix ans"
+  },
+  {
+   "dossier": "3980",
+   "prenom": "Hélène",
+   "nom": "Waksberg",
+   "preuve": "Daniel Waksberg […] sa femme Hanna et leurs enfants leur doivent la vie"
+  },
+  {
+   "dossier": "3980",
+   "prenom": "Armand-Lucien",
+   "nom": "Waksberg",
+   "preuve": "Daniel Waksberg […] sa femme Hanna et leurs enfants leur doivent la vie"
+  },
+  {
+   "dossier": "4599",
+   "prenom": "Henri",
+   "nom": "Szpilberg",
+   "preuve": "182 enfants, dont Henri Szpilberg, Jean et Robert Abelansky, les Adiges, Germaine Orgad (Barszcz)"
+  },
+  {
+   "dossier": "4599",
+   "prenom": "Jean",
+   "nom": "Abelansky",
+   "preuve": "182 enfants, dont Henri Szpilberg, Jean et Robert Abelansky, les Adiges, Germaine Orgad (Barszcz)"
+  },
+  {
+   "dossier": "4599",
+   "prenom": "Robert",
+   "nom": "Abelansky",
+   "preuve": "182 enfants, dont Henri Szpilberg, Jean et Robert Abelansky, les Adiges, Germaine Orgad (Barszcz)"
+  },
+  {
+   "dossier": "4599",
+   "prenom": "Germaine",
+   "nom": "Barszcz",
+   "alias": "Germaine Orgad",
+   "preuve": "182 enfants, dont Henri Szpilberg, Jean et Robert Abelansky, les Adiges, Germaine Orgad (Barszcz)"
+  },
+  {
+   "dossier": "4965",
+   "prenom": "André",
+   "nom": "Itic",
+   "preuve": "les policiers épargnent leurs deux adolescents"
+  },
+  {
+   "dossier": "62",
+   "prenom": "Larissa",
+   "nom": "Wozek",
+   "alias": "Larissa Gruszow",
+   "preuve": "Larissa Gruszow (Wozek) et des centaines d’enfants"
+  },
+  {
+   "dossier": "7245",
+   "prenom": "Clairette",
+   "nom": "Vigder",
+   "alias": "Clairette Wolczak",
+   "preuve": "Clairette Wolczak (Vigder), Fanny Barouh (Haïte), Nedjenna Elbaz et des centaines d’enfants"
+  },
+  {
+   "dossier": "7245",
+   "prenom": "Fanny",
+   "nom": "Haïte",
+   "alias": "Fanny Barouh",
+   "preuve": "Clairette Wolczak (Vigder), Fanny Barouh (Haïte), Nedjenna Elbaz et des centaines d’enfants"
+  },
+  {
+   "dossier": "7245",
+   "prenom": "Nedjenna",
+   "nom": "Elbaz",
+   "preuve": "Clairette Wolczak (Vigder), Fanny Barouh (Haïte), Nedjenna Elbaz et des centaines d’enfants"
+  },
+  {
+   "dossier": "881",
+   "prenom": "Isaac",
+   "nom": "Obarzanek",
+   "preuve": "leur mère Sara et ses enfants sont hébergés"
+  },
+  {
+   "dossier": "881",
+   "prenom": "Madeleine",
+   "nom": "Obarzanek",
+   "preuve": "leur mère Sara et ses enfants sont hébergés"
+  },
+  {
+   "dossier": "9354",
+   "prenom": "Jacques",
+   "nom": "Adjubel",
+   "preuve": "elles récupèrent des enfants à la gare d’Austerlitz et les conduisent dans leurs familles d’accueil"
+  },
+  {
+   "dossier": "9354",
+   "prenom": "Liliane",
+   "nom": "Adjubel",
+   "preuve": "elles récupèrent des enfants à la gare d’Austerlitz et les conduisent dans leurs familles d’accueil"
+  },
+  {
+   "dossier": "9354",
+   "prenom": "Marcel",
+   "nom": "Blanski",
+   "preuve": "elles récupèrent des enfants à la gare d’Austerlitz et les conduisent dans leurs familles d’accueil"
+  },
+  {
+   "dossier": "9354",
+   "prenom": "Maurice",
+   "nom": "Blanski",
+   "preuve": "elles récupèrent des enfants à la gare d’Austerlitz et les conduisent dans leurs familles d’accueil"
+  },
+  {
+   "dossier": "9354",
+   "prenom": "Paul",
+   "nom": "Blanski",
+   "preuve": "elles récupèrent des enfants à la gare d’Austerlitz et les conduisent dans leurs familles d’accueil"
+  },
+  {
+   "dossier": "9354",
+   "prenom": "Simon",
+   "nom": "Chuliz",
+   "preuve": "elles récupèrent des enfants à la gare d’Austerlitz et les conduisent dans leurs familles d’accueil"
+  },
+  {
+   "dossier": "9354",
+   "prenom": "Albert",
+   "nom": "Darmon",
+   "preuve": "elles récupèrent des enfants à la gare d’Austerlitz et les conduisent dans leurs familles d’accueil"
+  },
+  {
+   "dossier": "9404",
+   "prenom": "Marie",
+   "nom": "Eskenazi",
+   "alias": "Marie Tordjman",
+   "preuve": "a placé ses trois aînés par des associations juives"
+  },
+  {
+   "dossier": "9404",
+   "prenom": "Marcel",
+   "nom": "Eskenazi",
+   "preuve": "a placé ses trois aînés par des associations juives"
+  },
+  {
+   "dossier": "9404",
+   "prenom": "Michel",
+   "nom": "Eskenazi",
+   "preuve": "a placé ses trois aînés par des associations juives"
+  },
+  {
+   "dossier": "11135",
+   "prenom": "Rachel",
+   "nom": "Markowitz",
+   "preuve": "Les sœurs Markowitz y vivent de l’automne 1942 jusqu’à ce que l’OSE vienne les chercher"
+  },
+  {
+   "dossier": "11135",
+   "prenom": "Charlotte",
+   "nom": "Markowitz",
+   "preuve": "Les sœurs Markowitz y vivent de l’automne 1942 jusqu’à ce que l’OSE vienne les chercher"
+  },
+  {
+   "dossier": "11703",
+   "prenom": "Christiane",
+   "nom": "Deusy",
+   "annee": 1943,
+   "preuve": "leur fille naît à Bourg en 1943"
+  },
+  {
+   "dossier": "12131",
+   "prenom": "Henri",
+   "nom": "Klein",
+   "age": 5,
+   "repere": "fin 1942",
+   "preuve": "Henri, cinq ans, est confié aux Reveyron"
+  },
+  {
+   "dossier": "12131",
+   "prenom": "Maurice",
+   "nom": "Klein",
+   "preuve": "cherchent à mettre leurs fils à l’abri"
+  },
+  {
+   "dossier": "14227A",
+   "prenom": "Jacques",
+   "nom": "Borach",
+   "alias": "Jean-Jacques Berger",
+   "preuve": "Jacques y est scolarisé à l’institution Lamartine sous le nom de Jean-Jacques Berger"
+  },
+  {
+   "dossier": "10738",
+   "prenom": "Gilbert",
+   "nom": "Cassin",
+   "preuve": "Ils inscrivent aussi Gilbert Cassin, neveu de René Cassin"
+  },
+  {
+   "dossier": "10738",
+   "prenom": "Hans",
+   "nom": "Hirschberg",
+   "preuve": "accueille en 1942 […] cinq garçons juifs sous de faux noms à l’internat"
+  },
+  {
+   "dossier": "10738",
+   "prenom": "Kurt",
+   "nom": "Lévy",
+   "preuve": "accueille en 1942 […] cinq garçons juifs sous de faux noms à l’internat"
+  },
+  {
+   "dossier": "13825",
+   "prenom": "Marcel",
+   "nom": "Tuchband",
+   "preuve": "les Schneider font établir des certificats de baptême pour les quatre enfants"
+  },
+  {
+   "dossier": "13825",
+   "prenom": "Georges",
+   "nom": "Tuchband",
+   "preuve": "les Schneider font établir des certificats de baptême pour les quatre enfants"
+  },
+  {
+   "dossier": "13825",
+   "prenom": "Émile",
+   "nom": "Tuchband",
+   "preuve": "les Schneider font établir des certificats de baptême pour les quatre enfants"
+  },
+  {
+   "dossier": "13825",
+   "prenom": "Lionel",
+   "nom": "Tuchband",
+   "preuve": "les Schneider font établir des certificats de baptême pour les quatre enfants"
+  },
+  {
+   "dossier": "13825",
+   "prenom": "Samuel",
+   "nom": "Tuchband",
+   "preuve": "les Schneider font établir des certificats de baptême pour les quatre enfants"
+  },
+  {
+   "dossier": "13825",
+   "prenom": "Joseph",
+   "nom": "Tuchband",
+   "preuve": "les Schneider font établir des certificats de baptême pour les quatre enfants"
+  },
+  {
+   "dossier": "5315B",
+   "prenom": "Inge",
+   "nom": "Winischki",
+   "preuve": "Sonia Winischki et ses filles Inge et Baerbel"
+  },
+  {
+   "dossier": "5315B",
+   "prenom": "Baerbel",
+   "nom": "Winischki",
+   "preuve": "Sonia Winischki et ses filles Inge et Baerbel"
+  },
+  {
+   "dossier": "12347",
+   "prenom": "Jeanne",
+   "nom": "Guéroult",
+   "age": 10,
+   "repere": "en juin 1942",
+   "preuve": "Jeanne Guéroult, dix ans, gravement malade"
+  },
+  {
+   "dossier": "12237",
+   "prenom": "Françoise",
+   "nom": "Biron",
+   "preuve": "Feiga gagne la zone libre avec ses enfants"
+  },
+  {
+   "dossier": "12237",
+   "prenom": "Claude",
+   "nom": "Biron",
+   "preuve": "Feiga gagne la zone libre avec ses enfants"
+  },
+  {
+   "dossier": "7930",
+   "prenom": "Etty",
+   "nom": "Wrobel",
+   "age": 7,
+   "repere": "fin 1942",
+   "alias": "Etty Buzyn",
+   "preuve": "Etty, sept ans, Georges, trois ans"
+  },
+  {
+   "dossier": "7930",
+   "prenom": "Georges",
+   "nom": "Wrobel",
+   "age": 3,
+   "repere": "fin 1942",
+   "preuve": "Etty, sept ans, Georges, trois ans"
+  },
+  {
+   "dossier": "12443",
+   "prenom": "Bernard",
+   "nom": "Hochman",
+   "preuve": "seize enfants juifs, dont Bernard Hochman […] scolarisé de 1941 à 1943"
+  },
+  {
+   "dossier": "4540",
+   "prenom": "Ruth",
+   "nom": "Bloch",
+   "alias": "Ruth Cahen",
+   "preuve": "comme Ruth Bloch et trois de ses frères et sœurs. Au total, dix-huit enfants juifs de quatre à douze ans"
+  },
+  {
+   "dossier": "4540",
+   "prenom": "Alex",
+   "nom": "Bloch",
+   "preuve": "comme Ruth Bloch et trois de ses frères et sœurs. Au total, dix-huit enfants juifs de quatre à douze ans"
+  },
+  {
+   "dossier": "4540",
+   "prenom": "Jo",
+   "nom": "Bloch",
+   "preuve": "comme Ruth Bloch et trois de ses frères et sœurs. Au total, dix-huit enfants juifs de quatre à douze ans"
+  },
+  {
+   "dossier": "4540",
+   "prenom": "Anette",
+   "nom": "Bloch",
+   "preuve": "comme Ruth Bloch et trois de ses frères et sœurs. Au total, dix-huit enfants juifs de quatre à douze ans"
+  },
+  {
+   "dossier": "11934",
+   "prenom": "Huguette",
+   "nom": "Granek",
+   "preuve": "Placés par la Croix-Rouge, Huguette et Georges Granek arrivent de Paris"
+  },
+  {
+   "dossier": "11934",
+   "prenom": "Georges",
+   "nom": "Granek",
+   "preuve": "Placés par la Croix-Rouge, Huguette et Georges Granek arrivent de Paris"
+  },
+  {
+   "dossier": "11934",
+   "prenom": "Victor",
+   "nom": "Zylberstein",
+   "preuve": "quatre autres enfants juifs, dont Victor Zylberstein"
+  },
+  {
+   "dossier": "12034",
+   "prenom": "Annette",
+   "nom": "Meyer",
+   "preuve": "Florestine Meyer se réfugie avec sa fille Annette"
+  },
+  {
+   "dossier": "4611",
+   "prenom": "Léon",
+   "nom": "Weil",
+   "preuve": "André garde les enfants de son ami"
+  },
+  {
+   "dossier": "4611",
+   "prenom": "Lise",
+   "nom": "Weil",
+   "preuve": "André garde les enfants de son ami"
+  },
+  {
+   "dossier": "5319",
+   "prenom": "Jacques",
+   "nom": "Waver",
+   "preuve": "Réfugiée à Barenton avec ses trois enfants"
+  },
+  {
+   "dossier": "5319",
+   "prenom": "Louis",
+   "nom": "Waver",
+   "preuve": "Réfugiée à Barenton avec ses trois enfants"
+  },
+  {
+   "dossier": "5319",
+   "prenom": "Hélène",
+   "nom": "Waver",
+   "preuve": "Réfugiée à Barenton avec ses trois enfants"
+  },
+  {
+   "dossier": "8039",
+   "prenom": "Marcelle",
+   "nom": "Pipkis",
+   "age": 7,
+   "repere": "en juin 1943",
+   "preuve": "Berthe Pipkis et sa fille Marcelle, sept ans"
+  },
+  {
+   "dossier": "11421C",
+   "prenom": "Anna",
+   "nom": "Ringart",
+   "age": 5,
+   "repere": "au moment de son accueil",
+   "preuve": "sa mère et sa fille Anna, cinq ans"
+  },
+  {
+   "dossier": "11872",
+   "prenom": "René",
+   "nom": "Farkas",
+   "preuve": "prennent fin 1942 René Farkas, fils d’émigrés hongrois, puis Pierre et Gisèle et d’autres enfants"
+  },
+  {
+   "dossier": "11872",
+   "prenom": "Pierre",
+   "nom": "Bleuer",
+   "preuve": "prennent fin 1942 René Farkas, fils d’émigrés hongrois, puis Pierre et Gisèle et d’autres enfants"
+  },
+  {
+   "dossier": "11872",
+   "prenom": "Gisèle",
+   "nom": "Bleuer",
+   "preuve": "prennent fin 1942 René Farkas, fils d’émigrés hongrois, puis Pierre et Gisèle et d’autres enfants"
+  },
+  {
+   "dossier": "12511",
+   "prenom": "Simon",
+   "nom": "Grobman",
+   "age": 10,
+   "repere": "en septembre 1942",
+   "preuve": "Simon Grobman, dix ans, a vu ses parents arrêtés en septembre 1942"
+  },
+  {
+   "dossier": "2292",
+   "prenom": "Henri",
+   "nom": "Morgenstern",
+   "preuve": "elle reçoit Henri et Jacques Morgenstern, confiés à l’OSE par leur mère"
+  },
+  {
+   "dossier": "2292",
+   "prenom": "Jacques",
+   "nom": "Morgenstern",
+   "preuve": "elle reçoit Henri et Jacques Morgenstern, confiés à l’OSE par leur mère"
+  },
+  {
+   "dossier": "10239",
+   "prenom": "Gaby",
+   "nom": "Ganon",
+   "preuve": "fait admettre les fillettes aux contagieux"
+  },
+  {
+   "dossier": "10239",
+   "prenom": "Pauline",
+   "nom": "Ganon",
+   "preuve": "fait admettre les fillettes aux contagieux"
+  },
+  {
+   "dossier": "527",
+   "prenom": "Andrée",
+   "nom": "Blum",
+   "preuve": "Andrée, Georges et Jean-Gabriel Blum ; Alain Cegla et de nombreux enfants"
+  },
+  {
+   "dossier": "527",
+   "prenom": "Georges",
+   "nom": "Blum",
+   "preuve": "Andrée, Georges et Jean-Gabriel Blum ; Alain Cegla et de nombreux enfants"
+  },
+  {
+   "dossier": "527",
+   "prenom": "Jean-Gabriel",
+   "nom": "Blum",
+   "preuve": "Andrée, Georges et Jean-Gabriel Blum ; Alain Cegla et de nombreux enfants"
+  },
+  {
+   "dossier": "527",
+   "prenom": "Alain",
+   "nom": "Cegla",
+   "preuve": "Andrée, Georges et Jean-Gabriel Blum ; Alain Cegla et de nombreux enfants"
+  },
+  {
+   "dossier": "882",
+   "prenom": "Nicole",
+   "nom": "Klapisch",
+   "preuve": "Julia Wittman, sa fille Nicole Klapisch et ses parents"
+  },
+  {
+   "dossier": "11678",
+   "prenom": "Charlotte",
+   "nom": "Berger",
+   "preuve": "des enfants juifs libérés de Rivesaltes, dont Charlotte Berger"
+  },
+  {
+   "dossier": "11678",
+   "prenom": "Alice",
+   "nom": "Radzyner",
+   "alias": "Alice Pichon",
+   "preuve": "Charlotte Berger, Alice Pichon (Radzyner) et d’autres enfants"
+  },
+  {
+   "dossier": "4004",
+   "prenom": "Colette",
+   "nom": "Benichou",
+   "age": 3,
+   "repere": "fin 1942",
+   "preuve": "il confie fin 1942 sa fille Colette, trois ans"
+  },
+  {
+   "dossier": "10622",
+   "prenom": "Bernard",
+   "nom": "Jacob",
+   "preuve": "le petit Bernard va à l’école"
+  },
+  {
+   "dossier": "11587",
+   "prenom": "Guy",
+   "nom": "Abramczyk",
+   "preuve": "Henri et Berthe Foulard cachent deux ans le petit Guy"
+  },
+  {
+   "dossier": "12006",
+   "prenom": "Armand",
+   "nom": "Majtelès",
+   "preuve": "Dvora Majtelès et ses enfants Armand, Shoshana, André et Michel"
+  },
+  {
+   "dossier": "12006",
+   "prenom": "Shoshana",
+   "nom": "Majtelès",
+   "preuve": "Dvora Majtelès et ses enfants Armand, Shoshana, André et Michel"
+  },
+  {
+   "dossier": "12006",
+   "prenom": "André",
+   "nom": "Majtelès",
+   "preuve": "Dvora Majtelès et ses enfants Armand, Shoshana, André et Michel"
+  },
+  {
+   "dossier": "12006",
+   "prenom": "Michel",
+   "nom": "Majtelès",
+   "preuve": "Dvora Majtelès et ses enfants Armand, Shoshana, André et Michel"
+  },
+  {
+   "dossier": "12130",
+   "prenom": "Nathan",
+   "nom": "Kajman",
+   "preuve": "trois enfants de Blima Kajman, dont Nathan"
+  },
+  {
+   "dossier": "12785",
+   "prenom": "Félix",
+   "nom": "Szajewicz",
+   "preuve": "ses fils sont placés à la campagne"
+  },
+  {
+   "dossier": "12785",
+   "prenom": "Maurice",
+   "nom": "Szajewicz",
+   "preuve": "ses fils sont placés à la campagne"
+  },
+  {
+   "dossier": "13422",
+   "prenom": "Henry",
+   "nom": "Sachter",
+   "preuve": "fait franchir la ligne de démarcation à son élève Henry Sachter"
+  },
+  {
+   "dossier": "14090",
+   "prenom": "Berthe",
+   "nom": "Gersten",
+   "preuve": "Un réseau clandestin fait partir les fillettes dans la Sarthe"
+  },
+  {
+   "dossier": "14090",
+   "prenom": "Bella",
+   "nom": "Gersten",
+   "preuve": "Un réseau clandestin fait partir les fillettes dans la Sarthe"
+  },
+  {
+   "dossier": "14110",
+   "prenom": "Catherine",
+   "nom": "Haas",
+   "preuve": "Leur fille Catherine est confiée […] tandis que sa sœur Michèle est accueillie dans une autre famille"
+  },
+  {
+   "dossier": "14110",
+   "prenom": "Michèle",
+   "nom": "Haas",
+   "preuve": "Leur fille Catherine est confiée […] tandis que sa sœur Michèle est accueillie dans une autre famille"
+  },
+  {
+   "dossier": "4280",
+   "prenom": "Jacques",
+   "nom": "Liberman",
+   "preuve": "Golda Liberman, ses enfants Jacques et Évelyne"
+  },
+  {
+   "dossier": "4280",
+   "prenom": "Évelyne",
+   "nom": "Liberman",
+   "preuve": "Golda Liberman, ses enfants Jacques et Évelyne"
+  },
+  {
+   "dossier": "5117",
+   "prenom": "Abraham",
+   "nom": "Cimerman",
+   "preuve": "Abraham et Chaïm Cimerman, enfants juifs parisiens"
+  },
+  {
+   "dossier": "5117",
+   "prenom": "Chaïm",
+   "nom": "Cimerman",
+   "preuve": "Abraham et Chaïm Cimerman, enfants juifs parisiens"
+  },
+  {
+   "dossier": "9349",
+   "prenom": "Raymond",
+   "nom": "Anisten",
+   "preuve": "Environ quatre-vingts enfants juifs, dont Raymond et Bernard Anisten"
+  },
+  {
+   "dossier": "9349",
+   "prenom": "Bernard",
+   "nom": "Anisten",
+   "preuve": "Environ quatre-vingts enfants juifs, dont Raymond et Bernard Anisten"
+  },
+  {
+   "dossier": "9928",
+   "prenom": "Suzanne",
+   "nom": "Ajzensztark",
+   "preuve": "Grina Ajzensztark et ses filles Suzanne et Francine"
+  },
+  {
+   "dossier": "9928",
+   "prenom": "Francine",
+   "nom": "Ajzensztark",
+   "preuve": "Grina Ajzensztark et ses filles Suzanne et Francine"
+  },
+  {
+   "dossier": "12945A",
+   "prenom": "Romain",
+   "nom": "Jakubowicz",
+   "preuve": "Marie-Louise Cordier accueille et nourrit ses enfants Romain, Marcel et Rosette"
+  },
+  {
+   "dossier": "12945A",
+   "prenom": "Marcel",
+   "nom": "Jakubowicz",
+   "preuve": "Marie-Louise Cordier accueille et nourrit ses enfants Romain, Marcel et Rosette"
+  },
+  {
+   "dossier": "12945A",
+   "prenom": "Rosette",
+   "nom": "Jakubowicz",
+   "preuve": "Marie-Louise Cordier accueille et nourrit ses enfants Romain, Marcel et Rosette"
+  },
+  {
+   "dossier": "4202",
+   "prenom": "Henri",
+   "nom": "Strecher",
+   "preuve": "accueille quatre enfants juifs de la famille Tervil et Henri Strecher"
+  },
+  {
+   "dossier": "6091A",
+   "prenom": "Jean-Claude",
+   "nom": "Moscovici",
+   "preuve": "parvient à faire sortir les enfants, Jean-Claude et Liliane, de Drancy"
+  },
+  {
+   "dossier": "6091A",
+   "prenom": "Liliane",
+   "nom": "Moscovici",
+   "preuve": "parvient à faire sortir les enfants, Jean-Claude et Liliane, de Drancy"
+  },
+  {
+   "dossier": "12124A",
+   "prenom": "Charlotte",
+   "nom": "Kokusch",
+   "annee": 1932,
+   "preuve": "Amalia Kokusch et ses filles Charlotte et Sophie, nées en 1932"
+  },
+  {
+   "dossier": "12124A",
+   "prenom": "Sophie",
+   "nom": "Kokusch",
+   "annee": 1932,
+   "preuve": "Amalia Kokusch et ses filles Charlotte et Sophie, nées en 1932"
+  },
+  {
+   "dossier": "5063",
+   "prenom": "Odette",
+   "nom": "Melszpajz",
+   "preuve": "hébergent à Chavagnes-en-Paillers quatre fillettes juives"
+  },
+  {
+   "dossier": "12450",
+   "prenom": "Félix",
+   "nom": "Guez",
+   "preuve": "Suzanne Guez et ses enfants Félix, Mathilde, Jacqueline, Jacques et Nicole"
+  },
+  {
+   "dossier": "12450",
+   "prenom": "Mathilde",
+   "nom": "Guez",
+   "preuve": "Suzanne Guez et ses enfants Félix, Mathilde, Jacqueline, Jacques et Nicole"
+  },
+  {
+   "dossier": "12450",
+   "prenom": "Jacqueline",
+   "nom": "Guez",
+   "preuve": "Suzanne Guez et ses enfants Félix, Mathilde, Jacqueline, Jacques et Nicole"
+  },
+  {
+   "dossier": "12450",
+   "prenom": "Jacques",
+   "nom": "Guez",
+   "preuve": "Suzanne Guez et ses enfants Félix, Mathilde, Jacqueline, Jacques et Nicole"
+  },
+  {
+   "dossier": "12450",
+   "prenom": "Nicole",
+   "nom": "Guez",
+   "preuve": "Suzanne Guez et ses enfants Félix, Mathilde, Jacqueline, Jacques et Nicole"
+  },
+  {
+   "dossier": "1484B",
+   "prenom": "Paulette",
+   "nom": "Hamersfeld",
+   "age": 12,
+   "repere": "au moment de son placement",
+   "preuve": "elle met ainsi à l’abri Paulette Hamersfeld, douze ans"
+  },
+  {
+   "dossier": "1484F",
+   "prenom": "Ida",
+   "nom": "Kerzenblatt",
+   "age": 7,
+   "repere": "en avril 1944",
+   "preuve": "elle accompagne en train Ida Kerzenblatt, sept ans"
+  },
+  {
+   "dossier": "12333",
+   "prenom": "Alex",
+   "nom": "Fischl",
+   "preuve": "Kurt et Héda Fischl et leurs deux fils"
+  },
+  {
+   "dossier": "12333",
+   "prenom": "Otto",
+   "nom": "Fischl",
+   "preuve": "Kurt et Héda Fischl et leurs deux fils"
+  },
+  {
+   "dossier": "14293",
+   "prenom": "Laurette",
+   "nom": "Weisz",
+   "preuve": "Joseph Weisz fuit Paris avec ses trois filles"
+  },
+  {
+   "dossier": "14293",
+   "prenom": "Jacqueline",
+   "nom": "Weisz",
+   "preuve": "Joseph Weisz fuit Paris avec ses trois filles"
+  },
+  {
+   "dossier": "14293",
+   "prenom": "Renée",
+   "nom": "Weisz",
+   "preuve": "Joseph Weisz fuit Paris avec ses trois filles"
+  },
+  {
+   "dossier": "5751",
+   "prenom": "Léon",
+   "nom": "Coënças",
+   "preuve": "Elle garde chez elle Léon et Eliette Coënças […] en tout, 29 enfants juifs lui doivent la vie"
+  },
+  {
+   "dossier": "5751",
+   "prenom": "Eliette",
+   "nom": "Coënças",
+   "preuve": "Elle garde chez elle Léon et Eliette Coënças […] en tout, 29 enfants juifs lui doivent la vie"
+  },
+  {
+   "dossier": "10301",
+   "prenom": "Maurice",
+   "nom": "Sztajnfeld",
+   "preuve": "Ida Sztajnfeld […] fuit Paris avec ses deux fils"
+  },
+  {
+   "dossier": "10301",
+   "prenom": "Paul",
+   "nom": "Sztajnfeld",
+   "preuve": "Ida Sztajnfeld […] fuit Paris avec ses deux fils"
+  },
+  {
+   "dossier": "11338",
+   "prenom": "Denise",
+   "nom": "Arama",
+   "alias": "Denise Elert",
+   "preuve": "une cinquantaine d’enfants de résistants, de prisonniers politiques et de Juifs"
+  },
+  {
+   "dossier": "11338",
+   "prenom": "Maurice",
+   "nom": "Arama",
+   "preuve": "une cinquantaine d’enfants de résistants, de prisonniers politiques et de Juifs"
+  },
+  {
+   "dossier": "3338",
+   "prenom": "Ryna",
+   "nom": "Himmelfarb",
+   "preuve": "Ryna Himmelfarb, Hélène Turner (Lentschener) et les enfants du Vert Plan"
+  },
+  {
+   "dossier": "3338",
+   "prenom": "Hélène",
+   "nom": "Lentschener",
+   "alias": "Hélène Turner",
+   "preuve": "Ryna Himmelfarb, Hélène Turner (Lentschener) et les enfants du Vert Plan"
+  },
+  {
+   "dossier": "6754",
+   "prenom": "Danielle",
+   "nom": "Salzer",
+   "preuve": "trouve une cachette sûre pour les deux filles du rabbin"
+  },
+  {
+   "dossier": "6754",
+   "prenom": "Myriam",
+   "nom": "Salzer",
+   "preuve": "trouve une cachette sûre pour les deux filles du rabbin"
+  },
+  {
+   "dossier": "8036",
+   "prenom": "Jacques",
+   "nom": "Rosengarten",
+   "age": 3,
+   "repere": "en 1943",
+   "preuve": "elle cache Jacques, trois ans, sous l’ample jupe de son habit"
+  },
+  {
+   "dossier": "8036",
+   "prenom": "Robert",
+   "nom": "Rosengarten",
+   "preuve": "admet début 1943 dix enfants juifs […] accueille déjà l’aîné"
+  },
+  {
+   "dossier": "8036",
+   "prenom": "Max",
+   "nom": "Rosengarten",
+   "preuve": "admet début 1943 dix enfants juifs […] accueille déjà l’aîné"
+  },
+  {
+   "dossier": "6493",
+   "prenom": "Monique",
+   "nom": "Plisner",
+   "annee": 1941,
+   "preuve": "En janvier 1941, la mère d’Alfred, sans logis après son accouchement"
+  },
+  {
+   "dossier": "9200",
+   "prenom": "Eve-Line",
+   "nom": "Blum",
+   "preuve": "Une quarantaine d’enfants juives, dont Eve-Line Blum et Monique Frydman"
+  },
+  {
+   "dossier": "9200",
+   "prenom": "Monique",
+   "nom": "Frydman",
+   "preuve": "Une quarantaine d’enfants juives, dont Eve-Line Blum et Monique Frydman"
+  },
+  {
+   "dossier": "7265",
+   "prenom": "Ernest",
+   "nom": "Coppermann",
+   "preuve": "Ernest Coppermann, Suzanne Collet (née Coppermann), Samuel Nahoum, Jacques et Arlette Tchoukriel et de nombreux enfants"
+  },
+  {
+   "dossier": "7265",
+   "prenom": "Suzanne",
+   "nom": "Coppermann",
+   "alias": "Suzanne Collet",
+   "preuve": "Ernest Coppermann, Suzanne Collet (née Coppermann), Samuel Nahoum, Jacques et Arlette Tchoukriel et de nombreux enfants"
+  },
+  {
+   "dossier": "7265",
+   "prenom": "Samuel",
+   "nom": "Nahoum",
+   "preuve": "Ernest Coppermann, Suzanne Collet (née Coppermann), Samuel Nahoum, Jacques et Arlette Tchoukriel et de nombreux enfants"
+  },
+  {
+   "dossier": "7265",
+   "prenom": "Jacques",
+   "nom": "Tchoukriel",
+   "preuve": "Ernest Coppermann, Suzanne Collet (née Coppermann), Samuel Nahoum, Jacques et Arlette Tchoukriel et de nombreux enfants"
+  },
+  {
+   "dossier": "7265",
+   "prenom": "Arlette",
+   "nom": "Tchoukriel",
+   "preuve": "Ernest Coppermann, Suzanne Collet (née Coppermann), Samuel Nahoum, Jacques et Arlette Tchoukriel et de nombreux enfants"
+  },
+  {
+   "dossier": "1239",
+   "prenom": "Félix",
+   "nom": "Weisberg",
+   "preuve": "Félix et Serge Weisberg y passent trois ans"
+  },
+  {
+   "dossier": "1239",
+   "prenom": "Serge",
+   "nom": "Weisberg",
+   "preuve": "Félix et Serge Weisberg y passent trois ans"
+  },
+  {
+   "dossier": "2613",
+   "prenom": "Aline",
+   "nom": "Pulver",
+   "age": 3,
+   "repere": "en avril 1944",
+   "preuve": "elle conduit les Pulver, leurs jumelles de trois ans"
+  },
+  {
+   "dossier": "2613",
+   "prenom": "Myriam",
+   "nom": "Pulver",
+   "age": 3,
+   "repere": "en avril 1944",
+   "preuve": "elle conduit les Pulver, leurs jumelles de trois ans"
+  },
+  {
+   "dossier": "57",
+   "prenom": "Richard",
+   "nom": "Kamelgarn",
+   "preuve": "Richard Kamelgarn, Régine Dimant (Breidick) et de nombreux enfants"
+  },
+  {
+   "dossier": "11384",
+   "prenom": "Henri",
+   "nom": "Fiks",
+   "preuve": "Rebeka Fiks […] leur confie ses fils Julien et Henri"
+  },
+  {
+   "dossier": "11384",
+   "prenom": "Julien",
+   "nom": "Fiks",
+   "preuve": "Rebeka Fiks […] leur confie ses fils Julien et Henri"
+  },
+  {
+   "dossier": "11384",
+   "prenom": "Jean-Claude",
+   "nom": "Burstein",
+   "preuve": "Elles prennent aussi soin de Jean-Claude Burstein et d’autres enfants"
+  },
+  {
+   "dossier": "11384",
+   "prenom": "Myriam",
+   "nom": "Garbarg",
+   "preuve": "près de quarante enfants, dont la moitié sont juifs"
+  },
+  {
+   "dossier": "11384",
+   "prenom": "Serge",
+   "nom": "Garbarg",
+   "preuve": "près de quarante enfants, dont la moitié sont juifs"
+  },
+  {
+   "dossier": "11384",
+   "prenom": "Pierre",
+   "nom": "Zalman",
+   "preuve": "près de quarante enfants, dont la moitié sont juifs"
+  },
+  {
+   "dossier": "11384",
+   "prenom": "Stella",
+   "nom": "Horowitz",
+   "preuve": "près de quarante enfants, dont la moitié sont juifs"
   }
  ],
  "a_verifier": [
@@ -1473,6 +2649,62 @@
   {
    "dossier": "11349",
    "note": "« un garçon de huit ans » : peut-être Robert Frank, non affirmé"
+  },
+  {
+   "dossier": "4393",
+   "note": "Maurice et Jean Friedman, Fred Milhaud : jeunes de l’École du travail de l’UGIF, peut-être majeurs"
+  },
+  {
+   "dossier": "11756",
+   "note": "enfants Jacubowitz (Filip, Charlotte, Adèle, Lisa, Léopold) : âges non donnés, Filip ami d’un étudiant"
+  },
+  {
+   "dossier": "12347",
+   "note": "Claude et Serge, fils d’une mère juive : nom de famille absent"
+  },
+  {
+   "dossier": "10221",
+   "note": "Rayzla et Berthe Falcman, « quatre fugitives » : âges non donnés"
+  },
+  {
+   "dossier": "4612",
+   "note": "Elie Arditti et sa sœur : âges non donnés"
+  },
+  {
+   "dossier": "10622",
+   "note": "Michel et Maurice Jacob : travaillent aux champs, peut-être majeurs"
+  },
+  {
+   "dossier": "13422",
+   "note": "Odette Sachter, sœur d’Henry : âge non donné"
+  },
+  {
+   "dossier": "4202",
+   "note": "les quatre enfants Tervil : prénoms absents"
+  },
+  {
+   "dossier": "1484G",
+   "note": "Arthur et Alphonse Cerf : adultes probables ; trois enfants Cerf sans prénom"
+  },
+  {
+   "dossier": "11338",
+   "note": "Jean (Marguliès ?), trois ans, confié en 1942 : nom de famille incertain"
+  },
+  {
+   "dossier": "3369",
+   "note": "72 enfants libérés des Milles : aucun enfant nommé avec certitude (Claude Spiero ?)"
+  },
+  {
+   "dossier": "14367",
+   "note": "famille Meyer (André-Charles, Denise, François) : âges non donnés"
+  },
+  {
+   "dossier": "57",
+   "note": "Régine Breidick (Dimant) : jeune fille sortie du camp, âge non donné"
+  },
+  {
+   "dossier": "2008",
+   "note": "école Champagnat de Budapest : hors de France, hors périmètre"
   }
  ],
  "dossiers_supplementaires": [

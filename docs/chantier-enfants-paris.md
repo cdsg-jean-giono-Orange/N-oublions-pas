@@ -342,3 +342,10 @@ Ouvrir un journal distinct quand un premier cas suffisamment précis est réuni.
 - 5 écartés automatiquement par le contrôle des homonymes déportés (Albert, Claude, Joseph Cohen ; Gérard et Jean-Louis Dreyfus) : prudence maintenue.
 - Marcel Marceau (dossier 906) non retenu : né en 1923, majeur en 1942.
 - Après reconstruction : 775 enfants sauvés dans 612 dossiers, 28 avec trajet fléché. Reste : 107 dossiers prioritaires.
+
+### 7 décembre 2026 · poste B · fin de la lecture des 251 dossiers prioritaires
+- Les 107 derniers dossiers prioritaires lus (1670 → 12144) : **les 251 dossiers de `a-lire.json` sont traités** (266 dossiers lus au total dans le relevé).
+- 171 enfants nommés ajoutés au relevé en trois passes ; après reconstruction : **893 enfants sauvés dans 658 dossiers**, 33 avec trajet fléché.
+- Âges ou années documentés notamment : Simon Grobman (10 ans), Jeanne Guéroult (10 ans), Paulette Hamersfeld (12 ans), Ida Kerzenblatt (7 ans), Etty et Georges Wrobel (7 et 3 ans), Charlotte et Sophie Kokusch (nées en 1932), les jumelles Pulver (3 ans).
+- Non retenus par le contrôle automatique des homonymes déportés (liste Klarsfeld) ou en double, à revoir à la main : Henri Szpilberg (4599), Marie Eskenazi (9404), Henri et Maurice Klein (12131), Bernard Hochman (12443), Colette Benichou (4004), Jacques Liberman (4280), Marcel et Rosette Jakubowicz (12945A), Jean-Claude et Liliane Moscovici (6091A), Ernest Coppermann (7265), Richard Kamelgarn (57). Les Morgenstern de 2292 sont déjà comptés par 2290.
+- Hors périmètre : école Champagnat de Budapest (2008). Cas ajoutés à `a_verifier` : Hille, Cerf, Meyer de Mauléon, enfants des Milles, Tervil, Jacubowitz, etc.

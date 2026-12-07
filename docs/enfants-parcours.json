@@ -1825,6 +1825,26 @@
    "type": "famille",
    "etapes": []
   },
+  "sauves-dossier-1670": {
+   "type": "famille",
+   "etapes": []
+  },
+  "sauves-dossier-2290": {
+   "type": "reseau",
+   "etapes": []
+  },
+  "sauves-dossier-3185": {
+   "type": "famille",
+   "etapes": []
+  },
+  "sauves-dossier-3926": {
+   "type": "famille",
+   "etapes": []
+  },
+  "sauves-dossier-3980": {
+   "type": "famille",
+   "etapes": []
+  },
   "sauves-dossier-4141": {
    "type": "famille",
    "etapes": []
@@ -1842,6 +1862,10 @@
    "etapes": []
   },
   "sauves-dossier-4657": {
+   "type": "famille",
+   "etapes": []
+  },
+  "sauves-dossier-4965": {
    "type": "famille",
    "etapes": []
   },
@@ -1874,6 +1898,10 @@
     }
    ]
   },
+  "sauves-dossier-62": {
+   "type": "famille",
+   "etapes": []
+  },
   "sauves-dossier-6357": {
    "type": "famille",
    "etapes": []
@@ -1887,6 +1915,10 @@
    "etapes": []
   },
   "sauves-dossier-6979": {
+   "type": "famille",
+   "etapes": []
+  },
+  "sauves-dossier-7245": {
    "type": "famille",
    "etapes": []
   },
@@ -1934,6 +1966,10 @@
    "type": "famille",
    "etapes": []
   },
+  "sauves-dossier-9354": {
+   "type": "famille",
+   "etapes": []
+  },
   "sauves-dossier-9404": {
    "type": "famille",
    "etapes": []
@@ -1958,8 +1994,41 @@
    "type": "famille",
    "etapes": []
   },
+  "sauves-dossier-11135": {
+   "type": "frontiere",
+   "etapes": [
+    {
+     "lieu": "Labalme",
+     "role": "refuge",
+     "point": [
+      46.092,
+      5.495
+     ]
+    },
+    {
+     "lieu": "Suisse",
+     "role": "frontiere",
+     "point": [
+      46.95,
+      7.45
+     ]
+    }
+   ]
+  },
+  "sauves-dossier-11703": {
+   "type": "institution",
+   "etapes": []
+  },
+  "sauves-dossier-14227a": {
+   "type": "institution",
+   "etapes": []
+  },
   "sauves-dossier-8374": {
    "type": "reseau",
+   "etapes": []
+  },
+  "sauves-dossier-10738": {
+   "type": "institution",
    "etapes": []
   },
   "sauves-dossier-11949": {
@@ -2028,7 +2097,15 @@
    "type": "famille",
    "etapes": []
   },
+  "sauves-dossier-12347": {
+   "type": "institution",
+   "etapes": []
+  },
   "sauves-dossier-12237": {
+   "type": "famille",
+   "etapes": []
+  },
+  "sauves-dossier-7930": {
    "type": "famille",
    "etapes": []
   },
@@ -2061,6 +2138,10 @@
    "etapes": []
   },
   "sauves-dossier-4010": {
+   "type": "famille",
+   "etapes": []
+  },
+  "sauves-dossier-4540": {
    "type": "famille",
    "etapes": []
   },
@@ -2113,11 +2194,19 @@
    "type": "famille",
    "etapes": []
   },
+  "sauves-dossier-12034": {
+   "type": "famille",
+   "etapes": []
+  },
   "sauves-dossier-12162a": {
    "type": "campagne",
    "etapes": []
   },
   "sauves-dossier-14605": {
+   "type": "famille",
+   "etapes": []
+  },
+  "sauves-dossier-4611": {
    "type": "famille",
    "etapes": []
   },
@@ -2145,11 +2234,27 @@
    "type": "famille",
    "etapes": []
   },
+  "sauves-dossier-5319": {
+   "type": "famille",
+   "etapes": []
+  },
   "sauves-dossier-7111": {
    "type": "famille",
    "etapes": []
   },
+  "sauves-dossier-8039": {
+   "type": "famille",
+   "etapes": []
+  },
+  "sauves-dossier-11421c": {
+   "type": "famille",
+   "etapes": []
+  },
   "sauves-dossier-11872": {
+   "type": "famille",
+   "etapes": []
+  },
+  "sauves-dossier-12511": {
    "type": "famille",
    "etapes": []
   },
@@ -2158,6 +2263,14 @@
    "etapes": []
   },
   "sauves-dossier-14098a": {
+   "type": "institution",
+   "etapes": []
+  },
+  "sauves-dossier-2292": {
+   "type": "reseau",
+   "etapes": []
+  },
+  "sauves-dossier-10239": {
    "type": "institution",
    "etapes": []
   },
@@ -2236,6 +2349,10 @@
   },
   "sauves-dossier-2698e": {
    "type": "famille",
+   "etapes": []
+  },
+  "sauves-dossier-527": {
+   "type": "reseau",
    "etapes": []
   },
   "sauves-dossier-6238c": {
@@ -2370,6 +2487,10 @@
    "type": "reseau",
    "etapes": []
   },
+  "sauves-dossier-12785": {
+   "type": "famille",
+   "etapes": []
+  },
   "sauves-dossier-12943": {
    "type": "famille",
    "etapes": [
@@ -2403,7 +2524,15 @@
    "type": "campagne",
    "etapes": []
   },
+  "sauves-dossier-14090": {
+   "type": "famille",
+   "etapes": []
+  },
   "sauves-dossier-14110": {
+   "type": "famille",
+   "etapes": []
+  },
+  "sauves-dossier-4280": {
    "type": "famille",
    "etapes": []
   },
@@ -2431,6 +2560,10 @@
    "type": "reseau",
    "etapes": []
   },
+  "sauves-dossier-9928": {
+   "type": "institution",
+   "etapes": []
+  },
   "sauves-dossier-10886": {
    "type": "institution",
    "etapes": []
@@ -2444,6 +2577,10 @@
    "etapes": []
   },
   "sauves-dossier-12945": {
+   "type": "famille",
+   "etapes": []
+  },
+  "sauves-dossier-12945a": {
    "type": "famille",
    "etapes": []
   },
@@ -2488,7 +2625,15 @@
     }
    ]
   },
+  "sauves-dossier-6091a": {
+   "type": "famille",
+   "etapes": []
+  },
   "sauves-dossier-9675": {
+   "type": "famille",
+   "etapes": []
+  },
+  "sauves-dossier-12124a": {
    "type": "famille",
    "etapes": []
   },
@@ -2536,11 +2681,23 @@
    "type": "famille",
    "etapes": []
   },
+  "sauves-dossier-12450": {
+   "type": "famille",
+   "etapes": []
+  },
   "sauves-dossier-12450a": {
    "type": "famille",
    "etapes": []
   },
+  "sauves-dossier-1484b": {
+   "type": "institution",
+   "etapes": []
+  },
   "sauves-dossier-1484d": {
+   "type": "famille",
+   "etapes": []
+  },
+  "sauves-dossier-1484f": {
    "type": "famille",
    "etapes": []
   },
@@ -2554,6 +2711,10 @@
   },
   "sauves-dossier-12086": {
    "type": "famille",
+   "etapes": []
+  },
+  "sauves-dossier-12333": {
+   "type": "campagne",
    "etapes": []
   },
   "sauves-dossier-12472": {
@@ -2576,7 +2737,19 @@
    "type": "famille",
    "etapes": []
   },
+  "sauves-dossier-14293": {
+   "type": "institution",
+   "etapes": []
+  },
   "sauves-dossier-3238": {
+   "type": "famille",
+   "etapes": []
+  },
+  "sauves-dossier-5751": {
+   "type": "famille",
+   "etapes": []
+  },
+  "sauves-dossier-10301": {
    "type": "famille",
    "etapes": []
   },
@@ -2604,7 +2777,19 @@
    "type": "famille",
    "etapes": []
   },
+  "sauves-dossier-3338": {
+   "type": "famille",
+   "etapes": []
+  },
   "sauves-dossier-3781": {
+   "type": "institution",
+   "etapes": []
+  },
+  "sauves-dossier-6754": {
+   "type": "famille",
+   "etapes": []
+  },
+  "sauves-dossier-8036": {
    "type": "institution",
    "etapes": []
   },
@@ -2637,6 +2822,10 @@
    "etapes": []
   },
   "sauves-dossier-4981a": {
+   "type": "famille",
+   "etapes": []
+  },
+  "sauves-dossier-6493": {
    "type": "famille",
    "etapes": []
   },
@@ -2762,6 +2951,10 @@
    "type": "campagne",
    "etapes": []
   },
+  "sauves-dossier-7265": {
+   "type": "campagne",
+   "etapes": []
+  },
   "sauves-dossier-728": {
    "type": "famille",
    "etapes": []
@@ -2778,12 +2971,20 @@
    "type": "famille",
    "etapes": []
   },
+  "sauves-dossier-1239": {
+   "type": "reseau",
+   "etapes": []
+  },
   "sauves-dossier-1277": {
    "type": "famille",
    "etapes": []
   },
   "sauves-dossier-2594": {
    "type": "famille",
+   "etapes": []
+  },
+  "sauves-dossier-2613": {
+   "type": "frontiere",
    "etapes": []
   },
   "sauves-dossier-3125": {

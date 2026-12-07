@@ -261,23 +261,33 @@
  },
  {
   "dossier": "9404",
-  "prenom": "Marcel",
+  "prenom": "Marie",
   "nom": "Eskenazi",
   "age": null,
   "annee": null,
   "phrase": "on mari déporté en juin 1942, Mme Eskenazi, venue d’Amiens, a placé ses trois aînés par des associations juives",
   "source": "https://yadvashem-france.org/dossier/nom/9404/",
-  "motif": "nom de famille introuvable"
+  "motif": "homonyme déporté (même nom, prénom et année) dans le Mémorial de Serge Klarsfeld"
  },
  {
-  "dossier": "9404",
-  "prenom": "Michel",
-  "nom": "Eskenazi",
+  "dossier": "12131",
+  "prenom": "Henri",
+  "nom": "Klein",
+  "age": 5,
+  "annee": null,
+  "phrase": "in 1942, les Klein, réfugiés à Lyon, cherchent à mettre leurs fils à l’abri grâce à un ami garagiste de Grenoble",
+  "source": "https://yadvashem-france.org/dossier/nom/12131/",
+  "motif": "homonyme déporté (même nom, prénom et année) dans le Mémorial de Serge Klarsfeld"
+ },
+ {
+  "dossier": "12131",
+  "prenom": "Maurice",
+  "nom": "Klein",
   "age": null,
   "annee": null,
-  "phrase": "on mari déporté en juin 1942, Mme Eskenazi, venue d’Amiens, a placé ses trois aînés par des associations juives",
-  "source": "https://yadvashem-france.org/dossier/nom/9404/",
-  "motif": "nom de famille introuvable"
+  "phrase": "in 1942, les Klein, réfugiés à Lyon, cherchent à mettre leurs fils à l’abri grâce à un ami garagiste de Grenoble",
+  "source": "https://yadvashem-france.org/dossier/nom/12131/",
+  "motif": "homonyme déporté (même nom, prénom et année) dans le Mémorial de Serge Klarsfeld"
  },
  {
   "dossier": "14238D",
@@ -287,16 +297,6 @@
   "annee": null,
   "phrase": "uifs allemands réfugiés aux Pays-Bas, Frans et Erika Joseph et leur fils Paul fuient en 1943 par une filière qui les mène de Belgique à Paris, puis dans le Jura",
   "source": "https://yadvashem-france.org/dossier/nom/14238d/",
-  "motif": "nom de famille introuvable"
- },
- {
-  "dossier": "11872",
-  "prenom": "Pierre",
-  "nom": "Bleuer",
-  "age": null,
-  "annee": null,
-  "phrase": "amille d’accueil d’agriculteurs à Breuilpont, François et Françoise Le Cardinal prennent fin 1942 René Farkas, fils d’émigrés hongrois, puis Pierre et Gisèle et d’autres enfants",
-  "source": "https://yadvashem-france.org/dossier/nom/11872/",
   "motif": "nom de famille introuvable"
  },
  {
@@ -315,7 +315,7 @@
   "nom": "Benichou",
   "age": 3,
   "annee": null,
-  "phrase": "Juif, communiste, gaulliste et soupçonné d’être franc-maçon, il confie fin 1942 sa fille Colette, trois ans, à ses amis Jean et Marguerite Marnet, à Cahors, où Jean dirige le bureau d’assistance sociale",
+  "phrase": "nterdit d’exercer, le docteur Albert Benichou, de Bellac, entre dans la Résistance",
   "source": "https://yadvashem-france.org/dossier/nom/4004/",
   "motif": "homonyme déporté (même nom, prénom et année) dans le Mémorial de Serge Klarsfeld"
  },
@@ -350,16 +350,6 @@
   "motif": "homonyme déporté (même nom, prénom et année) dans le Mémorial de Serge Klarsfeld"
  },
  {
-  "dossier": "11587",
-  "prenom": "Guy",
-  "nom": "Abramczyk",
-  "age": null,
-  "annee": null,
-  "phrase": "La famille se disperse chez des fermiers de Monhoudou : Henri et Berthe Foulard cachent deux ans le petit Guy, tandis qu’Alexis, Hélène et Marcel Lépinay hébergent Louise Epelbaum au printemps 1942 avant son transfert à Avesnes",
-  "source": "https://yadvashem-france.org/dossier/nom/11587/",
-  "motif": "nom de famille introuvable"
- },
- {
   "dossier": "13929",
   "prenom": "Laure",
   "nom": "Raszewski",
@@ -368,6 +358,16 @@
   "phrase": "Avec l’aide d’Yvonne Castille, professeure de piano de sa fille, Annetta fuit avec Laure vers Paris puis la zone libre, où elles rejoignent David Raszewski, caché dans la Creuse",
   "source": "https://yadvashem-france.org/dossier/nom/13929/",
   "motif": "nom de famille introuvable"
+ },
+ {
+  "dossier": "12945A",
+  "prenom": "Marcel",
+  "nom": "Jakubowicz",
+  "age": null,
+  "annee": null,
+  "phrase": "erz Mordka Jakubowicz, arrêté en 1941, est assassiné à Auschwitz",
+  "source": "https://yadvashem-france.org/dossier/nom/12945a/",
+  "motif": "homonyme déporté (même nom, prénom et année) dans le Mémorial de Serge Klarsfeld"
  },
  {
   "dossier": "9931",
@@ -397,6 +397,16 @@
   "annee": null,
   "phrase": "Le peintre en bâtiment et la femme de ménage, parents de trois enfants, élèvent Sarah, neuf ans, et Joseph, sept ans, sans rien demander ni chercher à les convertir.",
   "source": "https://yadvashem-france.org/dossier/nom/2594/",
+  "motif": "homonyme déporté (même nom, prénom et année) dans le Mémorial de Serge Klarsfeld"
+ },
+ {
+  "dossier": "57",
+  "prenom": "Richard",
+  "nom": "Kamelgarn",
+  "age": null,
+  "annee": null,
+  "phrase": "umônier des nomades internés à Poitiers, l’abbé Jean Fleury entre chaque jour au camp de la route de Limoges, où sont aussi enfermés des Juifs",
+  "source": "https://yadvashem-france.org/dossier/nom/57/",
   "motif": "homonyme déporté (même nom, prénom et année) dans le Mémorial de Serge Klarsfeld"
  }
 ]
