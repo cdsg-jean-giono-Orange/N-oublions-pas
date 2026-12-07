@@ -186,6 +186,26 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
     return [...new Set([child.camp, ...(route?.destinations || [])].filter(Boolean))];
   }
 
+  // Parcours des enfants sauvés (docs/enfants-parcours.json) : type de refuge et étapes successives.
+  let parcoursData = {};
+  const PARCOURS_TYPES = {
+    famille: 'Famille d’accueil', campagne: 'Ferme, hameau ou village', institution: 'Couvent, pensionnat, école ou hospice',
+    reseau: 'Maison d’enfants ou réseau de sauvetage', frontiere: 'Passage en Suisse ou en Espagne', retour: 'Revenus de déportation'
+  };
+  let parcoursFiltre = '', flechesSeules = false;
+  function parcoursOf(record) { return parcoursData.records?.[record.id] || null; }
+  function parcoursType(record, child, returned) {
+    if (returned) return 'retour';
+    const p = parcoursOf(record);
+    if (p?.type && PARCOURS_TYPES[p.type]) return p.type;
+    const text = [record.name, record.lieu, record.faits, record.description].filter(Boolean).join(' ');
+    if (/maison d.enfants|colonie|izieu|OSE\b|r[ée]seau/i.test(text)) return 'reseau';
+    if (/couvent|pensionnat|internat|coll[eè]ge|[ée]cole|institution|orphelinat|pr[ée]ventorium|pouponni[eè]re/i.test(text)) return 'institution';
+    if (/ferme|village|hameau/i.test(text)) return 'campagne';
+    return 'famille';
+  }
+  function etapesOf(record) { return parcoursOf(record)?.etapes || []; }
+
   let savedAll = null;
   function renderSaved() {
     const hidden = document.getElementById('sauves-caches');
@@ -204,8 +224,8 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
     }
     const byName = (a, b) => [a.child.nom, a.child.prenom].join(' ').localeCompare([b.child.nom, b.child.prenom].join(' '), 'fr');
     saved.sort(byName); returned.sort(byName);
-    for (const entry of saved) Object.assign(entry, { ville: savedTown(entry.record, entry.child, false), camps: savedCamps(entry.child) });
-    for (const entry of returned) Object.assign(entry, { ville: savedTown(entry.record, entry.child, true), camps: savedCamps(entry.child) });
+    for (const entry of saved) Object.assign(entry, { ville: savedTown(entry.record, entry.child, false), camps: savedCamps(entry.child), type: parcoursType(entry.record, entry.child, false) });
+    for (const entry of returned) Object.assign(entry, { ville: savedTown(entry.record, entry.child, true), camps: savedCamps(entry.child), type: parcoursType(entry.record, entry.child, true) });
     savedAll = { saved, returned };
     const summary = document.getElementById('sauves-bilan');
     summary.textContent = saved.length + ' enfants cachés ou protégés et ' + returned.length + ' enfants revenus de déportation sont documentés dans nos fiches à ce jour.';
@@ -213,7 +233,39 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
     if (chiffre) chiffre.textContent = 'Sur ce site : ' + (saved.length + returned.length) + ' de ces enfants ont déjà leur fiche nominative et leur carte. La liste s’allonge au fil des recherches.';
     fillSavedSelect('sauves-ville', [...saved, ...returned].map(entry => entry.ville));
     fillSavedSelect('sauves-camp', [...saved, ...returned].flatMap(entry => entry.camps));
+    renderParcoursBoutons();
     applySavedFilters();
+  }
+
+  function renderParcoursBoutons() {
+    const box = document.getElementById('sauves-parcours');
+    if (!box || !savedAll) return;
+    const all = [...savedAll.saved, ...savedAll.returned];
+    const compte = {};
+    for (const entry of all) compte[entry.type] = (compte[entry.type] || 0) + 1;
+    const avecFleches = all.filter(entry => etapesOf(entry.record).length > 1).length;
+    box.replaceChildren();
+    const titre = el('h3', 'Leurs parcours');
+    const aide = el('p', 'Comment ces enfants ont-ils été sauvés ? Cliquez sur un parcours pour afficher les enfants concernés sur la carte et dans la liste. Le classement est fait à partir du récit de chaque dossier ; il reste à vérifier dans les sources.');
+    aide.className = 'sauves-parcours-aide';
+    const rangee = el('div', '');
+    rangee.className = 'sauves-parcours-boutons';
+    const bouton = (cle, libelle, n) => {
+      const b = el('button', '');
+      b.type = 'button';
+      b.append(el('strong', String(n)), el('span', libelle));
+      b.setAttribute('aria-pressed', String(parcoursFiltre === cle || (cle === '__fleches' && flechesSeules)));
+      b.onclick = () => {
+        if (cle === '__fleches') { flechesSeules = !flechesSeules; }
+        else { parcoursFiltre = parcoursFiltre === cle ? '' : cle; }
+        renderParcoursBoutons();
+        applySavedFilters();
+      };
+      return b;
+    };
+    for (const [cle, libelle] of Object.entries(PARCOURS_TYPES)) if (compte[cle]) rangee.append(bouton(cle, libelle, compte[cle]));
+    if (avecFleches) rangee.append(bouton('__fleches', '➜ Trajets connus, tracés sur la carte', avecFleches));
+    box.append(titre, aide, rangee);
   }
 
   function fillSavedSelect(id, values) {
@@ -235,7 +287,8 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
     const value = id => document.getElementById(id)?.value || '';
     const nom = norm(value('sauves-nom')).trim(), prenom = norm(value('sauves-prenom')).trim();
     const ville = value('sauves-ville'), camp = value('sauves-camp');
-    const keep = ({ child, ville: town, camps }) =>
+    const keep = ({ record, child, ville: town, camps, type }) =>
+      (!parcoursFiltre || type === parcoursFiltre) && (!flechesSeules || etapesOf(record).length > 1) &&
       (!nom || norm([child.nom, child.alias].join(' ')).includes(nom)) &&
       (!prenom || norm([child.prenom, child.alias].join(' ')).includes(prenom)) &&
       (!ville || town === ville) && (!camp || camps.includes(camp));
@@ -264,6 +317,8 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
       const input = document.getElementById(id);
       if (input) input.value = '';
     }
+    parcoursFiltre = ''; flechesSeules = false;
+    renderParcoursBoutons();
     applySavedFilters();
   });
 
@@ -282,6 +337,14 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
       savedLayer = L.layerGroup().addTo(savedMap);
     }
     savedLayer.clearLayers();
+    // Trajets : une flèche par étape (origine → refuge → suite), une seule fois par dossier.
+    const traces = new Set();
+    for (const { record, child } of [...saved, ...returned]) {
+      const etapes = etapesOf(record);
+      if (etapes.length < 2 || traces.has(record.id)) continue;
+      traces.add(record.id);
+      drawTrajet(savedLayer, etapes, record, child);
+    }
     const perPoint = new Map();
     for (const [list, color] of [[saved, '#16803d'], [returned, '#2563eb']]) {
       for (const { record, child } of list) {
@@ -295,6 +358,41 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
         const marker = L.circleMarker(point, { radius: 7, color, weight: 2, fillColor: color, fillOpacity: .75 }).addTo(savedLayer);
         marker.bindTooltip(nameOf(child));
         marker.bindPopup(() => savedPopup(record, child), { maxWidth: 260, maxHeight: 300 });
+      }
+    }
+  }
+
+  // Flèche entre deux étapes : ligne courbe légère et pointe de flèche à l’arrivée.
+  function drawTrajet(layer, etapes, record, child) {
+    const latlngs = [];
+    for (let i = 0; i < etapes.length - 1; i++) {
+      const [a, b] = [etapes[i].point, etapes[i + 1].point];
+      const mid = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
+      const dx = b[1] - a[1], dy = b[0] - a[0];
+      const bend = 0.15;
+      const ctrl = [mid[0] + dx * bend, mid[1] - dy * bend];
+      const seg = [];
+      for (let k = 0; k <= 20; k++) {
+        const s = k / 20;
+        seg.push([(1 - s) * (1 - s) * a[0] + 2 * (1 - s) * s * ctrl[0] + s * s * b[0], (1 - s) * (1 - s) * a[1] + 2 * (1 - s) * s * ctrl[1] + s * s * b[1]]);
+      }
+      latlngs.push(seg);
+      const fin = seg[seg.length - 1], avant = seg[seg.length - 4];
+      const angle = Math.atan2(fin[0] - avant[0], (fin[1] - avant[1]) * Math.cos(fin[0] * Math.PI / 180));
+      const taille = 0.22, ouverture = 0.45;
+      const pointe = [fin,
+        [fin[0] - taille * Math.sin(angle - ouverture), fin[1] - taille * Math.cos(angle - ouverture) / Math.cos(fin[0] * Math.PI / 180)],
+        [fin[0] - taille * Math.sin(angle + ouverture), fin[1] - taille * Math.cos(angle + ouverture) / Math.cos(fin[0] * Math.PI / 180)]];
+      L.polygon(pointe, { color: '#b45309', weight: 1, fillColor: '#f59e0b', fillOpacity: .95 }).addTo(layer);
+    }
+    const ligne = L.polyline(latlngs, { color: '#b45309', weight: 3, opacity: .85 }).addTo(layer);
+    const texte = etapes.map(e => e.lieu).join(' → ');
+    ligne.bindTooltip(texte, { sticky: true });
+    ligne.bindPopup(() => savedPopup(record, child), { maxWidth: 260, maxHeight: 300 });
+    for (const e of etapes) {
+      if (e.role === 'origine' || e.role === 'frontiere') {
+        L.circleMarker(e.point, { radius: 5, color: '#b45309', weight: 2, fillColor: '#fff', fillOpacity: 1 })
+          .bindTooltip(e.role === 'origine' ? 'Départ : ' + e.lieu : e.lieu).addTo(layer);
       }
     }
   }
@@ -524,6 +622,22 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
       child.alias ? 'Autre nom ou graphie — ' + child.alias : ''
     ]);
     appendSauveurs(card, record, child);
+    {
+      const etapes = etapesOf(record);
+      const p = parcoursOf(record);
+      if (p && childCategories(record, child).has('refuge')) {
+        const box = el('section', '');
+        box.style.cssText = 'margin:10px 0 14px;padding:10px 14px;border-left:4px solid #b45309;background:#fffbeb';
+        const h = el('h3', 'Parcours');
+        h.style.cssText = 'margin:0 0 4px;color:#92400e';
+        box.append(h, el('p', 'Type de refuge : ' + (PARCOURS_TYPES[parcoursType(record, child, false)] || 'à préciser')));
+        if (etapes.length > 1) {
+          box.append(el('p', 'Étapes connues : ' + etapes.map(e => e.lieu).join(' ➜ ')));
+          box.append(el('p', 'Le trajet est tracé par une flèche sur la carte « Ils ont été sauvés ».'));
+        }
+        card.append(box);
+      }
+    }
     section('École et classe', [child.scolarite]);
     section('Famille', [child.famille]);
     for (const relative of child.fiches_liees || []) {
@@ -953,7 +1067,7 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
   records = [lyon, chambon, ...fallback];
   try {
     const optionalJSON = path => fetch(avecVersion(path)).then(result => result.ok ? result.json() : {}).catch(() => ({}));
-    const [response, biographies, avignon, memorial, paris20, paca, sauves, alpes] = await Promise.all([
+    const [response, biographies, avignon, memorial, paris20, paca, sauves, alpes, parcours] = await Promise.all([
       fetch(avecVersion('docs/enfants-corpus-pilote.json')),
       optionalJSON('docs/enfants-biographies.json'),
       optionalJSON('docs/enfants-avignon.json'),
@@ -961,8 +1075,10 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
       optionalJSON('docs/enfants-paris-20.json'),
       optionalJSON('docs/enfants-paca.json'),
       optionalJSON('docs/enfants-sauves.json'),
-      optionalJSON('docs/enfants-alpes-sud.json')
+      optionalJSON('docs/enfants-alpes-sud.json'),
+      optionalJSON('docs/enfants-parcours.json')
     ]);
+    parcoursData = parcours || {};
     if (!response.ok) throw Error();
     const data = await response.json();
     records.unshift(...data.records.map(item => ({

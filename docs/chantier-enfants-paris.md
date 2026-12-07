@@ -318,3 +318,8 @@ Ouvrir un journal distinct quand un premier cas suffisamment précis est réuni.
 - Règle d'affichage (`deportationOutcome`) : « mort en déportation » pour les moins de 12 ans, les moins de 16 ans des convois de 1942, les déportés à Sobibor, et toute fiche dont la source dit « aucun retour » ou « assassiné ». Pour les adolescents des convois de 1943-1944 : « retour non attesté », à vérifier dans le *Mémorial des 3943 rescapés*.
 - Bogue corrigé : les fiches d'Izieu affichaient « revenu de déportation » parce que leur champ `retour` contenait « Aucun retour de déportation ».
 - Version : `enfants-carte.js?v=39`.
+
+### 7 décembre 2026 · poste B · « Leurs parcours » et flèches (onglet Ils ont été sauvés)
+- Script `docs/recherches/enfants-sauves/parcours.py` → `docs/enfants-parcours.json` : type de refuge par dossier (famille d’accueil, ferme/village, couvent-pensionnat-école-hospice, maison d’enfants ou réseau, passage Suisse/Espagne) et étapes géolocalisées.
+- Flèche tracée seulement si le dossier décrit un déplacement (venue de, puis, passage, sortir de Drancy, Suisse…) ; dossiers relus et exclus à la main : 10589A, 4599, 3518, 12747 (lieux des Justes, pas trajet de l’enfant). 20 dossiers / 23 enfants avec trajet.
+- Classement automatique à partir du récit : à vérifier dossier par dossier. Encart « Leurs parcours » avec boutons filtrants ; section « Parcours » dans la fiche. `enfants-carte.js?v=41`.
