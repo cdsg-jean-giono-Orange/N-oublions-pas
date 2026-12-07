@@ -127,7 +127,150 @@
       "sources": [
         "https://yadvashem-france.org/dossier/nom/8915/",
         "https://www.ajpn.org/juste-Denise-Joussot-1504.html"
+      ],
+      "point": [
+        45.749,
+        4.827
       ]
     }
+  },
+  {
+    "dossier": "106",
+    "prenom": "Isaac",
+    "nom": "Fabrikant",
+    "fiche": {
+      "parcours": "Ses parents, diamantaires d’Anvers, sont arrêtés lors de la rafle du 26 août 1942 et passent par le camp de Vénissieux avant d’être déportés à Auschwitz. Isaac, onze ans, est placé par l’OSE à Dieulefit chez Henri Morin en octobre 1942 ; sa sœur Yafa est accueillie par les voisins.",
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/106/"
+      ]
+    },
+    "lieu": {}
+  },
+  {
+    "dossier": "9715",
+    "prenom": "Diane",
+    "nom": "Wolfowicz",
+    "fiche": {
+      "parcours": "Arrêtée le 25 août 1942 avec sa mère à Viviers (Ardèche), Diane, neuf ans, est séparée d’elle au camp de Vénissieux. Elle fait partie des 108 enfants soustraits au convoi par l’Amitié chrétienne et l’OSE dans la nuit du 28 au 29 août ; le 29, Jeanne Rosenstiel la recueille au local des Éclaireurs israélites de la Croix-Rousse. Sa mère est assassinée à Auschwitz.",
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/9715/"
+      ]
+    },
+    "lieu": {}
+  },
+  {
+    "dossier": "493A",
+    "prenom": "Helmut",
+    "nom": "Meyer",
+    "fiche": {
+      "parcours": "Élève de l’école de Beauvallon à Dieulefit, Helmut est arrêté à Châteaudouble lors de la rafle du 26 août 1942 et interné au camp de Vénissieux. Marguerite Soubeyran, Simone Mounier et Catherine Krafft obtiennent sa libération et le ramènent à l’internat avec de faux papiers.",
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/493A/"
+      ]
+    },
+    "lieu": {}
+  },
+  {
+    "dossier": "568",
+    "prenom": "Haya",
+    "nom": "Spielman",
+    "fiche": {
+      "parcours": "Enfants belges internés avec leurs parents au camp de Vénissieux fin août 1942, Haya et Pinhas Spielman sont extraits du camp par les organisations de secours ; leurs parents sont déportés à Auschwitz. Réclamés par la police, ils sont cachés par Germaine Chesneau dans son foyer d’enfants du domaine de Peyrins (Drôme).",
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/568/"
+      ]
+    },
+    "lieu": {}
+  },
+  {
+    "dossier": "568",
+    "prenom": "Pinhas",
+    "nom": "Spielman",
+    "fiche": {
+      "parcours": "Enfants belges internés avec leurs parents au camp de Vénissieux fin août 1942, Haya et Pinhas Spielman sont extraits du camp par les organisations de secours ; leurs parents sont déportés à Auschwitz. Réclamés par la police, ils sont cachés par Germaine Chesneau dans son foyer d’enfants du domaine de Peyrins (Drôme).",
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/568/"
+      ]
+    },
+    "lieu": {}
+  },
+  {
+    "dossier": "11135",
+    "prenom": "Hélène",
+    "nom": "Fixler",
+    "fiche": {
+      "parcours": "Arrêtées avec leurs parents lors de la rafle du 26 août 1942 dans le bassin d’Aiguebelette (Savoie), les quatre sœurs Fixler sont conduites au camp de Vénissieux et en sont exfiltrées avec l’aide de Gilbert Lesage ; leur mère est déportée, leur père s’évade. Cachées d’abord dans des institutions religieuses, prises en charge par l’OSE, elles passent par la ferme du Sappel des Jaccard, à Labalme (Ain), étape vers la Suisse.",
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/11135/",
+        "https://stevemorse.org/france/doc/Aiguebelette-le-lac_Memoire_Aout_1942.pdf"
+      ]
+    },
+    "lieu": {}
+  },
+  {
+    "dossier": "11135",
+    "prenom": "Sara",
+    "nom": "Fixler",
+    "fiche": {
+      "parcours": "Arrêtées avec leurs parents lors de la rafle du 26 août 1942 dans le bassin d’Aiguebelette (Savoie), les quatre sœurs Fixler sont conduites au camp de Vénissieux et en sont exfiltrées avec l’aide de Gilbert Lesage ; leur mère est déportée, leur père s’évade. Cachées d’abord dans des institutions religieuses, prises en charge par l’OSE, elles passent par la ferme du Sappel des Jaccard, à Labalme (Ain), étape vers la Suisse.",
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/11135/",
+        "https://stevemorse.org/france/doc/Aiguebelette-le-lac_Memoire_Aout_1942.pdf"
+      ]
+    },
+    "lieu": {}
+  },
+  {
+    "dossier": "11135",
+    "prenom": "Esther",
+    "nom": "Fixler",
+    "fiche": {
+      "parcours": "Arrêtées avec leurs parents lors de la rafle du 26 août 1942 dans le bassin d’Aiguebelette (Savoie), les quatre sœurs Fixler sont conduites au camp de Vénissieux et en sont exfiltrées avec l’aide de Gilbert Lesage ; leur mère est déportée, leur père s’évade. Cachées d’abord dans des institutions religieuses, prises en charge par l’OSE, elles passent par la ferme du Sappel des Jaccard, à Labalme (Ain), étape vers la Suisse.",
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/11135/",
+        "https://stevemorse.org/france/doc/Aiguebelette-le-lac_Memoire_Aout_1942.pdf"
+      ]
+    },
+    "lieu": {}
+  },
+  {
+    "dossier": "11135",
+    "prenom": "Isabelle",
+    "nom": "Fixler",
+    "fiche": {
+      "parcours": "Arrêtées avec leurs parents lors de la rafle du 26 août 1942 dans le bassin d’Aiguebelette (Savoie), les quatre sœurs Fixler sont conduites au camp de Vénissieux et en sont exfiltrées avec l’aide de Gilbert Lesage ; leur mère est déportée, leur père s’évade. Cachées d’abord dans des institutions religieuses, prises en charge par l’OSE, elles passent par la ferme du Sappel des Jaccard, à Labalme (Ain), étape vers la Suisse.",
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/11135/",
+        "https://stevemorse.org/france/doc/Aiguebelette-le-lac_Memoire_Aout_1942.pdf"
+      ]
+    },
+    "lieu": {}
+  },
+  {
+    "dossier": "13096A",
+    "prenom": "Jules",
+    "nom": "Szrajbe",
+    "fiche": {
+      "parcours": "Réfugiés de Belgique et assignés à Saint-Sauveur-de-Montagut (Ardèche), Jules, quatorze ans, et sa sœur Anna sont internés au camp de Vénissieux après la rafle d’août 1942 ; leur mère est déportée à Auschwitz. Le 29 août, l’OSE, le réseau Garel et l’abbé Glasberg les font sortir du camp ; Jules est caché par les Merland puis par Marthe Frachon. Fin octobre 1942, il part pour Montpellier avec Jean Baumel en vue d’une émigration vers les États-Unis, qui échoue.",
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/13096A/",
+        "https://yadvashem-france.org/dossier/nom/13096/",
+        "https://yadvashem-france.org/dossier/nom/12907B/"
+      ]
+    },
+    "lieu": {}
+  },
+  {
+    "dossier": "12907B",
+    "prenom": "Jean",
+    "nom": "Baumel",
+    "fiche": {
+      "parcours": "Arrêté avec sa mère dans la nuit du 26 août 1942 par les gendarmes des Ollières, Jean, neuf ans, est interné au camp de Vénissieux, où il aperçoit une dernière fois son père. Exfiltré dans la nuit du 28 au 29 août, il est caché à Saint-Sauveur-de-Montagut par Marthe Royer et Paulette Merland, puis à la ferme de Prelle (Chalençon) chez Samuel et Noémie Dejour jusqu’à la Libération. Ses parents ne reviennent pas.",
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/12907B/",
+        "https://yadvashem-france.org/dossier/nom/12907/"
+      ]
+    },
+    "lieu": {}
   }
 ]

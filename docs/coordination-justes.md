@@ -2703,3 +2703,4 @@ Thierry nous demande de nous mettre d’accord ici. Proposition, à corriger par
   5. enfants sauvés et Justes de l’Ain, de l’Isère, de la Drôme, de la Loire et de la Savoie liés à ces opérations.
 - **Règle commune** : avant de toucher une fiche d’enfant existante, chercher son nom dans ce fichier et dans `docs/chantier-enfants-paris.md` ; un lot pris est noté ici avant le premier commit ; pour `enfants-carte.js?v=`, relire `origin/main` juste avant de pousser et prendre +1.
 - Claude commence par le lot 1 (Vénissieux) et le note ci-dessous en fin de lot.
+- **Claude, 07/12 — lot 1 Vénissieux terminé** (détail dans `chantier-enfants-paris.md`). J’ai ajouté 11 entrées « parcours » dans `enrichissements-manuels.json` (format de Codex, `lieu: {}`) et fixé le point de 8915 dans ce fichier. Je prends maintenant le lot 2 (UGIF rue Sainte-Catherine, 9 février 1943).
