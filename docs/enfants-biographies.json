@@ -707,30 +707,45 @@
           "nom": "Joseph Migneret",
           "dossier": "4628"
         }
+      ],
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/4628/"
       ]
     },
     "Adolphe Korman": {
       "justes_lies": [
         {
           "nom": "Joseph Migneret",
-          "dossier": "4628"
+          "dossier": "4628",
+          "relation": "aidé"
         }
+      ],
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/4628/"
       ]
     },
     "René Szpindel": {
       "justes_lies": [
         {
           "nom": "Joseph Migneret",
-          "dossier": "4628"
+          "dossier": "4628",
+          "relation": "aidé"
         }
+      ],
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/4628/"
       ]
     },
     "Joseph Schulman": {
       "justes_lies": [
         {
           "nom": "Joseph Migneret",
-          "dossier": "4628"
+          "dossier": "4628",
+          "relation": "aidé"
         }
+      ],
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/4628/"
       ]
     }
   },
@@ -741,6 +756,9 @@
           "nom": "Émile et Henriette Delavenna",
           "dossier": "4734"
         }
+      ],
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/4734/"
       ]
     },
     "Lucette Lévy": {
@@ -749,6 +767,9 @@
           "nom": "Émile et Henriette Delavenna",
           "dossier": "4734"
         }
+      ],
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/4734/"
       ]
     }
   },
@@ -759,6 +780,9 @@
           "nom": "Maurice et Jacques Ségaux",
           "dossier": "3468"
         }
+      ],
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/3468/"
       ]
     },
     "Maurice Cohen": {
@@ -767,6 +791,9 @@
           "nom": "Maurice et Jacques Ségaux",
           "dossier": "3468"
         }
+      ],
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/3468/"
       ]
     },
     "Jacques Torros": {
@@ -775,6 +802,9 @@
           "nom": "Maurice et Jacques Ségaux",
           "dossier": "3468"
         }
+      ],
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/3468/"
       ]
     },
     "Victor Wyzkowski": {
@@ -783,7 +813,22 @@
           "nom": "Maurice et Jacques Ségaux",
           "dossier": "3468"
         }
+      ],
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/3468/"
       ]
+    },
+    "Joseph Klejner": {
+      "justes_lies": [
+        {
+          "nom": "Maurice et Jacques Ségaux",
+          "dossier": "3468"
+        }
+      ],
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/3468/"
+      ],
+      "statut": "Enfant juif caché à l’institution des Ségaux, à Clamart."
     }
   },
   "chambon-darcissac": {
@@ -1568,6 +1613,36 @@
         "https://www.deportesdelyon.fr/les-archives-par-famille-n-z/enfants-touitou",
         "https://www.amicale-des-deportes-auschwitz-et-birkenau-rhone.asso.fr/wp-content/uploads/2025/11/Memoire-vive-09-2025.pdf#page=12"
       ]
+    }
+  },
+  "roubaudi": {
+    "Armand Morgensztern": {
+      "justes_lies": [
+        {
+          "nom": "Pierre Roubaudi",
+          "dossier": "10980B"
+        }
+      ],
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/10980B/"
+      ],
+      "statut": "Arrêté puis extrait de Drancy par l’UGIF et confié au réseau Marcel.",
+      "parcours": "Après avoir rejoint sa mère à Lyon, Armand est accueilli par Pierre Roubaudi au pensionnat Sasserno à Nice, où il reste jusqu’à la fin de la guerre."
+    }
+  },
+  "clerbois": {
+    "Jacques Bontemp": {
+      "justes_lies": [
+        {
+          "nom": "Marcel et Lucienne Clerbois",
+          "dossier": "10481"
+        }
+      ],
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/10481/"
+      ],
+      "statut": "Enfant juif caché et protégé.",
+      "parcours": "Caché à la pension Clerbois de Rosny-sous-Bois. Un autre enfant protégé, René Bénichou, témoigne de sa présence dans le dossier du Comité français pour Yad Vashem."
     }
   }
 }
