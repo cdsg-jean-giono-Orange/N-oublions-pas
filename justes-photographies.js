@@ -33761,3 +33761,12 @@ Object.assign(portraitsJustes, {
     "url": "https://yadvashem-france.org/dossier/nom/12635/"
   }
 });
+
+Object.assign(portraitsJustes, {
+  "creston-marguerite": {
+    "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/e6dc0cb88076cf81811e2d22195ff6de.jpg",
+    "legende": "Marguerite Creston, née Fadat",
+    "credit": "Comité français pour Yad Vashem",
+    "url": "https://yadvashem-france.org/dossier/nom/8917/"
+  }
+});
