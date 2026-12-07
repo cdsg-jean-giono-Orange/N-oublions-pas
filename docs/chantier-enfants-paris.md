@@ -423,3 +423,7 @@ Sept fiches existantes reliées aux identifiants de lieux du corpus : Nelly Lév
 ### 7 décembre 2026 · poste A · Lyon — plaque Gilbert-Dru
 
 Ajout du lieu `lyon-ecole-gilbert-dru` dans le corpus principal, adresse municipale actuelle (28-32 Grande rue de la Guillotière). David, Régine et Sylvain Gayero sont reliés à la plaque à partir de la notice du CDDEJ. Le lien scolaire Antoine-Charial de Sylvain est conservé. Trois fiches existantes reliées, zéro création nominative. Les liens documentent la commémoration sans déduire le lieu d’arrestation. Affichage public et coordonnées cartographiques à vérifier.
+
+### 7 décembre 2026 · poste A · Lyon / procès Barbie — famille Abergel
+
+Deux fiches existantes du socle enrichies : Simon et Joseph Abergel, arrêtés à Sain-Bel, internés à l’Antiquaille, déportés le 11 août 1944 au départ de Lyon-Perrache par le convoi 78. Leur sœur Anna a survécu ; les circonstances et l’identité d’éventuels sauveteurs restent à documenter. Une photo familiale de 1940 est signalée dans le Mémorial des enfants de Klarsfeld (lien source sur les fiches ; reproduction à vérifier). Le CHRD documente le convoi comme chef d’inculpation au procès. Deux enrichissements, aucune création. Le reste des lots Montluc, Izieu et rue Sainte-Catherine suit la répartition du poste B. [Intégration](https://github.com/cdsg-jean-giono-Orange/N-oublions-pas/commit/761cde61a577e70dc9e297a76c12e3e4bb1ef1ed). Affichage public à vérifier.
