@@ -447,3 +447,7 @@ Vérification nominative de treize fiches dans cinq dossiers CFYV : Ségaux (346
 ### 7 décembre 2026 · portraits sur les fiches enfants et Justes
 
 Les fiches enfants chargent la galerie des Justes à l’ouverture d’une fiche associée. Le rapprochement utilise le numéro de dossier et le nom du Juste. Contrôle sur les fichiers du dépôt : 605 fiches du corpus enfants sauvés peuvent afficher au moins une photo de Juste. Les portraits propres à l’enfant restent prioritaires. Quatre fiches ont été vérifiées avec une photo identifiée issue du dossier en complément : Jacob et David Bitton, Josette et Gérard Danon. L’image de David Bitton date de 1981–1982 et sa légende est conservée. Pour Jacob, la photo de groupe des époux Gubian est utilisée. Les photos de groupe identifiées sont légendées et la source est cliquable.
+
+### 7 décembre 2026 · photos des enfants sauvés
+
+50 fiches illustrées à partir des légendes nominatives des dossiers du Comité français pour Yad Vashem. Les légendes et liens d’origine sont conservés dans `docs/enfants-biographies.json`, qui complète les fiches et survit à la reconstruction de `docs/enfants-sauves.json`. Vérification des correspondances par dossier et identité, et réponse HTTP image pour les 46 fichiers distincts. Photos de groupe conservées avec leur légende. Les légendes génériques sans identification et les mentions qui désignent seulement des proches ont été écartées.
