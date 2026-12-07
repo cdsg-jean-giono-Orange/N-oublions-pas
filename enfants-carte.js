@@ -415,7 +415,89 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
     return record.justes.flatMap(nom => String(nom).split(/\s*;\s*/)).filter(Boolean).map(nom => ({ nom, dossier }));
   }
 
-  function appendSauveurs(card, record, child) {
+  let justesPhotoData;
+  function loadJustesPhotoData() {
+    if (!justesPhotoData) {
+      const library = new Promise((resolve, reject) => {
+        const script = document.createElement('script');
+        script.src = avecVersion('justes-photographies.js');
+        script.onload = () => resolve({
+          portraits: portraitsJustes, enfants: photosPersonnesAidees, dossiers: photosDossiersJustes
+        });
+        script.onerror = reject;
+        document.head.append(script);
+      });
+      const index = fetch(avecVersion('justes-france.json')).then(response => {
+        if (!response.ok) throw new Error('Index des Justes indisponible');
+        return response.json();
+      });
+      justesPhotoData = Promise.all([library, index]).then(([photos, data]) => {
+        const personnes = new Map();
+        for (const entry of data.personnes) {
+          const dossier = String(entry[4]).toUpperCase();
+          if (!personnes.has(dossier)) personnes.set(dossier, []);
+          personnes.get(dossier).push(entry);
+        }
+        return { ...photos, personnes };
+      }).catch(() => null);
+    }
+    return justesPhotoData;
+  }
+
+  function portraitsDesJustes(data, justes) {
+    const photos = new Map();
+    for (const { dossier, nom } of justes) {
+      const personnes = data.personnes.get(String(dossier).toUpperCase()) || [];
+      const mots = new Set(norm(nom).split(/[^\p{L}\p{N}]+/u));
+      for (const [slug, famille, prenom] of personnes) {
+        const portrait = data.portraits[slug];
+        if (!portrait?.image) continue;
+        const identite = norm(prenom + ' ' + famille).split(/[^\p{L}\p{N}]+/u);
+        if (!identite.every(mot => mots.has(mot))) continue;
+        const nomComplet = prenom + ' ' + famille;
+        const photoExistante = photos.get(portrait.image);
+        if (photoExistante) {
+          if (!photoExistante.legende.split(' et ').includes(nomComplet)) photoExistante.legende += ' et ' + nomComplet;
+          continue;
+        }
+        photos.set(portrait.image, {
+          image: portrait.image, legende: nomComplet,
+          source: portrait.credit || 'Galerie des Justes du projet',
+          url: portrait.url || './?vue=justes&dossier=' + encodeURIComponent(dossier) + '#justes'
+        });
+      }
+    }
+    if (!photos.size && justes.some(juste => String(juste.dossier) === '13171')) {
+      const photo = data.dossiers['13171']?.find(item => item.legende === 'Epoux Gubian');
+      if (photo?.image) photos.set(photo.image, { ...photo, source: photo.credit });
+    }
+    return [...photos.values()];
+  }
+
+  function photoEnfantDuDossier(data, child, justes) {
+    const nom = norm(nameOf(child));
+    for (const { dossier } of justes) {
+      const cle = String(dossier).toUpperCase();
+      if (cle === '12507' && ['josette danon', 'gerard danon'].includes(nom)) {
+        const photo = data.enfants[cle];
+        if (photo?.image) return { ...photo, source: photo.credit };
+      }
+      if (cle === '13171' && nom === 'jacob bitton') {
+        const photo = data.dossiers[cle]?.find(item => item.legende === 'Les deux enfants David et Jacob');
+        if (photo?.image) return { ...photo, source: photo.credit };
+      }
+      if (cle === '14558' && nom === 'david bitton') {
+        const photo = data.dossiers[cle]?.find(item => item.legende === 'David Bitton, personne sauvée, 1981-1982');
+        if (photo?.image) return {
+          ...photo, source: 'Comité français pour Yad Vashem',
+          url: 'https://yadvashem-france.org/dossier/nom/14558/'
+        };
+      }
+    }
+    return null;
+  }
+
+  function appendSauveurs(card, record, child, enfantSansPortrait) {
     const justes = justesOf(record, child);
     if (!justes.length) return;
     const box = el('section', '');
@@ -436,11 +518,18 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
       ligne.append(nom);
       box.append(ligne);
     }
-    if (record.photos_justes?.length) {
-      const photos = el('div', '');
-      appendJustesPhotos(photos, record);
-      box.append(photos);
-    }
+    const portraits = el('div', '');
+    portraits.className = 'enfant-portraits-justes';
+    box.append(portraits);
+    loadJustesPhotoData().then(data => {
+      if (!data || !box.isConnected) return;
+      const photos = portraitsDesJustes(data, justes);
+      appendJustesPhotos(portraits, { photos_justes: photos });
+      if (enfantSansPortrait) {
+        const photo = photoEnfantDuDossier(data, child, justes);
+        if (photo) enfantSansPortrait.append(figureEnfant(photo));
+      }
+    });
     for (const dossier of dossiers) {
       const actions = el('p', '');
       actions.style.cssText = 'display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0';
@@ -462,6 +551,7 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
       img.src = photo.image;
       img.alt = 'Photographie de ' + (photo.legende || 'Juste parmi les Nations');
       img.style.cssText = 'width:100%;height:auto;display:block';
+      img.loading = 'lazy';
       const caption = el('figcaption', photo.legende || '');
       caption.style.fontSize = '.75rem';
       caption.append(el('br', ''), newTabLink(photo.source || 'Source', photo.url));
@@ -599,23 +689,25 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
     return button;
   }
 
+  function figureEnfant(photo) {
+    const figure = el('figure', '');
+    figure.className = 'enfant-portrait';
+    const img = el('img', '');
+    img.src = photo.image;
+    img.alt = photo.legende;
+    const caption = el('figcaption', photo.legende);
+    caption.append(el('br', ''), newTabLink(photo.source, photo.url));
+    figure.append(img, caption);
+    return figure;
+  }
+
   function openBiography(record, child) {
     dialogName.textContent = nameOf(child);
     const card = dialogContent;
-    card.replaceChildren(el('p', child.statut || 'Parcours individuel à compléter.'));
-    for (const photo of child.photos || []) {
-      if (!photo.image) continue;
-      const figure = el('figure', '');
-      figure.className = 'enfant-portrait';
-      const img = el('img', '');
-      img.src = photo.image;
-      img.alt = photo.legende;
-      const caption = el('figcaption', photo.legende);
-      caption.append(el('br', ''), newTabLink(photo.source, photo.url));
-      figure.append(img, caption);
-      card.append(figure);
-    }
-
+    const portraits = el('div', '');
+    const photos = (child.photos || []).filter(photo => photo.image);
+    portraits.append(...photos.map(figureEnfant));
+    card.replaceChildren(el('p', child.statut || 'Parcours individuel à compléter.'), portraits);
 
     function section(title, values) {
       const known = values.filter(Boolean);
@@ -632,7 +724,7 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
       child.alias ? 'Autre nom ou graphie — ' + child.alias : '',
       child.parcours_ose ? 'Listes de l’OSE — ' + child.parcours_ose : ''
     ]);
-    appendSauveurs(card, record, child);
+    appendSauveurs(card, record, child, photos.length ? null : portraits);
     {
       const etapes = etapesOf(record);
       const p = parcoursOf(record);
