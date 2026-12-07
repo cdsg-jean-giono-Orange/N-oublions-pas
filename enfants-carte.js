@@ -210,7 +210,7 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
     const summary = document.getElementById('sauves-bilan');
     summary.textContent = saved.length + ' enfants cachés ou protégés et ' + returned.length + ' enfants revenus de déportation sont documentés dans nos fiches à ce jour.';
     const chiffre = document.getElementById('bandeau-sauves-chiffre');
-    if (chiffre) chiffre.textContent = (saved.length + returned.length) + ' enfants sauvés ou revenus de déportation documentés sur ce site, avec leur carte';
+    if (chiffre) chiffre.textContent = 'Sur ce site : ' + (saved.length + returned.length) + ' de ces enfants ont déjà leur fiche nominative et leur carte. La liste s’allonge au fil des recherches.';
     fillSavedSelect('sauves-ville', [...saved, ...returned].map(entry => entry.ville));
     fillSavedSelect('sauves-camp', [...saved, ...returned].flatMap(entry => entry.camps));
     applySavedFilters();
