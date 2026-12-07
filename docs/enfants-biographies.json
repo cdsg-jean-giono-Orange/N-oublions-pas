@@ -2236,5 +2236,63 @@
         }
       ]
     }
+  },
+  "sauves-dossier-13102": {
+    "Henri Konsens": {
+      "photos": [
+        {
+          "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/d9f72da2f1ea7db307ad5c946e977a0b.jpg",
+          "legende": "Germaine Charpentier avec Henri Konsens et Madeleine Abramowitch, les deux enfants accueillis, en 1942.",
+          "source": "Comité français pour Yad Vashem",
+          "url": "https://yadvashem-france.org/dossier/nom/13102/"
+        }
+      ]
+    },
+    "Madeleine Abramowitch": {
+      "photos": [
+        {
+          "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/d9f72da2f1ea7db307ad5c946e977a0b.jpg",
+          "legende": "Germaine Charpentier avec Henri Konsens et Madeleine Abramowitch, les deux enfants accueillis, en 1942.",
+          "source": "Comité français pour Yad Vashem",
+          "url": "https://yadvashem-france.org/dossier/nom/13102/"
+        }
+      ]
+    }
+  },
+  "sauves-dossier-14083": {
+    "Henri Dauman": {
+      "photos": [
+        {
+          "image": "https://yadvashem-france.org/wp-content/uploads/2022/02/Henri-Dauman-et-la-petite-fille-dAurélien-et-Julienne-Morin.jpg",
+          "legende": "Henri Dauman, adulte, avec la petite-fille d’Aurélien et Julienne Morin.",
+          "source": "Comité français pour Yad Vashem",
+          "url": "https://yadvashem-france.org/dossier/nom/14083/"
+        }
+      ]
+    }
+  },
+  "sauves-dossier-7286": {
+    "Albert Oler": {
+      "photos": [
+        {
+          "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/88328590fb4727e4de650593bcf4251e.jpg",
+          "legende": "Albert Oler au mariage de Yolande et Jean Charpentier.",
+          "source": "Comité français pour Yad Vashem",
+          "url": "https://yadvashem-france.org/dossier/nom/7286/"
+        }
+      ]
+    }
+  },
+  "sauves-dossier-7841": {
+    "Edmond Mizrahi": {
+      "photos": [
+        {
+          "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/34413f7db3573728b5caf361eb0434c8.jpg",
+          "legende": "Edmond Mizrahi lors de son intervention à Aurillac en juillet 1998.",
+          "source": "Comité français pour Yad Vashem",
+          "url": "https://yadvashem-france.org/dossier/nom/7841/"
+        }
+      ]
+    }
   }
 }
