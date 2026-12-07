@@ -314,7 +314,7 @@ Ouvrir un journal distinct quand un premier cas suffisamment précis est réuni.
 
 ### 7 décembre 2026 · poste B · sort des enfants déportés (chiffres et vocabulaire des sources)
 - Chiffres repris des sources : 11 402 enfants de moins de 18 ans déportés de France, dont 228 via la Belgique ; environ 300 survivants (estimation de Serge Klarsfeld, *French Children of the Holocaust*) ; 3 943 rescapés sur environ 74 000 déportés juifs de France (*Mémorial des 3943 rescapés*, 2018).
-- Vocabulaire : « déportés et assassinés », comme le Mémorial de la Shoah et Yad Vashem.
-- Règle d'affichage (`deportationOutcome`) : « déporté et assassiné » pour les moins de 12 ans, les moins de 16 ans des convois de 1942, les déportés à Sobibor, et toute fiche dont la source dit « aucun retour » ou « assassiné ». Pour les adolescents des convois de 1943-1944 : « retour non attesté », à vérifier dans le *Mémorial des 3943 rescapés*.
+- Vocabulaire (choix de Thierry, 7/12) : « mort en déportation » (mention du Journal officiel) et « revenu de déportation », registre pédagogique et déclaratif.
+- Règle d'affichage (`deportationOutcome`) : « mort en déportation » pour les moins de 12 ans, les moins de 16 ans des convois de 1942, les déportés à Sobibor, et toute fiche dont la source dit « aucun retour » ou « assassiné ». Pour les adolescents des convois de 1943-1944 : « retour non attesté », à vérifier dans le *Mémorial des 3943 rescapés*.
 - Bogue corrigé : les fiches d'Izieu affichaient « revenu de déportation » parce que leur champ `retour` contenait « Aucun retour de déportation ».
-- Version : `enfants-carte.js?v=38`.
+- Version : `enfants-carte.js?v=39`.

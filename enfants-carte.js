@@ -433,11 +433,10 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
   }
 
   // Devenir affiché dans la liste : déporté, revenu ou sauvé, pour que la colonne reflète les filtres.
-  // Sort d’un enfant déporté, d’après les chiffres et le vocabulaire des sources de référence :
+  // Sort d’un enfant déporté, d’après les chiffres des sources de référence ; vocabulaire déclaratif du Journal officiel (« mort en déportation ») :
   // Serge Klarsfeld estime à environ 300 les survivants parmi les 11 400 enfants déportés de France,
   // presque tous des adolescents des derniers convois de 1944 ; aucun ou presque aucun enfant de moins
-  // de 12 ans n’a survécu (hors Bergen-Belsen). Le Mémorial de la Shoah et Yad Vashem écrivent
-  // « déportés et assassinés ».
+  // de 12 ans n’a survécu (hors Bergen-Belsen).
   function returnedFrom(child) {
     return Boolean(child.retour) && !/^\s*aucun|non rentr|pas revenu/i.test(child.retour);
   }
@@ -465,7 +464,7 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
       const camp = child.camp || route?.destinations?.[0];
       const lieu = camp ? ' à ' + camp : '';
       const label = deportationOutcome(child) === 'assassine'
-        ? 'déporté et assassiné' + lieu + ' · convoi ' + child.convoi
+        ? 'mort en déportation' + lieu + ' · convoi ' + child.convoi
         : 'déporté' + lieu + ' · convoi ' + child.convoi + ' · retour non attesté';
       return { label, color: colors.rafle };
     }
@@ -554,7 +553,7 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
       child.retour,
       child.apres_guerre,
       convoy && !returnedFrom(child) && !child.devenir ? (deportationOutcome(child) === 'assassine'
-        ? 'Déporté et assassiné. Aucun retour n’est connu : selon Serge Klarsfeld, aucun ou presque aucun enfant de moins de 12 ans n’a survécu, et seuls environ 300 des 11 400 enfants déportés de France sont revenus.'
+        ? 'Mort en déportation. Aucun retour n’est connu : selon Serge Klarsfeld, aucun ou presque aucun enfant de moins de 12 ans n’a survécu, et seuls environ 300 des 11 400 enfants déportés de France sont revenus.'
         : 'Aucun retour attesté dans les sources consultées. Selon Serge Klarsfeld, environ 300 des 11 400 enfants déportés de France ont survécu, surtout des adolescents des convois de 1944 ; à vérifier dans le Mémorial des 3943 rescapés juifs de France (2018).') : ''
     ]);
 
