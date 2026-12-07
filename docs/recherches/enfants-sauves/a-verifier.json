@@ -300,6 +300,16 @@
   "motif": "nom de famille introuvable"
  },
  {
+  "dossier": "9947",
+  "prenom": "Claude",
+  "nom": "Bloch",
+  "age": null,
+  "annee": null,
+  "phrase": "éfugiée de Strasbourg à Saint-Laurent-sur-Saône depuis 1940, la famille Bloch voit sa maison saccagée et incendiée par des miliciens en mai 1944",
+  "source": "https://yadvashem-france.org/dossier/nom/9947/",
+  "motif": "homonyme déporté (même nom, prénom et année) dans le Mémorial de Serge Klarsfeld"
+ },
+ {
   "dossier": "12067",
   "prenom": "Jean",
   "nom": "Spiegel",

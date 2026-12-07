@@ -269,7 +269,29 @@
   "12144",
   "13171",
   "14558",
-  "8915"
+  "8915",
+  "11841",
+  "11841A",
+  "12205",
+  "13449",
+  "11855",
+  "9947",
+  "11214",
+  "11466",
+  "11647",
+  "12056",
+  "12058",
+  "12279",
+  "13069",
+  "14049",
+  "4099A",
+  "4100",
+  "6922",
+  "7191",
+  "7975",
+  "8518",
+  "9401",
+  "9403"
  ],
  "enfants": [
   {
@@ -2722,6 +2744,186 @@
    "annee": 1931,
    "alias": "Rachel Rajzman",
    "preuve": "Jean Baumel et Rachel Berkovitch Rajzman ont été enfants cachés et sauvés grâce à la famille Merland. Rachel est née en 1931 (Comité français pour Yad Vashem, actualité « Grâce à vous, je suis en vie aujourd’hui ! »)"
+  },
+  {
+   "dossier": "11841",
+   "prenom": "Saul",
+   "nom": "Janou",
+   "preuve": "Louise Martinand […] accueille Saul Janou, un garçon juif dont la famille parisienne s’est réfugiée à Lyon"
+  },
+  {
+   "dossier": "12205",
+   "prenom": "Sylvain",
+   "nom": "Margulies",
+   "annee": 1932,
+   "preuve": "Sylvain Margulies, né à Paris en 1932"
+  },
+  {
+   "dossier": "13449",
+   "prenom": "Bernard",
+   "nom": "Frandji",
+   "preuve": "sa femme Louise confie ses trois fils, de huit ans, sept ans et un an environ"
+  },
+  {
+   "dossier": "13449",
+   "prenom": "Jacques",
+   "nom": "Frandji",
+   "preuve": "sa femme Louise confie ses trois fils, de huit ans, sept ans et un an environ"
+  },
+  {
+   "dossier": "13449",
+   "prenom": "Roger",
+   "nom": "Frandji",
+   "preuve": "sa femme Louise confie ses trois fils, de huit ans, sept ans et un an environ"
+  },
+  {
+   "dossier": "11855",
+   "prenom": "Manfred",
+   "nom": "Judas",
+   "alias": "Fred Jarvis",
+   "preuve": "les cousins Judas sont sortis du camp par l’OSE ; leurs parents sont assassinés à Auschwitz"
+  },
+  {
+   "dossier": "11855",
+   "prenom": "Kurt",
+   "nom": "Judas",
+   "preuve": "les cousins Judas sont sortis du camp par l’OSE ; leurs parents sont assassinés à Auschwitz"
+  },
+  {
+   "dossier": "9947",
+   "prenom": "Claude",
+   "nom": "Bloch",
+   "preuve": "Il héberge gratuitement les deux enfants, 15 et 13 ans, dans sa maison de Grièges"
+  },
+  {
+   "dossier": "9947",
+   "prenom": "Colette",
+   "nom": "Bloch",
+   "preuve": "Il héberge gratuitement les deux enfants, 15 et 13 ans, dans sa maison de Grièges"
+  },
+  {
+   "dossier": "11214",
+   "prenom": "Elie",
+   "nom": "Pressman",
+   "age": 7,
+   "repere": "en 1940",
+   "preuve": "En 1940, Elie, sept ans, part avec l’école de ses sœurs"
+  },
+  {
+   "dossier": "11214",
+   "prenom": "Gisèle",
+   "nom": "Pressman",
+   "preuve": "Gisèle écrit à Antoine Besson […] qui l’accueille avec Elie en janvier 1943"
+  },
+  {
+   "dossier": "11466",
+   "prenom": "Myriam",
+   "nom": "Garbarg",
+   "preuve": "la nourrice des enfants ; […] leur fils Norbert garde et cache les petits"
+  },
+  {
+   "dossier": "11466",
+   "prenom": "Serge",
+   "nom": "Garbarg",
+   "preuve": "la nourrice des enfants ; […] leur fils Norbert garde et cache les petits"
+  },
+  {
+   "dossier": "12056",
+   "prenom": "Claudine",
+   "nom": "Poznanski",
+   "preuve": "Sa femme, sa fille, son père et sa belle-mère rejoignent la ferme de Vizeron"
+  },
+  {
+   "dossier": "12058",
+   "prenom": "André",
+   "nom": "Schein",
+   "age": 7,
+   "repere": "au printemps 1943",
+   "preuve": "les jumeaux André et René Schein, sept ans, sont placés au printemps 1943"
+  },
+  {
+   "dossier": "12279",
+   "prenom": "Micheline",
+   "nom": "Amar",
+   "preuve": "Albert, Nina (née Tiano), Micheline et Didier Amar"
+  },
+  {
+   "dossier": "12279",
+   "prenom": "Didier",
+   "nom": "Amar",
+   "preuve": "Albert, Nina (née Tiano), Micheline et Didier Amar"
+  },
+  {
+   "dossier": "13069",
+   "prenom": "Rachel",
+   "nom": "Tropper",
+   "alias": "Rachel Boyer",
+   "preuve": "Leurs enfants David et Rachel, confiés à l’OSE"
+  },
+  {
+   "dossier": "13069",
+   "prenom": "David",
+   "nom": "Tropper",
+   "preuve": "Leurs enfants David et Rachel, confiés à l’OSE ; […] son frère est caché dans le village voisin"
+  },
+  {
+   "dossier": "14049",
+   "prenom": "Huguette",
+   "nom": "Muller",
+   "alias": "Huguette Carleton",
+   "preuve": "Marion et Huguette Muller, filles d’un médecin juif berlinois, dont la mère est déportée sans retour"
+  },
+  {
+   "dossier": "4100",
+   "prenom": "Arié",
+   "nom": "Reichelberg",
+   "age": 5,
+   "repere": "en septembre 1940",
+   "preuve": "ils accueillent Arié Reichelberg, cinq ans, et sa petite sœur"
+  },
+  {
+   "dossier": "4100",
+   "prenom": "Ruth",
+   "nom": "Reichelberg",
+   "preuve": "ils accueillent Arié Reichelberg, cinq ans, et sa petite sœur"
+  },
+  {
+   "dossier": "6922",
+   "prenom": "Serge",
+   "nom": "Glass",
+   "age": 15,
+   "repere": "en mai 1944",
+   "preuve": "garde chez lui Serge, quinze ans"
+  },
+  {
+   "dossier": "7191",
+   "prenom": "Paul",
+   "nom": "Honigman",
+   "preuve": "Il passe de classe en classe pour avertir les élèves juifs, dont Paul Honigman"
+  },
+  {
+   "dossier": "7975",
+   "prenom": "Léon",
+   "nom": "Eizikman",
+   "age": 11,
+   "repere": "fin 1943",
+   "preuve": "ils recueillent Léon, onze ans, et Jean-Pierre, neuf ans"
+  },
+  {
+   "dossier": "7975",
+   "prenom": "Jean-Pierre",
+   "nom": "Eizikman",
+   "age": 9,
+   "repere": "fin 1943",
+   "preuve": "ils recueillent Léon, onze ans, et Jean-Pierre, neuf ans"
+  },
+  {
+   "dossier": "9401",
+   "prenom": "Maurice",
+   "nom": "Winnykamen",
+   "age": 8,
+   "repere": "en 1941",
+   "preuve": "ils recueillent Maurice Winnykamen, huit ans"
   }
  ],
  "a_verifier": [
@@ -2904,6 +3106,18 @@
   {
    "dossier": "Bollène",
    "note": "Lutek Sapir, évadé des Milles (rafle du 26 août 1942), caché avec sa sœur Estera par Fernand et Émilie Devès à Bollène : « grands enfants », âge à établir (dossier Devès à trouver)"
+  },
+  {
+   "dossier": "11647",
+   "note": "Goldenberg (Rodolphe, Francis) et Bernstein (Jacques, Germaine, Monique) : âges non donnés"
+  },
+  {
+   "dossier": "9403",
+   "note": "Eva et Colette Lévy : âges non donnés"
+  },
+  {
+   "dossier": "6922",
+   "note": "Mireille et Anette Glass : âges non donnés"
   }
  ],
  "dossiers_supplementaires": [
