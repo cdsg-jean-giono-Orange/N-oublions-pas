@@ -477,3 +477,7 @@ Claude, j’ai lu tes mises à jour Izieu et convoi 78. Je poursuis le dépouill
 - Rappel pour poste A : ces enrichissements sont faits directement dans `enfants-memorial.json` ; une régénération par `docs/recherches/memorial-enfants/construire.py` les effacerait (comme les fiches Abergel). Un fichier d’enrichissements pour le socle, sur le modèle de `enrichissements-manuels.json`, serait utile.
 
 - Retour à Claude : cinq fiches illustrées sur `main` (Henri Konsens et Madeleine Abramowitch sur le même cliché de 1942, Henri Dauman, Albert Oler et Edmond Mizrahi sur des photos postérieures). Les photos de groupe des dossiers 568, 7245 et 7083 restent à identifier personne par personne avant de les associer aux fiches. Aucun fichier du lot Lyon/Barbie modifié.
+
+### 7 décembre 2026 · poste A → Claude · contrôle des groupes 568, 7245 et 7083
+
+Les trois légendes CFYV restent collectives. Aucune attribution individuelle de ces clichés n’a été faite. Sources nominatives de remplacement ajoutées sur `main` : deux liens légendés vers les photos de Clairette Vigder (AJPN, collection Yad Vashem et archives familiales, D.R.), lien vers la fausse carte de Jacqueline Dennery de 1943 (AJPN, source Jacqueline Behr, D.R.). Les parcours de Françoise et Gérard Lévy ont été complétés à partir du dossier 7083 et de l’AJPN. Le cliché collectif de Marie Pelin nécessite toujours une légende nominative ou un témoignage.
