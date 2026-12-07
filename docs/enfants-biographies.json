@@ -1277,9 +1277,10 @@
         "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000026483804",
         "https://www.ajpn.org/personne-3786.html",
         "https://yadvashem-france.org/dossier/nom/8913/",
-        "https://www.amicale-des-deportes-auschwitz-et-birkenau-rhone.asso.fr/wp-content/uploads/2025/11/Memoire-vive-09-2025.pdf#page=12"
+        "https://www.amicale-des-deportes-auschwitz-et-birkenau-rhone.asso.fr/wp-content/uploads/2025/11/Memoire-vive-09-2025.pdf#page=12",
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-kadoshe"
       ],
-      "famille": "Leur sœur Anna figure sur une photo familiale de 1940. L’AJPN l’associe à l’aide d’Auguste Matringe, Juste parmi les Nations. Le dossier 8913 décrit son action collective à Saint-Fons et Saint-Pierre-la-Palud ; le parcours individuel d’Anna reste à préciser.",
+      "famille": "Leur sœur Anna figure sur une photo familiale de 1940. L’AJPN l’associe à l’aide d’Auguste Matringe, Juste parmi les Nations. Le dossier 8913 décrit son action collective à Saint-Fons et Saint-Pierre-la-Palud ; le parcours individuel d’Anna reste à préciser. Leur tante maternelle, Simy Kadosche, devenue Simone Lagrange, était la sœur de leur mère Fibi. Elle a survécu à sa déportation par le convoi 76.",
       "lieux_associes": [
         "lyon-antiquaille-plaque"
       ]
@@ -1303,9 +1304,10 @@
         "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000026483804",
         "https://www.ajpn.org/personne-3786.html",
         "https://yadvashem-france.org/dossier/nom/8913/",
-        "https://www.amicale-des-deportes-auschwitz-et-birkenau-rhone.asso.fr/wp-content/uploads/2025/11/Memoire-vive-09-2025.pdf#page=12"
+        "https://www.amicale-des-deportes-auschwitz-et-birkenau-rhone.asso.fr/wp-content/uploads/2025/11/Memoire-vive-09-2025.pdf#page=12",
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-kadoshe"
       ],
-      "famille": "Leur sœur Anna figure sur une photo familiale de 1940. L’AJPN l’associe à l’aide d’Auguste Matringe, Juste parmi les Nations. Le dossier 8913 décrit son action collective à Saint-Fons et Saint-Pierre-la-Palud ; le parcours individuel d’Anna reste à préciser.",
+      "famille": "Leur sœur Anna figure sur une photo familiale de 1940. L’AJPN l’associe à l’aide d’Auguste Matringe, Juste parmi les Nations. Le dossier 8913 décrit son action collective à Saint-Fons et Saint-Pierre-la-Palud ; le parcours individuel d’Anna reste à préciser. Leur tante maternelle, Simy Kadosche, devenue Simone Lagrange, était la sœur de leur mère Fibi. Elle a survécu à sa déportation par le convoi 76.",
       "lieux_associes": [
         "lyon-antiquaille-plaque"
       ]
@@ -1370,6 +1372,74 @@
       "sources": [
         "https://www.deportesdelyon.fr/les-archives-par-famille-n-z/enfants-wajcman",
         "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-mechally"
+      ]
+    },
+    "Pierre Wolff": {
+      "scolarite": "Élève de l’annexe du lycée Ampère, à Lyon, d’après les témoignages de ses camarades.",
+      "parcours": "Arrêté avec sa mère le 29 mai 1944 au domicile familial, rue de Boissac. Interné à l’Antiquaille du 30 mai au 19 juin. Transféré à Drancy le 21 juin, il est déporté avec ses parents par le convoi 76 du 30 juin 1944.",
+      "devenir": "Mort à Auschwitz le 4 juillet 1944.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-n-z/enfants-wolff"
+      ]
+    },
+    "Adolf Sowa": {
+      "alias": "Adolphe Svertch ou Swiercz, alias Sowa",
+      "parcours": "Arrêté avec sa mère en décembre 1941 en tentant de franchir la ligne de démarcation. Après une résidence forcée à Argenton-sur-Creuse, ils rejoignent son père à Lyon. Interné à l’Antiquaille du 8 au 27 juillet 1944, il est déporté avec ses parents par le convoi 77, à sept ans.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-n-z/adolphe-svertch-sowa-soroa-swiercz"
+      ],
+      "photos": [
+        {
+          "url": "https://www.deportesdelyon.fr/les-archives-par-famille-n-z/adolphe-svertch-sowa-soroa-swiercz",
+          "legende": "Plaque des enfants internés à l’Antiquaille, où figure Adolphe Svertch",
+          "source": "CDDEJ"
+        }
+      ]
+    },
+    "Charly Kauffman": {
+      "alias": "Charly Gérard Kaufmann, alias Charles Leroy",
+      "parcours": "Arrêté début juillet 1944 à Lyon lors d’une rafle attribuée à la Milice par le CDDEJ. Déporté par le convoi 77 du 31 juillet 1944. Les sources divergent sur son année de naissance et sur le lieu et la date de sa mort en déportation.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-kauffman",
+        "https://www.ajpn.org/arrestation-1-69123.html"
+      ]
+    },
+    "Jacques Sapoval": {
+      "alias": "Jacques Joël Abraham Sapoval",
+      "parcours": "Arrêté avec ses parents Jean et Rosalie par des miliciens à la terrasse d’un café. Déporté avec eux par le convoi 76 du 30 juin 1944, à six ans.",
+      "devenir": "Mort à Auschwitz le 5 juillet 1944 selon le Journal officiel.",
+      "sources": [
+        "https://www.klarsfeldfoundation.org/publications/Bul-Additif_N%C2%B09-s.pdf#page=127",
+        "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000756043"
+      ],
+      "photos": [
+        {
+          "url": "https://www.klarsfeldfoundation.org/publications/Bul-Additif_N%C2%B09-s.pdf#page=127",
+          "legende": "Portrait de Jacques Sapoval",
+          "source": "Mémorial de Serge Klarsfeld, additif no 9, p. 127"
+        }
+      ]
+    },
+    "Robert Grincer": {
+      "alias": "Robert Gringer (Gryngier), Rywen Gringer",
+      "parcours": "Né à Varsovie et domicilié rue Malherbe à Lyon, il est déporté à dix-sept ans par le convoi 77 du 31 juillet 1944. La liste de Convoi 77 l’inscrit sous le prénom Rywen, né le 19 octobre 1926, date différente de celle du socle.",
+      "sources": [
+        "https://klarsfeldfoundation.org/publications/ADDITIF%2011.pdf",
+        "https://convoi77.org/liste-des-deportes-du-convoi-77/"
+      ],
+      "photos": [
+        {
+          "url": "https://klarsfeldfoundation.org/publications/ADDITIF%2011.pdf",
+          "legende": "Portrait légendé Robert Gringer",
+          "source": "Mémorial de Serge Klarsfeld, additif no 11, p. 77"
+        }
+      ]
+    },
+    "Charles Morgan": {
+      "age_evenement": 16,
+      "age_repere": "au départ du convoi 76, le 30 juin 1944",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-convois"
       ]
     }
   },
@@ -1648,6 +1718,13 @@
       "sources": [
         "https://www.deportesdelyon.fr/les-archives-par-famille-n-z/enfants-touitou",
         "https://www.amicale-des-deportes-auschwitz-et-birkenau-rhone.asso.fr/wp-content/uploads/2025/11/Memoire-vive-09-2025.pdf#page=12"
+      ]
+    },
+    "Simy Kadosche": {
+      "alias": "Simone Lagrange",
+      "famille": "Simy était la sœur de Fibi Abergel et la tante maternelle de Simon et Joseph Abergel, déportés par le convoi 78.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-kadoshe"
       ]
     }
   },
@@ -2574,6 +2651,25 @@
       "devenir": "Morte en déportation.",
       "sources": [
         "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-koppel"
+      ]
+    },
+    "René Lyon": {
+      "alias": "René Simon Lyon",
+      "parcours": "Arrêté le 24 mai 1944 à deux ans. Son passage à l’Antiquaille figure dans le cahier de Mme Cahen. Déporté par le convoi 76 du 30 juin 1944 avec sa mère Rosa et son grand-père Benjamin.",
+      "devenir": "Mort à Auschwitz-Birkenau le 5 juillet 1944.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-lyon"
+      ]
+    }
+  },
+  "memorial-noiretable": {
+    "Claude Hirsch": {
+      "scolarite": "Le CDDEJ documente sa scolarité à Colmar, Quarré-les-Tombes, Saint-Geniès et Nîmes.",
+      "parcours": "Réfugié avec sa famille à Noirétable, arrêté par la Milice selon les sources concordantes sur l’auteur de l’arrestation, qui divergent sur le lieu précis. Transféré à Drancy puis déporté à Auschwitz par le convoi 76 du 30 juin 1944.",
+      "retour": "Revenu de déportation. Son témoignage est conservé par la Fondation pour la mémoire de la Shoah.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-hirsch",
+        "https://www.fondationshoah.org/Collection-temoignages/matricule-16689-claude-hirsch"
       ]
     }
   }
