@@ -8,6 +8,14 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
   const firstName = document.getElementById('enfant-prenom');
   const firstNameChoice = document.getElementById('enfant-prenom-choix');
   const dialog = document.getElementById('enfant-fiche');
+  // La fiche d’un enfant se ferme aussi en cliquant à côté (sur le fond grisé).
+  dialog?.addEventListener('click', event => {
+    const box = dialog.getBoundingClientRect();
+    if (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom) dialog.close();
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && !dialog?.open && typeof deselectPlace === 'function') deselectPlace();
+  });
   const dialogName = document.getElementById('enfant-fiche-nom');
   const dialogContent = document.getElementById('enfant-fiche-contenu');
   const selection = document.getElementById('enfant-selection');
@@ -822,6 +830,16 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
 
   let matchesByPlace = new Map();
 
+  // Fermer la fiche d’un lieu : un second clic sur la pastille, la croix de la bulle, le bouton « Fermer » ou la touche Échap.
+  function deselectPlace() {
+    if (!selected) return;
+    const marker = markers.get(selected);
+    selected = null;
+    childLimit = pageSize;
+    marker?.closePopup();
+    draw();
+  }
+
   function renderPanel() {
     panel.replaceChildren();
     const shortlist = selected ? visible.filter(record => record.id === selected) : visible;
@@ -830,8 +848,16 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
     if (place) {
       const clear = el('button', 'Afficher tous les résultats du filtre');
       clear.type = 'button';
-      clear.onclick = () => { selected = null; childLimit = pageSize; draw(); };
-      selection.append(el('h4', place.name));
+      clear.onclick = deselectPlace;
+      const fermer = el('button', '✕ Fermer');
+      fermer.type = 'button';
+      fermer.className = 'fermer-lieu';
+      fermer.setAttribute('aria-label', 'Fermer la fiche de ce lieu et revenir à tous les résultats');
+      fermer.onclick = deselectPlace;
+      const entete = el('div', '');
+      entete.className = 'selection-entete';
+      entete.append(el('h4', place.name), fermer);
+      selection.append(entete);
       if (place.date) selection.append(el('p', formatDate(place.date)));
       if (place.faits) selection.append(el('p', place.faits));
       appendJustes(selection, place);
@@ -921,7 +947,12 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
       const link = newTabLink('Ouvrir la fiche du lieu', 'enfants.html#lieu-' + record.id);
       pop.append(el('strong', record.name), el('p', record.categories.map(category => labels[category]).join(' · ')), link);
       marker.bindPopup(pop);
+      // Croix de la bulle : on referme aussi la fiche du lieu (après coup, pour ne pas gêner le clic sur une autre pastille).
+      marker.on('popupclose', () => setTimeout(() => {
+        if (selected === record.id && !document.querySelector('#carte-enfants .leaflet-popup, .leaflet-popup')) deselectPlace();
+      }, 0));
       marker.on('click', () => {
+        if (selected === record.id && !marker.isPopupOpen()) { deselectPlace(); return; }
         selected = record.id;
         childLimit = pageSize;
         const card = document.getElementById('lieu-' + record.id);

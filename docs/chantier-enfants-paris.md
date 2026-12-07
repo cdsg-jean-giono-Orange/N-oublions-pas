@@ -326,3 +326,7 @@ Ouvrir un journal distinct quand un premier cas suffisamment précis est réuni.
 
 ### 7 décembre 2026 · poste B · carte des enfants traqués sans les sauvetages
 - Case « Sauvetages et refuges » retirée de l’onglet « Enfants traqués et déportés » : les pastilles vertes et les fiches « caché et sauvé » n’y apparaissent plus ; elles restent dans l’onglet « Ils ont été sauvés ». Les lieux mixtes (Izieu, écoles-refuges) restent affichés par leur autre catégorie. `enfants-carte.js?v=42`.
+
+### 7 décembre 2026 · poste B · ergonomie : fermer une fiche
+- Carte des enfants traqués : un second clic sur une pastille, la croix de la bulle, le bouton « ✕ Fermer » (nouveau, en haut de la fiche du lieu dans la colonne) ou la touche Échap referment la fiche du lieu et rendent tous les résultats.
+- Fiche d’un enfant (fenêtre) : se ferme aussi par un clic sur le fond grisé. `enfants-carte.js?v=43`.
