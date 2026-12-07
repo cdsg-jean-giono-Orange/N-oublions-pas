@@ -39,7 +39,8 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
   let records = [];
   const linkedChildren = new Map();
   let visible = [];
-  let activeCategories = new Set(['rafle', 'ecole', 'refuge', 'plaque', 'domicile']);
+  // Les sauvetages ont leur carte dans l’onglet « Ils ont été sauvés » : la carte des enfants traqués ne les affiche pas.
+  let activeCategories = new Set(['rafle', 'ecole', 'plaque', 'domicile']);
   const pageSize = 100;
   let childLimit = pageSize;
   let map = null;

@@ -323,3 +323,6 @@ Ouvrir un journal distinct quand un premier cas suffisamment précis est réuni.
 - Script `docs/recherches/enfants-sauves/parcours.py` → `docs/enfants-parcours.json` : type de refuge par dossier (famille d’accueil, ferme/village, couvent-pensionnat-école-hospice, maison d’enfants ou réseau, passage Suisse/Espagne) et étapes géolocalisées.
 - Flèche tracée seulement si le dossier décrit un déplacement (venue de, puis, passage, sortir de Drancy, Suisse…) ; dossiers relus et exclus à la main : 10589A, 4599, 3518, 12747 (lieux des Justes, pas trajet de l’enfant). 20 dossiers / 23 enfants avec trajet.
 - Classement automatique à partir du récit : à vérifier dossier par dossier. Encart « Leurs parcours » avec boutons filtrants ; section « Parcours » dans la fiche. `enfants-carte.js?v=41`.
+
+### 7 décembre 2026 · poste B · carte des enfants traqués sans les sauvetages
+- Case « Sauvetages et refuges » retirée de l’onglet « Enfants traqués et déportés » : les pastilles vertes et les fiches « caché et sauvé » n’y apparaissent plus ; elles restent dans l’onglet « Ils ont été sauvés ». Les lieux mixtes (Izieu, écoles-refuges) restent affichés par leur autre catégorie. `enfants-carte.js?v=42`.
