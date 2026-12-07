@@ -419,3 +419,7 @@ Une fiche ajoutée après recherche des variantes Gayaro/Gayero dans le socle et
 ### 7 décembre 2026 · poste A · Lyon — liens cliquables Mazenod et Antoine-Charial
 
 Sept fiches existantes reliées aux identifiants de lieux du corpus : Nelly Lévy, Denise et Paulette Krampner, Esther Carmona, Jacques et Suzanne Alharal à Mazenod ; Sylvain Gayero à Antoine-Charial. Pour Jacques Alharal, Mazenod est le lieu de commémoration ; sa scolarité au lycée Ampère reste indiquée. Aucun nouveau nom ni portrait ajouté. Sources : notices du CDDEJ déjà dans les biographies et registre AMDR 2268W/1 cité pour Sylvain. Les deux identifiants de lieux ont été vérifiés dans le corpus principal. [Intégration](https://github.com/cdsg-jean-giono-Orange/N-oublions-pas/commit/5b2ab424006582126f031844016eedcdcaf42e48). Affichage public à vérifier.
+
+### 7 décembre 2026 · poste A · Lyon — plaque Gilbert-Dru
+
+Ajout du lieu `lyon-ecole-gilbert-dru` dans le corpus principal, adresse municipale actuelle (28-32 Grande rue de la Guillotière). David, Régine et Sylvain Gayero sont reliés à la plaque à partir de la notice du CDDEJ. Le lien scolaire Antoine-Charial de Sylvain est conservé. Trois fiches existantes reliées, zéro création nominative. Les liens documentent la commémoration sans déduire le lieu d’arrestation. Affichage public et coordonnées cartographiques à vérifier.
