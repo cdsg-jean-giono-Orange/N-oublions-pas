@@ -143,7 +143,10 @@ MANUELS = {
 RELEVE = json.load(open(os.path.join(ICI, 'releve-dossiers.json'), encoding='utf-8')) if os.path.exists(os.path.join(ICI, 'releve-dossiers.json')) else {'enfants': []}
 REPERES = {}
 NAISSANCES_TEXTE = {}
+DISTINCTS = set()   # (dossier, prénom) : identité vérifiée à la main comme distincte de l’homonyme déporté (champ « distinct_klarsfeld » du relevé, avec sa justification)
 for _e in RELEVE['enfants']:
+    if _e.get('distinct_klarsfeld'):
+        DISTINCTS.add((_e['dossier'], _e['prenom']))
     MANUELS.setdefault(_e['dossier'], []).append((_e['prenom'], _e['nom'], _e.get('age'), _e.get('annee'), _e.get('alias') or ''))
     REPERES[(_e['dossier'], _e['prenom'])] = _e.get('repere')
     if _e.get('annee_texte'):
@@ -292,7 +295,9 @@ def main():
                 ref = re.search(r'(19[34]\d)', (REPERES.get((str(x.get('numero')), prenom)) or '') + ' ' + (x.get('periode') or ''))
                 an_estime = int(ref.group(1)) - age if ref else None
             proches = {str(an_estime + d_) for d_ in (-1, 0, 1)} if an_estime else set()
-            if (an and any((norm(nom), t, str(an)) in dep for t in norm(prenom).split())) or \
+            if (str(x.get('numero')), prenom) in DISTINCTS:
+                pass
+            elif (an and any((norm(nom), t, str(an)) in dep for t in norm(prenom).split())) or \
                any((norm(nom), t, a_) in dep for t in norm(prenom).split() for a_ in proches) or \
                (not an and age is None and any((norm(nom), t) in dep_sans_annee for t in norm(prenom).split())):
                 cas['motif'] = 'homonyme déporté (même nom, prénom et année) dans le Mémorial de Serge Klarsfeld'

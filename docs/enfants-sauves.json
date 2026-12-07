@@ -20378,13 +20378,21 @@
      "age_non_documente": true,
      "statut": "Enfant caché et sauvé, protégé par Henri et Lucienne Sebille (née Gombault) (Justes parmi les Nations, dossier 6890A).",
      "sources": [
-      "https://yadvashem-france.org/dossier/nom/6890a/"
+      "https://yadvashem-france.org/dossier/nom/6890a/",
+      "https://yadvashem-france.org/dossier/nom/9403/"
      ],
      "justes_lies": [
       {
        "nom": "Henri et Lucienne Sebille (née Gombault)",
        "dossier": "6890A"
+      },
+      {
+       "nom": "Pierre Lemoulle",
+       "dossier": "9403"
       }
+     ],
+     "lieux_associes": [
+      "sauves-dossier-9403"
      ]
     }
    ],
@@ -25764,6 +25772,21 @@
     "https://yadvashem-france.org/dossier/nom/9947/"
    ],
    "enfants": [
+    {
+     "nom": "Bloch",
+     "prenom": "Claude",
+     "age_non_documente": true,
+     "statut": "Enfant caché et sauvé, protégé par Alexandre Nicolot (Justes parmi les Nations, dossier 9947).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/9947/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Alexandre Nicolot",
+       "dossier": "9947"
+      }
+     ]
+    },
     {
      "nom": "Bloch",
      "prenom": "Colette",
@@ -37201,6 +37224,82 @@
    "approximate": true
   },
   {
+   "id": "sauves-dossier-11647",
+   "name": "Dressy · enfants protégés par Sylvie et Gilbert Debroux (née Gallet)",
+   "lieu": "Dressy, Albens (Savoie)",
+   "departement": "Savoie",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Accueillir une famille juive en fuite et la guider vers une cachette en montagne · Début 1943–Libération",
+   "justes": [
+    "Sylvie et Gilbert Debroux (née Gallet)"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/11647/"
+   ],
+   "enfants": [
+    {
+     "nom": "Bernstein",
+     "prenom": "Monique",
+     "naissance": "1935",
+     "statut": "Enfant caché et sauvé, protégé par Sylvie et Gilbert Debroux (née Gallet) (Justes parmi les Nations, dossier 11647).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/11647/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Sylvie et Gilbert Debroux (née Gallet)",
+       "dossier": "11647"
+      }
+     ]
+    },
+    {
+     "nom": "Goldenberg",
+     "prenom": "Francis",
+     "alias": "Francis Richard",
+     "naissance": "1944",
+     "statut": "Enfant caché et sauvé, protégé par Sylvie et Gilbert Debroux (née Gallet) (Justes parmi les Nations, dossier 11647).",
+     "sources": [
+      "https://yadvashem-france.org/dossier/nom/11647/"
+     ],
+     "justes_lies": [
+      {
+       "nom": "Sylvie et Gilbert Debroux (née Gallet)",
+       "dossier": "11647"
+      }
+     ]
+    }
+   ],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/5f42088a47d80921636dac6839e563eb.jpg",
+     "legende": "Photo de famille",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11647/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/fe7464faf854cb17c5d89bb4591cdd77.jpg",
+     "legende": "Rodolphe et Charlotte Goldenberg avec deux enfants de la famille Debroux, Dressy, 1961",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11647/"
+    },
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/aa78cb306a12cc674734deae7c6e2543.jpg",
+     "legende": "Rodolphe et Charlotte Goldenberg, Dressy, 1961",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/11647/"
+    }
+   ],
+   "dossier": "11647",
+   "commune": "Albens",
+   "point": [
+    45.786,
+    5.915
+   ],
+   "approximate": true
+  },
+  {
    "id": "sauves-dossier-11648",
    "name": "La Bâtie-Neuve · enfants protégés par Louis et Marguerite Taix (née Allemand)",
    "lieu": "La Bâtie-Neuve (Hautes-Alpes)",
@@ -38409,6 +38508,38 @@
    "point": [
     45.694,
     5.904
+   ],
+   "approximate": true
+  },
+  {
+   "id": "sauves-dossier-9403",
+   "name": "Notre-Dame-de-Bellecombe · enfants protégés par Pierre Lemoulle",
+   "lieu": "Notre-Dame-de-Bellecombe (Savoie)",
+   "departement": "Savoie",
+   "categories": [
+    "refuge"
+   ],
+   "faits": "Établir de fausses cartes et organiser une alerte par le bureau de poste · 1942–Libération",
+   "justes": [
+    "Pierre Lemoulle"
+   ],
+   "sources": [
+    "https://yadvashem-france.org/dossier/nom/9403/"
+   ],
+   "enfants": [],
+   "photos_justes": [
+    {
+     "image": "https://yadvashem-france.org/wp-content/uploads/2020/08/6890910ba842228bad22572dd3d6f624.jpg",
+     "legende": "Photographie publiée dans le dossier",
+     "source": "Comité français pour Yad Vashem",
+     "url": "https://yadvashem-france.org/dossier/nom/9403/"
+    }
+   ],
+   "dossier": "9403",
+   "commune": "Notre-Dame-de-Bellecombe",
+   "point": [
+    45.792,
+    6.552
    ],
    "approximate": true
   },

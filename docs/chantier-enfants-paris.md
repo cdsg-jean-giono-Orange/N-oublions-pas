@@ -511,3 +511,10 @@ Cinq fiches existantes enrichies sur `main` : Etty et Georges Wrobel (7930), Sol
 - Isère absente du fichier local des dossiers : à reprendre depuis le site du CFYV.
 - Piste Sandmann : aucun dossier de Juste au nom de Savarin dans le fichier local (Indre) ; à chercher au CFYV.
 - **Samuel Pintel** (Izieu, parti avant la rafle) : relié au dossier de Justes 7585 (Alexis et Jeanne Bosselut, Paris 10e). `construire.py` ne le duplique pas dans les enfants sauvés puisqu’il est déjà dans le corpus principal ; le statut de sa fiche d’Izieu le mentionne désormais. L’ordre entre le refuge chez les Bosselut et le séjour à Izieu reste à préciser.
+
+### 7 décembre 2026 · poste B · lot 5 bis : cas laissés à vérifier (Savarin, Goldenberg/Bernstein, Lévy, Glass, Bloch)
+- **Savarin** (famille qui aurait caché Eddy Sandmann) : aucun dossier de Juste trouvé, ni au CFYV ni dans le fichier local. Piste close jusqu’à nouvelle source ; la fiche Sandemain reste inchangée.
+- **Goldenberg / Bernstein (11647)** : d’après le dossier du CFYV, deux enfants : **Monique Bernstein** (née en 1935) et **Francis Goldenberg** (né en janvier 1944, alias Francis Richard). Les autres personnes du dossier sont adultes. Nouveau lieu : 944 enfants sauvés dans 687 dossiers.
+- **Eva et Colette Lévy (9403)** : Eva est la mère, Colette avait 12 ans. Colette existe déjà sous le dossier 6890A (alias Colette Emerique), qui est désormais lié au lieu 9403 : pas de doublon.
+- **Glass (6922)** : Mireille et Anette sont adultes (« Mme ») ; seul Serge (né en 1929) est un enfant, déjà en fiche. Maurice Garavel a aussi aidé la famille.
+- **Claude Bloch (9947, Grièges)** : distinct des deux Claude Bloch nés en 1928 du Mémorial Klarsfeld (Haguenau, déporté de Poitiers ; Lyon, témoin de Montluc). Il est réintégré grâce au nouveau champ `distinct_klarsfeld` du relevé, que `construire.py` lit pour lever le contrôle des homonymes au cas par cas (avec la justification écrite).
