@@ -22840,6 +22840,21 @@
         "https://www.consistoireregionaldelyon.org/wp-content/uploads/202204.pdf#page=7"
       ],
       "enfants": []
+    },
+    {
+      "id": "lyon-antiquaille-plaque",
+      "name": "Hôpital de l’Antiquaille · plaque des enfants internés",
+      "lieu": "Lyon 5ᵉ",
+      "departement": "69",
+      "address": "Esplanade Saint-Pothin, 69005 Lyon",
+      "categories": [
+        "plaque"
+      ],
+      "faits": "Plaque posée en 2020 à l’emplacement de l’ancien hôpital. Elle commémore 75 enfants juifs internés de février à août 1944. L’Amicale indique que 47 ont été déportés et assassinés.",
+      "sources": [
+        "https://www.amicale-des-deportes-auschwitz-et-birkenau-rhone.asso.fr/wp-content/uploads/2025/11/Memoire-vive-09-2025.pdf#page=12"
+      ],
+      "enfants": []
     }
   ]
 }
