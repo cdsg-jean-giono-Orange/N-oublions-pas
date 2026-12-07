@@ -2436,5 +2436,55 @@
         "https://www.ajpn.org/personne-Diane-Wolfowicz-14316.html"
       ]
     }
+  },
+  "sauves-dossier-8419": {
+    "Berthe Weinberg": {
+      "statut": "Jeune Juive cachée et sauvée, âgée de 19 ans en février 1944 selon le Comité français pour Yad Vashem.",
+      "age_non_documente": false,
+      "age_evenement": 19,
+      "age_repere": "lors de sa mise à l’abri en février 1944",
+      "parcours": "En février 1944, René et Élie Fournier conduisent Berthe et ses parents auprès d’Alphonse Rémézy, qui les cache dans son caveau familial. Après un passage chez Émile et Albertine Fournier, Berthe est accueillie à Saumane par Henri et Paulette Fournier. Ses parents sont hébergés par Raymond et Hélène Fournier. En avril, la famille quitte les Cévennes pour la Haute-Loire.",
+      "justes_lies": [
+        {
+          "nom": "Henri et Paulette Fournier",
+          "dossier": "8419"
+        },
+        {
+          "nom": "Émile et Albertine Fournier",
+          "dossier": "8419"
+        },
+        {
+          "nom": "Alphonse Rémézy",
+          "dossier": "8420"
+        },
+        {
+          "nom": "René Fournier",
+          "dossier": "8419B"
+        },
+        {
+          "nom": "Élie Fournier",
+          "dossier": "8419C"
+        }
+      ],
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/8419/",
+        "https://yadvashem-france.org/dossier/nom/8420/",
+        "https://yadvashem-france.org/dossier/nom/8419A/",
+        "https://yadvashem-france.org/wp-content/uploads/2020/08/revue-trimestrielledu-club-cevenol.pdf",
+        "https://yadvashem-france.org/wp-content/uploads/2020/08/Nimes-memoire-du-19-decembre-1999.pdf"
+      ],
+      "documents": [
+        {
+          "legende": "Témoignage de René Weinberg et photographie légendée d’Hélène Fournier à la tribune",
+          "source": "Causses et Cévennes, p. 213 · photographie Michel Sinic",
+          "url": "https://yadvashem-france.org/wp-content/uploads/2020/08/revue-trimestrielledu-club-cevenol.pdf#page=5"
+        },
+        {
+          "legende": "Les familles Fournier et Rémézy honorées à Saumane en 1999",
+          "source": "Nîmes mémoire, 19 décembre 1999",
+          "url": "https://yadvashem-france.org/wp-content/uploads/2020/08/Nimes-memoire-du-19-decembre-1999.pdf"
+        }
+      ]
+    }
   }
 }
