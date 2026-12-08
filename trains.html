@@ -650,7 +650,10 @@ function bilan(){
     const p = el('p',null,'note');
     const source = el('a','Étude Labeau–Doulut ↗');
     source.href = repere.source; source.target = '_blank'; source.rel = 'noopener';
-    p.append(nb(couverts.length)+' sur '+nb(repere.total)+' convois du périmètre historique identifiés sur la carte. La liste 81 est rattachée au transport mixte I.252. Malines et la liste 82 restent consultables hors de ce compteur. ',source);
+    p.append(nb(couverts.length)+' convois identifiés par rapprochement des listes détaillées. La liste 81 est rattachée au transport mixte I.252. Malines et la liste 82 restent consultables hors de ce décompte. Le tableau récapitulatif Labeau–Doulut annonce '+nb(repere.total)+' convois, dont 69 pour Auschwitz, tandis que le relevé détaillé des convois publié par la gare de Bobigny en détaille 68 pour Auschwitz. ',source,' · ');
+    const bobigny = el('a','Tableau des convois de Bobigny ↗');
+    bobigny.href = 'https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf'; bobigny.target = '_blank'; bobigny.rel = 'noopener';
+    p.append(bobigny);
     z.append(p);
   }
   if(b.tsiganes){const n=doc('tsiganes'),li=el('div',null,'ligne');li.append(el('span','Déportation des Tsiganes'),el('span'),el('span',nb(n)+' ('+b.tsiganes.documentes+')'));z.append(li);z.append(el('p',b.tsiganes.note,'note'));}
