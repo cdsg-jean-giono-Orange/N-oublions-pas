@@ -1089,12 +1089,13 @@
       ]
     },
     "Régine Gayero": {
-      "scolarite": "Élève commémorée sur la plaque Gilbert Dru.",
+      "scolarite": "Élève commémorée sur la plaque Gilbert Dru. Son nom figure sur la plaque de l’école Antoine-Charial (Lyon 3e), dévoilée le 27 avril 2023.",
       "parcours": "Arrêtée le 5 mai 1944 au domicile familial, 21 rue des Passants (aujourd’hui rue Louis-Dansard), au retour de l’école. Elle est brièvement confiée à la famille Laloum par l’UGIF. Transfert à Drancy, puis déportation le 30 mai 1944 par le convoi 75.",
       "devenir": "Morte en déportation.",
       "sources": [
         "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-gayero",
-        "https://www.deportesdelyon.fr/les-commemorations-2022"
+        "https://www.deportesdelyon.fr/les-commemorations-2022",
+        "https://www.deportesdelyon.fr/les-commmorations-2023"
       ],
       "lieux_associes": [
         "lyon-ecole-gilbert-dru"
@@ -1102,7 +1103,7 @@
     },
     "Sylvain Gayero": {
       "alias": "Sabetaï Gayero",
-      "scolarite": "Scolarité documentée à l’école Antoine-Charial. Commémoré sur la plaque de l’école Gilbert Dru, dévoilée en février 2022. Il est aussi commémoré à Antoine-Charial, où un registre atteste sa scolarité.",
+      "scolarite": "Scolarité documentée à l’école Antoine-Charial. Commémoré sur la plaque de l’école Gilbert Dru, dévoilée en février 2022. Son nom figure sur la plaque de l’école Antoine-Charial (Lyon 3e), dévoilée le 27 avril 2023.",
       "parcours": "Arrêté le 5 mai 1944 au domicile familial, 21 rue des Passants (aujourd’hui rue Louis-Dansard). Transfert à Drancy, puis déportation le 30 mai 1944 par le convoi 75.",
       "devenir": "Mort en déportation.",
       "sources": [
@@ -1116,12 +1117,13 @@
       ]
     },
     "David Gayero": {
-      "scolarite": "Son nom figure sur la plaque Gilbert Dru.",
+      "scolarite": "Son nom figure sur la plaque Gilbert Dru. Son nom figure sur la plaque de l’école Antoine-Charial (Lyon 3e), dévoilée le 27 avril 2023.",
       "parcours": "Arrêté le 5 mai 1944 place Bellecour, lors d’un contrôle d’identité. Transfert à Drancy, puis déportation le 30 mai 1944 par le convoi 75.",
       "devenir": "Mort en déportation.",
       "sources": [
         "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-gayero",
-        "https://www.deportesdelyon.fr/les-commemorations-2022"
+        "https://www.deportesdelyon.fr/les-commemorations-2022",
+        "https://www.deportesdelyon.fr/les-commmorations-2023"
       ],
       "lieux_associes": [
         "lyon-ecole-gilbert-dru"
@@ -1242,6 +1244,14 @@
       "sources": [
         "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-gayaro",
         "https://www.deportesdelyon.fr/les-commmorations-2023"
+      ],
+      "scolarite": "Son nom figure sur la plaque de l’école Antoine-Charial (Lyon 3e), dévoilée le 27 avril 2023.",
+      "photos": [
+        {
+          "url": "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-gayaro",
+          "legende": "Photographie familiale : Benjamin debout à droite, selon la légende du CDDEJ",
+          "source": "CDDEJ"
+        }
       ]
     },
     "Jacqueline Gayero": {
@@ -1256,7 +1266,8 @@
       ],
       "lieux_associes": [
         "lyon-antiquaille-plaque"
-      ]
+      ],
+      "scolarite": "Son nom figure sur la plaque de l’école Antoine-Charial (Lyon 3e), dévoilée le 27 avril 2023. Elle figure également sur la plaque des enfants internés à l’Antiquaille."
     },
     "Simon Abergel": {
       "age": 8,
@@ -1440,6 +1451,34 @@
       "age_repere": "au départ du convoi 76, le 30 juin 1944",
       "sources": [
         "https://www.deportesdelyon.fr/les-convois"
+      ]
+    },
+    "Jacques Goldschmidt": {
+      "scolarite": "Commémoré sur la plaque de l’école Lamartine (Lyon 2e), dévoilée le 25 avril 2023.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-goldschmidt",
+        "https://www.deportesdelyon.fr/les-commmorations-2023"
+      ],
+      "photos": [
+        {
+          "url": "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-goldschmidt",
+          "legende": "Jacques Goldschmidt, détail de la photo de classe du lycée Ampère, 1938–1939",
+          "source": "CDDEJ"
+        }
+      ]
+    },
+    "Jeanine Goldschmidt": {
+      "scolarite": "Commémorée sur la plaque de l’école Lamartine (Lyon 2e), dévoilée le 25 avril 2023.",
+      "sources": [
+        "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-goldschmidt",
+        "https://www.deportesdelyon.fr/les-commmorations-2023"
+      ],
+      "photos": [
+        {
+          "url": "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-goldschmidt",
+          "legende": "Photo familiale légendée Jean, Janine et Jacques Goldschmidt",
+          "source": "CDDEJ"
+        }
       ]
     }
   },
