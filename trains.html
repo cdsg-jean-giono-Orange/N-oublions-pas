@@ -246,7 +246,7 @@ const couleurs = {juifs:'#b5143c',repression:'#1258a2',tsiganes:'#925012'};
 const mois = ['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
 const el = (t,txt,cls) => {const e=document.createElement(t); if(txt!=null) e.textContent=txt; if(cls) e.className=cls; return e;};
 const dateFr = d => {if(!d) return ''; const [a,m,j]=d.split('-').map(Number); return (j===1?'1er':j)+' '+mois[m-1]+' '+a;};
-const nb = n => n==null ? '—' : n.toLocaleString('fr-FR');
+const nb = n => n==null ? 'Non renseigné' : n.toLocaleString('fr-FR');
 const sourceDediee = s => !/wikipedia\.org/i.test(s.url||'');
 
 // Europe 1942-1944, tracé simplifié
@@ -319,7 +319,7 @@ function fiche(t){
   art.append(m);
   const c = el('div',null,'chiffres');
   const ch = (l,v) => {const s=el('span');s.append(l+' : ',el('b',nb(v)));c.append(s);};
-  ch('Déportés',t.deportes); if(t.enfants) ch('dont enfants',t.enfants); ch('Survivants en 1945',t.survivants);
+  ch('Déportés',t.deportes); if(t.enfants != null) ch('dont enfants',t.enfants); ch('Survivants en 1945',t.survivants);
   art.append(c);
   art.append(el('p',t.recit));
   const b = el('button','▶ Suivre le trajet sur la carte','voir'); b.type='button'; b.onclick=()=>animer(t,true); art.append(b);
@@ -350,7 +350,7 @@ function rendreListe(){
 function infoConvoi(t){
   const texte = el('div',null,'infos-convoi');
   const numero = (t.numero || titre(t)).replace(/ \(Livre-Mémorial\)$/, '');
-  const effectif = t.deportes == null ? 'Effectif inconnu' : nb(t.deportes)+' déportés';
+  const effectif = t.deportes == null ? 'Effectif non renseigné' : nb(t.deportes)+' déportés';
   texte.append(el('strong',numero),el('span','·'),el('span',effectif));
   return texte;
 }
