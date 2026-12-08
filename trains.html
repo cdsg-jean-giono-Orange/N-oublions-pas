@@ -642,15 +642,10 @@ function bilan(){
   }
   const repere = b.convoisJuifs;
   if (repere) {
-    const couverts = donnees.trains.filter(t =>
-      t.dateDepart >= repere.depart && t.dateDepart <= repere.fin &&
-      !repere.horsPerimetre.includes(t.id) &&
-      (t.famille === 'juifs' || repere.transportsMixtes.includes(t.id))
-    );
     const p = el('p',null,'note');
     const source = el('a','Étude Labeau–Doulut ↗');
     source.href = repere.source; source.target = '_blank'; source.rel = 'noopener';
-    p.append(nb(couverts.length)+' convois identifiés par rapprochement des listes détaillées. La liste 81 est rattachée au transport mixte I.252. Malines et la liste 82 restent consultables hors de ce décompte. Le tableau récapitulatif Labeau–Doulut annonce '+nb(repere.total)+' convois, dont 69 pour Auschwitz, tandis que le relevé détaillé des convois publié par la gare de Bobigny en détaille 68 pour Auschwitz. ',source,' · ');
+    p.append('Les 74 départs du tableau de Serge Klarsfeld publié par le site de la gare de déportation de Bobigny figurent sur la carte, dont 68 vers Auschwitz. Le décompte de Labeau et Doulut porte sur '+nb(repere.total)+' convois, dont 69 vers Auschwitz. Les listes 80A à 80D et la liste 81 sont également consultables sur la carte. ',source,' · ');
     const bobigny = el('a','Tableau des convois de Bobigny ↗');
     bobigny.href = 'https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf'; bobigny.target = '_blank'; bobigny.rel = 'noopener';
     p.append(bobigny);
