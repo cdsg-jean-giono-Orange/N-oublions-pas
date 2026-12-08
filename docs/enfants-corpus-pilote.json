@@ -23281,6 +23281,91 @@
           ]
         }
       ]
+    },
+    {
+      "id": "valreas-hopital-kaminker",
+      "name": "Valréas · refuge des frères Kaminker",
+      "commune": "Valréas",
+      "lieu": "Hôpital-hospice de Valréas (Vaucluse)",
+      "departement": "84",
+      "categories": [
+        "refuge"
+      ],
+      "faits": "Au début de janvier 1943, le directeur Didier Delaunay accueille Georgette Kaminker et ses deux fils à l’hôpital-hospice de Valréas.",
+      "sources": [
+        "https://yadvashem-france.org/dossier/nom/6092/",
+        "https://www.lambert-lucas.com/wp-content/uploads/2020/02/la_persecution_contrariee_oa-1.pdf",
+        "https://www.ajpn.org/commune-Valreas-en-1939-1945-84138.html",
+        "https://museedelaresistanceenligne.org/musee/doc/pdf/299b.pdf#page=48"
+      ],
+      "enfants": [
+        {
+          "prenom": "Alain",
+          "nom": "Kaminker",
+          "statut": "Enfant caché et sauvé à Valréas.",
+          "parcours": "Arrivé au début de janvier 1943 à l’hôpital-hospice avec sa mère Georgette et son frère. Didier Delaunay les accueille et leur trouve un logement dans l’établissement.",
+          "scolarite": "Scolarisé à Valréas comme externe après les vacances de Noël 1942, en cinquième selon le témoignage de son frère. Établissement à identifier dans les registres scolaires.",
+          "justes_lies": [
+            {
+              "nom": "Didier Delaunay",
+              "dossier": "6092"
+            }
+          ],
+          "fiches_liees": [
+            {
+              "nom": "Jean-Pierre Kaminker",
+              "relation": "Frère"
+            }
+          ],
+          "documents": [
+            {
+              "legende": "Notice illustrée sur Didier Delaunay et témoignage sur l’accueil à Valréas",
+              "source": "Les Justes parmi les Nations de Provence-Alpes-Côte d’Azur",
+              "url": "https://museedelaresistanceenligne.org/musee/doc/pdf/299b.pdf#page=47"
+            }
+          ],
+          "sources": [
+            "https://yadvashem-france.org/dossier/nom/6092/",
+            "https://www.lambert-lucas.com/wp-content/uploads/2020/02/la_persecution_contrariee_oa-1.pdf",
+            "https://www.ajpn.org/commune-Valreas-en-1939-1945-84138.html",
+            "https://museedelaresistanceenligne.org/musee/doc/pdf/299b.pdf#page=48"
+          ]
+        },
+        {
+          "prenom": "Jean-Pierre",
+          "nom": "Kaminker",
+          "naissance": "7 septembre 1932",
+          "lieu_naissance": "La Baule",
+          "statut": "Enfant caché et sauvé à Valréas.",
+          "parcours": "Arrivé au début de janvier 1943 à l’hôpital-hospice avec sa mère Georgette et son frère. Didier Delaunay les accueille et leur trouve un logement dans l’établissement.",
+          "scolarite": "Scolarisé à Valréas comme externe après les vacances de Noël 1942, en septième (niveau CM2) selon son témoignage. Établissement à identifier dans les registres scolaires.",
+          "justes_lies": [
+            {
+              "nom": "Didier Delaunay",
+              "dossier": "6092"
+            }
+          ],
+          "fiches_liees": [
+            {
+              "nom": "Alain Kaminker",
+              "relation": "Frère"
+            }
+          ],
+          "documents": [
+            {
+              "legende": "Notice illustrée sur Didier Delaunay et témoignage sur l’accueil à Valréas",
+              "source": "Les Justes parmi les Nations de Provence-Alpes-Côte d’Azur",
+              "url": "https://museedelaresistanceenligne.org/musee/doc/pdf/299b.pdf#page=47"
+            }
+          ],
+          "sources": [
+            "https://yadvashem-france.org/dossier/nom/6092/",
+            "https://www.lambert-lucas.com/wp-content/uploads/2020/02/la_persecution_contrariee_oa-1.pdf",
+            "https://www.ajpn.org/commune-Valreas-en-1939-1945-84138.html",
+            "https://museedelaresistanceenligne.org/musee/doc/pdf/299b.pdf#page=48"
+          ]
+        }
+      ]
     }
   ]
 }
