@@ -7064,17 +7064,26 @@
           "note": "entrée dans le Reich ; le train, allégé, roule plus vite"
         },
         {
-          "lieu": "Dachau",
+          "lieu": "Dachau — arrivée des hommes",
           "position": [
             48.27,
             11.468
           ],
           "date": "1944-08-28",
-          "note": "arrivée en pleine nuit : il reste 536 prisonniers ; les 36 femmes partent pour Ravensbrück"
+          "note": "Les hommes sont internés à Dachau. Les femmes sont transférées vers Ravensbrück."
+        },
+        {
+          "lieu": "Ravensbrück — arrivée des femmes",
+          "position": [
+            53.19,
+            13.169
+          ],
+          "date": "1944-09-01",
+          "note": "Arrivée des femmes selon l’Association du souvenir des fusillés de Souge. Le segment depuis Dachau relie les deux camps de façon schématique."
         }
       ],
       "trajet": "atteste",
-      "recit": "Parti de Toulouse le 3 juillet 1944 avec 724 déportés selon les Archives de Vaucluse — résistants, internés du camp du Vernet, détenus politiques, étrangers —, le train met près de deux mois à atteindre Dachau au lieu de trois jours. Bloqué par les bombardements et les sabotages, il revient à Bordeaux, où les hommes sont enfermés dans la synagogue, puis remonte la vallée du Rhône. Le 18 août, les déportés marchent de Roquemaure à Sorgues sous la chaleur. À l’arrivée, le 28 août, il reste 536 prisonniers ; les 36 femmes sont envoyées à Ravensbrück. Plus de 250 déportés du convoi ne reviendront pas. Le 30 juin, les 403 derniers internés du camp du Vernet d’Ariège avaient été transférés en camions et autobus à la caserne Caffarelli de Toulouse. Ils ont été conduits à la gare Raynal le 2 juillet et déportés dans ce train le lendemain.",
+      "recit": "Parti de Toulouse le 3 juillet 1944 avec 724 déportés selon les Archives de Vaucluse — résistants, internés du camp du Vernet, détenus politiques, étrangers —, le train met près de deux mois à atteindre Dachau au lieu de trois jours. Bloqué par les bombardements et les sabotages, il revient à Bordeaux, où les hommes sont enfermés dans la synagogue, puis remonte la vallée du Rhône. Le 18 août, les déportés marchent de Roquemaure à Sorgues sous la chaleur. Les hommes arrivent à Dachau à la fin d’août (28 août dans le récit de l’Amicale, 29 août selon l’Association du souvenir des fusillés de Souge). Les femmes poursuivent jusqu’à Ravensbrück, où cette dernière source situe leur arrivée le 1er septembre. Plus de 250 déportés du convoi ne reviendront pas. Le 30 juin, les 403 derniers internés du camp du Vernet d’Ariège avaient été transférés en camions et autobus à la caserne Caffarelli de Toulouse. Ils ont été conduits à la gare Raynal le 2 juillet et déportés dans ce train le lendemain.",
       "liens": [],
       "sources": [
         {
@@ -7096,8 +7105,13 @@
         {
           "titre": "Amicale du Train fantôme — Du Vernet à Toulouse",
           "url": "https://lesdeportesdutrainfantome.org/ville_stcesaire.htm"
+        },
+        {
+          "titre": "Association du souvenir des fusillés de Souge — Les 10 du Train fantôme",
+          "url": "https://www.fusilles-souge.asso.fr/les-10-du-train-fantome/"
         }
-      ]
+      ],
+      "dateArriveeLibelle": "Hommes à Dachau fin août 1944 · femmes à Ravensbrück le 1er septembre 1944"
     },
     {
       "id": "transport-i-243-1944",
