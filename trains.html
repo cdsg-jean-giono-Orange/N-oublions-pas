@@ -640,6 +640,19 @@ function bilan(){
     i.style.width=pc+'%'; i.style.background=couleurs[k]; ba.append(i);
     li.append(el('span',l),ba,el('span',nb(n)+' sur '+nb(ref)+' ('+pc+' %)')); z.append(li);
   }
+  const repere = b.convoisJuifs;
+  if (repere) {
+    const couverts = donnees.trains.filter(t =>
+      t.dateDepart >= repere.depart && t.dateDepart <= repere.fin &&
+      !repere.horsPerimetre.includes(t.id) &&
+      (t.famille === 'juifs' || repere.transportsMixtes.includes(t.id))
+    );
+    const p = el('p',null,'note');
+    const source = el('a','Étude Labeau–Doulut ↗');
+    source.href = repere.source; source.target = '_blank'; source.rel = 'noopener';
+    p.append(nb(couverts.length)+' sur '+nb(repere.total)+' convois du périmètre historique identifiés sur la carte. La liste 81 est rattachée au transport mixte I.252. Malines et la liste 82 restent consultables hors de ce compteur. ',source);
+    z.append(p);
+  }
   if(b.tsiganes){const n=doc('tsiganes'),li=el('div',null,'ligne');li.append(el('span','Déportation des Tsiganes'),el('span'),el('span',nb(n)+' ('+b.tsiganes.documentes+')'));z.append(li);z.append(el('p',b.tsiganes.note,'note'));}
   z.append(el('p','La déportation des Juifs se fait par grands convois, presque tous documentés ici. La répression compte des centaines de transports, souvent petits, et des départs isolés : la carte les ajoute au fur et à mesure. Une partie du total ne figurera jamais sur la carte : '+nb(b.reich)+' départs recensés depuis le Reich et non depuis la France, et '+nb(b.nonClasses)+' dossiers sans transport identifié. Des convois mixtes peuvent aussi être classés dans une famille différente.','note'));
   const details=el('button','Comprendre les deux formes de déportation','definition-trigger');
@@ -647,7 +660,7 @@ function bilan(){
   const a=el('a','Source : '+b.source.titre+' ↗'); a.href=b.source.url; a.target='_blank'; a.rel='noopener';
   const p=el('p',null,'note'); p.append(a); z.append(p); z.hidden=false;
 }
-fetch('trains-deportation.json?v=20261208-train-fantome').then(r=>r.json()).then(d=>{
+fetch('trains-deportation.json?v=20261208-perimetre-convois').then(r=>r.json()).then(d=>{
   d.trains = d.trains.filter(t=>(t.sources||[]).some(sourceDediee)).sort((a,b)=>a.dateDepart.localeCompare(b.dateDepart));
   donnees=d; construire(); bilan(); autresVictimes();
 }).catch(()=>{compteur.textContent='Les données ne sont pas disponibles pour le moment.'});
