@@ -314,7 +314,7 @@ function fiche(t){
   const art = el('article',null,'fiche'); art.id=t.id; art.classList.toggle('active',t===trainActif); art.style.setProperty('--couleur',couleurs[t.famille]);
   art.append(el('h3',titre(t)));
   const m = el('div',null,'meta');
-  m.append(donnees.familles[t.famille]+' · départ le '+dateFr(t.dateDepart)+' de '+t.depart+' → '+(t.destinations||[]).map(nomCamp).join(', ')+(t.dateArrivee?' (arrivée le '+dateFr(t.dateArrivee)+')':''));
+  m.append(donnees.familles[t.famille]+' · départ le '+dateFr(t.dateDepart)+' de '+t.depart+' → '+(t.destinations||[]).map(nomCamp).join(', ')+(t.dateArriveeLibelle?' · '+t.dateArriveeLibelle:t.dateArrivee?' (arrivée le '+dateFr(t.dateArrivee)+')':''));
   if(t.trajet!=='atteste') m.append(el('span','trajet approximatif','indicatif'));
   art.append(m);
   const c = el('div',null,'chiffres');
@@ -438,7 +438,7 @@ function animer(t,defiler){
   carte.fitBounds(L.latLngBounds(pts).pad(.25),{maxZoom:7});
   // panneau
   panneau.replaceChildren();
-  panneau.append(el('h3',titre(t)),el('div',dateFr(t.dateDepart)+(t.dateArrivee?' → '+dateFr(t.dateArrivee):''),'note'));
+  panneau.append(el('h3',titre(t)),el('div',dateFr(t.dateDepart)+(t.dateArriveeLibelle?' → '+t.dateArriveeLibelle:t.dateArrivee?' → '+dateFr(t.dateArrivee):''),'note'));
   const ol=el('ol'); const lis=t.etapes.map((e,k)=>{const li=el('li');li.append(e.lieu+(e.date?' — '+dateFr(e.date):''));if(e.note) li.append(el('small',e.note));if(e.lien){const a=el('a','Lire sa fiche →');a.href=e.lien;a.onclick=ev=>ev.stopPropagation();const s=el('small');s.append(a);li.append(s);}li.title='Placer le train à cette étape';li.onclick=()=>allerEtape(k);ol.append(li);return li;});
   panneau.append(ol);
   const famille = liensCherkasky(t);
@@ -552,7 +552,7 @@ function construire(){
   function placerNomsCamps(){
     const taille = carte.getSize();
     const campsAffiches = nomsCamps.filter(({camp,nom,trait,marque})=>{
-      const visible = !filtreCamp.value || filtreCamp.value===camp.id;
+      const visible = !filtreCamp.value || filtreCamp.value===camp.id || trainActif?.destinations?.includes(camp.id);
       if(visible){
         marque.addTo(carte);
       }else{
@@ -647,7 +647,7 @@ function bilan(){
   const a=el('a','Source : '+b.source.titre+' ↗'); a.href=b.source.url; a.target='_blank'; a.rel='noopener';
   const p=el('p',null,'note'); p.append(a); z.append(p); z.hidden=false;
 }
-fetch('trains-deportation.json?v=202611291510').then(r=>r.json()).then(d=>{
+fetch('trains-deportation.json?v=20261208-train-fantome').then(r=>r.json()).then(d=>{
   d.trains = d.trains.filter(t=>(t.sources||[]).some(sourceDediee)).sort((a,b)=>a.dateDepart.localeCompare(b.dateDepart));
   donnees=d; construire(); bilan(); autresVictimes();
 }).catch(()=>{compteur.textContent='Les données ne sont pas disponibles pour le moment.'});
