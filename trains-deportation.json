@@ -7493,7 +7493,7 @@
       "id": "transport-i-252-1944",
       "famille": "repression",
       "numero": "Transport I.252 (Livre-Mémorial)",
-      "nom": "",
+      "nom": "Toulouse–Buchenwald/Ravensbrück (dont la liste 81)",
       "dateDepart": "1944-07-30",
       "dateArrivee": "1944-08-06",
       "depart": "Toulouse (gare Raynal)",
@@ -7534,7 +7534,7 @@
         }
       ],
       "trajet": "indicatif",
-      "recit": "Le train emporte des personnes arrêtées par mesure de répression et de persécution. La fiche nominative de la Fondation date le départ du 30 juillet, tandis que son index et la notice de l’AFMD Allier indiquent le 31 juillet. Le Mémorial de Klarsfeld recense dans sa liste 81 un groupe de 180 Juifs acheminés de Noé à Toulouse avant la déportation vers Buchenwald et Ravensbrück. Ce groupe est signalé ici avec le transport mixte, sans ajouter ses 180 personnes au décompte.",
+      "recit": "Le train emporte des personnes arrêtées par mesure de répression et de persécution. La fiche nominative de la Fondation date le départ du 30 juillet, tandis que son index et la notice de l’AFMD Allier indiquent le 31 juillet. Le Mémorial de Klarsfeld recense dans sa liste 81 un groupe de 180 Juifs acheminés de Noé à Toulouse avant la déportation vers Buchenwald et Ravensbrück. Ce groupe est signalé ici avec le transport mixte, sans ajouter ses 180 personnes au décompte. Le décompte Labeau–Doulut inclut ce groupe sous le numéro 81 ; il compte 192 personnes, contre 180 dans le guide en ligne du Mémorial.",
       "liens": [],
       "sources": [
         {
@@ -8378,6 +8378,14 @@
     "prison-execution": "Prison et lieu d’exécution"
   },
   "bilanNational": {
+    "convoisJuifs": {
+      "total": 80,
+      "depart": "1942-03-27",
+      "fin": "1944-08-18",
+      "transportsMixtes": ["transport-i-252-1944"],
+      "horsPerimetre": ["transport-x-malines-1942", "liste-82-1944"],
+      "source": "https://ent2d.ac-bordeaux.fr/disciplines/histoire-geographie/wp-content/uploads/sites/18/2025/03/La-Shoah-en-France.-Les-3943-rescape%CC%81s-juifs.-S.-Labeau-A.-Doulut.pdf#page=1"
+    },
     "total": 162548,
     "juifs": 75721,
     "repression": 86827,
