@@ -1,5 +1,5 @@
 {
-  "miseAJour": "2026-11-29",
+  "miseAJour": "2026-12-08",
   "categories": {
     "rafle": "Rafles de Juifs",
     "massacre": "Villages martyrs et massacres de civils",
@@ -640,7 +640,7 @@
         4.4236
       ],
       "nombre": 15,
-      "victimes": "15 habitants du hameau des Crottes fusillés, selon le Musée de la Résistance en ligne.",
+      "victimes": "15 habitants tués, dont quatre jeunes de 15 à 18 ans selon l’ANACR de l’Ardèche.",
       "sources": [
         {
           "titre": "Musée de la Résistance en ligne — Monument commémoratif du hameau des Crottes",
@@ -649,9 +649,15 @@
         {
           "titre": "Préfecture de l’Ardèche — Commémoration du massacre du hameau des Crottes",
           "url": "https://www.ardeche.gouv.fr/layout/set/print/Actualites/Archives-des-actualites/Annee-2018/74eme-anniversaire-du-Massacre-du-Hameau-des-Crottes"
+        },
+        {
+          "titre": "ANACR Ardèche — Les Crottes, Labastide-de-Virac",
+          "url": "https://anacr-ardeche.fr/articles.php?lng=fr&mnuid=124&pg=125&tconfig=1"
         }
       ],
-      "annee": 1944
+      "annee": 1944,
+      "titre": "Massacre du hameau des Crottes",
+      "recit": "Le 3 mars 1944, quelques jours après l’attaque du maquis Bir-Hakeim au Mas-de-Serret, les troupes allemandes reviennent au hameau des Crottes. Les maisons sont pillées et incendiées. Un monument commémoratif se dresse près du mur des fusillés."
     },
     {
       "id": "brantome-1944-03-26",
@@ -1241,18 +1247,25 @@
         44.379,
         4.997
       ],
-      "nombre": 51,
-      "victimes": "51 otages fusillés au mur, selon la notice patrimoniale du ministère de la Culture. Le décompte de 53 signalé dans la liste initiale reste à rapprocher d’une liste nominative.",
-      "recit": "Dans l’enclave des Papes, les troupes allemandes reprennent la ville tenue par les maquis depuis le débarquement. Des résistants et des habitants arrêtés sont fusillés.",
+      "nombre": 53,
+      "victimes": "53 victimes sont commémorées pour la journée du 12 juin 1944. Le livret du Département distingue 27 résistants et 26 otages. La notice patrimoniale du ministère de la Culture dénombre 51 personnes fusillées au mur de l’avenue du Maréchal-Foch.",
+      "recit": "Dans l’enclave des Papes, les troupes allemandes reprennent la ville tenue par les maquis depuis le débarquement. Des résistants et des habitants arrêtés sont fusillés. Le Mur des Fusillés, avenue du Maréchal-Foch, est inscrit au titre des monuments historiques depuis 1981.",
       "sources": [
         {
           "titre": "Ministère de la Culture — Valréas, Mur des fusillés",
           "url": "https://www.culture.gouv.fr/regions/drac-provence-alpes-cote-d-azur/politique-et-actions-culturelles/architecture-contemporaine-remarquable-en-provence-alpes-cote-d-azur/le-label-architecture-contemporaine-remarquable-en-provence-alpes-cote-d-azur/label-acr-vaucluse/valreas/valreas-mur-des-fusilles"
+        },
+        {
+          "titre": "Département de Vaucluse — La tragédie du 12 juin 1944",
+          "url": "https://www.vaucluse.fr/fileadmin/Documents_PDF/Actualites/Actus_2024/mai/Mur_des_fusill%C3%A9s/BD-livret_mur_des_fusille%CC%81s.pdf#page=3"
         }
       ],
       "dateFin": null,
       "noms": [],
-      "listeNoms": null,
+      "listeNoms": {
+        "titre": "Recueil de l’association des familles : 53 fusillés à Valréas (notice de la BnF)",
+        "url": "https://ccfr.bnf.fr/portailccfr/ark:/16871/0019042276"
+      },
       "etatNoms": "a-saisir",
       "annee": 1944
     },
@@ -1389,17 +1402,21 @@
         44.879,
         5.373
       ],
-      "nombre": 72,
-      "victimes": "72 habitants massacrés et le village détruit ; sur l’ensemble du Vercors, plus de 600 résistants et 201 civils tués.",
-      "recit": "Le 21 juillet, des planeurs allemands se posent autour du village, au cœur du maquis du Vercors. Combattants et habitants, qui croient voir arriver les Alliés, sont surpris. Pendant trois jours, les commandos tuent et incendient. Le village est fait Compagnon de la Libération en 1945.",
+      "nombre": 73,
+      "victimes": "73 habitants massacrés selon l’Ordre de la Libération. Ce bilan concerne les habitants de Vassieux et doit être distingué des pertes des combattants du maquis.",
+      "recit": "Le 21 juillet, des planeurs allemands se posent autour du village, au cœur du maquis du Vercors. Combattants et habitants, qui croient voir arriver les Alliés, sont surpris. Pendant trois jours, les commandos tuent et incendient. Le village est fait Compagnon de la Libération en 1945. Le Jardin de la Mémoire a été aménagé dans l’ancien cimetière pour rendre hommage aux victimes.",
       "sources": [
         {
           "titre": "Ordre de la Libération — Vassieux-en-Vercors",
-          "url": "https://www.ordredelaliberation.fr/en/node/32"
+          "url": "https://www.ordredelaliberation.fr/fr/vassieux-en-vercors"
         },
         {
           "titre": "Chemins de mémoire — Le Vercors",
           "url": "https://www.cheminsdememoire.gouv.fr/sites/default/files/2021-05/DPMA_2021_Vercors_web.pdf"
+        },
+        {
+          "titre": "Musée de la Résistance en ligne — Jardin de la Mémoire",
+          "url": "https://www.museedelaresistanceenligne.org/media1121-Jardin-de-la-Mmoire"
         }
       ],
       "noms": [],
