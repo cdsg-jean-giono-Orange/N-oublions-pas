@@ -1480,6 +1480,16 @@
           "source": "CDDEJ"
         }
       ]
+    },
+    "Jacques Benayoun": {
+      "camps_documentes": [
+        "Mauthausen"
+      ]
+    },
+    "Myriam Kleimann": {
+      "camps_documentes": [
+        "Kratzau"
+      ]
     }
   },
   "sauves-dossier-13171": {
@@ -1764,6 +1774,9 @@
       "famille": "Simy était la sœur de Fibi Abergel et la tante maternelle de Simon et Joseph Abergel, déportés par le convoi 78.",
       "sources": [
         "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-kadoshe"
+      ],
+      "camps_documentes": [
+        "Ravensbrück"
       ]
     }
   },
