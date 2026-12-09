@@ -550,3 +550,7 @@ Contrôle de la carte « Rafles et villages martyrs » : trois fiches existantes
 
 - Orange : premier établissement d’avant-guerre confirmé, Pourtoules, et demandes d’archives détaillées dans [l’inventaire Vaucluse](recherches/vaucluse/rafles-et-plaques.md). Aucune inscription scolaire d’enfant établie à ce stade.
 - Alpes-Maritimes : trois fiches existantes (Fanny Cogan, Georges Laurenti, Monique Makowski) reliées à la [galerie AMEJDAM](https://www.amejdam.com/index_fichiers/Page861.htm) après contrôle du nom, de la naissance et du convoi. Liens vers les portraits, avec le crédit général indiqué par la galerie. La localisation d’un rassemblement dans le socle est distincte de la scolarité. Poursuivre la comparaison de la galerie et du [relevé des plaques publié par Nice](https://www.nice.fr/wp-content/uploads/2025/06/inauguration-2005-2019-association.pdf) ; demander à Michèle Merowka les relevés nominatifs par établissement et les crédits photographiques individuels.
+
+### 9 décembre 2026 · Hommage à Ginette Kolinka
+
+L’hommage de l’accueil ouvre `ginette-kolinka.html`. La page reprend six fiches du dossier Avignon et la chronologie familiale, puis cartographie le refuge de 1942, les convois 48 et 71 et le retour de Ginette. Le témoignage de 2015 vient éclairer la recherche autour de Georges Marcou. Le passage à Lieberose et les établissements fréquentés à Avignon par Georges et Gilbert restent à vérifier. Les positions et traits de la carte sont des repères schématiques. Le portrait personnel recadré et le montage sont repris depuis l’accueil.

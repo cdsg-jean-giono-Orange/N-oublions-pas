@@ -548,11 +548,11 @@ body>header>strong>a{text-decoration:none}
 body:has(#home:not(.screen-hidden)) > header > nav,
 body:has(#home:not(.screen-hidden)) > nav.mobile-nav{display:none}
 
-#home .home-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,460px);gap:clamp(16px,3vw,36px);align-items:center;margin-bottom:24px}
+#home .home-intro{display:grid;width:100%;margin-inline:0;grid-template-columns:minmax(0,1fr) minmax(0,460px);gap:clamp(16px,3vw,36px);align-items:center;margin-bottom:24px}
 #home .home-intro-titre .eyebrow,#home .home-intro-titre h1,#home .home-intro-titre h1+p{text-align:left}
 #home .home-intro-titre h1{font-size:clamp(40px,6vw,66px)}
 #home .home-intro-titre p{margin-left:0;margin-right:0}
-#home .home-hommage{display:grid;grid-template-columns:clamp(84px,30%,132px) minmax(0,1fr);align-items:start;gap:14px;padding:12px;border-radius:8px;background:#171c24;color:#fff5e7;text-decoration:none}
+#home .home-hommage{display:grid;justify-self:end;width:100%;box-sizing:border-box;grid-template-columns:clamp(84px,30%,132px) minmax(0,1fr);align-items:start;gap:14px;padding:12px;border-radius:8px;background:#171c24;color:#fff5e7;text-decoration:none}
 #home .home-hommage img{display:block;width:100%;height:auto;border-radius:4px}
 #home .home-hommage h2{margin:0 0 6px;font-size:clamp(18px,2.4vw,25px);line-height:1.15;color:inherit}
 #home .home-hommage p{margin:0 0 5px;font-size:14px;line-height:1.4}
@@ -594,7 +594,7 @@ window.addEventListener("message", (event) => {
 });
 </script>
 <a class="memo-direct" href="https://n-oublions-pas.streamlit.app/" target="_blank" rel="noopener">Ouvrir Mémo en plein écran ↗</a>
-</div></details><main><div id="home" class="hero"><div><div class="home-intro"><div class="home-intro-titre"><div class="eyebrow">Un projet de mémoire</div><h1>N’oublions pas !</h1><p>Application réalisée et offerte par les élèves des classes de défense et de sécurité globale du collège Jean Giono&nbsp;d’Orange.</p></div><a class="home-hommage" href="images/hommages/au-revoir-ginette.webp" target="_blank" rel="noopener" aria-label="Au revoir, Ginette — ouvrir le montage en grand"><img src="images/hommages/ginette-kolinka-accueil.webp" width="353" height="380" alt="Ginette Kolinka souriante"><div class="home-hommage-texte"><h2>Au revoir, Ginette</h2><p>En racontant à nos jeunes ce que vous avez vécu, vous leur avez transmis la mémoire de la Shoah et montré où peuvent mener l’antisémitisme et la haine.</p><p><strong>À nous de faire vivre votre témoignage.</strong></p><small>Photo · Collection personnelle de Thierry Armant</small></div></a></div><div class="home-cards">
+</div></details><main><div id="home" class="hero"><div><div class="home-intro"><div class="home-intro-titre"><div class="eyebrow">Un projet de mémoire</div><h1>N’oublions pas !</h1><p>Application réalisée et offerte par les élèves des classes de défense et de sécurité globale du collège Jean Giono&nbsp;d’Orange.</p></div><a class="home-hommage" href="ginette-kolinka.html" aria-label="Au revoir, Ginette — découvrir son histoire et celle de sa famille"><img src="images/hommages/ginette-kolinka-accueil.webp" width="353" height="380" alt="Ginette Kolinka souriante"><div class="home-hommage-texte"><h2>Au revoir, Ginette</h2><p>En racontant à nos jeunes ce que vous avez vécu, vous leur avez transmis la mémoire de la Shoah et montré où peuvent mener l’antisémitisme et la haine.</p><p><strong>À nous de faire vivre votre témoignage.</strong></p><small>Photo · Collection personnelle de Thierry Armant</small></div></a></div><div class="home-cards">
 <a class="home-illustration" href="train-fantome.html" style="--illustration-x:0%;--illustration-y:0%"><strong>Le Train fantôme</strong></a>
 <a class="home-illustration" href="#temoignages" style="--illustration-x:50%;--illustration-y:0%"><strong>Les témoignages</strong></a>
 <a class="home-illustration" href="?vue=portraits#personnes" style="--illustration-x:100%;--illustration-y:0%"><strong>Résistantes et autres femmes engagées</strong></a>
