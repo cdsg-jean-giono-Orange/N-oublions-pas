@@ -192,7 +192,7 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
 
   function savedCamps(child) {
     const route = convoyRoutes.get(String(child.convoi ?? ''));
-    return [...new Set([child.camp, ...(route?.destinations || [])].filter(Boolean))];
+    return [...new Set([child.camp, ...(child.camps_documentes || []), ...(route?.destinations || [])].filter(Boolean))];
   }
 
   // Parcours des enfants sauvés (docs/enfants-parcours.json) : type de refuge et étapes successives.
@@ -227,8 +227,8 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
         const key = norm(nameOf(child)) + '|' + (child.naissance || '');
         if (seen.has(key)) continue;
         const entry = { record, child };
-        if (child.retour && !/^\s*aucun/i.test(child.retour)) { returned.push(entry); seen.add(key); }
-        else if ((record.categories || []).includes('refuge') && childCategories(record, child).has('refuge')) { saved.push(entry); seen.add(key); }
+        if ((record.categories || []).includes('refuge') && childCategories(record, child).has('refuge')) { saved.push(entry); seen.add(key); }
+        else if (child.retour && !/^\s*aucun/i.test(child.retour)) { returned.push(entry); seen.add(key); }
       }
     }
     const byName = (a, b) => [a.child.nom, a.child.prenom].join(' ').localeCompare([b.child.nom, b.child.prenom].join(' '), 'fr');
@@ -240,19 +240,12 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
     summary.textContent = saved.length + ' enfants cachés ou protégés et ' + returned.length + ' enfants revenus de déportation sont documentés dans nos fiches à ce jour.';
     const chiffre = document.getElementById('bandeau-sauves-chiffre');
     if (chiffre) chiffre.textContent = 'Sur ce site : ' + (saved.length + returned.length) + ' de ces enfants ont déjà leur fiche nominative et leur carte. La liste s’allonge au fil des recherches.';
-    fillSavedSelect('sauves-ville', [...saved, ...returned].map(entry => entry.ville));
-    fillSavedSelect('sauves-camp', [...saved, ...returned].flatMap(entry => entry.camps));
-    renderParcoursBoutons();
     applySavedFilters();
   }
 
-  function renderParcoursBoutons() {
+  function renderParcoursBoutons(parcoursDisponibles, totaux, trajetsDisponibles, totalTrajets) {
     const box = document.getElementById('sauves-parcours');
     if (!box || !savedAll) return;
-    const all = [...savedAll.saved, ...savedAll.returned];
-    const compte = {};
-    for (const entry of all) compte[entry.type] = (compte[entry.type] || 0) + 1;
-    const avecFleches = all.filter(entry => etapesOf(entry.record).length > 1).length;
     box.replaceChildren();
     const titre = el('h3', 'Leurs parcours');
     const aide = el('p', 'Comment ces enfants ont-ils été sauvés ? Cliquez sur un parcours pour afficher les enfants concernés sur la carte et dans la liste. Le classement est fait à partir du récit de chaque dossier ; il reste à vérifier dans les sources.');
@@ -262,18 +255,31 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
     const bouton = (cle, libelle, n) => {
       const b = el('button', '');
       b.type = 'button';
+      b.disabled = n === 0 && cle !== parcoursFiltre && !(cle === '__fleches' && flechesSeules);
       b.append(el('strong', String(n)), el('span', libelle));
       b.setAttribute('aria-pressed', String(parcoursFiltre === cle || (cle === '__fleches' && flechesSeules)));
+      b.dataset.parcours = cle;
       b.onclick = () => {
         if (cle === '__fleches') { flechesSeules = !flechesSeules; }
         else { parcoursFiltre = parcoursFiltre === cle ? '' : cle; }
-        renderParcoursBoutons();
-        applySavedFilters();
+        applySavedFilters(cle);
       };
       return b;
     };
-    for (const [cle, libelle] of Object.entries(PARCOURS_TYPES)) if (compte[cle]) rangee.append(bouton(cle, libelle, compte[cle]));
-    if (avecFleches) rangee.append(bouton('__fleches', '➜ Trajets connus, tracés sur la carte', avecFleches));
+    const reset = el('button', 'Tous les parcours');
+    reset.type = 'button';
+    reset.setAttribute('aria-pressed', String(!parcoursFiltre && !flechesSeules));
+    reset.onclick = () => {
+      parcoursFiltre = '';
+      flechesSeules = false;
+      applySavedFilters('tous');
+    };
+    reset.dataset.parcours = 'tous';
+    rangee.append(reset);
+    for (const [cle, libelle] of Object.entries(PARCOURS_TYPES)) {
+      if (totaux[cle]) rangee.append(bouton(cle, libelle, parcoursDisponibles[cle] || 0));
+    }
+    if (totalTrajets) rangee.append(bouton('__fleches', '➜ Trajets connus, tracés sur la carte', trajetsDisponibles));
     box.append(titre, aide, rangee);
   }
 
@@ -283,7 +289,7 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
     const current = select.value;
     const first = select.options[0];
     select.replaceChildren(first);
-    for (const value of [...new Set(values.filter(Boolean))].sort((a, b) => a.localeCompare(b, 'fr'))) {
+    for (const value of [...new Set([...values, current].filter(Boolean))].sort((a, b) => a.localeCompare(b, 'fr'))) {
       const option = el('option', value);
       option.value = value;
       select.append(option);
@@ -291,17 +297,39 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
     select.value = [...select.options].some(option => option.value === current) ? current : '';
   }
 
-  function applySavedFilters() {
+  function applySavedFilters(focusParcours) {
     if (!savedAll) return;
     const value = id => document.getElementById(id)?.value || '';
     const nom = norm(value('sauves-nom')).trim(), prenom = norm(value('sauves-prenom')).trim();
     const ville = value('sauves-ville'), camp = value('sauves-camp');
-    const keep = ({ record, child, ville: town, camps, type }) =>
-      (!parcoursFiltre || type === parcoursFiltre) && (!flechesSeules || etapesOf(record).length > 1) &&
+    const all = [...savedAll.saved, ...savedAll.returned];
+    const matchesText = ({ child }) =>
       (!nom || norm([child.nom, child.alias].join(' ')).includes(nom)) &&
-      (!prenom || norm([child.prenom, child.alias].join(' ')).includes(prenom)) &&
-      (!ville || town === ville) && (!camp || camps.includes(camp));
-    const saved = savedAll.saved.filter(keep), returned = savedAll.returned.filter(keep);
+      (!prenom || norm([child.prenom, child.alias].join(' ')).includes(prenom));
+    const matchesTown = entry => !ville || entry.ville === ville;
+    const matchesCamp = entry => !camp || entry.camps.includes(camp);
+    const matchesType = entry => !parcoursFiltre || entry.type === parcoursFiltre;
+    const hasRoute = entry => etapesOf(entry.record).length > 1;
+    const matchesRoute = entry => !flechesSeules || hasRoute(entry);
+    const filteredText = all.filter(matchesText);
+    const options = filteredText.filter(entry => matchesType(entry) && matchesRoute(entry));
+    fillSavedSelect('sauves-ville', options.filter(matchesCamp).map(entry => entry.ville));
+    fillSavedSelect('sauves-camp', options.filter(matchesTown).flatMap(entry => entry.camps));
+
+    const parcours = filteredText.filter(entry => matchesTown(entry) && matchesCamp(entry));
+    const countTypes = entries => {
+      const counts = {};
+      for (const entry of entries) counts[entry.type] = (counts[entry.type] || 0) + 1;
+      return counts;
+    };
+    renderParcoursBoutons(countTypes(parcours.filter(matchesRoute)), countTypes(all),
+      parcours.filter(entry => matchesType(entry) && hasRoute(entry)).length, all.filter(hasRoute).length);
+    if (typeof focusParcours === 'string') {
+      document.querySelector('#sauves-parcours [data-parcours="' + focusParcours + '"]')?.focus();
+    }
+    const selected = options.filter(entry => matchesTown(entry) && matchesCamp(entry));
+    const saved = selected.filter(entry => entry.type !== 'retour');
+    const returned = selected.filter(entry => entry.type === 'retour');
     for (const [id, list] of [['sauves-caches', saved], ['sauves-revenus', returned]]) {
       const target = document.getElementById(id);
       target.replaceChildren();
@@ -315,7 +343,7 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
     }
     const total = savedAll.saved.length + savedAll.returned.length, shown = saved.length + returned.length;
     const compte = document.getElementById('sauves-compte');
-    if (compte) compte.textContent = shown === total ? '' : shown + ' enfant' + (shown > 1 ? 's' : '') + ' sur ' + total;
+    if (compte) compte.textContent = shown + ' enfant' + (shown > 1 ? 's' : '') + ' sur ' + total;
     drawSavedMap(saved, returned);
   }
 
@@ -327,8 +355,8 @@ const avecVersion = path => versionDonnees ? path + '?v=' + versionDonnees : pat
       if (input) input.value = '';
     }
     parcoursFiltre = ''; flechesSeules = false;
-    renderParcoursBoutons();
     applySavedFilters();
+    savedMap?.setView(france, 6);
   });
 
   // Carte des enfants sauvés : une pastille par enfant (verte : caché ou sauvé ; bleue : revenu de déportation).
