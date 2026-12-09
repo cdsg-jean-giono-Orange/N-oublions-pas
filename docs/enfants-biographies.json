@@ -2741,13 +2741,19 @@
     "Fanny Cogan": {
       "documents": [
         {
+          "legende": "Portrait de Fanny Cogan",
+          "source": "Serge Klarsfeld · Mémorial des enfants juifs déportés de France, via Le convoi 64",
+          "url": "https://www.convoi-64-deportes-et-histoire.fr/d%C3%A9port%C3%A9s/fanny-cogan"
+        },
+        {
           "legende": "Portrait de Fanny Cogan dans la galerie de l’AMEJDAM",
           "source": "AMEJD des Alpes-Maritimes · Serge Klarsfeld, Mémorial des enfants déportés de France · Archives du CDJC (crédit général de la galerie)",
           "url": "https://www.amejdam.com/index_fichiers/Page861.htm"
         }
       ],
       "sources": [
-        "https://www.amejdam.com/index_fichiers/Page861.htm"
+        "https://www.amejdam.com/index_fichiers/Page861.htm",
+        "https://www.convoi-64-deportes-et-histoire.fr/d%C3%A9port%C3%A9s/fanny-cogan"
       ]
     }
   },
@@ -2755,13 +2761,19 @@
     "Monique Makowski": {
       "documents": [
         {
+          "legende": "Monique Makowski et ses parents à Nice",
+          "source": "Mémorial de Serge Klarsfeld · D.R., via l’AJPN",
+          "url": "https://www.ajpn.org/personne-Monique-Makowski-1309.html"
+        },
+        {
           "legende": "Portrait de Monique Makowski dans la galerie de l’AMEJDAM",
           "source": "AMEJD des Alpes-Maritimes · Serge Klarsfeld, Mémorial des enfants déportés de France · Archives du CDJC (crédit général de la galerie)",
           "url": "https://www.amejdam.com/index_fichiers/Page861.htm"
         }
       ],
       "sources": [
-        "https://www.amejdam.com/index_fichiers/Page861.htm"
+        "https://www.amejdam.com/index_fichiers/Page861.htm",
+        "https://www.ajpn.org/personne-Monique-Makowski-1309.html"
       ]
     }
   }
