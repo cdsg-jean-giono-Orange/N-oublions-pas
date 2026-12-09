@@ -545,3 +545,8 @@ Contrôle de la carte « Rafles et villages martyrs » : trois fiches existantes
 - Filtres de la carte des enfants sauvés synchronisés. Boutons « Tous les parcours » et « Tout afficher ». Camps documentés ajoutés aux dossiers Benayoun, Kleimann et Kadosche. Version du script de la carte enfants : 65.
 
 - Portrait d’André Panczer en 1943 ajouté à sa fiche publique pour présentation à l’intéressé, à la demande de Thierry. Crédit : archives familiales, dossier « Fuir la Shoah » de la HEP Vaud, p. 1. Accord de diffusion à recueillir.
+
+### 9 décembre 2026 · Suite du courrier du COMEJD (poste A)
+
+- Orange : premier établissement d’avant-guerre confirmé, Pourtoules, et demandes d’archives détaillées dans [l’inventaire Vaucluse](recherches/vaucluse/rafles-et-plaques.md). Aucune inscription scolaire d’enfant établie à ce stade.
+- Alpes-Maritimes : trois fiches existantes (Fanny Cogan, Georges Laurenti, Monique Makowski) reliées à la [galerie AMEJDAM](https://www.amejdam.com/index_fichiers/Page861.htm) après contrôle du nom, de la naissance et du convoi. Liens vers les portraits, avec le crédit général indiqué par la galerie. La localisation d’un rassemblement dans le socle est distincte de la scolarité. Poursuivre la comparaison de la galerie et du [relevé des plaques publié par Nice](https://www.nice.fr/wp-content/uploads/2025/06/inauguration-2005-2019-association.pdf) ; demander à Michèle Merowka les relevés nominatifs par établissement et les crédits photographiques individuels.
