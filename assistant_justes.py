@@ -76,14 +76,17 @@ def bilan_depart_convois(question):
     mots = tokens(question)
     if not (mots & {"combien", "nombre", "nombvre", "total"} and mots & {"train", "trains", "convoi", "convois", "transport", "transports"}):
         return []
-    if not mots & {"parti", "partis", "parties", "depart", "departs", "quitte", "partaient"}:
+    if not mots & {"parti", "partis", "parties", "depart", "departs", "quitte", "partaient", "vers", "pour", "destination"}:
         return []
     lieu = mots - set("combien nombre nombvre total vers destination direction train trains convoi convois transport transports parti partis parties depart departs quitte partaient deportation deportations deportes recense recenses documentes carte site notre cette".split())
     if not lieu:
         return []
     try:
         donnees = json.loads((HERE / "trains-deportation.json").read_text(encoding="utf-8"))
-        trains = donnees["trains"]
+        trains = [t for t in donnees["trains"] if any(
+            source.get("url") and "wikipedia.org" not in source["url"].lower()
+            for source in t.get("sources", [])
+        )]
     except (OSError, ValueError, KeyError):
         LOGGER.warning("Catalogue des trains indisponible", exc_info=True)
         return []
@@ -774,13 +777,15 @@ def notices_enfants():
                 "Justes liés : " + ", ".join(j["nom"] for j in justes_lies) if justes_lies else "",
                 e.get("recoupement"),
             )))
+            alias = bio.get("alias") or []
+            alias = [alias] if isinstance(alias, str) else alias
             prenom = e.get("prenom") or ""
             variante = prenom[:-1] + ("y" if prenom.endswith("i") else "i") if prenom[-1:] in ("i", "y") else ""
             yield dict(label=nom, place=nom_lieu, facts=faits,
-                       terms="enfant enfants deporte deportee eleve " + variante + " " + " ".join(e.get("alias", []) if isinstance(e.get("alias"), list) else [str(e.get("alias") or "")])
+                       terms="enfant enfants deporte deportee eleve " + variante + " " + " ".join(alias)
                        + (f" convoi {convoi}" if convoi else ""),
                        surname=e.get("nom", ""), rubrique="Enfants", source=next(iter(sources), page),
-                       liens=sources, link=page + "#" + ancre, scolarite=scolarite, justes_lies=justes_lies)
+                       liens=sources, link=page + "#" + ancre, scolarite=scolarite, justes_lies=justes_lies, alias=alias)
 
 
 def notices_cartes():
@@ -826,7 +831,10 @@ def enfant_nomme(item, mots):
         return False
     nom = tokens(item["surname"])
     identite = tokens(item["label"])
-    return bool(nom and identite - nom and identite <= mots)
+    return bool(nom and identite - nom and identite <= mots) or any(
+        len(mots_alias) >= 2 and mots_alias <= mots
+        for alias in item.get("alias", ()) for mots_alias in [tokens(alias)]
+    )
 
 
 def reponse_sauvetage_scolaire(question, emettre):
@@ -893,7 +901,7 @@ def rechercher(question, limit=6):
         strong = query & (name | facts)
         if not patronyme and (not matches or (len(query) > 1 and len(matches) < 2) or (not strong and matches != query)):
             continue
-        exact_name = len(name) >= 2 and name <= query
+        exact_name = enfant_exact or (len(name) >= 2 and name <= query)
         if temoignage_demande and item["rubrique"] == "Témoignages" and query <= name:
             exact_name = True
         score = 6 * len(query & name) + 3 * len(query & place) + 4 * len(query & facts)
