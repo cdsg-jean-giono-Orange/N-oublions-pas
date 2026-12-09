@@ -538,3 +538,8 @@ Deux fiches créées dans le corpus principal (`7f4bdf6`) : Alain et Jean-Pierre
 - Les Crottes, hameau de Labastide-de-Virac, relèvent de l’Ardèche (07). [Archives du Rhône](https://archives.rhone.fr/media/fe82cfc2-ee88-4846-9bff-6a3576bde30b.pdf#page=93).
 
 Contrôle de la carte « Rafles et villages martyrs » : trois fiches existantes mises à jour dans `rafles-massacres.json` (`5b3c2e3`). Valréas : 53 victimes commémorées, 51 fusillés au mur selon la notice patrimoniale, référence au recueil des familles. Vassieux : 73 habitants selon l’Ordre de la Libération et lien vers le Jardin de la Mémoire. Les Crottes : récit de l’attaque du hameau, quatre jeunes parmi les 15 habitants tués selon l’ANACR. Les transcriptions nominatives complètes restent à vérifier.
+
+### 9 décembre 2026 · Enfants sauvés et coordination
+
+- André Panczer ajouté au corpus et aux parcours à partir de son témoignage recueilli par la HEP Vaud. Refuge et scolarité à Prayssac, passage en Suisse le 21 septembre 1943 avec le MJS. Liens vers le portrait et la photo de classe dans le dossier. Yvonne née Hermann reste à identifier avant création d’une fiche.
+- Filtres de la carte des enfants sauvés synchronisés. Boutons « Tous les parcours » et « Tout afficher ». Camps documentés ajoutés aux dossiers Benayoun, Kleimann et Kadosche. Version du script de la carte enfants : 65.
