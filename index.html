@@ -3034,4 +3034,5 @@ Object.assign(dossiersFrance, {"4553":["1944","Fournir des papiers et aménager 
 function route(){const hash=location.hash.slice(1);const target=document.getElementById(hash);const screen=target&&screens.find(e=>e===target||e.contains(target));const id=params.get('vue')==='justes'?'justes':screen?.id||'home';for(const e of screens)e.classList.toggle('screen-hidden',e.id!==id);document.querySelectorAll('.navigation-galeries a').forEach(a=>{const u=new URL(a.href,location.href);if(u.pathname===location.pathname&&u.hash==='#'+id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});if(target&&target!==screen)requestAnimationFrame(()=>target.scrollIntoView({block:'start'}));else window.scrollTo(0,0)}
 window.addEventListener('hashchange',route);window.addEventListener('popstate',route);route();
 })();
-</script></body></html>
+</script><script defer src="memo-flottant.js?v=1"></script>
+</body></html>
