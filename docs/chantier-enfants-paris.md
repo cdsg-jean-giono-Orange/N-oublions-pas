@@ -554,3 +554,5 @@ Contrôle de la carte « Rafles et villages martyrs » : trois fiches existantes
 ### 9 décembre 2026 · Hommage à Ginette Kolinka
 
 L’hommage de l’accueil ouvre `ginette-kolinka.html`. La page reprend six fiches du dossier Avignon et la chronologie familiale, puis cartographie le refuge de 1942, les convois 48 et 71 et le retour de Ginette. Le témoignage de 2015 vient éclairer la recherche autour de Georges Marcou. Le passage à Lieberose et les établissements fréquentés à Avignon par Georges et Gilbert restent à vérifier. Les positions et traits de la carte sont des repères schématiques. Le portrait personnel recadré et le montage sont repris depuis l’accueil.
+
+- La page Ginette compare désormais les parcours de Ginette Kolinka et Simone Veil : Drancy, convoi 71, quarantaine à Birkenau racontée par Ginette, puis transferts distincts conduisant à Bergen-Belsen. La carte ajoute Nice et Bobrek. Les récits distinguent le souvenir de la robe, attribué à Ginette, et les pièces de déportation et de retour, dont la carte des sœurs Jacob (Archives nationales, 688AP/421). Voir `ginette-kolinka.html#simone-veil`.
