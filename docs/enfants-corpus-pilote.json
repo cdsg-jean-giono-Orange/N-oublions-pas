@@ -23394,6 +23394,14 @@
           "statut": "Enfant juif protégé en France puis réfugié en Suisse.",
           "scolarite": "Scolarisé à Prayssac. Il figure sur une photo de classe de 1943.",
           "parcours": "Après Prayssac, il rejoint son père à Nice en avril 1943. La famille est placée à Megève, puis retourne à Nice. Le Mouvement de la jeunesse sioniste aide André à franchir la frontière suisse le 21 septembre 1943. Il est accueilli par le couple Bosshard-Schmid à Zurich. Il retrouve ses parents à Paris en 1945.",
+          "photos": [
+            {
+              "image": "images/enfants/andre-panczer-1943.jpg",
+              "legende": "André Panczer en 1943",
+              "source": "Archives familiales · HEP Vaud, Fuir la Shoah",
+              "url": "https://www.hepl.ch/files/live/sites/files-site/files/unite-communication/documents/fuir-la-shoah-bio-andre-panczer.pdf#page=1"
+            }
+          ],
           "documents": [
             {
               "legende": "André Panczer en 1943",

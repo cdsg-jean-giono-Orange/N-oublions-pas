@@ -543,3 +543,5 @@ Contrôle de la carte « Rafles et villages martyrs » : trois fiches existantes
 
 - André Panczer ajouté au corpus et aux parcours à partir de son témoignage recueilli par la HEP Vaud. Refuge et scolarité à Prayssac, passage en Suisse le 21 septembre 1943 avec le MJS. Liens vers le portrait et la photo de classe dans le dossier. Yvonne née Hermann reste à identifier avant création d’une fiche.
 - Filtres de la carte des enfants sauvés synchronisés. Boutons « Tous les parcours » et « Tout afficher ». Camps documentés ajoutés aux dossiers Benayoun, Kleimann et Kadosche. Version du script de la carte enfants : 65.
+
+- Portrait d’André Panczer en 1943 ajouté à sa fiche publique pour présentation à l’intéressé, à la demande de Thierry. Crédit : archives familiales, dossier « Fuir la Shoah » de la HEP Vaud, p. 1. Accord de diffusion à recueillir.
