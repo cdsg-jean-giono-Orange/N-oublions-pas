@@ -363,8 +363,13 @@ def consulter_source(url):
                 pdf = PdfReader(BytesIO(contenu))
                 if pdf.is_encrypted:
                     return ""
-                pages = [(page.extract_text() or "").strip() for page in pdf.pages[:8]]
-                return "\n".join(f"Page {index} : {page}" for index, page in enumerate(pages, 1) if page)
+                fragment = re.fullmatch(r"page=(\d{1,5})", cible.fragment)
+                depart = max(0, int(fragment[1]) - 1) if fragment else 0
+                pages = pdf.pages[depart:depart + 8]
+                return "\n".join(
+                    f"Page {index} : {texte}" for index, page in enumerate(pages, depart + 1)
+                    if (texte := (page.extract_text() or "").strip())
+                )
             except PdfReadError:
                 return ""
         texte_page = contenu.decode(encodage, errors="replace")
@@ -785,7 +790,9 @@ def notices_enfants():
                        terms="enfant enfants deporte deportee eleve " + variante + " " + " ".join(alias)
                        + (f" convoi {convoi}" if convoi else ""),
                        surname=e.get("nom", ""), rubrique="Enfants", source=next(iter(sources), page),
-                       liens=sources, link=page + "#" + ancre, scolarite=scolarite, justes_lies=justes_lies, alias=alias)
+                       liens=sources, link=page + "#" + ancre, scolarite=scolarite, justes_lies=justes_lies, alias=alias,
+                       commune_refuge=(r.get("commune") or "") if "refuge" in r.get("categories", []) and not convoi else "",
+                       recit_parcours=bio.get("parcours") or "")
 
 
 def notices_cartes():
@@ -866,6 +873,123 @@ def reponse_sauvetage_scolaire(question, emettre):
         if url in dossiers:
             continue
         emettre("link_button", "Source de la fiche — " + (urlsplit(url).hostname or "document"), url)
+    return True
+
+
+def indices_sauvetage(enfant, juste):
+    """Repères de recherche. La commune seule ne constitue jamais une piste."""
+    commune = enfant.get("commune_refuge")
+    parcours = enfant.get("recit_parcours", "")
+    if not commune or not parcours or juste["source"] in enfant.get("liens", ()):
+        return []
+    lieu = tokens(commune)
+    if not lieu or not lieu <= tokens(parcours) & tokens(juste["facts"]):
+        return []
+    # Exiger un repère précis cité textuellement dans les deux récits.
+    dates = re.compile(
+        r"\b\d{1,2}\s+(?:janvier|f[ée]vrier|mars|avril|mai|juin|juillet|ao[uû]t|septembre|"
+        r"octobre|novembre|d[ée]cembre)\s+194[0-5]\b", re.IGNORECASE
+    )
+    reseaux = re.compile(
+        r"\b(?:mouvement de la jeunesse sioniste|œuvre de secours aux enfants|"
+        r"éclaireurs israélites de france|réseau garel)\b", re.IGNORECASE
+    )
+    reperes = []
+    for motif in (dates, reseaux):
+        reperes.extend(sorted({x.lower() for x in motif.findall(parcours)} &
+                              {x.lower() for x in motif.findall(juste["facts"])}))
+    return [commune, *reperes] if reperes else []
+
+
+@lru_cache(maxsize=1)
+def index_sauvetages():
+    enfants = []
+    justes = {}
+    liens = {}
+    for item in notices():
+        if item["rubrique"] == "Enfants":
+            if item.get("justes_lies") or item.get("commune_refuge"):
+                enfants.append(item)
+            for lien in item.get("justes_lies", ()):
+                if lien.get("dossier"):
+                    cle = (dossier_url(str(lien["dossier"])), frozenset(tokens(lien["nom"])))
+                    liens.setdefault(cle, []).append(item)
+        elif item.get("reconnu"):
+            cle = (item["source"], frozenset(tokens(item["label"])))
+            justes[cle] = item
+    return enfants, justes, liens
+
+
+def reponse_recoupement_sauvetage(question, emettre):
+    mots = tokens(question)
+    comparaison = question_de_recoupement(question) or bool(mots & {"lien", "liens", "piste", "pistes", "rapprochement", "rapprocher"})
+    sauvetage = bool(mots & {"protege", "proteges", "sauve", "sauves", "sauvee", "sauvees", "sauvetage",
+                             "sauvetages", "sauveteur", "sauveteurs", "caches", "accueilli"}
+                    or re.search(r"\bjustes?\b", question, re.IGNORECASE))
+    if not (comparaison or sauvetage):
+        return False
+    enfants, justes, liens = index_sauvetages()
+    enfants_nommes = [e for e in enfants if enfant_nomme(e, mots)]
+    justes_nommes = {cle for cle in justes if len(cle[1]) >= 2 and cle[1] <= mots}
+    demande_enfants = re.search(
+        r"\b(?:quels? enfants?|quelles? personnes?|qui (?:a|ont|étaient))\b", question, re.IGNORECASE
+    )
+    if not enfants_nommes and not (justes_nommes and sauvetage and demande_enfants):
+        return False
+    paires = []
+    for cle, fiches in liens.items():
+        for enfant in fiches:
+            if cle in justes and (
+                (enfants_nommes and enfant in enfants_nommes and (not justes_nommes or cle in justes_nommes))
+                or (not enfants_nommes and cle in justes_nommes)
+            ):
+                paires.append((enfant, justes[cle]))
+    if paires:
+        emettre("subheader", "Liens documentés dans le corpus")
+        vus = set()
+        for enfant, juste in paires:
+            identite = (enfant["label"], juste["source"], juste["label"])
+            if identite in vus:
+                continue
+            vus.add(identite)
+            emettre("write", f"**{enfant['label']} — {juste['label']}**. La fiche de l’enfant renvoie au même dossier de reconnaissance.")
+            emettre("link_button", "Fiche de " + enfant["label"], enfant["link"])
+            emettre("link_button", "Fiche du Juste — " + juste["label"], juste["link"])
+            emettre("link_button", "Dossier de reconnaissance", juste["source"])
+            for source in enfant.get("liens", ())[:3]:
+                if source != juste["source"]:
+                    emettre("link_button", "Source liée — " + (urlsplit(source).hostname or "document"), source)
+        manquants = {e["label"] for e in enfants_nommes} - {e["label"] for e, _ in paires}
+        if manquants:
+            emettre("info", "Lien à vérifier pour " + ", ".join(sorted(manquants)) + ".")
+        return True
+    if not (comparaison and enfants_nommes):
+        return False
+    pistes = []
+    for enfant in enfants_nommes:
+        for cle in (justes_nommes or justes.keys()):
+            juste = justes[cle]
+            indices = indices_sauvetage(enfant, juste)
+            if indices:
+                pistes.append((enfant, juste, indices))
+    if not pistes:
+        emettre("info", "Je n’ai trouvé aucun rapprochement suffisamment précis. Pour poursuivre, cherchez un nom complet, une adresse de refuge ou une liste de prise en charge.")
+        for enfant in enfants_nommes[:6]:
+            if enfant["recit_parcours"]:
+                emettre("write", f"Repères documentés pour **{enfant['label']}** : {enfant['recit_parcours']}")
+            emettre("link_button", "Fiche de " + enfant["label"], enfant["link"])
+            emettre("link_button", "Source de l’enfant", enfant["source"])
+        return True
+    emettre("subheader", "Pistes à vérifier")
+    pistes.sort(key=lambda paire: (-len(paire[2]), paire[0]["label"], paire[1]["label"]))
+    for enfant, juste, indices in pistes[:4]:
+        emettre("write", f"**{enfant['label']} et {juste['label']}**. Indices communs dans les deux récits : "
+                + ", ".join(indices) + ". Vérifier si une liste nominative ou le dossier de reconnaissance "
+                "mentionne l’enfant et le lieu exact de sa prise en charge.")
+        emettre("link_button", "Fiche de " + enfant["label"], enfant["link"])
+        emettre("link_button", "Fiche du Juste — " + juste["label"], juste["link"])
+        emettre("link_button", "Source de l’enfant", enfant["source"])
+        emettre("link_button", "Dossier de reconnaissance à consulter", juste["source"])
     return True
 
 
@@ -1041,11 +1165,11 @@ def albert(question, results, key, model, question_initiale=None):
     if paire:
         context = [
             {"reference": index, **{champ: item[champ] for champ in ("label", "place", "rubrique")},
-             "facts": passage}
+             "facts": passage[:9000]}
             for index, item, passage, _ in paire
         ]
     else:
-        limite = min(1800, 6800 // max(len(results), 1))
+        limite = min(3500, 18000 // max(len(results), 1))
         context = [
             {"reference": index, **{champ: item[champ] for champ in ("label", "place", "rubrique")},
              "facts": extraits_pertinents(question, item, limite)}
@@ -1142,8 +1266,10 @@ def repondre(question, question_initiale, emettre, st, setting):
         return
     if reponse_sauvetage_scolaire(question, emettre):
         return
+    if reponse_recoupement_sauvetage(question, emettre):
+        return
     with st.spinner("Un instant, je cherche dans les archives…"):
-        results = rechercher(question)
+        results = rechercher(question, limit=10 if question_de_recoupement(question) else 6)
         if not results:
             emettre("info", "Je ne trouve pas de fiche qui permette de répondre. Pouvez-vous préciser un nom, un lieu, une date ou un matricule ?")
             return
