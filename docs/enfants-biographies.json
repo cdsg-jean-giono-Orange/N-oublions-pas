@@ -1635,6 +1635,18 @@
       "sources": [
         "https://amejdam.com/index_fichiers/Page495.htm"
       ]
+    },
+    "Georges Laurenti": {
+      "documents": [
+        {
+          "legende": "Portrait de Georges Laurenti dans la galerie de l’AMEJDAM",
+          "source": "AMEJD des Alpes-Maritimes · Serge Klarsfeld, Mémorial des enfants déportés de France · Archives du CDJC (crédit général de la galerie)",
+          "url": "https://www.amejdam.com/index_fichiers/Page861.htm"
+        }
+      ],
+      "sources": [
+        "https://www.amejdam.com/index_fichiers/Page861.htm"
+      ]
     }
   },
   "memorial-paris-1er": {
@@ -2722,6 +2734,34 @@
       "sources": [
         "https://www.deportesdelyon.fr/les-archives-par-famille-a-m/enfants-hirsch",
         "https://www.fondationshoah.org/Collection-temoignages/matricule-16689-claude-hirsch"
+      ]
+    }
+  },
+  "memorial-brout-vernet": {
+    "Fanny Cogan": {
+      "documents": [
+        {
+          "legende": "Portrait de Fanny Cogan dans la galerie de l’AMEJDAM",
+          "source": "AMEJD des Alpes-Maritimes · Serge Klarsfeld, Mémorial des enfants déportés de France · Archives du CDJC (crédit général de la galerie)",
+          "url": "https://www.amejdam.com/index_fichiers/Page861.htm"
+        }
+      ],
+      "sources": [
+        "https://www.amejdam.com/index_fichiers/Page861.htm"
+      ]
+    }
+  },
+  "memorial-clans": {
+    "Monique Makowski": {
+      "documents": [
+        {
+          "legende": "Portrait de Monique Makowski dans la galerie de l’AMEJDAM",
+          "source": "AMEJD des Alpes-Maritimes · Serge Klarsfeld, Mémorial des enfants déportés de France · Archives du CDJC (crédit général de la galerie)",
+          "url": "https://www.amejdam.com/index_fichiers/Page861.htm"
+        }
+      ],
+      "sources": [
+        "https://www.amejdam.com/index_fichiers/Page861.htm"
       ]
     }
   }
