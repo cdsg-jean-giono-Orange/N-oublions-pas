@@ -756,7 +756,10 @@ def notices_enfants():
             vus[ancre] = vus.get(ancre, 0) + 1
             ancre = "enfant-" + r["id"] + "-" + ancre + (f"-fiche-{vus[ancre]}" if vus[ancre] > 1 else "")
             bio = {**e, **((biographies.get(r["id"]) or {}).get(nom) or {})}
-            convoi = str(e.get("convoi") or bio.get("convoi") or "")
+            convoi = str(bio.get("convoi") or "")
+            justes_lies = tuple(j for j in bio.get("justes_lies", []) or [] if j.get("nom"))
+            scolarite = bio.get("scolarite") or ""
+            sources = tuple(dict.fromkeys([*(e.get("sources") or []), *(bio.get("sources") or [])]))
             train, destinations = convois.get(convoi, (None, ""))
             autres = [noms_lieux.get(i, i) for i in bio.get("lieux_associes", []) if i != r["id"]]
             faits = " · ".join(filter(None, (
@@ -767,6 +770,8 @@ def notices_enfants():
                 f"Lieu sur le site : {nom_lieu}" + (f" ; aussi relié à {', '.join(autres)}" if autres else ""),
                 (f"Convoi n° {convoi}" + (f", parti le {_date_fr(train['dateDepart'])} vers {destinations}" if train else "")) if convoi else "",
                 bio.get("parcours"), bio.get("famille"), bio.get("devenir"), bio.get("retour"),
+                f"Scolarité : {scolarite}" if scolarite else "",
+                "Justes liés : " + ", ".join(j["nom"] for j in justes_lies) if justes_lies else "",
                 e.get("recoupement"),
             )))
             prenom = e.get("prenom") or ""
@@ -774,8 +779,8 @@ def notices_enfants():
             yield dict(label=nom, place=nom_lieu, facts=faits,
                        terms="enfant enfants deporte deportee eleve " + variante + " " + " ".join(e.get("alias", []) if isinstance(e.get("alias"), list) else [str(e.get("alias") or "")])
                        + (f" convoi {convoi}" if convoi else ""),
-                       surname=e.get("nom", ""), rubrique="Enfants", source=next(iter(e.get("sources", []) or bio.get("sources", [])), page),
-                       liens=tuple(e.get("sources", []) or bio.get("sources", [])), link=page + "#" + ancre)
+                       surname=e.get("nom", ""), rubrique="Enfants", source=next(iter(sources), page),
+                       liens=sources, link=page + "#" + ancre, scolarite=scolarite, justes_lies=justes_lies)
 
 
 def notices_cartes():
@@ -816,6 +821,46 @@ def patronyme_demande(question):
     return tokens(match[1]) if match else set()
 
 
+def enfant_nomme(item, mots):
+    if item["rubrique"] != "Enfants":
+        return False
+    nom = tokens(item["surname"])
+    identite = tokens(item["label"])
+    return bool(nom and identite - nom and identite <= mots)
+
+
+def reponse_sauvetage_scolaire(question, emettre):
+    mots = tokens(question)
+    cherche_juste = bool(mots & {"juste", "justes", "protege", "sauve", "sauveteur"})
+    cherche_ecole = bool(mots & {"ecole", "scolarite", "scolarise", "scolarises", "scolarisee", "scolarisees", "lycee", "college"})
+    if not (cherche_juste and cherche_ecole):
+        return False
+    fiches = [item for item in notices() if enfant_nomme(item, mots)]
+    if not fiches or len({item["label"] for item in fiches}) != len(fiches):
+        return False
+    if not all(item.get("scolarite") and item.get("justes_lies") and item.get("liens") for item in fiches):
+        return False
+    dossiers = {}
+    sources = {}
+    for item in fiches:
+        noms = ", ".join(j["nom"] for j in item["justes_lies"])
+        emettre("write", f"**{item['label']}** — Juste(s) lié(s) : {noms}. {item['scolarite']}")
+        emettre("link_button", "Ouvrir la fiche de " + item["label"], item["link"])
+        for j in item["justes_lies"]:
+            if j.get("dossier"):
+                dossiers[dossier_url(str(j["dossier"]))] = f"Dossier Yad Vashem {j['dossier']} — {j['nom']}"
+        for url in item["liens"]:
+            sources[url] = None
+    emettre("subheader", "Sources documentaires")
+    for url, titre in dossiers.items():
+        emettre("link_button", titre, url)
+    for url in sources:
+        if url in dossiers:
+            continue
+        emettre("link_button", "Source de la fiche — " + (urlsplit(url).hostname or "document"), url)
+    return True
+
+
 def rechercher(question, limit=6):
     geographie = justes_par_lieu(question)
     if geographie:
@@ -830,7 +875,8 @@ def rechercher(question, limit=6):
     patronyme = patronyme_demande(question)
     justes_demandes = bool(re.search(r"\bjustes?\b", question, re.IGNORECASE))
     for item in notices():
-        if justes_demandes and not item.get("reconnu"):
+        enfant_exact = enfant_nomme(item, query)
+        if justes_demandes and not item.get("reconnu") and not enfant_exact:
             continue
         if not item["facts"]:
             continue
@@ -1085,6 +1131,8 @@ def repondre(question, question_initiale, emettre, st, setting):
             emettre("write", f"Dans la base, voici les {categorie} dont le métier est attesté.")
         for item in sorted(cheminots, key=lambda fiche: fiche["rubrique"] != "Témoignages"):
             emettre("link_button", f"Ouvrir la fiche de {item['label']}", item["link"])
+        return
+    if reponse_sauvetage_scolaire(question, emettre):
         return
     with st.spinner("Un instant, je cherche dans les archives…"):
         results = rechercher(question)
