@@ -23366,6 +23366,51 @@
           ]
         }
       ]
+    },
+    {
+      "id": "prayssac-andre-panczer",
+      "name": "Prayssac · refuge d’André Panczer",
+      "lieu": "Prayssac (Lot)",
+      "commune": "Prayssac",
+      "departement": "46",
+      "point": [
+        44.504,
+        1.187
+      ],
+      "approximate": true,
+      "categories": [
+        "refuge"
+      ],
+      "faits": "André Panczer et sa mère rejoignent son père à Prayssac en 1942. La famille reçoit des papiers au nom de Tanays.",
+      "sources": [
+        "https://www.hepl.ch/files/live/sites/files-site/files/unite-communication/documents/fuir-la-shoah-bio-andre-panczer.pdf#page=2"
+      ],
+      "enfants": [
+        {
+          "prenom": "André",
+          "nom": "Panczer",
+          "naissance": "17 septembre 1935",
+          "lieu_naissance": "Paris",
+          "statut": "Enfant juif protégé en France puis réfugié en Suisse.",
+          "scolarite": "Scolarisé à Prayssac. Il figure sur une photo de classe de 1943.",
+          "parcours": "Après Prayssac, il rejoint son père à Nice en avril 1943. La famille est placée à Megève, puis retourne à Nice. Le Mouvement de la jeunesse sioniste aide André à franchir la frontière suisse le 21 septembre 1943. Il est accueilli par le couple Bosshard-Schmid à Zurich. Il retrouve ses parents à Paris en 1945.",
+          "documents": [
+            {
+              "legende": "André Panczer en 1943",
+              "source": "Archives familiales · HEP Vaud",
+              "url": "https://www.hepl.ch/files/live/sites/files-site/files/unite-communication/documents/fuir-la-shoah-bio-andre-panczer.pdf#page=1"
+            },
+            {
+              "legende": "Photographie de classe à Prayssac, 1943",
+              "source": "Archives familiales · HEP Vaud",
+              "url": "https://www.hepl.ch/files/live/sites/files-site/files/unite-communication/documents/fuir-la-shoah-bio-andre-panczer.pdf#page=5"
+            }
+          ],
+          "sources": [
+            "https://www.hepl.ch/files/live/sites/files-site/files/unite-communication/documents/fuir-la-shoah-bio-andre-panczer.pdf#page=2"
+          ]
+        }
+      ]
     }
   ]
 }
