@@ -552,7 +552,7 @@ function construire(){
   function placerNomsCamps(){
     const taille = carte.getSize();
     const campsAffiches = nomsCamps.filter(({camp,nom,trait,marque})=>{
-      const visible = !filtreCamp.value || filtreCamp.value===camp.id || trainActif?.destinations?.includes(camp.id);
+      const visible = !filtreCamp.value || filtreCamp.value===camp.id;
       if(visible){
         marque.addTo(carte);
       }else{
