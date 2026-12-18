@@ -6,6 +6,7 @@ import re
 import socket
 import unicodedata
 from collections import Counter
+from contextlib import nullcontext
 from difflib import get_close_matches
 from concurrent.futures import ThreadPoolExecutor
 from functools import lru_cache
@@ -1156,7 +1157,7 @@ def paire_documentee(results):
     return meilleurs
 
 
-def albert(question, results, key, model, question_initiale=None):
+def albert(question, results, key, model, question_initiale=None, historique=()):
     recoupement = question_de_recoupement(question)
     paire = paire_documentee(results) if recoupement else None
     if recoupement and not paire:
@@ -1181,6 +1182,9 @@ def albert(question, results, key, model, question_initiale=None):
             {"role": "system", "content": (
                 "Tu es un assistant de recherche historique de N’oublions pas !. "
                 "Réponds d’abord à la dernière question, en français, uniquement à partir des faits fournis. Le contexte de recherche sert à résoudre les références d’une relance. Si les extraits sont hors sujet, indique que les preuves manquent et propose une précision concrète. "
+                "Tu mènes une conversation : les échanges précédents servent à comprendre de qui ou de quoi parle la nouvelle question (il, elle, cette personne, ta réponse, la deuxième fiche…). "
+                "Reste dans le fil : si la question prolonge ta réponse précédente, réponds à partir de cette réponse et des notices fournies, sans repartir de zéro ni répéter ce qui a déjà été dit. "
+                "Les numéros entre crochets ne valent que pour les notices de la dernière question. "
                 "Cite toutes les fiches qui étayent effectivement ta réponse par leurs numéros entre crochets, par exemple [1]. "
                 "Pour un rapprochement, donne les passages pertinents, le témoin et le numéro de feuillet quand il est fourni. Distingue concordances, divergences et hypothèses. "
                 "Compare les témoins des fiches ET ceux nommés dans les sources liées. Une source liée peut réunir plusieurs auteurs : attribue chaque passage au témoin indiqué dans la page. "
@@ -1199,6 +1203,7 @@ def albert(question, results, key, model, question_initiale=None):
                 "Ne déduis jamais un total du nombre de notices retrouvées. "
                 "Pour un effectif, cite uniquement un chiffre explicite et son périmètre. Sans ce chiffre, indique que le total reste à établir."
             )},
+            *messages_historique(historique),
             {"role": "user", "content": json.dumps({"question": question_initiale or question, "contexte_de_recherche": question, "notices": context}, ensure_ascii=False)}
         ],
         "max_tokens": 500
@@ -1220,16 +1225,104 @@ def albert(question, results, key, model, question_initiale=None):
     return decision
 
 
-def question_de_suivi(question, historique):
+MOTS_DE_RELANCE = {
+    "il", "elle", "ils", "elles", "lui", "eux", "leur", "leurs", "son", "sa", "ses", "cet", "cette", "ces",
+    "celui", "celle", "ceux", "celles", "la-bas", "labas", "precedent", "precedente", "deuxieme", "troisieme",
+    "reponse", "dit", "ecrit", "parlais", "evoque", "evoques", "detail", "details", "encore", "suite", "ensuite",
+}
+DEBUTS_DE_RELANCE = re.compile(
+    r"^(et|mais|aussi|alors|donc|ensuite|puis|pourquoi|comment|quand|où|ou ça|d['’]où|qui|combien (?:parmi|d['’]entre)|lesquel(?:le)?s?|"
+    r"laquelle|lequel|peux[- ]tu|pouvez[- ]vous|tu peux|vous pouvez|dis[- ]m|dites[- ]m|explique|raconte|précise|"
+    r"preci|developpe|développe|c['’]est[- ]à[- ]dire|ah|ok|d['’]accord|merci|vraiment|tu es sûr|tu es sur|"
+    r"a[- ]t[- ]il|a[- ]t[- ]elle|est[- ]ce qu['’](?:il|elle)s?)\b",
+    re.IGNORECASE,
+)
+
+
+def mots_bruts(texte_question):
+    plain = unicodedata.normalize("NFD", texte_question.casefold())
+    return set(re.findall(r"[a-z0-9-]+", "".join(c for c in plain if not unicodedata.combining(c))))
+
+
+def est_une_relance(question, historique):
+    """Repère une question qui renvoie à l'échange précédent."""
     if not historique:
+        return False
+    debut = question.strip().casefold()
+    if DEBUTS_DE_RELANCE.match(debut) or re.search(r"\[\d+\]", question):
+        return True
+    if mots_bruts(question) & MOTS_DE_RELANCE:
+        return True
+    # Question très courte : elle complète presque toujours la précédente.
+    return len(tokens(question) - RECHERCHE_STOP) <= 2 and not re.search(r"[A-ZÉÈÀÂÎÔ][a-zéèêëàâîïôöûüç]{2,}", question)
+
+
+def sans_references(texte_reponse):
+    return re.sub(r"\s*\[\d+(?:\s*,\s*\d+)*\]", "", texte_reponse or "").strip()
+
+
+def messages_historique(historique, nombre=3):
+    """Derniers échanges transmis à Albert pour qu'il suive la conversation."""
+    messages = []
+    for echange in list(historique)[-nombre:]:
+        reponse = sans_references(echange.get("texte", ""))[:1500]
+        if not reponse:
+            continue
+        fiches = ", ".join(f["label"] for f in echange.get("fiches", [])[:4])
+        if fiches:
+            reponse += f"\n(Fiches utilisées : {fiches}.)"
+        messages.append({"role": "user", "content": json.dumps({"question": echange["question"]}, ensure_ascii=False)})
+        messages.append({"role": "assistant", "content": json.dumps({"status": "answer", "message": reponse}, ensure_ascii=False)})
+    return messages
+
+
+def reformuler(question, historique, key, model):
+    """Demande à Albert de transformer une relance en question complète pour la recherche."""
+    body = json.dumps({
+        "model": model,
+        "messages": [
+            {"role": "system", "content": (
+                "Tu réécris la dernière question d'une conversation sur l'histoire de la déportation et des Justes "
+                "pour qu'elle se comprenne seule. Remplace les pronoms et les renvois (il, elle, cette personne, ta réponse, "
+                "la deuxième…) par les noms, lieux, dates ou sujets dont il est question. Garde les noms propres exacts. "
+                "Ne réponds pas à la question. Renvoie uniquement la question réécrite, en une phrase. "
+                "Si la question est déjà complète ou change de sujet, renvoie-la telle quelle."
+            )},
+            *messages_historique(historique, nombre=2),
+            {"role": "user", "content": json.dumps({"question_a_reecrire": question}, ensure_ascii=False)},
+        ],
+        "max_tokens": 120,
+        "temperature": 0,
+    }).encode()
+    request = Request(API, body, {"Authorization": "Bearer " + key, "Content-Type": "application/json"})
+    with urlopen(request, timeout=10) as response:
+        contenu = json.load(response)["choices"][0]["message"]["content"].strip()
+    contenu = re.sub(r"^```\w*\s*|\s*```$", "", contenu).strip().strip('"«» ')
+    if contenu.startswith("{"):
+        contenu = next(iter(json.loads(contenu).values()), "")
+    contenu = " ".join(str(contenu).split())
+    if not contenu or len(contenu) > 400:
+        raise ValueError("Reformulation inutilisable")
+    return contenu
+
+
+def question_de_suivi(question, historique, key=None, model=None):
+    if not est_une_relance(question, historique):
         return question
-    debut = question.casefold()
-    if re.match(r"^(et\b|aussi\b|pourquoi\b|lesquels\b|lesquelles\b|combien parmi\b|peux-tu préciser\b|peux tu preciser\b)", debut) or bool(tokens(question) & {"il", "elle", "eux", "elles", "ce", "cette", "ces", "leur", "leurs"}):
-        return historique[-1]["recherche"] + " " + question
-    return question
+    if key and model:
+        try:
+            return reformuler(question, historique, key, model)
+        except (HTTPError, URLError, TimeoutError, ValueError, KeyError, IndexError, TypeError) as erreur:
+            LOGGER.warning("Mémo : reformulation impossible, %s", type(erreur).__name__)
+    precedent = historique[-1]
+    noms = " ".join(f["label"] for f in precedent.get("fiches", [])[:2])
+    return " ".join(filter(None, (precedent["recherche"][-300:], noms, question)))
 
 
-def repondre(question, question_initiale, emettre, st, setting):
+def repondre(question, question_initiale, emettre, st, setting, historique=(), etat=None):
+    etat = {} if etat is None else etat
+    relance = bool(historique) and question != question_initiale
+    precedentes = list(historique[-1].get("fiches", [])) if relance else []
     geographie = justes_par_lieu(question)
     if geographie:
         lieu, filtre, fiches = geographie
@@ -1270,6 +1363,10 @@ def repondre(question, question_initiale, emettre, st, setting):
         return
     with st.spinner("Un instant, je cherche dans les archives…"):
         results = rechercher(question, limit=10 if question_de_recoupement(question) else 6)
+        if precedentes:
+            # Les fiches de la réponse précédente restent disponibles pour une relance.
+            deja = {item["link"] for item in precedentes}
+            results = [*precedentes[:3], *(item for item in results if item["link"] not in deja)][:7]
         if not results:
             emettre("info", "Je ne trouve pas de fiche qui permette de répondre. Pouvez-vous préciser un nom, un lieu, une date ou un matricule ?")
             return
@@ -1282,7 +1379,7 @@ def repondre(question, question_initiale, emettre, st, setting):
             return
         noms = {tuple(sorted(tokens(item["label"]))) for item in results
                 if tokens(item["surname"]) == tokens(question)}
-        if len(noms) > 1:
+        if len(noms) > 1 and not relance:
             emettre("info", "Plusieurs personnes portent ce nom. Pouvez-vous préciser le prénom, le lieu ou le matricule ?")
             return
         key = setting("ALBERT_API_KEY")
@@ -1297,7 +1394,7 @@ def repondre(question, question_initiale, emettre, st, setting):
                 LOGGER.exception("Mémo : échec de la consultation des liens")
                 results = notices_locales
             try:
-                decision = albert(question, results, key, model, question_initiale)
+                decision = albert(question, results, key, model, question_initiale, historique)
             except (HTTPError, URLError, TimeoutError, ValueError, KeyError, IndexError, TypeError) as erreur:
                 LOGGER.warning("Mémo : Albert, %s (HTTP %s)",
                                type(erreur).__name__, getattr(erreur, "code", "—"))
@@ -1308,6 +1405,7 @@ def repondre(question, question_initiale, emettre, st, setting):
             emettre("write", decision["message"])
             references = [(index, item) for index, item in enumerate(results, start=1)
                           if index in decision["citations"]]
+            etat["texte"] = decision["message"]
         else:
             if patronyme_demande(question_initiale) and len(notices_locales) == 1:
                 emettre("write", f"Une fiche correspond au nom recherché : {notices_locales[0]['label']}. Vérifiez le prénom ou les repères biographiques pour confirmer l’identité.")
@@ -1321,6 +1419,10 @@ def repondre(question, question_initiale, emettre, st, setting):
             for index, item in references:
                 emettre("text", f"[{index}] {item['label']}")
                 emettre("text", extraits_pertinents(question, item, 750))
+    etat["fiches"] = [
+        {champ: item.get(champ, "") for champ in ("label", "place", "facts", "source", "link", "rubrique", "surname", "terms")}
+        for _, item in references if item["rubrique"] != "Sources liées"
+    ][:4]
     emettre("subheader", "Sources citées" if decision and decision["status"] == "answer" else "Pistes à vérifier")
     for _, item in references:
         if item["rubrique"] == "Sources liées":
@@ -1434,14 +1536,20 @@ def main():
         for echange in historique:
             afficher_echange(st, echange)
         if submitted and question:
-            recherche = question_de_suivi(question, historique)
             reponse = []
 
             def emettre(action, *args):
                 reponse.append((action, args))
 
-            repondre(recherche, question, emettre, st, setting)
-            echange = {"question": question, "recherche": recherche[-900:], "reponse": reponse}
+            with st.spinner("Je relis notre échange…") if est_une_relance(question, historique) else nullcontext():
+                recherche = question_de_suivi(question, historique, setting("ALBERT_API_KEY"), setting("ALBERT_MODEL"))
+            etat = {}
+            repondre(recherche, question, emettre, st, setting, historique, etat)
+            texte_reponse = etat.get("texte") or " ".join(
+                str(args[0]) for action, args in reponse if action in {"write", "info"} and args
+            )
+            echange = {"question": question, "recherche": recherche[-900:], "reponse": reponse,
+                       "texte": texte_reponse[:2000], "fiches": etat.get("fiches", [])}
             historique.append(echange)
             afficher_echange(st, echange)
         st.caption("Vous pouvez préciser un nom, un lieu, une période ou demander la source dans votre prochaine question.")
